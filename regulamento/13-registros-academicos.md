@@ -6,6 +6,7 @@ data: 2023-07-04
 ementa: "Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN."
 publicacao: "DOU nº 200, de 20/10/2023"
 artigos: "248-272"
+alterado_por: ["019/2023-CONSEPE"]
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf"
 sha256_pdf: "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc"
 ---
@@ -13,11 +14,15 @@ sha256_pdf: "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc"
 
 ## CAPÍTULO I - DO APROVEITAMENTO DE ESTUDOS
 
-<a id="art-248"></a>**Art. 248.** Os estudos realizados por estudantes em Instituições de Ensino Superior - IES, nacionais ou estrangeiras, em cursos de graduação ou pós-graduação stricto sensu, podem ser aproveitados na UFRN.
+<a id="art-248"></a>**Art. 248.** Os estudos realizados por estudantes em Instituições de Ensino Superior - IES, nacionais ou estrangeiras, em cursos de educação profissional técnica de nível médio, de graduação e de pós-graduação stricto sensu, podem ser aproveitados na UFRN, nos cursos de graduação, nos termos deste regulamento.
+
+*(Redação dada pela Resolução nº 019/2023-CONSEPE, de 26 de setembro de 2023, publicada no Boletim de Serviço nº 186/2023, de 29 de setembro de 2023).*
 
 **§1º** O aproveitamento somente pode ocorrer para componentes curriculares cursados nos 15 (quinze) anos anteriores ao ingresso do estudante no curso atual na UFRN, com aprovação pela instituição de origem.
 
-**§ 2º** Os cursos nacionais de graduação ou pós-graduação a que se refere o caput deste artigo devem ser legalmente reconhecidos ou autorizados para que se proceda o aproveitamento.
+**§ 2º** Os cursos nacionais de educação profissional técnica de nível médio, de graduação ou pós-graduação a que se refere o caput deste artigo devem ser legalmente reconhecidos ou autorizados para que se proceda o aproveitamento.
+
+*(Redação dada pela Resolução nº 019/2023-CONSEPE, de 26 de setembro de 2023, publicada no Boletim de Serviço nº 186/2023, de 29 de setembro de 2023).*
 
 **§ 3º** Não pode haver aproveitamento de atividades acadêmicas, exceto para as atividades coletivas.
 
@@ -29,7 +34,9 @@ II - programa dos componentes curriculares objetos da solicitação;
 
 III - comprovante de autorização ou reconhecimento do curso, quando realizado no Brasil; e
 
-IV - documento emitido por órgão competente do país de origem que comprove ser estudo em curso de graduação de Instituição de Ensino Superior - IES ou em curso de pós-graduação stricto sensu, quando realizado no exterior.
+IV - documento emitido por órgão competente do país de origem que comprove a regularidade da instituição, em caso de estudo realizado no exterior.
+
+*(Redação dada pela Resolução nº 019/2023-CONSEPE, de 26 de setembro de 2023, publicada no Boletim de Serviço nº 186/2023, de 29 de setembro de 2023).*
 
 **§1º** Quando se tratar de documento emitido em língua estrangeira, é obrigatória a tradução oficial juramentada em português, autenticada pelo representante diplomático brasileiro do país em que foi expedido.
 
