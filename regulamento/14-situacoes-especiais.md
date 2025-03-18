@@ -6,6 +6,7 @@ data: 2023-07-04
 ementa: "Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN."
 publicacao: "DOU nº 200, de 20/10/2023"
 artigos: "273-313"
+alterado_por: ["029/2025-CONSEPE"]
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf"
 sha256_pdf: "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc"
 ---
@@ -147,6 +148,10 @@ II - Integralização de menos de 50% (cinquenta por cento) da carga horária ma
 
 III - Integralização de menos de 40% (quarenta por cento) da carga horária total da estrutura curricular até a metade da duração padrão do curso.
 
+**Parágrafo único.** Para a contabilização do percentual previsto no inciso III, deve ser desconsiderada a carga horária dos componentes curriculares do tipo atividade acadêmica.
+
+*(Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
 <a id="art-289"></a>**Art. 289.** O Regime de Acompanhamento Acadêmico tem a duração de um período letivo.
 
 **Parágrafo único.** Caso as condições acadêmicas do estudante permaneçam inalteradas, ele será inserido novamente no regime em períodos letivos posteriores.
@@ -155,7 +160,9 @@ III - Integralização de menos de 40% (quarenta por cento) da carga horária to
 
 **§1º** O orientador acadêmico ou, na falta dele, o coordenador do curso deve discutir com o estudante o seu plano de matrícula.
 
-**§2º** A análise da solicitação de matrícula do estudante deve ser realizada no prazo estabelecido no Calendário Universitário.
+2º A análise da solicitação de matrícula do estudante deve ser realizada no prazo estabelecido no Calendário Universitário, sendo dispensada para a matrícula extraordinária.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 <a id="art-291"></a>**Art. 291.** No que diz respeito ao preenchimento das vagas estabelecido no art. 215 deste Regulamento, dentro da ordem de prioridade do estudante será acrescido um bônus de 50% (cinquenta por cento) ao seu IEA (Índice de Eficiência Acadêmica).
 

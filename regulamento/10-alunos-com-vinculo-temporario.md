@@ -6,6 +6,7 @@ data: 2023-07-04
 ementa: "Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN."
 publicacao: "DOU nº 200, de 20/10/2023"
 artigos: "160-184"
+alterado_por: ["029/2025-CONSEPE"]
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf"
 sha256_pdf: "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc"
 ---
@@ -73,7 +74,9 @@ III - carta de motivação do interessado para a realização dos estudos.
 
 **Parágrafo único.** Esta permissão se aplica aos requerentes que, após a análise acadêmica do processo de revalidação, tenham a indicação da Comissão de Revalidação para realizar complementação de estudos.
 
-<a id="art-168"></a>**Art. 168.** O ingresso como aluno em complementação de estudos deve ser solicitado à PROGRAD.
+<a id="art-168"></a>**Art. 168.** O ingresso como aluno em complementação de estudos deve ser solicitado à Pró-Reitoria de Graduação - PROGRAD, até o final do período letivo anterior ao que o interessado pretende cursar os componentes curriculares.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 **§1º** Para solicitar a complementação de estudos, o requerente deve apresentar o parecer da comissão de revalidação e o plano de estudos pretendido.
 
@@ -87,11 +90,23 @@ III - carta de motivação do interessado para a realização dos estudos.
 
 <a id="art-170"></a>**Art. 170.** Os alunos em complementação de estudos devem solicitar matrícula nos componentes curriculares integrantes do plano de estudos, na PROGRAD, nos períodos de matrícula estabelecidos no Calendário Universitário.
 
+**Parágrafo único.** O processamento das solicitações de matrícula dos alunos em complementação de estudos especiais é realizado durante o período de processamento da rematrícula dos estudantes regulares, conforme prazo estabelecido no Calendário Universitário.
+
+*(Inserido pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
 ## CAPÍTULO III - DO ALUNO EM MOBILIDADE ACADÊMICA
 
 <a id="art-171"></a>**Art. 171.** É permitido o ingresso sob a condição de aluno em mobilidade acadêmica, aos estudantes de outras Instituição de Ensino Superior - IES amparados por acordos ou convênios de mobilidade, nacionais ou estrangeiras, ou aos estudantes da UFRN que pretendam realizar parte da formação em outro campus da instituição ou em outra instituição, nacional ou estrangeira.
 
-**Parágrafo único.** O aluno em mobilidade acadêmica presencial estará sujeito aos mesmos direitos e deveres do estudante regular e será vinculado ao curso equivalente ou ao curso correlato na instituição de origem.
+~~Parágrafo único~~ *(Excluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+**§ 1º** O aluno em mobilidade acadêmica presencial será vinculado ao curso equivalente ou ao curso correlato na instituição de origem e estará sujeito aos mesmos direitos e deveres do estudante regular.
+
+*(Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+**§ 2º** Os alunos em mobilidade acadêmica devem solicitar matrícula e rematrícula na Pró-Reitoria de Graduação - PROGRAD nos componentes curriculares integrantes do plano de estudos elaborados pela coordenação do curso de destino nos períodos estabelecidos no Calendário Universitário.
+
+*(Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 <a id="art-172"></a>**Art. 172.** De acordo com a Instituição de Ensino Superior - IES de origem do estudante, a mobilidade é caracterizada como:
 
@@ -115,15 +130,35 @@ I - mobilidade interna voluntária; ou
 
 II - mobilidade interna compulsória.
 
-<a id="art-175"></a>**Art. 175.** As vagas destinadas à mobilidade interna voluntária são definidas pelos colegiados dos cursos de destino.
+<a id="art-175"></a>**Art. 175.** A mobilidade interna voluntária deve ser solicitada pelo interessado à coordenação do curso de origem, no prazo estabelecido no Calendário Universitário, mediante apresentação dos seguintes documentos:
 
-**Parágrafo único.** Os cursos interessados em disponibilizar vagas para mobilidade interna voluntária devem encaminhar anualmente a oferta de vagas à PROGRAD, no prazo estabelecido no Calendário Universitário.
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
-<a id="art-176"></a>**Art. 176.** A mobilidade interna voluntária ocorre mediante aprovação do colegiado do curso de origem do estudante.
+I - requerimento com justificativa; e
 
-**§1º** O estudante somente pode cursar componentes curriculares por meio da mobilidade interna voluntária por, no máximo, 3 (três) períodos letivos regulares.
+II - plano de estudos informando o número de períodos letivos que pretende cursar na unidade de destino.
 
-**§2º** Os colegiados dos cursos devem definir processo seletivo para preenchimento das vagas, garantindo a ampla divulgação.
+*(Incluídos pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+~~Parágrafo único~~ *(Excluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+**§ 1º** O estudante somente pode cursar componentes curriculares por meio da mobilidade interna voluntária por, no máximo, 3 (três) períodos letivos regulares.
+
+*(Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+**§ 2º** Após análise e inserção de parecer, a coordenação do curso de origem deve encaminhar o processo para a coordenação do curso de destino.
+
+*(Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+<a id="art-176"></a>**Art. 176.** Compete ao colegiado do curso de destino deliberar sobre a permissão para que o estudante curse componentes curriculares por meio da mobilidade interna voluntária.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+~~§1º e §2º~~ *(Excluídos pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+**Parágrafo único.** A coordenação do curso de destino do curso deve encaminhar o processo à PROGRAD para registrar a mobilidade interna voluntária do estudante no sistema de gestão acadêmica.
+
+*(Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 <a id="art-177"></a>**Art. 177.** A mobilidade interna compulsória ocorre quando o estudante servidor público, ocupante de cargo efetivo, for transferido temporariamente ou posto à disposição de outros órgãos por tempo determinado, acarretando mudança de município-sede.
 

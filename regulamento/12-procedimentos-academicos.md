@@ -6,6 +6,7 @@ data: 2023-07-04
 ementa: "Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN."
 publicacao: "DOU nº 200, de 20/10/2023"
 artigos: "192-247"
+alterado_por: ["029/2025-CONSEPE"]
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf"
 sha256_pdf: "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc"
 ---
@@ -109,7 +110,9 @@ IV - o número total de componentes curriculares cursados em turma específica n
 
 **§1º** O maior valor possível para o limite máximo a ser estabelecido pelo curso é de 600 (seiscentas) horas semestrais.
 
-**§2º** O cômputo desta carga horária se refere às disciplinas e blocos.
+**§ 2º** O cômputo da carga horária de que trata o caput refere-se às disciplinas, blocos e atividades acadêmicas que formam turma.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 <a id="art-208"></a>**Art. 208.** A solicitação de matrícula em turmas deve ser realizada pelos estudantes no sistema de gestão acadêmica, em cada período letivo, exclusivamente, nos prazos estabelecidos no Calendário Universitário.
 
@@ -143,13 +146,19 @@ IV - o número total de componentes curriculares cursados em turma específica n
 
 <a id="art-215"></a>**Art. 215.** O preenchimento das vagas nas turmas é efetuado, inicialmente, considerando as vagas reservadas, conforme art. 196, e em seguida as vagas restantes, obedecendo, em cada caso, a seguinte ordem de prioridade:
 
-I - estudante nivelado: refere-se ao estudante cujo componente curricular objeto da matrícula é do nível correspondente ao seu período letivo atual na estrutura curricular à qual está vinculado;
+I - estudante nivelado: refere-se ao estudante cujo componente curricular objeto da matrícula, ou seu equivalente, é do nível correspondente ao seu período letivo atual na estrutura curricular à qual está vinculado;
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 II - estudante pré-concluinte: refere-se ao estudante não nivelado, com integralização curricular superior a 90% da carga horária total do curso, excetuando-se a contabilização da carga horária das Atividades Curriculares Complementares - ACC e de atividades de orientação individual;
 
-III - estudante não nivelado: refere-se ao estudante não formando, cujo componente curricular objeto da matrícula é de um nível anterior ao seu período letivo atual na estrutura curricular à qual está vinculado;
+III - estudante não nivelado: refere-se ao estudante não formando, cujo componente curricular objeto da matrícula, ou seu equivalente, é de um nível anterior ao seu período letivo atual na estrutura curricular à qual está vinculado;
 
-IV - estudante adiantando: refere-se ao estudante não formando, cujo componente curricular objeto da matrícula é de um nível posterior ao seu período letivo atual na estrutura curricular à qual está vinculado; e
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+IV - estudante adiantando: refere-se ao estudante não formando, cujo componente curricular objeto da matrícula, ou seu equivalente, é de um nível posterior ao seu período letivo atual na estrutura curricular à qual está vinculado; e
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 V - demais estudantes: refere-se aos estudantes não formandos, cujo componente curricular objeto da matrícula não é obrigatório.
 
@@ -233,7 +242,9 @@ V - demais estudantes: refere-se aos estudantes não formandos, cujo componente 
 
 <a id="art-230"></a>**Art. 230.** Nas atividades que não formam turma a consolidação deve ser realizada pela coordenação do curso, no período estabelecido no Calendário Universitário.
 
-**Parágrafo único.** A matrícula do estudante na atividade será cancelada, automaticamente, caso a consolidação não seja realizada no prazo estabelecido no Calendário Universitário.
+**Parágrafo único.** Caso a consolidação não seja realizada no prazo estabelecido no Calendário Universitário, a atividade será registrada automaticamente como reprovada para o estudante.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 ## CAPÍTULO XIV - DO PERÍODO LETIVO ESPECIAL DE FÉRIAS
 

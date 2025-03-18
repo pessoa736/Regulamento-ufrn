@@ -6,6 +6,7 @@ data: 2023-07-04
 ementa: "Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN."
 publicacao: "DOU nº 200, de 20/10/2023"
 artigos: "41-92"
+alterado_por: ["029/2025-CONSEPE"]
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf"
 sha256_pdf: "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc"
 ---
@@ -67,7 +68,9 @@ VII - carga horária de orientação docente: corresponde à quantidade de horas
 
 <a id="art-44"></a>**Art. 44.** Ementa é a descrição sumária do conteúdo a ser desenvolvido no componente curricular, podendo ser alterada, desde que aprovada em órgão colegiado da unidade acadêmica ao qual o componente curricular está vinculado.
 
-**Parágrafo único.** As alterações nas ementas são registradas, no sistema de gestão acadêmica, pela PROGRAD e apensadas ao Projeto Pedagógico de Curso.
+**Parágrafo único.** As alterações nas ementas são registradas pela Pró-Reitoria de Graduação - PROGRAD no sistema de gestão acadêmica.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 <a id="art-45"></a>**Art. 45.** Os componentes curriculares podem ser do tipo:
 
@@ -381,11 +384,15 @@ IV - as demais condições para a solicitação de matrícula são satisfeitas.
 
 **§1º** A exigência do inciso II é dispensada se o componente curricular para o qual se pleiteia a matrícula for o único que falta ser acrescentado ao plano de matrícula para a conclusão do curso no período letivo.
 
-**§2º** Caso o estudante solicite a exclusão da matrícula no pré-requisito do componente flexibilizado, a matrícula no componente curricular flexibilizado será automaticamente excluída.
+**§ 2º** A matrícula no componente curricular flexibilizado será automaticamente excluída quando houver a exclusão da matrícula do seu pré-requisito.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 **§3º** A solicitação de matrícula com flexibilização de pré-requisito, pelo estudante, no sistema de gestão acadêmica pode ser realizada somente nos períodos de matrícula e rematrícula.
 
-**§4º** A solicitação de matrícula com flexibilização de pré-requisito no período de matrícula extraordinária deve ser feita à PROGRAD, que procederá com a análise e a matrícula.
+**§ 4º** A solicitação de matrícula com flexibilização de pré-requisito no período de matrícula extraordinária deve ser feita na coordenação do curso, que encaminhará à Pró-Reitoria de Graduação - PROGRAD para análise.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 **§5º** Não é permitido solicitar flexibilização quando o componente curricular, que é o pré-requisito, possuir correquisito não cumprido pelo estudante.
 
@@ -415,9 +422,19 @@ IV - as demais condições para a solicitação de matrícula são satisfeitas.
 
 **§7º** as equivalências não são encadeáveis, de modo que se o primeiro componente curricular for equivalente ao segundo e o segundo for equivalente ao terceiro, não implica que o primeiro seja equivalente ao terceiro.
 
+**§ 8º** Componentes curriculares de modalidades diferentes não podem ser equivalentes.
+
+*(Inserido pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+**§ 9º** Não pode haver dois componentes curriculares obrigatórios equivalentes na mesma estrutura curricular.
+
+*(Inserido pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
 <a id="art-91"></a>**Art. 91.** Os componentes curriculares somente serão computados como equivalentes quando integralizados durante o período de vigência da equivalência.
 
-**§1º** As equivalências e suas alterações somente terão efeito a partir do período letivo regular subsequente à sua implementação no sistema de gestão acadêmica.
+**§ 1º** As equivalências e suas alterações, atendidas em período estabelecido no calendário Universitário, somente terão efeito a partir do período letivo regular subsequente à sua implementação no sistema de gestão acadêmica.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 **§2º** As equivalências podem ter uma data final de vigência, estabelecida no momento da definição da equivalência ou posteriormente.
 

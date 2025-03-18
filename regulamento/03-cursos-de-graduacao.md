@@ -6,6 +6,7 @@ data: 2023-07-04
 ementa: "Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN."
 publicacao: "DOU nº 200, de 20/10/2023"
 artigos: "5-40"
+alterado_por: ["029/2025-CONSEPE"]
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf"
 sha256_pdf: "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc"
 ---
@@ -199,11 +200,17 @@ VIII - outra atividade estabelecida e validada pelo colegiado de curso, mediante
 
 **§4º** Nos cursos de formação associada, a carga horária complementar realizada pelo estudante deve ser contabilizada de forma cumulativa considerando a carga horária integralizada na parte básica, de acordo com norma a ser definida pelo curso.
 
-<a id="art-32"></a>**Art. 32.** A carga horária a ser cursada pelo estudante, por meio de componentes curriculares eletivos, que pode ser contabilizada como carga horária optativa, não pode exceder o limite máximo de 10% (dez por cento) da carga horária total do curso.
+<a id="art-32"></a>**Art. 32.** A carga horária a ser cursada pelo estudante por meio de componentes curriculares eletivos poderá ser de até 20% (vinte por cento) da carga horária total do curso.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 **§1º** Compete ao colegiado de curso a definição da carga horária dos componentes curriculares eletivos que pode ser contabilizada como carga horária optativa, não podendo ser menor que 5% (cinco por cento) da carga horária total do curso.
 
 **§2º** O estudante de curso a distância pode cumprir componentes curriculares eletivos ofertados em polo diferente daquele ao qual é vinculado, mediante parecer favorável do colegiado do seu curso.
+
+3º A carga horária do componente curricular eletivo poderá ser contabilizada como carga horária optativa até o limite máximo de 10% (dez por cento) da carga horária total do curso.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 <a id="art-33"></a>**Art. 33.** É facultado aos estudantes regularmente matriculados nos cursos de graduação da UFRN, a matrícula em componentes curriculares isolados ofertados pelos Programas de Pós-Graduação da UFRN, desde que autorizado pela coordenação do curso de graduação e pela coordenação do programa de Pós-Graduação, observadas as normas institucionais do programa.
 

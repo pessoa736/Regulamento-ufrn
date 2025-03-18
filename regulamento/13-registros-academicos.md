@@ -6,7 +6,7 @@ data: 2023-07-04
 ementa: "Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN."
 publicacao: "DOU nº 200, de 20/10/2023"
 artigos: "248-272"
-alterado_por: ["019/2023-CONSEPE"]
+alterado_por: ["019/2023-CONSEPE", "029/2025-CONSEPE"]
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf"
 sha256_pdf: "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc"
 ---
@@ -86,7 +86,9 @@ IV - documento emitido por órgão competente do país de origem que comprove a 
 
 <a id="art-258"></a>**Art. 258.** As disposições relativas à dispensa de componentes curriculares não se aplicam aos componentes curriculares que cumprem a carga horária complementar, ao trabalho de conclusão de curso e às atividades acadêmicas que o Projeto Pedagógico do Curso preveja como não dispensáveis.
 
-**Parágrafo único.** Nos processos de dispensa de atividades acadêmicas, a coordenação do curso deverá emitir parecer.
+**Parágrafo único.** A coordenação do curso deverá emitir parecer sobre a possibilidade de dispensa da atividade acadêmica em conformidade com o Projeto Pedagógico do Curso.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 ## CAPÍTULO III - DA TRANSIÇÃO ENTRE ESTRUTURAS CURRICULARES
 

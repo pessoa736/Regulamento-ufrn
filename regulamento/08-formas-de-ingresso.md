@@ -6,6 +6,7 @@ data: 2023-07-04
 ementa: "Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN."
 publicacao: "DOU nº 200, de 20/10/2023"
 artigos: "131-153"
+alterado_por: ["029/2025-CONSEPE"]
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf"
 sha256_pdf: "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc"
 ---
@@ -105,7 +106,9 @@ II - condições diferentes das estabelecidas no art. 139 para os candidatos que
 
 <a id="art-143"></a>**Art. 143.** A transferência compulsória é concedida quando atendidos todos os seguintes requisitos:
 
-I - tratar-se de comprovada transferência ou remoção de ofício, de caráter compulsório, de servidor público federal ou militar das Forças Armadas, acarretando mudança do município de trabalho para município localizado na área geográfica de atuação da UFRN, conforme o §3º deste artigo;
+I - tratar-se de comprovada transferência ou remoção de ofício, de caráter compulsório, de servidor público federal, militar das Forças Armadas ou de policiais militares e militares do corpo de bombeiros do Estado, acarretando mudança do município de trabalho para município localizado na área geográfica de atuação da UFRN, conforme o § 3º deste artigo;
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 II - o ingresso inicial no ensino superior tiver ocorrido mediante processo seletivo;
 
@@ -117,15 +120,21 @@ V - o curso do requerente na instituição de origem for legalmente reconhecido 
 
 VI - a instituição de ensino na qual o requerente ingressou inicialmente no curso seja pública.
 
-**§1º** Não tem direito à transferência compulsória o servidor público federal ou militar das Forças Armadas que tenha sido transferido ou removido por sua solicitação ou escolha.
+**§ 1º** Não tem direito à transferência compulsória servidor público federal, militar das Forças Armadas, policial militar ou militar do corpo de bombeiros do Estado que tenha sido transferido ou removido por sua solicitação ou escolha.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 **§2º** Entende-se por servidor público federal o ocupante de cargo da administração direta, autarquia ou fundação, criada e mantida pelo poder público federal.
 
 **§3º** Para efeito deste Regulamento, a área geográfica de atuação da UFRN inclui as localidades situadas a uma distância de, no máximo, 100 (cem) quilômetros da sede do campus onde é ofertado o curso para o qual a transferência é solicitada.
 
-<a id="art-144"></a>**Art. 144.** A transferência de que trata o art. 142 é extensiva a dependente de servidor público federal ou militar das Forças Armadas que seja estudante universitário na data da transferência ou remoção de ofício, nos termos do referido artigo.
+<a id="art-144"></a>**Art. 144.** A transferência de que trata o art. 142 é extensiva a dependente de servidor público federal, militar das Forças Armadas, policial militar ou militar do corpo de bombeiros do Estado que seja estudante universitário na data da transferência ou remoção de ofício, nos termos do referido artigo.
 
-<a id="art-145"></a>**Art. 145.** São considerados dependentes do servidor público federal ou militar das Forças Armadas:
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
+
+<a id="art-145"></a>**Art. 145.** São considerados dependentes, para fins do que determina o art. 144:
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 I - o cônjuge ou companheiro em união estável reconhecida;
 
@@ -133,7 +142,9 @@ II - os filhos, com idade até 24 (vinte e quatro) anos, na data da transferênc
 
 III - os tutelados e curatelados, na data da transferência ou remoção de ofício.
 
-**Parágrafo único.** Para fins de comprovação de dependência do servidor público federal ou militar das Forças Armadas, a certidão do casamento civil ou escritura da união estável deve ter sido registrada em cartório em data anterior à transferência ou remoção de ofício.
+**Parágrafo único.** Para fins de comprovação de dependência, a certidão do casamento civil ou escritura da união estável deve ter sido registrada em cartório em data anterior à transferência ou remoção de ofício.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 <a id="art-146"></a>**Art. 146.** Os documentos necessários para a solicitação de transferência compulsória são:
 
@@ -145,13 +156,17 @@ III - documento comprobatório do reconhecimento ou autorização legal do curso
 
 IV - documento comprobatório da transferência ou remoção de ofício e em caráter comprovadamente compulsório;
 
-V - declaração do órgão receptor comprovando que o servidor público federal ou militar das Forças Armadas assumiu suas atividades;
+V – declaração do órgão receptor comprovando que o servidor público federal, o militar das Forças Armadas, o policial militar ou o militar do corpo de bombeiros do Estado assumiu suas atividades;
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 VI - comprovante de dependência, quando for o caso; e
 
 VII - outros documentos que a PROGRAD ou a Câmara de Graduação julgarem pertinentes para a análise da solicitação.
 
-<a id="art-147"></a>**Art. 147.** Os requerentes provenientes de instituições estrangeiras devem comprovar, complementarmente, quando da solicitação da transferência compulsória, as exigências legais quanto:
+<a id="art-147"></a>**Art. 147.** Os requerentes provenientes de instituições estrangeiras devem comprovar, complementarmente, no momento da solicitação, as exigências legais quanto:
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 I - à revalidação da comprovação de conclusão do ensino médio ou equivalente, quando for o caso;
 
@@ -159,7 +174,9 @@ II - ao reconhecimento, pela representação brasileira com sede no país onde f
 
 III - à tradução juramentada da documentação apresentada, salvo nos casos das línguas francas utilizadas no ambiente de formação acadêmica e de produção de conhecimento universitário, que são o inglês, o francês e o espanhol.
 
-<a id="art-148"></a>**Art. 148.** A transferência compulsória ocorrerá para curso da UFRN, devendo apresentar o mesmo rótulo, de acordo com a classificação estabelecida pelo Ministério da Educação ou com a mesma denominação do curso na instituição de origem.
+<a id="art-148"></a>**Art. 148.** A transferência compulsória ocorrerá para curso da UFRN, que apresentar o mesmo rótulo, de acordo com a classificação estabelecida pelo Ministério da Educação ou com a mesma denominação do curso na instituição de origem.
+
+*(Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025).*
 
 **§1º** Na inexistência do mesmo curso na UFRN, a transferência pode ser concedida para outro curso definido pela Câmara de Graduação.
 
