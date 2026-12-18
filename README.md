@@ -198,6 +198,8 @@ e compara cada parágrafo com o texto extraído por outro programa.
 
 Quando sair uma resolução nova, acrescente-a em `RESOLUCOES` e `DATAS`, em `scripts/converter.py`.
 
-## Direitos
+## Licença
+
+O código (scripts e página de consulta) está sob a licença [MIT](LICENSE).
 
 Os textos são atos oficiais e, pelo art. 8º, IV, da Lei nº 9.610/1998, não têm proteção de direito autoral.
