@@ -253,9 +253,7 @@ III – supervisionar e acompanhar os serviços de reservas e locação de espa�
 
 IV – apoiar a Diretoria na elaboração de Planos de Ação, Relatórios de Gestão e outros documentos pertinentes;
 
-V – realizar outras atividades de mesma natureza inerentes ao setor delegadas pela
-
-Diretoria.
+V – realizar outras atividades de mesma natureza inerentes ao setor delegadas pela Diretoria.
 
 <a id="art-26"></a>**Art. 26.** A Secretaria Administrativa tem os seguintes setores:
 

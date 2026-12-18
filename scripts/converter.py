@@ -236,6 +236,9 @@ def ler_ect(pdf):
     ls = [l for l in linhas(pdf)
           if not (l.topo < 45 and l.texto.startswith("Anexo da Resolução")) and not re.fullmatch(r"\d", l.texto)]
     ps = paragrafos(ls, 85, 121, 311.8, abre_com=r"[IVX]+ –|[ab]\) ")
+    for i in range(len(ps) - 1, 3, -1):  # art. 25, V: a segunda linha está recuada no PDF
+        if ps[i].tipo == "texto" and not re.match(r"Art\.|§|Parágrafo|[IVX]+ –|[ab]\) ", ps[i].texto):
+            ps[i - 1].texto += " " + ps.pop(i).texto
     for p in ps:
         p.entra, p.sai, p.nota_entra, p.nota_sai = 0, None, None, None
     enderecar(ps)
