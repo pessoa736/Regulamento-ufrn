@@ -131,7 +131,7 @@ def gerar(ano, pdf, d, ps, saida):
         titulo=f"Regulamento dos Cursos Regulares de Graduação da UFRN ({ano})", tipo="Regulamento",
         numero=d["numero"], data=d["data"],
         ementa="Aprova o Regulamento dos Cursos Regulares de Graduação da Universidade Federal do Rio Grande do Norte.",
-        situacao="Revogada", revogada_por=d["revogada_por"], artigos=f"1-{d['ultimo']}",
+        situacao="Revogada", vigencia=d["vigencia"], revogada_por=d["revogada_por"], artigos=f"1-{d['ultimo']}",
         fonte=URL + d["pdf"], sha256_pdf=sha(pdf)) + "\n\n".join(corpo) + "\n\n" + anx)
     return f
 

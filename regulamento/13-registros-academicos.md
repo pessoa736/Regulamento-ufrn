@@ -5,6 +5,8 @@ numero: "016/2023-CONSEPE"
 data: 2023-07-04
 ementa: "Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN."
 publicacao: "DOU nº 200, de 20/10/2023"
+situacao: "Em vigor"
+vigencia: "desde 2024.1"
 artigos: "248-272"
 alterado_por: ["019/2023-CONSEPE", "029/2025-CONSEPE"]
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf"

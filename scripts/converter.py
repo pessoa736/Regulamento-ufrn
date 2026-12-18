@@ -171,7 +171,8 @@ def gerar_regulamento(ps, versao, pdf, saida):
     pasta.mkdir(parents=True, exist_ok=True)
     comum = dict(tipo="Regulamento", numero="016/2023-CONSEPE", data="2023-07-04",
                  ementa="Atualiza o Regulamento dos Cursos de Graduação da Universidade Federal do Rio Grande do Norte - UFRN.",
-                 publicacao="DOU nº 200, de 20/10/2023")
+                 publicacao="DOU nº 200, de 20/10/2023",
+                 situacao="Em vigor", vigencia="desde 2024.1")
     fim = dict(fonte=URL_REG, sha256_pdf=sha(pdf))
     indice = []
     for pt in partes:

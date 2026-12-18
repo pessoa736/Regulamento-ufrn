@@ -5,6 +5,7 @@ numero: "227/2009-CONSEPE"
 data: 2009-12-03
 ementa: "Aprova o Regulamento dos Cursos Regulares de Graduação da Universidade Federal do Rio Grande do Norte."
 situacao: "Revogada"
+vigencia: "de 2010.1 até 2013.2"
 revogada_por: "Resolução nº 171/2013-CONSEPE"
 artigos: "1-346"
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao_2013.pdf"

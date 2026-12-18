@@ -10,6 +10,17 @@ Inspirado no [ctresb/leis](https://github.com/ctresb/leis).
 > Projeto pessoal, sem vínculo oficial com a UFRN. Os textos são informativos e não substituem a
 > publicação oficial. Confira o PDF da fonte antes de usar em requerimento ou recurso.
 
+## Qual regulamento valeu em cada período
+
+| Período | Regulamento | Situação |
+| --- | --- | --- |
+| 2010.1 até 2013.2 | [Resolução nº 227/2009](historico/2009-resolucao-227.md) | revogado |
+| 2014.1 até 2023.2 | [Resolução nº 171/2013](historico/2013-resolucao-171.md) | revogado |
+| **2024.1 até hoje** | [Resolução nº 016/2023](INDICE.md) | **em vigor** |
+
+O ano no nome é o da aprovação. Cada um só passou a valer no período letivo indicado na tabela, e
+procedimentos que já estavam em andamento podiam continuar pela regra anterior.
+
 ## Por onde começar
 
 - **[INDICE.md](INDICE.md)**: todos os artigos, por título e capítulo, com link direto

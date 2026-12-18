@@ -5,6 +5,7 @@ numero: "171/2013-CONSEPE"
 data: 2013-11-05
 ementa: "Aprova o Regulamento dos Cursos Regulares de Graduação da Universidade Federal do Rio Grande do Norte."
 situacao: "Revogada"
+vigencia: "de 2014.1 até 2023.2"
 revogada_por: "Resolução nº 016/2023-CONSEPE"
 artigos: "1-365"
 fonte: "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao_14_03_2024.pdf"
