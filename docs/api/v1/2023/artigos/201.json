@@ -1,0 +1,23 @@
+{
+  "numero": 201,
+  "rotulo": "Art. 201",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - DA TURMA ESPECÍFICA"
+  },
+  "texto": "Art. 201. O estudante com necessidade educacional específica devidamente registrada no sistema de gestão acadêmica poderá ser dispensado do cumprimento das exigências constantes no art. 200, mediante parecer da SIA.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 201",
+      "endereco": "Art. 201, caput",
+      "texto": "O estudante com necessidade educacional específica devidamente registrada no sistema de gestão acadêmica poderá ser dispensado do cumprimento das exigências constantes no art. 200, mediante parecer da SIA.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-201",
+  "anterior": 200,
+  "proximo": 202
+}

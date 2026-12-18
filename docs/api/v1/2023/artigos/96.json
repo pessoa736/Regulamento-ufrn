@@ -1,0 +1,29 @@
+{
+  "numero": 96,
+  "rotulo": "Art. 96",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM"
+  },
+  "texto": "Art. 96. A avaliação da aprendizagem, processo mediado pelo docente, compreende o diagnóstico e o acompanhamento do desenvolvimento de conhecimentos, habilidades e atitudes pelo estudante, bem como a análise dos registros produzidos ao longo do processo para fins de atribuição do rendimento acadêmico.\nParágrafo único. De modo complementar, os resultados do processo de avaliação devem subsidiar a reflexão e, caso necessário, o redimensionamento da prática pedagógica docente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 96",
+      "endereco": "Art. 96, caput",
+      "texto": "A avaliação da aprendizagem, processo mediado pelo docente, compreende o diagnóstico e o acompanhamento do desenvolvimento de conhecimentos, habilidades e atitudes pelo estudante, bem como a análise dos registros produzidos ao longo do processo para fins de atribuição do rendimento acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 96, parágrafo único",
+      "texto": "De modo complementar, os resultados do processo de avaliação devem subsidiar a reflexão e, caso necessário, o redimensionamento da prática pedagógica docente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-96",
+  "anterior": 95,
+  "proximo": 97
+}

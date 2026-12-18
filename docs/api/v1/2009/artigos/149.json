@@ -1,0 +1,38 @@
+{
+  "numero": 149,
+  "rotulo": "Art. 149",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO IV - DO REINGRESSO DE SEGUNDO CICLO"
+  },
+  "texto": "Art. 149. O DAE/PROGRAD publicará os resultados das seleções para reingresso de segundo ciclo em função do número de vagas disponíveis.\n§ 1º O candidato selecionado deverá requerer seu cadastramento ao DAE/PROGRAD, nos prazos estabelecidos pelo Calendário Universitário.\n§ 2º O não cumprimento do estabelecido no § 1º deste Artigo ou a desistência expressa do candidato selecionado motivará tantas convocações quantas necessárias dentre os demais candidatos aprovados para o respectivo curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 149",
+      "endereco": "Art. 149, caput",
+      "texto": "O DAE/PROGRAD publicará os resultados das seleções para reingresso de segundo ciclo em função do número de vagas disponíveis.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 149, §1º",
+      "texto": "O candidato selecionado deverá requerer seu cadastramento ao DAE/PROGRAD, nos prazos estabelecidos pelo Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 149, §2º",
+      "texto": "O não cumprimento do estabelecido no § 1º deste Artigo ou a desistência expressa do candidato selecionado motivará tantas convocações quantas necessárias dentre os demais candidatos aprovados para o respectivo curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-149",
+  "anterior": 148,
+  "proximo": 150
+}

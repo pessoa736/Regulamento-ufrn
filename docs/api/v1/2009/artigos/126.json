@@ -1,0 +1,71 @@
+{
+  "numero": 126,
+  "rotulo": "Art. 126",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XI - DO FUNCIONAMENTO, PARALISAÇÃO E EXTINÇÃO DE CURSO DE GRADUAÇÃO"
+  },
+  "texto": "Art. 126. Um curso, modalidade ou habilitação diz-se:\nI - em atividade, quando se encontra em funcionamento regular, com vagas disponibilizadas para cadastramento de alunos;\nII - em atividade parcial, quando possui alunos matriculados e não disponibilizou vagas para ingresso via vestibular ou reingresso de segundo ciclo no último ano;\nIII - paralisado, quando suas atividades estão suspensas temporariamente, tendo deixado de oferecer, por iniciativa da instituição, vagas para ingresso via vestibular ou reingresso de segundo ciclo no último ano, e não possuindo alunos matriculados no ano de referência, mas que poderá ser reativado, a qualquer momento, a critério da instituição;\nIV - em extinção, quando se acha em processo de desativação, não tendo disponibilizado vagas para ingresso via vestibular ou reingresso de segundo ciclo nos dois últimos anos, mantendo apenas atividades acadêmicas que propiciem a conclusão para os alunos ativos nele cadastrados;\nV - extinto, quando, por iniciativa da própria instituição, não disponibiliza vagas para qualquer processo seletivo e já não possui aluno ativo nele cadastrado.\n§ 1º A situação relativa ao inciso V deve ser decidida pelo CONSEPE, mediante proposta aprovada pelo colegiado do curso e pelo órgão colegiado da unidade a qual pertença o curso.\n§ 2º Aos alunos dos cursos em extinção devem ser asseguradas todas as condições para que os mesmos possam concluí-lo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 126",
+      "endereco": "Art. 126, caput",
+      "texto": "Um curso, modalidade ou habilitação diz-se:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 126, I",
+      "texto": "em atividade, quando se encontra em funcionamento regular, com vagas disponibilizadas para cadastramento de alunos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 126, II",
+      "texto": "em atividade parcial, quando possui alunos matriculados e não disponibilizou vagas para ingresso via vestibular ou reingresso de segundo ciclo no último ano;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 126, III",
+      "texto": "paralisado, quando suas atividades estão suspensas temporariamente, tendo deixado de oferecer, por iniciativa da instituição, vagas para ingresso via vestibular ou reingresso de segundo ciclo no último ano, e não possuindo alunos matriculados no ano de referência, mas que poderá ser reativado, a qualquer momento, a critério da instituição;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 126, IV",
+      "texto": "em extinção, quando se acha em processo de desativação, não tendo disponibilizado vagas para ingresso via vestibular ou reingresso de segundo ciclo nos dois últimos anos, mantendo apenas atividades acadêmicas que propiciem a conclusão para os alunos ativos nele cadastrados;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 126, V",
+      "texto": "extinto, quando, por iniciativa da própria instituição, não disponibiliza vagas para qualquer processo seletivo e já não possui aluno ativo nele cadastrado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 126, §1º",
+      "texto": "A situação relativa ao inciso V deve ser decidida pelo CONSEPE, mediante proposta aprovada pelo colegiado do curso e pelo órgão colegiado da unidade a qual pertença o curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 126, §2º",
+      "texto": "Aos alunos dos cursos em extinção devem ser asseguradas todas as condições para que os mesmos possam concluí-lo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-126",
+  "anterior": 125,
+  "proximo": 127
+}

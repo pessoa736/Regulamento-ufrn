@@ -1,0 +1,59 @@
+{
+  "numero": 297,
+  "rotulo": "Art. 297",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - DO CANCELAMENTO DE CURSO",
+    "secao": "Seção I - Do abandono de curso"
+  },
+  "texto": "Art. 297. O vínculo do estudante é cancelado por abandono de curso em uma das seguintes situações:\nI - não efetivação de matrícula em componentes curriculares, conforme art. 209, parágrafo único; ou\nII - nenhuma integralização de carga horária em 2 (dois) períodos letivos regulares consecutivos.\n§1º O cancelamento a que se refere o inciso I é realizado após o término do prazo estabelecido no Calendário Universitário para suspensão de curso.\n§2º O cancelamento a que se refere o inciso II é realizado no prazo estabelecido no Calendário Universitário.\n§3º O estudante que incorre na situação prevista no inciso II é notificado, por meio do sistema de gestão acadêmica, para apresentar justificativa fundamentada e comprovada por documentos para análise pela PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 297",
+      "endereco": "Art. 297, caput",
+      "texto": "O vínculo do estudante é cancelado por abandono de curso em uma das seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 297, I",
+      "texto": "não efetivação de matrícula em componentes curriculares, conforme art. 209, parágrafo único; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 297, II",
+      "texto": "nenhuma integralização de carga horária em 2 (dois) períodos letivos regulares consecutivos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 297, §1º",
+      "texto": "O cancelamento a que se refere o inciso I é realizado após o término do prazo estabelecido no Calendário Universitário para suspensão de curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 297, §2º",
+      "texto": "O cancelamento a que se refere o inciso II é realizado no prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 297, §3º",
+      "texto": "O estudante que incorre na situação prevista no inciso II é notificado, por meio do sistema de gestão acadêmica, para apresentar justificativa fundamentada e comprovada por documentos para análise pela PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-297",
+  "anterior": 296,
+  "proximo": 298
+}

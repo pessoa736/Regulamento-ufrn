@@ -1,0 +1,23 @@
+{
+  "numero": 325,
+  "rotulo": "Art. 325",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVII - DOS DOCUMENTOS OFICIAIS",
+    "capitulo": "CAPÍTULO I - DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 325. O certificado de conclusão de ênfase é o documento final expedido ao aluno como comprovação da integralização curricular correspondente a uma determinada ênfase de um curso/modalidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 325",
+      "endereco": "Art. 325, caput",
+      "texto": "O certificado de conclusão de ênfase é o documento final expedido ao aluno como comprovação da integralização curricular correspondente a uma determinada ênfase de um curso/modalidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-325",
+  "anterior": 324,
+  "proximo": 326
+}

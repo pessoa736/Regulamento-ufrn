@@ -1,0 +1,51 @@
+{
+  "numero": 57,
+  "rotulo": "Art. 57",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS"
+  },
+  "texto": "Art. 57. A atividade acadêmica específica é caracterizada obrigatoriamente por código, nome, carga horária discente, carga horária docente quando couber, pré-requisito, correquisito e descrição.\n§ 1º Carga horária discente é o número de horas que serão contabilizados para o aluno após integralização da atividade concluída com êxito.\n§ 2º Carga horária docente é o número de horas que corresponde à carga de trabalho contabilizada para o professor em razão do oferecimento da atividade.\n§ 3º Descrição compreende as ações previstas a serem desenvolvidas pelo aluno, podendo ser dimensionadas de modo a oferecer várias formas de agir para o seu cumprimento, conforme normatização do órgão que a criou.\n§ 4º O código, o nome e as cargas horárias discente e docente de uma atividade são inalteráveis; a descrição, o pré-requisito e o correquisito podem ser alterados mediante aprovação da unidade à qual ela está vinculada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 57",
+      "endereco": "Art. 57, caput",
+      "texto": "A atividade acadêmica específica é caracterizada obrigatoriamente por código, nome, carga horária discente, carga horária docente quando couber, pré-requisito, correquisito e descrição.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 57, §1º",
+      "texto": "Carga horária discente é o número de horas que serão contabilizados para o aluno após integralização da atividade concluída com êxito.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 57, §2º",
+      "texto": "Carga horária docente é o número de horas que corresponde à carga de trabalho contabilizada para o professor em razão do oferecimento da atividade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 57, §3º",
+      "texto": "Descrição compreende as ações previstas a serem desenvolvidas pelo aluno, podendo ser dimensionadas de modo a oferecer várias formas de agir para o seu cumprimento, conforme normatização do órgão que a criou.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 57, §4º",
+      "texto": "O código, o nome e as cargas horárias discente e docente de uma atividade são inalteráveis; a descrição, o pré-requisito e o correquisito podem ser alterados mediante aprovação da unidade à qual ela está vinculada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-57",
+  "anterior": 56,
+  "proximo": 58
+}

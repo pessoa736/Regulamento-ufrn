@@ -1,0 +1,66 @@
+{
+  "numero": 322,
+  "rotulo": "Art. 322",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção I - 15.16.1. DO ABANDONO DE CURSO"
+  },
+  "texto": "Art. 322. Caracteriza-se abandono de curso por parte do estudante quando, em um período letivo regular no qual o programa não está suspenso, ocorre uma das seguintes situações:\nI – não efetivação de matrícula; ou\nII – nenhuma integralização de carga horária, gerada pelo trancamento de matrícula e/ou reprovação em todos os componentes curriculares nos quais o estudante está matriculado.\n§ 1º O abandono de curso acarreta o cancelamento de programa no período letivo regular em que ele é caracterizado.\n§ 2º O abandono de curso por não efetivação de matrícula é caracterizado após o término do prazo estabelecido no Calendário Universitário para suspensão de programa.\n§ 3º O abandono de curso por nenhuma integralização de carga horária é caracterizado após o término do prazo estabelecido no Calendário Universitário para consolidação final das turmas.\n§ 4º O cancelamento por abandono de curso, em qualquer das suas formas de caracterização, é efetivado após notificação do estudante, feita através do mecanismo previsto para tal no sistema oficial de registro e controle acadêmico e transcurso de um prazo mínimo de uma semana para que o estudante possa apresentar recurso, caso deseje.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 322",
+      "endereco": "Art. 322, caput",
+      "texto": "Caracteriza-se abandono de curso por parte do estudante quando, em um período letivo regular no qual o programa não está suspenso, ocorre uma das seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 322, I",
+      "texto": "não efetivação de matrícula; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 322, II",
+      "texto": "nenhuma integralização de carga horária, gerada pelo trancamento de matrícula e/ou reprovação em todos os componentes curriculares nos quais o estudante está matriculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 322, §1º",
+      "texto": "O abandono de curso acarreta o cancelamento de programa no período letivo regular em que ele é caracterizado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 322, §2º",
+      "texto": "O abandono de curso por não efetivação de matrícula é caracterizado após o término do prazo estabelecido no Calendário Universitário para suspensão de programa.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 322, §3º",
+      "texto": "O abandono de curso por nenhuma integralização de carga horária é caracterizado após o término do prazo estabelecido no Calendário Universitário para consolidação final das turmas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 322, §4º",
+      "texto": "O cancelamento por abandono de curso, em qualquer das suas formas de caracterização, é efetivado após notificação do estudante, feita através do mecanismo previsto para tal no sistema oficial de registro e controle acadêmico e transcurso de um prazo mínimo de uma semana para que o estudante possa apresentar recurso, caso deseje.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-322",
+  "anterior": 321,
+  "proximo": 323
+}

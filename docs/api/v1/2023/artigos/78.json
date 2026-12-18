@@ -1,0 +1,25 @@
+{
+  "numero": 78,
+  "rotulo": "Art. 78",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios",
+    "subsecao": "Subseção II - Da realização do estágio"
+  },
+  "texto": "Art. 78. As unidades responsáveis pela oferta devem regulamentar os estágios curriculares obrigatórios.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 78",
+      "endereco": "Art. 78, caput",
+      "texto": "As unidades responsáveis pela oferta devem regulamentar os estágios curriculares obrigatórios.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-78",
+  "anterior": 77,
+  "proximo": 79
+}

@@ -1,0 +1,24 @@
+{
+  "numero": 263,
+  "rotulo": "Art. 263",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO X - DO TRANCAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 263. O trancamento de programa deverá ser solicitado presencialmente ao DAE/PROGRAD e somente será efetivado se comprovada a quitação do aluno com todas as obrigações relativas ao sistema de bibliotecas e demais serviços da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 263",
+      "endereco": "Art. 263, caput",
+      "texto": "O trancamento de programa deverá ser solicitado presencialmente ao DAE/PROGRAD e somente será efetivado se comprovada a quitação do aluno com todas as obrigações relativas ao sistema de bibliotecas e demais serviços da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-263",
+  "anterior": 262,
+  "proximo": 264
+}

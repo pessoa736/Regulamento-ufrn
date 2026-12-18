@@ -1,0 +1,65 @@
+{
+  "numero": 183,
+  "rotulo": "Art. 183",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - 12.1. DO ALUNO ESPECIAL ORDINÁRIO"
+  },
+  "texto": "Art. 183. Os alunos especiais ordinários, além das restrições que se aplicam a todos os alunos especiais, definidas no artigo 173, não podem:\nI – Receber nenhum tipo de bolsa ou auxílio financeiro da UFRN;\nII – Solicitar empréstimo de livros ou outros bens da UFRN;\nIII – Realizar estágio;\nIV – Matricular-se em componentes curriculares que sejam caracterizados como atividades dos tipos atividade autônoma ou atividade de orientação individual ou que tenham as naturezas de trabalho de conclusão de curso ou estágio supervisionado;\nV – Matricular-se em turmas oferecidas nos períodos letivos especiais de férias; e\nVI – Receber nenhum documento que ateste vínculo como estudante de graduação da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 183",
+      "endereco": "Art. 183, caput",
+      "texto": "Os alunos especiais ordinários, além das restrições que se aplicam a todos os alunos especiais, definidas no artigo 173, não podem:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 183, I",
+      "texto": "Receber nenhum tipo de bolsa ou auxílio financeiro da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 183, II",
+      "texto": "Solicitar empréstimo de livros ou outros bens da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 183, III",
+      "texto": "Realizar estágio;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 183, IV",
+      "texto": "Matricular-se em componentes curriculares que sejam caracterizados como atividades dos tipos atividade autônoma ou atividade de orientação individual ou que tenham as naturezas de trabalho de conclusão de curso ou estágio supervisionado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 183, V",
+      "texto": "Matricular-se em turmas oferecidas nos períodos letivos especiais de férias; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 183, VI",
+      "texto": "Receber nenhum documento que ateste vínculo como estudante de graduação da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-183",
+  "anterior": 182,
+  "proximo": 184
+}

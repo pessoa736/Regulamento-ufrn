@@ -1,0 +1,170 @@
+{
+  "numero": 7,
+  "rotulo": "Art. 7º",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO II - DO CONSELHO DA UNIDADE ACADÊMICA"
+  },
+  "texto": "Art. 7º Ao CONECT compete:\nI – aprovar, em primeira instância, emenda ou reforma do Regimento Interno da ECT, submetendo tal aprovação à deliberação do Conselho Universitário (CONSUNI);\nII – aprovar os Regimentos Internos dos Programas de Pós-Graduação vinculados à ECT;\nIII – encaminhar, segundo a legislação vigente, os nomes dos eleitos para o cargo de Diretor e o de Vice-Diretor da ECT;\nIV – escolher, por eleição direta em escrutínio secreto, os representantes do corpo discente e do corpo técnico-administrativo no Colegiado Gestor do Conselho;\nV – emitir pareceres relativos a processos, consultas e representações em matérias de natureza acadêmica, administrativa, financeira e orçamentária;\nVI – julgar recurso interposto contra decisão emanada dos órgãos integrantes da estrutura da Unidade;\nVII – deliberar sobre remoção, redistribuição de integrante do corpo docente, na forma do Regimento Geral da UFRN;\nVIII – aprovar anualmente o relatório de gestão da ECT na forma da legislação em vigor;\nIX – propor ao CONSUNI, pelo voto de 2/3 (dois terços) de seus membros, o afastamento ou a destituição do Diretor ou do Vice-Diretor da ECT;\nX – deliberar sobre atos dos Colegiados de Cursos de Graduação e de Programas de Pós-Graduação relativos a afastamentos ou a destituições dos respectivos Coordenadores e Vice-Coordenadores;\nXI – deliberar sobre a proposta de criação e de instalação de Cursos de Graduação, de Pós-Graduação stricto e lato sensu, de cursos sequenciais, profissionalizantes e de Extensão;\nXII – delegar atribuições a representantes ou a comissões da UFRN para o cumprimento dos objetivos e a realização de tarefas que lhe cabem pela legislação em vigor;\nXIII – delegar atribuições e competências ao Colegiado Gestor do Conselho (COLECT);\nXIV – deliberar, mediante proposta dos Colegiados dos Cursos Vinculados à ECT, sobre a institucionalização de políticas de apoio acadêmico-pedagógico;\nXV – deliberar sobre a utilização do espaço físico ou da infraestrutura alocada à ECT;\nXVI – decidir sobre pedidos de afastamento para a realização de cursos de pós-graduação;\nXVII – decidir sobre pedidos de progressão e de promoção funcional de docentes;\nXVIII – eleger os seus representantes nos colegiados de Cursos de Graduação, em conformidade com o Regimento Geral da UFRN;\nXIX – estabelecer critérios e áreas prioritárias para a qualificação do seu pessoal docente e técnico-administrativo, bem como aprovar, de acordo com esses critérios, afastamentos para capacitação, em consonância com as demais resoluções vigentes na UFRN;\nXX – deliberar sobre a criação, alteração ou extinção de Câmaras Temáticas da ECT.\nParágrafo único. Não poderão ser delegadas a órgãos colegiados subordinados ao CONECT as atribuições constantes dos incisos I, III, IV, IX, X, XIII, XX desse artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 7º",
+      "endereco": "Art. 7º, caput",
+      "texto": "Ao CONECT compete:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 7º, I",
+      "texto": "aprovar, em primeira instância, emenda ou reforma do Regimento Interno da ECT, submetendo tal aprovação à deliberação do Conselho Universitário (CONSUNI);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 7º, II",
+      "texto": "aprovar os Regimentos Internos dos Programas de Pós-Graduação vinculados à ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 7º, III",
+      "texto": "encaminhar, segundo a legislação vigente, os nomes dos eleitos para o cargo de Diretor e o de Vice-Diretor da ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 7º, IV",
+      "texto": "escolher, por eleição direta em escrutínio secreto, os representantes do corpo discente e do corpo técnico-administrativo no Colegiado Gestor do Conselho;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 7º, V",
+      "texto": "emitir pareceres relativos a processos, consultas e representações em matérias de natureza acadêmica, administrativa, financeira e orçamentária;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 7º, VI",
+      "texto": "julgar recurso interposto contra decisão emanada dos órgãos integrantes da estrutura da Unidade;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 7º, VII",
+      "texto": "deliberar sobre remoção, redistribuição de integrante do corpo docente, na forma do Regimento Geral da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 7º, VIII",
+      "texto": "aprovar anualmente o relatório de gestão da ECT na forma da legislação em vigor;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "endereco": "Art. 7º, IX",
+      "texto": "propor ao CONSUNI, pelo voto de 2/3 (dois terços) de seus membros, o afastamento ou a destituição do Diretor ou do Vice-Diretor da ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "X",
+      "endereco": "Art. 7º, X",
+      "texto": "deliberar sobre atos dos Colegiados de Cursos de Graduação e de Programas de Pós-Graduação relativos a afastamentos ou a destituições dos respectivos Coordenadores e Vice-Coordenadores;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XI",
+      "endereco": "Art. 7º, XI",
+      "texto": "deliberar sobre a proposta de criação e de instalação de Cursos de Graduação, de Pós-Graduação stricto e lato sensu, de cursos sequenciais, profissionalizantes e de Extensão;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XII",
+      "endereco": "Art. 7º, XII",
+      "texto": "delegar atribuições a representantes ou a comissões da UFRN para o cumprimento dos objetivos e a realização de tarefas que lhe cabem pela legislação em vigor;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XIII",
+      "endereco": "Art. 7º, XIII",
+      "texto": "delegar atribuições e competências ao Colegiado Gestor do Conselho (COLECT);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XIV",
+      "endereco": "Art. 7º, XIV",
+      "texto": "deliberar, mediante proposta dos Colegiados dos Cursos Vinculados à ECT, sobre a institucionalização de políticas de apoio acadêmico-pedagógico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XV",
+      "endereco": "Art. 7º, XV",
+      "texto": "deliberar sobre a utilização do espaço físico ou da infraestrutura alocada à ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XVI",
+      "endereco": "Art. 7º, XVI",
+      "texto": "decidir sobre pedidos de afastamento para a realização de cursos de pós-graduação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XVII",
+      "endereco": "Art. 7º, XVII",
+      "texto": "decidir sobre pedidos de progressão e de promoção funcional de docentes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XVIII",
+      "endereco": "Art. 7º, XVIII",
+      "texto": "eleger os seus representantes nos colegiados de Cursos de Graduação, em conformidade com o Regimento Geral da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XIX",
+      "endereco": "Art. 7º, XIX",
+      "texto": "estabelecer critérios e áreas prioritárias para a qualificação do seu pessoal docente e técnico-administrativo, bem como aprovar, de acordo com esses critérios, afastamentos para capacitação, em consonância com as demais resoluções vigentes na UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XX",
+      "endereco": "Art. 7º, XX",
+      "texto": "deliberar sobre a criação, alteração ou extinção de Câmaras Temáticas da ECT.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 7º, parágrafo único",
+      "texto": "Não poderão ser delegadas a órgãos colegiados subordinados ao CONECT as atribuições constantes dos incisos I, III, IV, IX, X, XIII, XX desse artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-7",
+  "anterior": 6,
+  "proximo": 8
+}

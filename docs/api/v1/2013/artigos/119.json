@@ -1,0 +1,23 @@
+{
+  "numero": 119,
+  "rotulo": "Art. 119",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO IV - 7.4. DA AVALIAÇÃO DA APRENDIZAGEM EM ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 119. As disposições relativas à avaliação da aprendizagem para as disciplinas e módulos aplicam-se às atividades coletivas que formam turmas e preveem aulas, podendo as unidades acadêmicas de vinculação estabelecer normas adicionais, não contrárias a este Regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 119",
+      "endereco": "Art. 119, caput",
+      "texto": "As disposições relativas à avaliação da aprendizagem para as disciplinas e módulos aplicam-se às atividades coletivas que formam turmas e preveem aulas, podendo as unidades acadêmicas de vinculação estabelecer normas adicionais, não contrárias a este Regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-119",
+  "anterior": 118,
+  "proximo": 120
+}

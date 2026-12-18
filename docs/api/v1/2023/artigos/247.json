@@ -1,0 +1,31 @@
+{
+  "numero": 247,
+  "rotulo": "Art. 247",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XV - DA COLAÇÃO DE GRAU",
+    "secao": "Seção IV - Da certificação de habilitação"
+  },
+  "texto": "Art. 247. Certificação de habilitação é o ato que atesta a conclusão de habilitação pelo estudante que, após colação de grau em um curso, se vinculou a outra habilitação associada ao mesmo curso e integralizou essa habilitação.\nParágrafo único. A comprovação da integralização da habilitação se dá pela emissão de certificado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 247",
+      "endereco": "Art. 247, caput",
+      "texto": "Certificação de habilitação é o ato que atesta a conclusão de habilitação pelo estudante que, após colação de grau em um curso, se vinculou a outra habilitação associada ao mesmo curso e integralizou essa habilitação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 247, parágrafo único",
+      "texto": "A comprovação da integralização da habilitação se dá pela emissão de certificado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-247",
+  "anterior": 246,
+  "proximo": 248
+}

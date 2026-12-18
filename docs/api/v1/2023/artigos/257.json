@@ -1,0 +1,23 @@
+{
+  "numero": 257,
+  "rotulo": "Art. 257",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO II - DA DISPENSA DE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 257. Não pode haver dispensa de um componente curricular no qual o estudante tenha sido reprovado, tanto no próprio componente curricular quanto em componente curricular equivalente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 257",
+      "endereco": "Art. 257, caput",
+      "texto": "Não pode haver dispensa de um componente curricular no qual o estudante tenha sido reprovado, tanto no próprio componente curricular quanto em componente curricular equivalente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-257",
+  "anterior": 256,
+  "proximo": 258
+}

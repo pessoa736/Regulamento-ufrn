@@ -1,0 +1,87 @@
+{
+  "numero": 137,
+  "rotulo": "Art. 137",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO II - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 137. O requerimento para transferência compulsória será protocolado no DAE/PROGRAD, que o encaminhará à Câmara de Graduação do CONSEPE para decisão.\nParágrafo único. O requerimento de que trata este artigo deverá ser instruído com:\nI - histórico escolar do interessado;\nII - documento comprobatório do vínculo com a instituição de origem;\nIII - documento comprobatório do ingresso no ensino superior no curso objeto da transferência, mediante processo seletivo reconhecido como válido pela legislação federal vigente;\nIV - documento comprobatório do reconhecimento ou autorização legal do curso do requerente na instituição de origem;\nV - documento com a descrição do sistema de avaliação do rendimento escolar da instituição de origem;\nVI - documento comprobatório da transferência ou remoção ex-officio;\nVII - declaração do órgão receptor comprovando que o servidor assumiu suas atividades;\nVIII - comprovante de dependência, quando for o caso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 137",
+      "endereco": "Art. 137, caput",
+      "texto": "O requerimento para transferência compulsória será protocolado no DAE/PROGRAD, que o encaminhará à Câmara de Graduação do CONSEPE para decisão.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 137, parágrafo único",
+      "texto": "O requerimento de que trata este artigo deverá ser instruído com:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 137, parágrafo único, I",
+      "texto": "histórico escolar do interessado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 137, parágrafo único, II",
+      "texto": "documento comprobatório do vínculo com a instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 137, parágrafo único, III",
+      "texto": "documento comprobatório do ingresso no ensino superior no curso objeto da transferência, mediante processo seletivo reconhecido como válido pela legislação federal vigente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 137, parágrafo único, IV",
+      "texto": "documento comprobatório do reconhecimento ou autorização legal do curso do requerente na instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 137, parágrafo único, V",
+      "texto": "documento com a descrição do sistema de avaliação do rendimento escolar da instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 137, parágrafo único, VI",
+      "texto": "documento comprobatório da transferência ou remoção ex-officio;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 137, parágrafo único, VII",
+      "texto": "declaração do órgão receptor comprovando que o servidor assumiu suas atividades;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 137, parágrafo único, VIII",
+      "texto": "comprovante de dependência, quando for o caso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-137",
+  "anterior": 136,
+  "proximo": 138
+}

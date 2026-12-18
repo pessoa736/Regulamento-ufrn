@@ -1,0 +1,37 @@
+{
+  "numero": 8,
+  "rotulo": "Art. 8º",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - 3.1. DA CARACTERIZAÇÃO DOS CURSOS"
+  },
+  "texto": "Art. 8º A UFRN oferece curso nas modalidades presencial e a distância.\n§ 1º Entende-se por presencial a modalidade de oferta que pressupõe presença física do estudante e do professor às atividades didáticas.\n§ 2º Entende-se por a distância a modalidade educacional na qual a mediação nos processos de ensino e aprendizagem ocorre com a utilização de meios e tecnologias de informação e comunicação, com estudantes e professores desenvolvendo atividades educativas em lugares ou tempos diversos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 8º",
+      "endereco": "Art. 8º, caput",
+      "texto": "A UFRN oferece curso nas modalidades presencial e a distância.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 8º, §1º",
+      "texto": "Entende-se por presencial a modalidade de oferta que pressupõe presença física do estudante e do professor às atividades didáticas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 8º, §2º",
+      "texto": "Entende-se por a distância a modalidade educacional na qual a mediação nos processos de ensino e aprendizagem ocorre com a utilização de meios e tecnologias de informação e comunicação, com estudantes e professores desenvolvendo atividades educativas em lugares ou tempos diversos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-8",
+  "anterior": 7,
+  "proximo": 9
+}

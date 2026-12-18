@@ -1,0 +1,37 @@
+{
+  "numero": 155,
+  "rotulo": "Art. 155",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO VI - 10.6. DA TRANSFERÊNCIA VOLUNTÁRIA"
+  },
+  "texto": "Art. 155. Transferência voluntária é o ato decorrente da transferência, para a UFRN, do vínculo ativo que o estudante de curso de graduação mantém com a instituição de origem nacional mediante ocupação de vagas específicas e aprovação em processo seletivo próprio.\n§ 1º O curso na instituição de origem deve ser legalmente reconhecido ou autorizado.\n§ 2º Somente poderá ocupar vaga de transferência voluntária o candidato cujo ingresso no ensino superior não tenha se dado por convênio cultural ou cortesia diplomática ou via judicial.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 155",
+      "endereco": "Art. 155, caput",
+      "texto": "Transferência voluntária é o ato decorrente da transferência, para a UFRN, do vínculo ativo que o estudante de curso de graduação mantém com a instituição de origem nacional mediante ocupação de vagas específicas e aprovação em processo seletivo próprio.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 155, §1º",
+      "texto": "O curso na instituição de origem deve ser legalmente reconhecido ou autorizado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 155, §2º",
+      "texto": "Somente poderá ocupar vaga de transferência voluntária o candidato cujo ingresso no ensino superior não tenha se dado por convênio cultural ou cortesia diplomática ou via judicial.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-155",
+  "anterior": 154,
+  "proximo": 156
+}

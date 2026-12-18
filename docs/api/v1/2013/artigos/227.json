@@ -1,0 +1,79 @@
+{
+  "numero": 227,
+  "rotulo": "Art. 227",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO VI - 14.6. DO PREENCHIMENTO DE VAGAS NAS TURMAS"
+  },
+  "texto": "Art. 227. O preenchimento das vagas nas turmas oferecidas nos períodos letivos regulares, durante a matrícula e no ajuste da mesma, é efetuado considerando inicialmente apenas as vagas reservadas e os estudantes do curso/matriz curricular objeto da reserva, e em seguida todas as vagas e estudantes restantes, obedecendo em cada um desses dois momentos a seguinte ordem de prioridade:\nI – Estudante nivelado: corresponde àquele cujo componente curricular objeto da matrícula é, na estrutura curricular à qual está vinculado, do nível correspondente ao número de períodos letivos do estudante. Também é incluído neste grupo de prioridades o estudante que está no período letivo regular imediatamente seguinte ao seu retorno de mobilidade em outra instituição, em todos os componentes curriculares nos quais esteja pleiteando vaga.\nII – Estudante concluinte: corresponde àquele não nivelado, mas cuja matrícula no conjunto de componentes curriculares solicitados o torna apto a concluir o curso no período letivo da matrícula.\nIII – Estudante em recuperação: corresponde ao estudante não concluinte cujo componente curricular objeto da matrícula é, na estrutura curricular à qual está vinculado, de um nível anterior ao número de períodos letivos do estudante. Também é incluído neste grupo de prioridades o estudante que está solicitando matrícula em um componente curricular que pertence à sua estrutura curricular, mas sem ser vinculado a um nível específico, tais como os componentes curriculares optativos ou complementares.\nIV – Estudante adiantando: corresponde ao estudante não concluinte cujo componente curricular objeto da matrícula é, na estrutura curricular à qual está vinculado, de um nível posterior ao número de períodos letivos do estudante.\nV – Estudante cursando componente curricular eletivo: corresponde ao estudante não concluinte cujo componente curricular objeto da matrícula não pertence à estrutura curricular à qual está vinculado o estudante, mesmo quando o componente curricular objeto da matrícula é equivalente a outro componente curricular que pertence à estrutura curricular.\n§ 1º O número de períodos letivos do estudante, a que fazem referência os Incisos I, III e IV do caput deste artigo, é a soma do perfil inicial com o número de períodos letivos regulares cursados na UFRN, relativos ao programa atual e excluindo-se os períodos letivos em que o programa foi suspenso e aqueles durante os quais o estudante esteve em mobilidade em outra instituição.\n§ 2º É garantida a prioridade dos alunos regulares ingressantes sobre os demais estudantes para os componentes curriculares do primeiro nível da estrutura curricular à qual estão vinculados.\n§ 3º Em cada nível da ordem de prioridades, têm preferência os estudantes que nunca trancaram ou foram reprovados por falta no componente curricular; em seguida, o IEA é o critério de desempate.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 227",
+      "endereco": "Art. 227, caput",
+      "texto": "O preenchimento das vagas nas turmas oferecidas nos períodos letivos regulares, durante a matrícula e no ajuste da mesma, é efetuado considerando inicialmente apenas as vagas reservadas e os estudantes do curso/matriz curricular objeto da reserva, e em seguida todas as vagas e estudantes restantes, obedecendo em cada um desses dois momentos a seguinte ordem de prioridade:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 227, I",
+      "texto": "Estudante nivelado: corresponde àquele cujo componente curricular objeto da matrícula é, na estrutura curricular à qual está vinculado, do nível correspondente ao número de períodos letivos do estudante. Também é incluído neste grupo de prioridades o estudante que está no período letivo regular imediatamente seguinte ao seu retorno de mobilidade em outra instituição, em todos os componentes curriculares nos quais esteja pleiteando vaga.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 227, II",
+      "texto": "Estudante concluinte: corresponde àquele não nivelado, mas cuja matrícula no conjunto de componentes curriculares solicitados o torna apto a concluir o curso no período letivo da matrícula.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 227, III",
+      "texto": "Estudante em recuperação: corresponde ao estudante não concluinte cujo componente curricular objeto da matrícula é, na estrutura curricular à qual está vinculado, de um nível anterior ao número de períodos letivos do estudante. Também é incluído neste grupo de prioridades o estudante que está solicitando matrícula em um componente curricular que pertence à sua estrutura curricular, mas sem ser vinculado a um nível específico, tais como os componentes curriculares optativos ou complementares.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 227, IV",
+      "texto": "Estudante adiantando: corresponde ao estudante não concluinte cujo componente curricular objeto da matrícula é, na estrutura curricular à qual está vinculado, de um nível posterior ao número de períodos letivos do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 227, V",
+      "texto": "Estudante cursando componente curricular eletivo: corresponde ao estudante não concluinte cujo componente curricular objeto da matrícula não pertence à estrutura curricular à qual está vinculado o estudante, mesmo quando o componente curricular objeto da matrícula é equivalente a outro componente curricular que pertence à estrutura curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 227, §1º",
+      "texto": "O número de períodos letivos do estudante, a que fazem referência os Incisos I, III e IV do caput deste artigo, é a soma do perfil inicial com o número de períodos letivos regulares cursados na UFRN, relativos ao programa atual e excluindo-se os períodos letivos em que o programa foi suspenso e aqueles durante os quais o estudante esteve em mobilidade em outra instituição.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 227, §2º",
+      "texto": "É garantida a prioridade dos alunos regulares ingressantes sobre os demais estudantes para os componentes curriculares do primeiro nível da estrutura curricular à qual estão vinculados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 227, §3º",
+      "texto": "Em cada nível da ordem de prioridades, têm preferência os estudantes que nunca trancaram ou foram reprovados por falta no componente curricular; em seguida, o IEA é o critério de desempate.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-227",
+  "anterior": 226,
+  "proximo": 228
+}

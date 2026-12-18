@@ -1,0 +1,43 @@
+{
+  "numero": 112,
+  "rotulo": "Art. 112",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM"
+  },
+  "texto": "Art. 112. Caso as atividades avaliativas ocorram em data e horário incompatíveis com os preceitos religiosos que vedam o exercício de atividades, não será aplicado o estabelecido no art. 99, §2º ao estudante vinculado à religião, devendo ser facultada uma das seguintes alternativas:\nI - prova substitutiva a ser realizada em data alternativa, no turno de estudo do estudante ou em outro horário agendado com sua anuência expressa; ou\nII - trabalho escrito ou outra modalidade de atividade de pesquisa com tema, objetivo e data de entrega definidos pelo docente responsável.\nParágrafo único. O estudante que em virtude de escusa de consciência solicitar a reposição da atividade avaliativa, deverá comprovar, no momento da solicitação, que pertence à instituição religiosa conforme estabelecido no caput deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 112",
+      "endereco": "Art. 112, caput",
+      "texto": "Caso as atividades avaliativas ocorram em data e horário incompatíveis com os preceitos religiosos que vedam o exercício de atividades, não será aplicado o estabelecido no art. 99, §2º ao estudante vinculado à religião, devendo ser facultada uma das seguintes alternativas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 112, I",
+      "texto": "prova substitutiva a ser realizada em data alternativa, no turno de estudo do estudante ou em outro horário agendado com sua anuência expressa; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 112, II",
+      "texto": "trabalho escrito ou outra modalidade de atividade de pesquisa com tema, objetivo e data de entrega definidos pelo docente responsável.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 112, parágrafo único",
+      "texto": "O estudante que em virtude de escusa de consciência solicitar a reposição da atividade avaliativa, deverá comprovar, no momento da solicitação, que pertence à instituição religiosa conforme estabelecido no caput deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-112",
+  "anterior": 111,
+  "proximo": 113
+}

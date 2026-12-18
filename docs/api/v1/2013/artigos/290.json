@@ -1,0 +1,51 @@
+{
+  "numero": 290,
+  "rotulo": "Art. 290",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VIII - 15.8. DA SUSPENSÃO DE PROGRAMA"
+  },
+  "texto": "Art. 290. A suspensão de programa é a interrupção das atividades acadêmicas do estudante durante um período letivo regular, garantindo a manutenção do vínculo ao curso de graduação.\n§ 1º O limite máximo para suspensões de programa é de 4 (quatro) períodos letivos regulares, consecutivos ou não.\n§ 2º A suspensão de programa deve ser solicitado a cada período letivo, dentro do prazo fixado no Calendário Universitário, correspondente a 12 (doze) semanas após o início do período letivo regular.\n§ 3º A suspensão de programa acarreta o cancelamento da matrícula do estudante em todos os componentes curriculares nos quais está matriculado.\n§ 4º Os períodos correspondentes à suspensão de programa não são computados para efeito de contagem da duração máxima para integralização curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 290",
+      "endereco": "Art. 290, caput",
+      "texto": "A suspensão de programa é a interrupção das atividades acadêmicas do estudante durante um período letivo regular, garantindo a manutenção do vínculo ao curso de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 290, §1º",
+      "texto": "O limite máximo para suspensões de programa é de 4 (quatro) períodos letivos regulares, consecutivos ou não.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 290, §2º",
+      "texto": "A suspensão de programa deve ser solicitado a cada período letivo, dentro do prazo fixado no Calendário Universitário, correspondente a 12 (doze) semanas após o início do período letivo regular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 290, §3º",
+      "texto": "A suspensão de programa acarreta o cancelamento da matrícula do estudante em todos os componentes curriculares nos quais está matriculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 290, §4º",
+      "texto": "Os períodos correspondentes à suspensão de programa não são computados para efeito de contagem da duração máxima para integralização curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-290",
+  "anterior": 289,
+  "proximo": 291
+}

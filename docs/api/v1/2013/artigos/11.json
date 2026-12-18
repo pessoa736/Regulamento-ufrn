@@ -1,0 +1,23 @@
+{
+  "numero": 11,
+  "rotulo": "Art. 11",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - 3.3. DA CRIAÇÃO, DA SUSPENSÃO E DA EXTINÇÃO"
+  },
+  "texto": "Art. 11. Compete à PROGRAD prestar assessoramento didático-pedagógico durante a elaboração do projeto de criação do curso, devendo ainda emitir parecer quanto à sua criação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 11",
+      "endereco": "Art. 11, caput",
+      "texto": "Compete à PROGRAD prestar assessoramento didático-pedagógico durante a elaboração do projeto de criação do curso, devendo ainda emitir parecer quanto à sua criação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-11",
+  "anterior": 10,
+  "proximo": 12
+}

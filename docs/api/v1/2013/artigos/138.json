@@ -1,0 +1,30 @@
+{
+  "numero": 138,
+  "rotulo": "Art. 138",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - 10.1. DO SISTEMA DE SELEÇÃO UNIFICADO"
+  },
+  "texto": "Art. 138. A UFRN adota como forma principal de ingresso nos seus cursos de graduação o sistema de seleção estabelecido pelo Ministério da Educação para este fim, atualmente correspondente ao Sistema de Seleção Unificada – SiSU.\nParágrafo único. A periodicidade e as normas deste sistema de seleção são definidas a cada ano, em concordância com as diretrizes do Ministério da Educação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 138",
+      "endereco": "Art. 138, caput",
+      "texto": "A UFRN adota como forma principal de ingresso nos seus cursos de graduação o sistema de seleção estabelecido pelo Ministério da Educação para este fim, atualmente correspondente ao Sistema de Seleção Unificada – SiSU.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 138, parágrafo único",
+      "texto": "A periodicidade e as normas deste sistema de seleção são definidas a cada ano, em concordância com as diretrizes do Ministério da Educação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-138",
+  "anterior": 137,
+  "proximo": 139
+}

@@ -1,0 +1,71 @@
+{
+  "numero": 340,
+  "rotulo": "Art. 340",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 340. Ficam revogadas as seguintes resoluções:\nI - Resolução nº 008/2012 - CONSEPE, de 28 de fevereiro de 2012;\nII - Resolução nº 232/2012 - CONSEPE, de 04 de dezembro de 2012;\nIII - Resolução nº 171/2013 - CONSEPE, de 05 de novembro de 2013;\nIV - Resolução nº 028/2019 - CONSEPE, de 19 de março de 2019;\nV - Resolução nº 037/2019 - CONSEPE, de 23 de abril de 2019;\nVI - Resolução nº 038/2019 - CONSEPE, de 23 de abril de 2019; e\nVII - Resolução nº 112/2021 - CONSEPE, de 02 de fevereiro de 2021.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 340",
+      "endereco": "Art. 340, caput",
+      "texto": "Ficam revogadas as seguintes resoluções:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 340, I",
+      "texto": "Resolução nº 008/2012 - CONSEPE, de 28 de fevereiro de 2012;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 340, II",
+      "texto": "Resolução nº 232/2012 - CONSEPE, de 04 de dezembro de 2012;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 340, III",
+      "texto": "Resolução nº 171/2013 - CONSEPE, de 05 de novembro de 2013;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 340, IV",
+      "texto": "Resolução nº 028/2019 - CONSEPE, de 19 de março de 2019;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 340, V",
+      "texto": "Resolução nº 037/2019 - CONSEPE, de 23 de abril de 2019;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 340, VI",
+      "texto": "Resolução nº 038/2019 - CONSEPE, de 23 de abril de 2019; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 340, VII",
+      "texto": "Resolução nº 112/2021 - CONSEPE, de 02 de fevereiro de 2021.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/16-disposicoes-finais-e-transitorias.md#art-340",
+  "anterior": 339,
+  "proximo": null
+}

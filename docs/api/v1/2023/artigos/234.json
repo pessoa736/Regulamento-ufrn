@@ -1,0 +1,30 @@
+{
+  "numero": 234,
+  "rotulo": "Art. 234",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - DO PERÍODO LETIVO ESPECIAL DE FÉRIAS"
+  },
+  "texto": "Art. 234. Em período letivo especial de férias, o número de aulas da turma do componente curricular não pode exceder o limite de 4 (quatro) aulas por turno e 6 (seis) aulas diárias.\nParágrafo único. Só podem ser oferecidas, em período letivo especial de férias, turmas dos componentes curriculares cuja carga horária de aulas possa ser cumprida dentro do prazo estabelecido no Calendário Universitário para o período letivo especial de férias, respeitando os limites definidos no caput deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 234",
+      "endereco": "Art. 234, caput",
+      "texto": "Em período letivo especial de férias, o número de aulas da turma do componente curricular não pode exceder o limite de 4 (quatro) aulas por turno e 6 (seis) aulas diárias.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 234, parágrafo único",
+      "texto": "Só podem ser oferecidas, em período letivo especial de férias, turmas dos componentes curriculares cuja carga horária de aulas possa ser cumprida dentro do prazo estabelecido no Calendário Universitário para o período letivo especial de férias, respeitando os limites definidos no caput deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-234",
+  "anterior": 233,
+  "proximo": 235
+}

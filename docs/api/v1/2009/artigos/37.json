@@ -1,0 +1,71 @@
+{
+  "numero": 37,
+  "rotulo": "Art. 37",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 37. Um componente curricular diz-se equivalente a outro quando o cumprimento do primeiro componente curricular implica automaticamente a integralização do segundo.\n§ 1º As equivalências são estabelecidas levando-se em conta as conveniências operacionais da UFRN e o bom andamento dos cursos.\n§ 2º As equivalências não são automáticas nem compulsórias, sendo possível a existência de componentes curriculares com conteúdos programáticos e cargas horárias semelhantes ou até mesmo idênticas sem que exista relação de equivalência entre eles.\n§ 3º As equivalências não são necessariamente recíprocas, de tal forma que o fato do primeiro componente curricular ser equivalente ao segundo não implica que obrigatoriamente o segundo é equivalente ao primeiro.\n§ 4º As equivalências não são necessariamente encadeáveis, de tal forma que o fato do primeiro componente curricular ser equivalente ao segundo e o segundo ser equivalente ao terceiro não implica que obrigatoriamente o primeiro é equivalente ao terceiro.\n§ 5º Não pode haver dois componentes curriculares equivalentes vinculados a uma mesma estrutura curricular.\n§ 6º O aluno não poderá se matricular em componente curricular se já integralizou seu equivalente.\n§ 7º O cumprimento de um componente curricular que é equivalente a um segundo permite a matrícula nos componentes curriculares que têm o segundo como pré-requisito ou correquisito, desde que eventuais outras exigências sejam cumpridas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 37",
+      "endereco": "Art. 37, caput",
+      "texto": "Um componente curricular diz-se equivalente a outro quando o cumprimento do primeiro componente curricular implica automaticamente a integralização do segundo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 37, §1º",
+      "texto": "As equivalências são estabelecidas levando-se em conta as conveniências operacionais da UFRN e o bom andamento dos cursos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 37, §2º",
+      "texto": "As equivalências não são automáticas nem compulsórias, sendo possível a existência de componentes curriculares com conteúdos programáticos e cargas horárias semelhantes ou até mesmo idênticas sem que exista relação de equivalência entre eles.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 37, §3º",
+      "texto": "As equivalências não são necessariamente recíprocas, de tal forma que o fato do primeiro componente curricular ser equivalente ao segundo não implica que obrigatoriamente o segundo é equivalente ao primeiro.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 37, §4º",
+      "texto": "As equivalências não são necessariamente encadeáveis, de tal forma que o fato do primeiro componente curricular ser equivalente ao segundo e o segundo ser equivalente ao terceiro não implica que obrigatoriamente o primeiro é equivalente ao terceiro.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 37, §5º",
+      "texto": "Não pode haver dois componentes curriculares equivalentes vinculados a uma mesma estrutura curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§6º",
+      "endereco": "Art. 37, §6º",
+      "texto": "O aluno não poderá se matricular em componente curricular se já integralizou seu equivalente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§7º",
+      "endereco": "Art. 37, §7º",
+      "texto": "O cumprimento de um componente curricular que é equivalente a um segundo permite a matrícula nos componentes curriculares que têm o segundo como pré-requisito ou correquisito, desde que eventuais outras exigências sejam cumpridas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-37",
+  "anterior": 36,
+  "proximo": 38
+}

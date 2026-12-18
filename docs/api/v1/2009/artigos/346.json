@@ -1,0 +1,22 @@
+{
+  "numero": 346,
+  "rotulo": "Art. 346",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XIX - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 346. Cabe aos Departamentos Acadêmicos, Unidades Acadêmicas Especializadas e Coordenações de Curso manter, sob sua guarda, diários de turmas emitidos, em forma não eletrônica, até o período letivo anterior à entrada em vigor desse regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 346",
+      "endereco": "Art. 346, caput",
+      "texto": "Cabe aos Departamentos Acadêmicos, Unidades Acadêmicas Especializadas e Coordenações de Curso manter, sob sua guarda, diários de turmas emitidos, em forma não eletrônica, até o período letivo anterior à entrada em vigor desse regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-346",
+  "anterior": 345,
+  "proximo": null
+}

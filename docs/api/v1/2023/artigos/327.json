@@ -1,0 +1,86 @@
+{
+  "numero": 327,
+  "rotulo": "Art. 327",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO III - DA GESTÃO DE DOCUMENTOS ACADÊMICOS"
+  },
+  "texto": "Art. 327. Compete à PROGRAD a gestão dos seguintes documentos:\nI - históricos escolares;\nII - livros de registro de diplomas;\nIII - livros de apostila de habilitações;\nIV - projetos pedagógicos dos cursos de graduação e suas alterações;\nV - documentos relativos a programas sob sua coordenação;\nVI - autos de processos e requerimentos dos quais seja a última instância de tramitação;\nVII - documentos referentes à execução de convênios sob sua responsabilidade; e\nVIII - documentos referente às ações afirmativas apresentados no cadastramento.\nParágrafo único. Os históricos escolares que não estejam inseridos no sistema de gestão acadêmica serão mantidos no formato físico até que sejam digitalizados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 327",
+      "endereco": "Art. 327, caput",
+      "texto": "Compete à PROGRAD a gestão dos seguintes documentos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 327, I",
+      "texto": "históricos escolares;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 327, II",
+      "texto": "livros de registro de diplomas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 327, III",
+      "texto": "livros de apostila de habilitações;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 327, IV",
+      "texto": "projetos pedagógicos dos cursos de graduação e suas alterações;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 327, V",
+      "texto": "documentos relativos a programas sob sua coordenação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 327, VI",
+      "texto": "autos de processos e requerimentos dos quais seja a última instância de tramitação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 327, VII",
+      "texto": "documentos referentes à execução de convênios sob sua responsabilidade; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 327, VIII",
+      "texto": "documentos referente às ações afirmativas apresentados no cadastramento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 327, parágrafo único",
+      "texto": "Os históricos escolares que não estejam inseridos no sistema de gestão acadêmica serão mantidos no formato físico até que sejam digitalizados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-327",
+  "anterior": 326,
+  "proximo": 328
+}

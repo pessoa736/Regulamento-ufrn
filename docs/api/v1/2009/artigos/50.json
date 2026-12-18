@@ -1,0 +1,23 @@
+{
+  "numero": 50,
+  "rotulo": "Art. 50",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DOS BLOCOS"
+  },
+  "texto": "Art. 50. A aprovação no bloco está condicionada à aprovação em todas as subunidades que o compõem.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 50",
+      "endereco": "Art. 50, caput",
+      "texto": "A aprovação no bloco está condicionada à aprovação em todas as subunidades que o compõem.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-50",
+  "anterior": 49,
+  "proximo": 51
+}

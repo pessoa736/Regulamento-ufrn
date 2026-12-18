@@ -1,0 +1,80 @@
+{
+  "numero": 135,
+  "rotulo": "Art. 135",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO II - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 135. A transferência compulsória será concedida quando atendidos os seguintes requisitos:\nI - tratar-se de comprovada transferência ou remoção ex-officio de servidor público federal ou militar das Forças Armadas, acarretando mudança de residência para área de atuação da UFRN;\nII - o acesso ao ensino superior tiver ocorrido mediante processo seletivo reconhecido como válido pela legislação federal vigente;\nIII - a transferência ou remoção ex-officio de que trata o inciso I do presente artigo ocorrer após o ingresso do aluno na instituição de origem;\nIV - o interessado na transferência não estiver se deslocando para assumir cargo público em razão de concurso público, cargo comissionado ou função de confiança;\nV - o curso do requerente na instituição de origem for legalmente reconhecido ou autorizado;\nVI - a instituição de origem do requerente for pública.\n§ 1º Entende-se por servidor público federal o ocupante de cargo da administração direta, autarquia ou fundação, criada e mantida pelo poder público federal.\n§ 2º Para efeito deste regulamento, a área de atuação da UFRN inclui as localidades situadas a uma distância de, no máximo, 100 (cem) km da sede do campus onde é oferecido o curso para o qual a transferência é solicitada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 135",
+      "endereco": "Art. 135, caput",
+      "texto": "A transferência compulsória será concedida quando atendidos os seguintes requisitos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 135, I",
+      "texto": "tratar-se de comprovada transferência ou remoção ex-officio de servidor público federal ou militar das Forças Armadas, acarretando mudança de residência para área de atuação da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 135, II",
+      "texto": "o acesso ao ensino superior tiver ocorrido mediante processo seletivo reconhecido como válido pela legislação federal vigente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 135, III",
+      "texto": "a transferência ou remoção ex-officio de que trata o inciso I do presente artigo ocorrer após o ingresso do aluno na instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 135, IV",
+      "texto": "o interessado na transferência não estiver se deslocando para assumir cargo público em razão de concurso público, cargo comissionado ou função de confiança;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 135, V",
+      "texto": "o curso do requerente na instituição de origem for legalmente reconhecido ou autorizado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 135, VI",
+      "texto": "a instituição de origem do requerente for pública.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 135, §1º",
+      "texto": "Entende-se por servidor público federal o ocupante de cargo da administração direta, autarquia ou fundação, criada e mantida pelo poder público federal.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 135, §2º",
+      "texto": "Para efeito deste regulamento, a área de atuação da UFRN inclui as localidades situadas a uma distância de, no máximo, 100 (cem) km da sede do campus onde é oferecido o curso para o qual a transferência é solicitada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-135",
+  "anterior": 134,
+  "proximo": 136
+}

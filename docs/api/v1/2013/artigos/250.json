@@ -1,0 +1,44 @@
+{
+  "numero": 250,
+  "rotulo": "Art. 250",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - 14.14. DA COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 250. Colação de grau é o ato pelo qual é outorgado o grau correspondente ao curso concluído pelo estudante e pode ocorrer nas seguintes formas:\nI - sessão coletiva;\nII - sessão individual.\nParágrafo único. Não se pode exigir do estudante pagamento para participação em sessão coletiva ou individual de colação de grau, sob nenhuma justificativa, nem expor o estudante não pagante a nenhum tipo de diferenciação ou constrangimento para participar da cerimônia.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 250",
+      "endereco": "Art. 250, caput",
+      "texto": "Colação de grau é o ato pelo qual é outorgado o grau correspondente ao curso concluído pelo estudante e pode ocorrer nas seguintes formas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 250, I",
+      "texto": "sessão coletiva;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 250, II",
+      "texto": "sessão individual.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 250, parágrafo único",
+      "texto": "Não se pode exigir do estudante pagamento para participação em sessão coletiva ou individual de colação de grau, sob nenhuma justificativa, nem expor o estudante não pagante a nenhum tipo de diferenciação ou constrangimento para participar da cerimônia.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-250",
+  "anterior": 249,
+  "proximo": 251
+}

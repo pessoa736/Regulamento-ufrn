@@ -1,0 +1,24 @@
+{
+  "numero": 258,
+  "rotulo": "Art. 258",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO IX - DO TRANCAMENTO DE MATRÍCULA"
+  },
+  "texto": "Art. 258. O trancamento de matrícula em uma disciplina que seja correquisito para outra disciplina acarreta o trancamento automático desta última.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 258",
+      "endereco": "Art. 258, caput",
+      "texto": "O trancamento de matrícula em uma disciplina que seja correquisito para outra disciplina acarreta o trancamento automático desta última.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-258",
+  "anterior": 257,
+  "proximo": 259
+}

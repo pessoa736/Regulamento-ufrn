@@ -1,0 +1,53 @@
+{
+  "numero": 79,
+  "rotulo": "Art. 79",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - 4.4.4. DO ESTÁGIO",
+    "subsecao": "Subseção II - Das Modalidades de Estágio"
+  },
+  "texto": "Art. 79. A realização do estágio curricular não obrigatório deve obedecer, ainda, às seguintes determinações:\nI – o estágio deve ter duração mínima de 100 (cem) horas;\nII – as atividades cumpridas no estágio devem compatibilizar-se com o horário de aulas; e\nIII – o estágio deve ser desenvolvido na área de formação do estudante.\nParágrafo único. Os projetos pedagógicos ou os colegiados de curso podem regulamentar o estágio curricular não obrigatório, estabelecendo outras condições adicionais para sua realização.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 79",
+      "endereco": "Art. 79, caput",
+      "texto": "A realização do estágio curricular não obrigatório deve obedecer, ainda, às seguintes determinações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 79, I",
+      "texto": "o estágio deve ter duração mínima de 100 (cem) horas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 79, II",
+      "texto": "as atividades cumpridas no estágio devem compatibilizar-se com o horário de aulas; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 79, III",
+      "texto": "o estágio deve ser desenvolvido na área de formação do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 79, parágrafo único",
+      "texto": "Os projetos pedagógicos ou os colegiados de curso podem regulamentar o estágio curricular não obrigatório, estabelecendo outras condições adicionais para sua realização.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-79",
+  "anterior": 78,
+  "proximo": 80
+}

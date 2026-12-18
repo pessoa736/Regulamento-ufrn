@@ -1,0 +1,44 @@
+{
+  "numero": 53,
+  "rotulo": "Art. 53",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO II - DOS BLOCOS"
+  },
+  "texto": "Art. 53. Bloco é um tipo de componente curricular constituído por duas ou mais partes denominadas de sub-blocos articulados e interdependentes entre si, funcionando, no que couber, como disciplina.\n§1º O código dos sub-blocos deriva do código do bloco.\n§2º A carga horária do bloco é a soma das cargas horárias dos sub-blocos e sua caracterização engloba as ementas dos sub-blocos.\n§3º Para ser aprovado no bloco é necessária a aprovação em todos os sub-blocos do componente curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 53",
+      "endereco": "Art. 53, caput",
+      "texto": "Bloco é um tipo de componente curricular constituído por duas ou mais partes denominadas de sub-blocos articulados e interdependentes entre si, funcionando, no que couber, como disciplina.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 53, §1º",
+      "texto": "O código dos sub-blocos deriva do código do bloco.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 53, §2º",
+      "texto": "A carga horária do bloco é a soma das cargas horárias dos sub-blocos e sua caracterização engloba as ementas dos sub-blocos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 53, §3º",
+      "texto": "Para ser aprovado no bloco é necessária a aprovação em todos os sub-blocos do componente curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-53",
+  "anterior": 52,
+  "proximo": 54
+}

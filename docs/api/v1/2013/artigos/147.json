@@ -1,0 +1,44 @@
+{
+  "numero": 147,
+  "rotulo": "Art. 147",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - 10.5. DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 147. Transferência compulsória é o ato decorrente da transferência, para a UFRN, do vínculo que o estudante de curso de graduação mantém com a instituição de origem nacional ou estrangeira, independente da existência de vaga e de prazo para solicitação.\n§ 1º Define-se por instituição de origem aquela à qual o estudante encontra-se vinculado por ocasião da solicitação.\n§ 2º Pode ser concedida transferência compulsória a um estudante vinculado a um curso de um município sede para curso em outro município sede, ambos da UFRN, desde que sejam preenchidos os mesmos requisitos exigidos para transferência compulsória entre instituições distintas.\n§ 3º Quando a transferência compulsória é concedida após o prazo limite para que os componentes curriculares possam ser cursados com êxito, o vínculo inicia-se no período letivo seguinte.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 147",
+      "endereco": "Art. 147, caput",
+      "texto": "Transferência compulsória é o ato decorrente da transferência, para a UFRN, do vínculo que o estudante de curso de graduação mantém com a instituição de origem nacional ou estrangeira, independente da existência de vaga e de prazo para solicitação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 147, §1º",
+      "texto": "Define-se por instituição de origem aquela à qual o estudante encontra-se vinculado por ocasião da solicitação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 147, §2º",
+      "texto": "Pode ser concedida transferência compulsória a um estudante vinculado a um curso de um município sede para curso em outro município sede, ambos da UFRN, desde que sejam preenchidos os mesmos requisitos exigidos para transferência compulsória entre instituições distintas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 147, §3º",
+      "texto": "Quando a transferência compulsória é concedida após o prazo limite para que os componentes curriculares possam ser cursados com êxito, o vínculo inicia-se no período letivo seguinte.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-147",
+  "anterior": 146,
+  "proximo": 148
+}

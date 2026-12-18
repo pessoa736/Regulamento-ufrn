@@ -1,0 +1,23 @@
+{
+  "numero": 318,
+  "rotulo": "Art. 318",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO I - DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 318. O certificado de mérito acadêmico é o documento que comprova a obtenção do mérito acadêmico, conforme especificado no art. 245.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 318",
+      "endereco": "Art. 318, caput",
+      "texto": "O certificado de mérito acadêmico é o documento que comprova a obtenção do mérito acadêmico, conforme especificado no art. 245.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-318",
+  "anterior": 317,
+  "proximo": 319
+}

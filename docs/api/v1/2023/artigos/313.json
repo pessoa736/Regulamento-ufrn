@@ -1,0 +1,23 @@
+{
+  "numero": 313,
+  "rotulo": "Art. 313",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VI - DOS ESTUDANTES COM NECESSIDADES EDUCACIONAIS ESPECÍFICAS"
+  },
+  "texto": "Art. 313. É facultado ao estudante a possibilidade de solicitação de mudança de curso, em caso de aquisição de deficiência permanente, após o ingresso na universidade, que inviabilize sua continuidade no curso de origem, a ser analisada pela Câmara de Graduação, após parecer da SIA.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 313",
+      "endereco": "Art. 313, caput",
+      "texto": "É facultado ao estudante a possibilidade de solicitação de mudança de curso, em caso de aquisição de deficiência permanente, após o ingresso na universidade, que inviabilize sua continuidade no curso de origem, a ser analisada pela Câmara de Graduação, após parecer da SIA.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-313",
+  "anterior": 312,
+  "proximo": 314
+}

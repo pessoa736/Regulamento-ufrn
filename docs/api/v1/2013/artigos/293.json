@@ -1,0 +1,30 @@
+{
+  "numero": 293,
+  "rotulo": "Art. 293",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VIII - 15.8. DA SUSPENSÃO DE PROGRAMA"
+  },
+  "texto": "Art. 293. A suspensão de programa é solicitada pelo estudante no sistema oficial de registro e controle acadêmico, e somente é realizada se comprovada a quitação do estudante com todas as obrigações relativas ao sistema de bibliotecas e demais serviços da UFRN.\nParágrafo único. A suspensão de programa só é efetivada 7 (sete) dias após a solicitação, mesmo que a data de efetivação ocorra após o encerramento do prazo previsto no § 2º do artigo 290, sendo facultado ao estudante desistir da suspensão durante esse período.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 293",
+      "endereco": "Art. 293, caput",
+      "texto": "A suspensão de programa é solicitada pelo estudante no sistema oficial de registro e controle acadêmico, e somente é realizada se comprovada a quitação do estudante com todas as obrigações relativas ao sistema de bibliotecas e demais serviços da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 293, parágrafo único",
+      "texto": "A suspensão de programa só é efetivada 7 (sete) dias após a solicitação, mesmo que a data de efetivação ocorra após o encerramento do prazo previsto no § 2º do artigo 290, sendo facultado ao estudante desistir da suspensão durante esse período.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-293",
+  "anterior": 292,
+  "proximo": 294
+}

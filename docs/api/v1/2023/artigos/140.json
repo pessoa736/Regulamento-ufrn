@@ -1,0 +1,30 @@
+{
+  "numero": 140,
+  "rotulo": "Art. 140",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO IV - DO PROCESSO SELETIVO DE REOCUPAÇÃO DE VAGAS RESIDUAIS"
+  },
+  "texto": "Art. 140. As normas do Processo Seletivo de Reocupação de Vagas Residuais são definidas por edital específico.\nParágrafo único. Os candidatos em condições de integrar-se ao curso em níveis avançados da estrutura curricular terão prioridade nos critérios de seleção.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 140",
+      "endereco": "Art. 140, caput",
+      "texto": "As normas do Processo Seletivo de Reocupação de Vagas Residuais são definidas por edital específico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 140, parágrafo único",
+      "texto": "Os candidatos em condições de integrar-se ao curso em níveis avançados da estrutura curricular terão prioridade nos critérios de seleção.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-140",
+  "anterior": 139,
+  "proximo": 141
+}

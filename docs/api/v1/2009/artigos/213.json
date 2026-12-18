@@ -1,0 +1,32 @@
+{
+  "numero": 213,
+  "rotulo": "Art. 213",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO XI - DA CONSOLIDAÇÃO DE TURMAS"
+  },
+  "texto": "Art. 213. Compete a um dos docentes responsáveis pela turma fazer a consolidação da turma.\nParágrafo único. Não é possível a consolidação de turma se não houver registro de qualquer docente como responsável pela mesma.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 213",
+      "endereco": "Art. 213, caput",
+      "texto": "Compete a um dos docentes responsáveis pela turma fazer a consolidação da turma.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 213, parágrafo único",
+      "texto": "Não é possível a consolidação de turma se não houver registro de qualquer docente como responsável pela mesma.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-213",
+  "anterior": 212,
+  "proximo": 214
+}

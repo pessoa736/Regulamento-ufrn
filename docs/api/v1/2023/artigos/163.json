@@ -1,0 +1,30 @@
+{
+  "numero": 163,
+  "rotulo": "Art. 163",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO I - DO ALUNO ESPECIAL"
+  },
+  "texto": "Art. 163. É permitido o ingresso na UFRN, sob a condição de aluno especial, aos portadores de diploma de curso de graduação legalmente reconhecido, mediante autorização da unidade acadêmica de vinculação do componente curricular pretendido.\nParágrafo único. O aluno especial não pode ter vínculo como estudante regular de graduação na UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 163",
+      "endereco": "Art. 163, caput",
+      "texto": "É permitido o ingresso na UFRN, sob a condição de aluno especial, aos portadores de diploma de curso de graduação legalmente reconhecido, mediante autorização da unidade acadêmica de vinculação do componente curricular pretendido.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 163, parágrafo único",
+      "texto": "O aluno especial não pode ter vínculo como estudante regular de graduação na UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-163",
+  "anterior": 162,
+  "proximo": 164
+}

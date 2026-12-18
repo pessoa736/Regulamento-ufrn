@@ -1,0 +1,31 @@
+{
+  "numero": 253,
+  "rotulo": "Art. 253",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO VII - DO ENSINO INDIVIDUAL EM COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 253. A quantidade de alunos para a realização de ensino individual em um mesmo componente curricular será, no máximo, de 04 (quatro); ultrapassada esta quantidade, em caso de deferimento do pedido, a turma de ensino individual será automaticamente convertida em turma regular em horário compatível com os planos de matrícula dos requerentes.\nParágrafo único. Na impossibilidade de formação de turma regular, caberá ao Departamento ou Unidade Acadêmica Especializada priorizar a concessão de ensino individual aos requerentes com possibilidade de conclusão no período corrente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 253",
+      "endereco": "Art. 253, caput",
+      "texto": "A quantidade de alunos para a realização de ensino individual em um mesmo componente curricular será, no máximo, de 04 (quatro); ultrapassada esta quantidade, em caso de deferimento do pedido, a turma de ensino individual será automaticamente convertida em turma regular em horário compatível com os planos de matrícula dos requerentes.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 253, parágrafo único",
+      "texto": "Na impossibilidade de formação de turma regular, caberá ao Departamento ou Unidade Acadêmica Especializada priorizar a concessão de ensino individual aos requerentes com possibilidade de conclusão no período corrente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-253",
+  "anterior": 252,
+  "proximo": 254
+}

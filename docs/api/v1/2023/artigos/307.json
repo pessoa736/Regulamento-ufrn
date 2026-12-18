@@ -1,0 +1,30 @@
+{
+  "numero": 307,
+  "rotulo": "Art. 307",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VI - DOS ESTUDANTES COM NECESSIDADES EDUCACIONAIS ESPECÍFICAS"
+  },
+  "texto": "Art. 307. Estudantes com Necessidades Educacionais Específicas são aqueles cujas condições, de caráter permanente ou temporário, em interface com diversas barreiras, podem requerer apoio institucional no processo de ensino e aprendizagem, a fim de que lhes sejam asseguradas acessibilidade e participação na vida acadêmica.\nParágrafo único. As estratégias de ensino, aprendizagem e avaliação devem se fundamentar nos princípios do Desenho Universal para a Aprendizagem, adotando na interação com o estudante diferentes meios para seu engajamento, bem como para a apresentação, a ação e a expressão das informações.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 307",
+      "endereco": "Art. 307, caput",
+      "texto": "Estudantes com Necessidades Educacionais Específicas são aqueles cujas condições, de caráter permanente ou temporário, em interface com diversas barreiras, podem requerer apoio institucional no processo de ensino e aprendizagem, a fim de que lhes sejam asseguradas acessibilidade e participação na vida acadêmica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 307, parágrafo único",
+      "texto": "As estratégias de ensino, aprendizagem e avaliação devem se fundamentar nos princípios do Desenho Universal para a Aprendizagem, adotando na interação com o estudante diferentes meios para seu engajamento, bem como para a apresentação, a ação e a expressão das informações.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-307",
+  "anterior": 306,
+  "proximo": 308
+}

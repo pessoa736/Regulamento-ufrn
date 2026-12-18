@@ -1,0 +1,44 @@
+{
+  "numero": 150,
+  "rotulo": "Art. 150",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - 10.5. DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 150. Os candidatos provenientes de instituições estrangeiras devem comprovar, quando da solicitação da transferência compulsória, as exigências legais quanto:\nI – à revalidação da comprovação de conclusão do ensino médio ou equivalente, quando for o caso;\nII – ao reconhecimento, pela representação brasileira com sede no país onde funciona o estabelecimento de ensino que a expediu, da documentação relativa ao ensino superior; e\nIII – à tradução oficial de toda a documentação apresentada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 150",
+      "endereco": "Art. 150, caput",
+      "texto": "Os candidatos provenientes de instituições estrangeiras devem comprovar, quando da solicitação da transferência compulsória, as exigências legais quanto:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 150, I",
+      "texto": "à revalidação da comprovação de conclusão do ensino médio ou equivalente, quando for o caso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 150, II",
+      "texto": "ao reconhecimento, pela representação brasileira com sede no país onde funciona o estabelecimento de ensino que a expediu, da documentação relativa ao ensino superior; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 150, III",
+      "texto": "à tradução oficial de toda a documentação apresentada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-150",
+  "anterior": 149,
+  "proximo": 151
+}

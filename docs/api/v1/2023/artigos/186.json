@@ -1,0 +1,36 @@
+{
+  "numero": 186,
+  "rotulo": "Art. 186",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XI - DA MOBILIDADE ACADÊMICA PARA ESTUDANTES DA UFRN"
+  },
+  "texto": "Art. 186. A permissão de que trata o art. 185 é concedida por prazo determinado nos termos do acordo.\n§1º A soma dos períodos cursados pelo estudante por meio de mobilidade, nacional ou internacional, não pode ultrapassar 4 (quatro) períodos letivos, exceto nos casos em que o acordo de mobilidade permita a dupla diplomação.\n§2º Compete à PROGRAD o registro da permissão no sistema de gestão acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 186",
+      "endereco": "Art. 186, caput",
+      "texto": "A permissão de que trata o art. 185 é concedida por prazo determinado nos termos do acordo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 186, §1º",
+      "texto": "A soma dos períodos cursados pelo estudante por meio de mobilidade, nacional ou internacional, não pode ultrapassar 4 (quatro) períodos letivos, exceto nos casos em que o acordo de mobilidade permita a dupla diplomação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 186, §2º",
+      "texto": "Compete à PROGRAD o registro da permissão no sistema de gestão acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/11-mobilidade-academica-para-estudantes-da-ufrn.md#art-186",
+  "anterior": 185,
+  "proximo": 187
+}

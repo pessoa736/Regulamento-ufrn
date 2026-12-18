@@ -1,0 +1,30 @@
+{
+  "numero": 305,
+  "rotulo": "Art. 305",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XI - 15.11. DA MUDANÇA DE HABILITAÇÃO OU ÊNFASE"
+  },
+  "texto": "Art. 305. A mudança referida no artigo 304 é concedida pela coordenação do curso nos casos e de acordo com os critérios estabelecidos no projeto pedagógico.\nParágrafo único. Os projetos pedagógicos dos cursos podem estabelecer vagas específicas e processos seletivos internos para mudança de ênfase.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 305",
+      "endereco": "Art. 305, caput",
+      "texto": "A mudança referida no artigo 304 é concedida pela coordenação do curso nos casos e de acordo com os critérios estabelecidos no projeto pedagógico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 305, parágrafo único",
+      "texto": "Os projetos pedagógicos dos cursos podem estabelecer vagas específicas e processos seletivos internos para mudança de ênfase.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-305",
+  "anterior": 304,
+  "proximo": 306
+}

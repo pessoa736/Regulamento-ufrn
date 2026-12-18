@@ -1,0 +1,24 @@
+{
+  "numero": 333,
+  "rotulo": "Art. 333",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção IV - 15.16.4. DAS OUTRAS FORMAS DE CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 333. O programa é cancelado em caso de falecimento do estudante.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 333",
+      "endereco": "Art. 333, caput",
+      "texto": "O programa é cancelado em caso de falecimento do estudante.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-333",
+  "anterior": 332,
+  "proximo": 334
+}

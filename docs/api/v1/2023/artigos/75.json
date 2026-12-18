@@ -1,0 +1,25 @@
+{
+  "numero": 75,
+  "rotulo": "Art. 75",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios",
+    "subsecao": "Subseção II - Da realização do estágio"
+  },
+  "texto": "Art. 75. O acompanhamento e a avaliação do estágio são de responsabilidade do docente orientador, ouvido o preceptor ou supervisor de campo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 75",
+      "endereco": "Art. 75, caput",
+      "texto": "O acompanhamento e a avaliação do estágio são de responsabilidade do docente orientador, ouvido o preceptor ou supervisor de campo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-75",
+  "anterior": 74,
+  "proximo": 76
+}

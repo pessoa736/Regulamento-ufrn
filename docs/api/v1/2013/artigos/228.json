@@ -1,0 +1,23 @@
+{
+  "numero": 228,
+  "rotulo": "Art. 228",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO VII - 14.7. DO AJUSTE DE TURMAS"
+  },
+  "texto": "Art. 228. O ajuste de turmas consiste em aumentar ou diminuir o número de vagas em uma mesma turma, transferir estudantes entre turmas e dividir, fundir ou excluir turmas antes do processamento das matrículas dos estudantes.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 228",
+      "endereco": "Art. 228, caput",
+      "texto": "O ajuste de turmas consiste em aumentar ou diminuir o número de vagas em uma mesma turma, transferir estudantes entre turmas e dividir, fundir ou excluir turmas antes do processamento das matrículas dos estudantes.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-228",
+  "anterior": 227,
+  "proximo": 229
+}

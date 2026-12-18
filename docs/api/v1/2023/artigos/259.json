@@ -1,0 +1,37 @@
+{
+  "numero": 259,
+  "rotulo": "Art. 259",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO III - DA TRANSIÇÃO ENTRE ESTRUTURAS CURRICULARES"
+  },
+  "texto": "Art. 259. A transição de estrutura curricular do estudante consiste na sua desvinculação de uma estrutura curricular de origem e sua vinculação a outra mais recente do seu curso.\n§1º Situações de compulsoriedade de alteração de ênfase podem ser previstas nos Projetos Pedagógicos dos Cursos.\n§2º A transição de estrutura curricular poderá ocorrer por solicitação do estudante ou por deliberação compulsória do colegiado do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 259",
+      "endereco": "Art. 259, caput",
+      "texto": "A transição de estrutura curricular do estudante consiste na sua desvinculação de uma estrutura curricular de origem e sua vinculação a outra mais recente do seu curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 259, §1º",
+      "texto": "Situações de compulsoriedade de alteração de ênfase podem ser previstas nos Projetos Pedagógicos dos Cursos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 259, §2º",
+      "texto": "A transição de estrutura curricular poderá ocorrer por solicitação do estudante ou por deliberação compulsória do colegiado do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-259",
+  "anterior": 258,
+  "proximo": 260
+}

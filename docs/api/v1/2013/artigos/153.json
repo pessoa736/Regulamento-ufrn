@@ -1,0 +1,72 @@
+{
+  "numero": 153,
+  "rotulo": "Art. 153",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - 10.5. DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 153. O requerimento para transferência compulsória, a ser julgado pela Câmara de Graduação do CONSEPE, deve ser instruído com:\nI – histórico escolar do interessado;\nII – documento comprobatório do vínculo ativo com a instituição de origem;\nIII – documento comprobatório do ingresso no ensino superior na instituição inicial do curso objeto da transferência, mediante processo seletivo reconhecido como válido pela legislação federal vigente;\nIV – documento comprobatório do reconhecimento ou autorização legal do curso do requerente na instituição de origem;\nV – documento comprobatório da transferência ou remoção ex officio e em caráter comprovadamente compulsório;\nVI – declaração do órgão receptor comprovando que o servidor assumiu suas atividades; e\nVII – comprovante de dependência, quando for o caso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 153",
+      "endereco": "Art. 153, caput",
+      "texto": "O requerimento para transferência compulsória, a ser julgado pela Câmara de Graduação do CONSEPE, deve ser instruído com:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 153, I",
+      "texto": "histórico escolar do interessado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 153, II",
+      "texto": "documento comprobatório do vínculo ativo com a instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 153, III",
+      "texto": "documento comprobatório do ingresso no ensino superior na instituição inicial do curso objeto da transferência, mediante processo seletivo reconhecido como válido pela legislação federal vigente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 153, IV",
+      "texto": "documento comprobatório do reconhecimento ou autorização legal do curso do requerente na instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 153, V",
+      "texto": "documento comprobatório da transferência ou remoção ex officio e em caráter comprovadamente compulsório;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 153, VI",
+      "texto": "declaração do órgão receptor comprovando que o servidor assumiu suas atividades; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 153, VII",
+      "texto": "comprovante de dependência, quando for o caso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-153",
+  "anterior": 152,
+  "proximo": 154
+}

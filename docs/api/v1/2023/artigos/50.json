@@ -1,0 +1,30 @@
+{
+  "numero": 50,
+  "rotulo": "Art. 50",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - DAS DISCIPLINAS"
+  },
+  "texto": "Art. 50. Disciplina é um conjunto sistematizado de conhecimentos a serem ministrados por um ou mais docentes, sob a forma de aulas, devendo ser cadastradas como turmas.\nParágrafo único. Para disciplina presencial, é necessária a definição de horários de aula, nos quais é exigida a presença obrigatória de docentes e estudantes.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 50",
+      "endereco": "Art. 50, caput",
+      "texto": "Disciplina é um conjunto sistematizado de conhecimentos a serem ministrados por um ou mais docentes, sob a forma de aulas, devendo ser cadastradas como turmas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 50, parágrafo único",
+      "texto": "Para disciplina presencial, é necessária a definição de horários de aula, nos quais é exigida a presença obrigatória de docentes e estudantes.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-50",
+  "anterior": 49,
+  "proximo": 51
+}

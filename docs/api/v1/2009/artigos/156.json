@@ -1,0 +1,38 @@
+{
+  "numero": 156,
+  "rotulo": "Art. 156",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO V - DO REINGRESSO DE GRADUADO"
+  },
+  "texto": "Art. 156. O candidato selecionado deverá requerer seu cadastramento ao DAE/PROGRAD, nos prazos estabelecidos pelo Calendário Universitário.\n§ 1º O não cumprimento do estabelecido no caput deste artigo ou a desistência expressa do candidato selecionado motivará tantas convocações quantas necessárias dentre os demais candidatos aprovados para o respectivo curso.\n§ 2º As convocações a que se refere o parágrafo 1º deste Artigo deverão ser executadas pelo DAE/PROGRAD, dentro do prazo estabelecido no Calendário Universitário, observada a ordem de classificação dos candidatos aprovados por curso/sede/matriz curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 156",
+      "endereco": "Art. 156, caput",
+      "texto": "O candidato selecionado deverá requerer seu cadastramento ao DAE/PROGRAD, nos prazos estabelecidos pelo Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 156, §1º",
+      "texto": "O não cumprimento do estabelecido no caput deste artigo ou a desistência expressa do candidato selecionado motivará tantas convocações quantas necessárias dentre os demais candidatos aprovados para o respectivo curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 156, §2º",
+      "texto": "As convocações a que se refere o parágrafo 1º deste Artigo deverão ser executadas pelo DAE/PROGRAD, dentro do prazo estabelecido no Calendário Universitário, observada a ordem de classificação dos candidatos aprovados por curso/sede/matriz curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-156",
+  "anterior": 155,
+  "proximo": 157
+}

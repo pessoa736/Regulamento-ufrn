@@ -1,0 +1,95 @@
+{
+  "numero": 88,
+  "rotulo": "Art. 88",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS RELAÇÕES ENTRE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 88. A flexibilização de pré-requisito pode ser solicitada quando satisfeitas todas as seguintes condições:\nI - o estudante está matriculado no pré-requisito faltante no mesmo período letivo da solicitação de flexibilização, sendo vedado o trancamento do pré-requisito;\nII - o estudante cursou o pré-requisito faltante sem obter êxito, satisfazendo o critério de assiduidade e com nota diferente de 0 (zero);\nIII - a matrícula com flexibilização de pré-requisito está sendo utilizada para um único componente curricular no mesmo período letivo; e\nIV - as demais condições para a solicitação de matrícula são satisfeitas.\n§1º A exigência do inciso II é dispensada se o componente curricular para o qual se pleiteia a matrícula for o único que falta ser acrescentado ao plano de matrícula para a conclusão do curso no período letivo.\n§ 2º A matrícula no componente curricular flexibilizado será automaticamente excluída quando houver a exclusão da matrícula do seu pré-requisito.\n§3º A solicitação de matrícula com flexibilização de pré-requisito, pelo estudante, no sistema de gestão acadêmica pode ser realizada somente nos períodos de matrícula e rematrícula.\n§ 4º A solicitação de matrícula com flexibilização de pré-requisito no período de matrícula extraordinária deve ser feita na coordenação do curso, que encaminhará à Pró-Reitoria de Graduação - PROGRAD para análise.\n§5º Não é permitido solicitar flexibilização quando o componente curricular, que é o pré-requisito, possuir correquisito não cumprido pelo estudante.\n§6º O componente curricular a ser flexibilizado pode ser o equivalente ao previsto na estrutura curricular do estudante.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 88",
+      "endereco": "Art. 88, caput",
+      "texto": "A flexibilização de pré-requisito pode ser solicitada quando satisfeitas todas as seguintes condições:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 88, I",
+      "texto": "o estudante está matriculado no pré-requisito faltante no mesmo período letivo da solicitação de flexibilização, sendo vedado o trancamento do pré-requisito;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 88, II",
+      "texto": "o estudante cursou o pré-requisito faltante sem obter êxito, satisfazendo o critério de assiduidade e com nota diferente de 0 (zero);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 88, III",
+      "texto": "a matrícula com flexibilização de pré-requisito está sendo utilizada para um único componente curricular no mesmo período letivo; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 88, IV",
+      "texto": "as demais condições para a solicitação de matrícula são satisfeitas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 88, §1º",
+      "texto": "A exigência do inciso II é dispensada se o componente curricular para o qual se pleiteia a matrícula for o único que falta ser acrescentado ao plano de matrícula para a conclusão do curso no período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 88, §2º",
+      "texto": "A matrícula no componente curricular flexibilizado será automaticamente excluída quando houver a exclusão da matrícula do seu pré-requisito.",
+      "nota": "Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 88, §3º",
+      "texto": "A solicitação de matrícula com flexibilização de pré-requisito, pelo estudante, no sistema de gestão acadêmica pode ser realizada somente nos períodos de matrícula e rematrícula.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 88, §4º",
+      "texto": "A solicitação de matrícula com flexibilização de pré-requisito no período de matrícula extraordinária deve ser feita na coordenação do curso, que encaminhará à Pró-Reitoria de Graduação - PROGRAD para análise.",
+      "nota": "Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 88, §5º",
+      "texto": "Não é permitido solicitar flexibilização quando o componente curricular, que é o pré-requisito, possuir correquisito não cumprido pelo estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§6º",
+      "endereco": "Art. 88, §6º",
+      "texto": "O componente curricular a ser flexibilizado pode ser o equivalente ao previsto na estrutura curricular do estudante.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-88",
+  "anterior": 87,
+  "proximo": 89
+}

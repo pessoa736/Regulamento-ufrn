@@ -1,0 +1,51 @@
+{
+  "numero": 194,
+  "rotulo": "Art. 194",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO II - DA DETERMINAÇÃO DO PERFIL INICIAL"
+  },
+  "texto": "Art. 194. O perfil inicial de um estudante corresponde ao nível mais avançado da estrutura curricular em que pelo menos 75% (setenta e cinco por cento) da carga horária obrigatória deste nível e também de todos os seus precedentes tenha sido aproveitada.\n§1º A definição do perfil inicial ocorre no período letivo de ingresso do estudante.\n§2º Para o estudante a quem tenha sido atribuído um perfil inicial diferente de 0 (zero), o valor referente ao perfil inicial é descontado do prazo máximo para conclusão do curso.\n§3º Por solicitação do estudante, o perfil inicial pode ser alterado pela PROGRAD, não podendo haver a sua redução.\n§4º A alteração no perfil inicial, quando solicitada pelo estudante, ocorre de forma irreversível e o valor acrescentado ao perfil inicial é descontado do prazo máximo para conclusão do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 194",
+      "endereco": "Art. 194, caput",
+      "texto": "O perfil inicial de um estudante corresponde ao nível mais avançado da estrutura curricular em que pelo menos 75% (setenta e cinco por cento) da carga horária obrigatória deste nível e também de todos os seus precedentes tenha sido aproveitada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 194, §1º",
+      "texto": "A definição do perfil inicial ocorre no período letivo de ingresso do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 194, §2º",
+      "texto": "Para o estudante a quem tenha sido atribuído um perfil inicial diferente de 0 (zero), o valor referente ao perfil inicial é descontado do prazo máximo para conclusão do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 194, §3º",
+      "texto": "Por solicitação do estudante, o perfil inicial pode ser alterado pela PROGRAD, não podendo haver a sua redução.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 194, §4º",
+      "texto": "A alteração no perfil inicial, quando solicitada pelo estudante, ocorre de forma irreversível e o valor acrescentado ao perfil inicial é descontado do prazo máximo para conclusão do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-194",
+  "anterior": 193,
+  "proximo": 195
+}

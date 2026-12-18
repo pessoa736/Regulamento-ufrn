@@ -1,0 +1,45 @@
+{
+  "numero": 134,
+  "rotulo": "Art. 134",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO II - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 134. Os candidatos provenientes de instituições estrangeiras deverão comprovar, quando da solicitação da transferência compulsória, as exigências legais quanto:\nI - à revalidação da comprovação de conclusão do ensino médio ou equivalente, quando for o caso;\nII - ao reconhecimento, pela representação brasileira com sede no país onde funciona o estabelecimento de ensino que a expediu, da documentação relativa ao ensino superior;\nIII - à tradução oficial de toda a documentação apresentada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 134",
+      "endereco": "Art. 134, caput",
+      "texto": "Os candidatos provenientes de instituições estrangeiras deverão comprovar, quando da solicitação da transferência compulsória, as exigências legais quanto:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 134, I",
+      "texto": "à revalidação da comprovação de conclusão do ensino médio ou equivalente, quando for o caso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 134, II",
+      "texto": "ao reconhecimento, pela representação brasileira com sede no país onde funciona o estabelecimento de ensino que a expediu, da documentação relativa ao ensino superior;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 134, III",
+      "texto": "à tradução oficial de toda a documentação apresentada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-134",
+  "anterior": 133,
+  "proximo": 135
+}

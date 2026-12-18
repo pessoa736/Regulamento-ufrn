@@ -1,0 +1,44 @@
+{
+  "numero": 41,
+  "rotulo": "Art. 41",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - 4.1. DAS RELAÇÕES ENTRE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 41. Um componente curricular é correquisito de outro quando o conteúdo ou as atividades do segundo complementam os do primeiro.\n§ 1º A matrícula no segundo componente curricular é condicionada à implantação da matrícula no primeiro.\n§ 2º A exclusão da matrícula ou trancamento do primeiro componente curricular implica a exclusão ou trancamento do segundo.\n§ 3º O segundo componente curricular só pode ser incluído em uma estrutura curricular se o primeiro também estiver incluído em um nível anterior ou igual da mesma estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 41",
+      "endereco": "Art. 41, caput",
+      "texto": "Um componente curricular é correquisito de outro quando o conteúdo ou as atividades do segundo complementam os do primeiro.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 41, §1º",
+      "texto": "A matrícula no segundo componente curricular é condicionada à implantação da matrícula no primeiro.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 41, §2º",
+      "texto": "A exclusão da matrícula ou trancamento do primeiro componente curricular implica a exclusão ou trancamento do segundo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 41, §3º",
+      "texto": "O segundo componente curricular só pode ser incluído em uma estrutura curricular se o primeiro também estiver incluído em um nível anterior ou igual da mesma estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-41",
+  "anterior": 40,
+  "proximo": 42
+}

@@ -1,0 +1,39 @@
+{
+  "numero": 77,
+  "rotulo": "Art. 77",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios",
+    "subsecao": "Subseção II - Da realização do estágio"
+  },
+  "texto": "Art. 77. A realização do estágio curricular não obrigatório deve obedecer, também, às seguintes determinações:\nI - as atividades cumpridas no estágio devem ser compatíveis com o horário de aulas; e\nII - o estágio deve ser desenvolvido na área de formação do estudante.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 77",
+      "endereco": "Art. 77, caput",
+      "texto": "A realização do estágio curricular não obrigatório deve obedecer, também, às seguintes determinações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 77, I",
+      "texto": "as atividades cumpridas no estágio devem ser compatíveis com o horário de aulas; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 77, II",
+      "texto": "o estágio deve ser desenvolvido na área de formação do estudante.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-77",
+  "anterior": 76,
+  "proximo": 78
+}

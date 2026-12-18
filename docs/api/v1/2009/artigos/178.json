@@ -1,0 +1,94 @@
+{
+  "numero": 178,
+  "rotulo": "Art. 178",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - DAS FORMAS ESPECIAIS DE INGRESSO",
+    "secao": "SEÇÃO I - DO ALUNO ESPECIAL"
+  },
+  "texto": "Art. 178. A solicitação a que se refere o Artigo 177 deverá ser instruída com os seguintes documentos:\nI - para os candidatos a que se refere o Inciso I do Artigo 176:\na) diploma;\nb) histórico escolar;\nc) comprovação legal de reconhecimento do curso.\nII - para os candidatos a que se refere o Inciso II do Artigo 176:\na) histórico escolar;\nb) documento de autorização a que se refere o Inciso III do parágrafo único do Artigo 176;\nc) comprovação de reconhecimento ou autorização de funcionamento do curso na instituição de origem;\nd) declaração de vínculo ao curso;\ne) estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 178",
+      "endereco": "Art. 178, caput",
+      "texto": "A solicitação a que se refere o Artigo 177 deverá ser instruída com os seguintes documentos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 178, I",
+      "texto": "para os candidatos a que se refere o Inciso I do Artigo 176:",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "endereco": "Art. 178, I, alínea a",
+      "texto": "diploma;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "endereco": "Art. 178, I, alínea b",
+      "texto": "histórico escolar;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "endereco": "Art. 178, I, alínea c",
+      "texto": "comprovação legal de reconhecimento do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 178, II",
+      "texto": "para os candidatos a que se refere o Inciso II do Artigo 176:",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "endereco": "Art. 178, II, alínea a",
+      "texto": "histórico escolar;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "endereco": "Art. 178, II, alínea b",
+      "texto": "documento de autorização a que se refere o Inciso III do parágrafo único do Artigo 176;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "endereco": "Art. 178, II, alínea c",
+      "texto": "comprovação de reconhecimento ou autorização de funcionamento do curso na instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "d)",
+      "endereco": "Art. 178, II, alínea d",
+      "texto": "declaração de vínculo ao curso;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "e)",
+      "endereco": "Art. 178, II, alínea e",
+      "texto": "estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-178",
+  "anterior": 177,
+  "proximo": 179
+}

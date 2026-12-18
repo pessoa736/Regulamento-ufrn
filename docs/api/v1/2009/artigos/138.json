@@ -1,0 +1,24 @@
+{
+  "numero": 138,
+  "rotulo": "Art. 138",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO II - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 138. Compete ao DAE/PROGRAD coordenar a tramitação, entre as instituições de ensino superior, da documentação pertinente à transferência, de acordo com a legislação vigente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 138",
+      "endereco": "Art. 138, caput",
+      "texto": "Compete ao DAE/PROGRAD coordenar a tramitação, entre as instituições de ensino superior, da documentação pertinente à transferência, de acordo com a legislação vigente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-138",
+  "anterior": 137,
+  "proximo": 139
+}

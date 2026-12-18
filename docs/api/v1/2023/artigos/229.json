@@ -1,0 +1,37 @@
+{
+  "numero": 229,
+  "rotulo": "Art. 229",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIII - DA CONSOLIDAÇÃO DE TURMAS E ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 229. Compete a um dos docentes da turma realizar sua consolidação.\n§1º Não é permitida qualquer alteração de nota e frequência na turma após a consolidação final.\n§2º É permitida a alteração de nota e frequência da turma antes do término do prazo de consolidação final estabelecido no Calendário Universitário, caso ocorra a reabertura da turma consolidada pela unidade acadêmica de vinculação do componente curricular, por solicitação do docente responsável.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 229",
+      "endereco": "Art. 229, caput",
+      "texto": "Compete a um dos docentes da turma realizar sua consolidação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 229, §1º",
+      "texto": "Não é permitida qualquer alteração de nota e frequência na turma após a consolidação final.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 229, §2º",
+      "texto": "É permitida a alteração de nota e frequência da turma antes do término do prazo de consolidação final estabelecido no Calendário Universitário, caso ocorra a reabertura da turma consolidada pela unidade acadêmica de vinculação do componente curricular, por solicitação do docente responsável.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-229",
+  "anterior": 228,
+  "proximo": 230
+}

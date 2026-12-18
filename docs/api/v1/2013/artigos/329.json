@@ -1,0 +1,24 @@
+{
+  "numero": 329,
+  "rotulo": "Art. 329",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção IV - 15.16.4. DAS OUTRAS FORMAS DE CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 329. Tem seu programa cancelado o estudante que é transferido para outra instituição de ensino superior.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 329",
+      "endereco": "Art. 329, caput",
+      "texto": "Tem seu programa cancelado o estudante que é transferido para outra instituição de ensino superior.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-329",
+  "anterior": 328,
+  "proximo": 330
+}

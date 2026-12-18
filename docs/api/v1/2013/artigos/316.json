@@ -1,0 +1,30 @@
+{
+  "numero": 316,
+  "rotulo": "Art. 316",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XV - 15.15. DO REGIME DE OBSERVAÇÃO DO DESEMPENHO ACADÊMICO"
+  },
+  "texto": "Art. 316. A solicitação de matrícula em componentes curriculares, de trancamento de matrícula ou de suspensão de programa do estudante em regime de observação do desempenho acadêmico só é efetivada após deferimento pelo orientador acadêmico ou, na falta dele, pelo coordenador do curso.\nParágrafo único. O orientador acadêmico ou, na falta dele, o coordenador do curso deve discutir com o estudante o seu plano de matrícula e os pedidos de trancamento de matrícula ou suspensão de programa, presencialmente ou por meio eletrônico.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 316",
+      "endereco": "Art. 316, caput",
+      "texto": "A solicitação de matrícula em componentes curriculares, de trancamento de matrícula ou de suspensão de programa do estudante em regime de observação do desempenho acadêmico só é efetivada após deferimento pelo orientador acadêmico ou, na falta dele, pelo coordenador do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 316, parágrafo único",
+      "texto": "O orientador acadêmico ou, na falta dele, o coordenador do curso deve discutir com o estudante o seu plano de matrícula e os pedidos de trancamento de matrícula ou suspensão de programa, presencialmente ou por meio eletrônico.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-316",
+  "anterior": 315,
+  "proximo": 317
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 227,
+  "rotulo": "Art. 227",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIII - DA CONSOLIDAÇÃO DE TURMAS E ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 227. Consolidação de turmas é o ato de validar as notas e frequências, inseridas durante o período letivo, no sistema de gestão acadêmica, obedecendo aos prazos estabelecidos no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 227",
+      "endereco": "Art. 227, caput",
+      "texto": "Consolidação de turmas é o ato de validar as notas e frequências, inseridas durante o período letivo, no sistema de gestão acadêmica, obedecendo aos prazos estabelecidos no Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-227",
+  "anterior": 226,
+  "proximo": 228
+}

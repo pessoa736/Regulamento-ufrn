@@ -1,0 +1,86 @@
+{
+  "numero": 151,
+  "rotulo": "Art. 151",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - 10.5. DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 151. A transferência compulsória é concedida quando atendidos os seguintes requisitos:\nI – tratar-se de comprovada transferência ou remoção ex officio, de caráter compulsório e não por solicitação ou escolha do interessado, de servidor público federal ou militar das Forças Armadas, acarretando mudança de residência da região onde tinha o vínculo atual com o curso de graduação para a área de atuação da UFRN;\nII – o acesso inicial ao ensino superior tiver ocorrido mediante processo seletivo reconhecido como válido pela legislação federal vigente;\nIII – a transferência ou remoção ex officio de que trata o inciso I tiver ocorrido após o ingresso do estudante na instituição de origem;\nIV – o interessado na transferência não estiver se deslocando para assumir cargo público em razão de concurso público, cargo comissionado ou função de confiança;\nV – o curso do requerente na instituição de origem for legalmente reconhecido ou autorizado; e\nVI – a instituição inicial do requerente for pública.\n§ 1º Entende-se por servidor público federal o ocupante de cargo da administração direta, autarquia ou fundação, criada e mantida pelo poder público federal.\n§ 2º Para efeito deste Regulamento, a área de atuação da UFRN inclui as localidades situadas a uma distância de, no máximo, 100 (cem) km da sede do campus onde é oferecido o curso para o qual a transferência é solicitada.\n§ 3º Para a finalidade de julgamento sobre o caráter público da instituição inicial, será considerada a instituição na qual o requerente foi primeiramente admitido, através de processo seletivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 151",
+      "endereco": "Art. 151, caput",
+      "texto": "A transferência compulsória é concedida quando atendidos os seguintes requisitos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 151, I",
+      "texto": "tratar-se de comprovada transferência ou remoção ex officio, de caráter compulsório e não por solicitação ou escolha do interessado, de servidor público federal ou militar das Forças Armadas, acarretando mudança de residência da região onde tinha o vínculo atual com o curso de graduação para a área de atuação da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 151, II",
+      "texto": "o acesso inicial ao ensino superior tiver ocorrido mediante processo seletivo reconhecido como válido pela legislação federal vigente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 151, III",
+      "texto": "a transferência ou remoção ex officio de que trata o inciso I tiver ocorrido após o ingresso do estudante na instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 151, IV",
+      "texto": "o interessado na transferência não estiver se deslocando para assumir cargo público em razão de concurso público, cargo comissionado ou função de confiança;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 151, V",
+      "texto": "o curso do requerente na instituição de origem for legalmente reconhecido ou autorizado; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 151, VI",
+      "texto": "a instituição inicial do requerente for pública.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 151, §1º",
+      "texto": "Entende-se por servidor público federal o ocupante de cargo da administração direta, autarquia ou fundação, criada e mantida pelo poder público federal.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 151, §2º",
+      "texto": "Para efeito deste Regulamento, a área de atuação da UFRN inclui as localidades situadas a uma distância de, no máximo, 100 (cem) km da sede do campus onde é oferecido o curso para o qual a transferência é solicitada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 151, §3º",
+      "texto": "Para a finalidade de julgamento sobre o caráter público da instituição inicial, será considerada a instituição na qual o requerente foi primeiramente admitido, através de processo seletivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-151",
+  "anterior": 150,
+  "proximo": 152
+}

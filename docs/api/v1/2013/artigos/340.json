@@ -1,0 +1,30 @@
+{
+  "numero": 340,
+  "rotulo": "Art. 340",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO I - 16.1. DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 340. O certificado de conclusão de curso é o documento expedido provisoriamente em substituição ao diploma de conclusão de curso.\nParágrafo único. O certificado de conclusão de curso tem validade de 60 (sessenta) dias, contados a partir da data de sua expedição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 340",
+      "endereco": "Art. 340, caput",
+      "texto": "O certificado de conclusão de curso é o documento expedido provisoriamente em substituição ao diploma de conclusão de curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 340, parágrafo único",
+      "texto": "O certificado de conclusão de curso tem validade de 60 (sessenta) dias, contados a partir da data de sua expedição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-340",
+  "anterior": 339,
+  "proximo": 341
+}

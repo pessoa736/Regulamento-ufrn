@@ -1,0 +1,50 @@
+{
+  "numero": 99,
+  "rotulo": "Art. 99",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM"
+  },
+  "texto": "Art. 99. O rendimento acadêmico é o resultado obtido pelo estudante nos instrumentos avaliativos adotados em cada componente curricular.\n§1º O rendimento acadêmico dos estudantes matriculados na turma é divulgado por meio de nota ou situação final de aprovação ou reprovação, conforme §2º, do art. 59.\n§2º Ao estudante que não participa de uma atividade avaliativa é atribuída a nota 0 (zero).\n§3º É facultado aos departamentos ou unidades acadêmicas especializadas estabelecer a aferição do rendimento de componentes curriculares por meio da situação de aprovação e reprovação, devendo esta característica constar no Projeto Pedagógico do Curso.\n§4º Na hipótese descrita no §3º deste artigo o rendimento não será contabilizado para o cálculo dos índices acadêmicos dos estudantes, devendo ser atendidos os critérios de assiduidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 99",
+      "endereco": "Art. 99, caput",
+      "texto": "O rendimento acadêmico é o resultado obtido pelo estudante nos instrumentos avaliativos adotados em cada componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 99, §1º",
+      "texto": "O rendimento acadêmico dos estudantes matriculados na turma é divulgado por meio de nota ou situação final de aprovação ou reprovação, conforme §2º, do art. 59.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 99, §2º",
+      "texto": "Ao estudante que não participa de uma atividade avaliativa é atribuída a nota 0 (zero).",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 99, §3º",
+      "texto": "É facultado aos departamentos ou unidades acadêmicas especializadas estabelecer a aferição do rendimento de componentes curriculares por meio da situação de aprovação e reprovação, devendo esta característica constar no Projeto Pedagógico do Curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 99, §4º",
+      "texto": "Na hipótese descrita no §3º deste artigo o rendimento não será contabilizado para o cálculo dos índices acadêmicos dos estudantes, devendo ser atendidos os critérios de assiduidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-99",
+  "anterior": 98,
+  "proximo": 100
+}

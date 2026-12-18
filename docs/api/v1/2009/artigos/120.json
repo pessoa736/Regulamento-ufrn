@@ -1,0 +1,22 @@
+{
+  "numero": 120,
+  "rotulo": "Art. 120",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO X - DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 120. A orientação acadêmica tem como objetivo facilitar a integração dos alunos à vida universitária, orientando-os quanto às suas atividades acadêmicas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 120",
+      "endereco": "Art. 120, caput",
+      "texto": "A orientação acadêmica tem como objetivo facilitar a integração dos alunos à vida universitária, orientando-os quanto às suas atividades acadêmicas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-120",
+  "anterior": 119,
+  "proximo": 121
+}

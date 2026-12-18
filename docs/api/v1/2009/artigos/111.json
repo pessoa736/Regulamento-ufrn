@@ -1,0 +1,37 @@
+{
+  "numero": 111,
+  "rotulo": "Art. 111",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO II - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM OUTROS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 111. As disposições relativas à avaliação da aprendizagem e assiduidade aplicam-se às atividades especiais coletivas, no que couberem, podendo os órgãos a que estejam vinculadas estabelecerem normas complementares e não contrárias a este regulamento.\n§ 1º É dispensável a expressão do rendimento escolar sob forma numérica para as atividades complementares, estágio e trabalho de conclusão de curso, mediante previsão no projeto político-pedagógico do curso, que, neste caso, deverá estabelecer os critérios de aprovação.\n§ 2º O colegiado do curso poderá estabelecer, mediante resolução, a média de aprovação para as atividades acadêmicas específicas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 111",
+      "endereco": "Art. 111, caput",
+      "texto": "As disposições relativas à avaliação da aprendizagem e assiduidade aplicam-se às atividades especiais coletivas, no que couberem, podendo os órgãos a que estejam vinculadas estabelecerem normas complementares e não contrárias a este regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 111, §1º",
+      "texto": "É dispensável a expressão do rendimento escolar sob forma numérica para as atividades complementares, estágio e trabalho de conclusão de curso, mediante previsão no projeto político-pedagógico do curso, que, neste caso, deverá estabelecer os critérios de aprovação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 111, §2º",
+      "texto": "O colegiado do curso poderá estabelecer, mediante resolução, a média de aprovação para as atividades acadêmicas específicas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-111",
+  "anterior": 110,
+  "proximo": 112
+}

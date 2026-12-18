@@ -1,0 +1,51 @@
+{
+  "numero": 60,
+  "rotulo": "Art. 60",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS"
+  },
+  "texto": "Art. 60. Quanto à função que desempenham na estrutura curricular, as atividades acadêmicas específicas podem ter as seguintes naturezas:\nI - estágio supervisionado;\nII - trabalho de conclusão de curso;\nIII - atividades complementares;\nIV - atividades integradoras de formação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 60",
+      "endereco": "Art. 60, caput",
+      "texto": "Quanto à função que desempenham na estrutura curricular, as atividades acadêmicas específicas podem ter as seguintes naturezas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 60, I",
+      "texto": "estágio supervisionado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 60, II",
+      "texto": "trabalho de conclusão de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 60, III",
+      "texto": "atividades complementares;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 60, IV",
+      "texto": "atividades integradoras de formação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-60",
+  "anterior": 59,
+  "proximo": 61
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 330,
+  "rotulo": "Art. 330",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVII - DOS DOCUMENTOS OFICIAIS",
+    "capitulo": "CAPÍTULO II - DOS DOCUMENTOS DE REGISTRO"
+  },
+  "texto": "Art. 330. Os diários de turma são documentos de preenchimento obrigatório, em que se registram informações referentes à frequência, notas dos alunos e conteúdos ministrados em cada turma, no decorrer do período letivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 330",
+      "endereco": "Art. 330, caput",
+      "texto": "Os diários de turma são documentos de preenchimento obrigatório, em que se registram informações referentes à frequência, notas dos alunos e conteúdos ministrados em cada turma, no decorrer do período letivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-330",
+  "anterior": 329,
+  "proximo": 331
+}

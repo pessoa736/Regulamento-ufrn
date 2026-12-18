@@ -1,0 +1,58 @@
+{
+  "numero": 287,
+  "rotulo": "Art. 287",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO IV - DO REGIME DE ACOMPANHAMENTO ACADÊMICO"
+  },
+  "texto": "Art. 287. Na orientação acadêmica do estudante inserido no Regime de Acompanhamento Acadêmico devem ser adotadas as seguintes condutas, de modo a contribuir para a melhoria do seu rendimento acadêmico:\nI - realizar reuniões periódicas, ao longo do período letivo, para análise do desempenho nas avaliações e discussão das causas e possíveis soluções dos problemas enfrentados no período letivo anterior e no atual;\nII - evidenciar as possibilidades de cancelamento por abandono de curso, insuficiência de desempenho acadêmico e decurso de prazo;\nIII - sugerir a participação do estudante em programas e mecanismos de apoio estudantil existentes na Universidade; e\nIV - acompanhar o desempenho junto aos docentes dos componentes curriculares em que o estudante está matriculado, diagnosticando problemas e buscando soluções.\nParágrafo único. Para os estudantes dos cursos na modalidade a distância, inseridos no Regime de Acompanhamento Acadêmico, parte ou totalidade das condutas referentes à orientação acadêmica pode ser assumida pelo tutor do polo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 287",
+      "endereco": "Art. 287, caput",
+      "texto": "Na orientação acadêmica do estudante inserido no Regime de Acompanhamento Acadêmico devem ser adotadas as seguintes condutas, de modo a contribuir para a melhoria do seu rendimento acadêmico:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 287, I",
+      "texto": "realizar reuniões periódicas, ao longo do período letivo, para análise do desempenho nas avaliações e discussão das causas e possíveis soluções dos problemas enfrentados no período letivo anterior e no atual;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 287, II",
+      "texto": "evidenciar as possibilidades de cancelamento por abandono de curso, insuficiência de desempenho acadêmico e decurso de prazo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 287, III",
+      "texto": "sugerir a participação do estudante em programas e mecanismos de apoio estudantil existentes na Universidade; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 287, IV",
+      "texto": "acompanhar o desempenho junto aos docentes dos componentes curriculares em que o estudante está matriculado, diagnosticando problemas e buscando soluções.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 287, parágrafo único",
+      "texto": "Para os estudantes dos cursos na modalidade a distância, inseridos no Regime de Acompanhamento Acadêmico, parte ou totalidade das condutas referentes à orientação acadêmica pode ser assumida pelo tutor do polo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-287",
+  "anterior": 286,
+  "proximo": 288
+}

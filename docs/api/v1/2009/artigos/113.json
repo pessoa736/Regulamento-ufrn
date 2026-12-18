@@ -1,0 +1,29 @@
+{
+  "numero": 113,
+  "rotulo": "Art. 113",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO IX - DAS FORMAS DE MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 113. A Média de Conclusão - MC é a media do rendimento escolar final obtido pelo aluno nos componentes curriculares em que obteve êxito, ponderadas pela carga horária discente dos componentes, conforme fórmula matemática definida no Anexo III deste regulamento.\nParágrafo único. No cálculo da MC, são levados em consideração os componentes curriculares aproveitados ou cursados pelo aluno com aprovação durante o curso de graduação, excetuando-se os trancamentos, reprovações e cancelamentos de matrícula, os componentes curriculares dispensados, as atividades complementares e os componentes curriculares cujo rendimento escolar não é expresso de forma numérica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 113",
+      "endereco": "Art. 113, caput",
+      "texto": "A Média de Conclusão - MC é a media do rendimento escolar final obtido pelo aluno nos componentes curriculares em que obteve êxito, ponderadas pela carga horária discente dos componentes, conforme fórmula matemática definida no Anexo III deste regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 113, parágrafo único",
+      "texto": "No cálculo da MC, são levados em consideração os componentes curriculares aproveitados ou cursados pelo aluno com aprovação durante o curso de graduação, excetuando-se os trancamentos, reprovações e cancelamentos de matrícula, os componentes curriculares dispensados, as atividades complementares e os componentes curriculares cujo rendimento escolar não é expresso de forma numérica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-113",
+  "anterior": 112,
+  "proximo": 114
+}

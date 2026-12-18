@@ -1,0 +1,45 @@
+{
+  "numero": 30,
+  "rotulo": "Art. 30",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO",
+    "secao": "Seção I - Da estrutura curricular"
+  },
+  "texto": "Art. 30. Em uma estrutura curricular, a carga horária a ser cumprida pelo estudante por meio de componentes curriculares optativos não pode ser inferior a 10% (dez por cento) da carga horária total da estrutura curricular do curso.\n§1º Aos cursos com carga horária total superior a 4.000 (quatro mil) horas fica estabelecida uma carga horária mínima de componentes curriculares optativos de 400 (quatrocentas) horas.\n§2º O curso pode fracionar a carga horária optativa exigida, estabelecendo grupos de componentes curriculares optativos e determinando o cumprimento de uma carga horária mínima e, opcionalmente, máxima dentre os componentes do grupo.\n§3º O conjunto de componentes curriculares optativos inserido na estrutura curricular deve ter uma carga horária pelo menos 50% (cinquenta por cento) superior à carga horária mínima de optativas a ser cumprida.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 30",
+      "endereco": "Art. 30, caput",
+      "texto": "Em uma estrutura curricular, a carga horária a ser cumprida pelo estudante por meio de componentes curriculares optativos não pode ser inferior a 10% (dez por cento) da carga horária total da estrutura curricular do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 30, §1º",
+      "texto": "Aos cursos com carga horária total superior a 4.000 (quatro mil) horas fica estabelecida uma carga horária mínima de componentes curriculares optativos de 400 (quatrocentas) horas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 30, §2º",
+      "texto": "O curso pode fracionar a carga horária optativa exigida, estabelecendo grupos de componentes curriculares optativos e determinando o cumprimento de uma carga horária mínima e, opcionalmente, máxima dentre os componentes do grupo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 30, §3º",
+      "texto": "O conjunto de componentes curriculares optativos inserido na estrutura curricular deve ter uma carga horária pelo menos 50% (cinquenta por cento) superior à carga horária mínima de optativas a ser cumprida.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-30",
+  "anterior": 29,
+  "proximo": 31
+}

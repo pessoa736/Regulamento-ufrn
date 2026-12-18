@@ -1,0 +1,46 @@
+{
+  "numero": 72,
+  "rotulo": "Art. 72",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios",
+    "subsecao": "Subseção II - Da realização do estágio"
+  },
+  "texto": "Art. 72. O estágio somente pode ocorrer em unidades que tenham condições de:\nI - proporcionar experiências práticas na área de formação do estagiário; e\nII - dispor de um profissional dessa área para assumir a supervisão do estagiário.\nParágrafo único. Não é permitido o encaminhamento para o estágio, nem a permanência em estágio já iniciado, de estudante que esteja com o curso suspenso, cancelado ou com a carga horária total mínima integralizada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 72",
+      "endereco": "Art. 72, caput",
+      "texto": "O estágio somente pode ocorrer em unidades que tenham condições de:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 72, I",
+      "texto": "proporcionar experiências práticas na área de formação do estagiário; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 72, II",
+      "texto": "dispor de um profissional dessa área para assumir a supervisão do estagiário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 72, parágrafo único",
+      "texto": "Não é permitido o encaminhamento para o estágio, nem a permanência em estágio já iniciado, de estudante que esteja com o curso suspenso, cancelado ou com a carga horária total mínima integralizada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-72",
+  "anterior": 71,
+  "proximo": 73
+}

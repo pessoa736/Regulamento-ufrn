@@ -1,0 +1,24 @@
+{
+  "numero": 243,
+  "rotulo": "Art. 243",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO V - DA OFERTA DE COMPONENTES CURRICULARES EM PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS"
+  },
+  "texto": "Art. 243. O número de aulas, por componente curricular, em um período letivo especial de férias, não deverá exceder o limite de 04 (quatro) horas por turno e 06 (seis) horas diárias.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 243",
+      "endereco": "Art. 243, caput",
+      "texto": "O número de aulas, por componente curricular, em um período letivo especial de férias, não deverá exceder o limite de 04 (quatro) horas por turno e 06 (seis) horas diárias.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-243",
+  "anterior": 242,
+  "proximo": 244
+}

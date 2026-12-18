@@ -1,0 +1,30 @@
+{
+  "numero": 296,
+  "rotulo": "Art. 296",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO IX - 15.9. DA RENOVAÇÃO DE PROGRAMA"
+  },
+  "texto": "Art. 296. A renovação de programa consiste na modificação de algumas características do programa do estudante regular de graduação da UFRN que venha ser aprovado, por meio de processo seletivo, para ingresso no mesmo curso em que já possui programa ativo.\nParágrafo único. Não é permitido o estabelecimento de novo programa no mesmo curso com o qual o estudante já possui programa ativo, devendo nesse caso o programa anteriormente vigente ser renovado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 296",
+      "endereco": "Art. 296, caput",
+      "texto": "A renovação de programa consiste na modificação de algumas características do programa do estudante regular de graduação da UFRN que venha ser aprovado, por meio de processo seletivo, para ingresso no mesmo curso em que já possui programa ativo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 296, parágrafo único",
+      "texto": "Não é permitido o estabelecimento de novo programa no mesmo curso com o qual o estudante já possui programa ativo, devendo nesse caso o programa anteriormente vigente ser renovado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-296",
+  "anterior": 295,
+  "proximo": 297
+}

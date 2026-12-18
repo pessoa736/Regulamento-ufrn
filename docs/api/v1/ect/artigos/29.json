@@ -1,0 +1,23 @@
+{
+  "numero": 29,
+  "rotulo": "Art. 29",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO VI - DOS CURSOS DE GRADUAÇÃO E DOS PROGRAMAS DE PÓS-GRADUAÇÃO"
+  },
+  "texto": "Art. 29. Os cursos de Graduação e os Programas de Pós-Graduação são estruturas acadêmicas em que se desenvolve o processo curricular de formação geral e específica, científica, profissional e técnica do Corpo Discente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 29",
+      "endereco": "Art. 29, caput",
+      "texto": "Os cursos de Graduação e os Programas de Pós-Graduação são estruturas acadêmicas em que se desenvolve o processo curricular de formação geral e específica, científica, profissional e técnica do Corpo Discente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-29",
+  "anterior": 28,
+  "proximo": 30
+}

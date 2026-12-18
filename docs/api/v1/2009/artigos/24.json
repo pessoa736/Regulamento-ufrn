@@ -1,0 +1,23 @@
+{
+  "numero": 24,
+  "rotulo": "Art. 24",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VI - DA INTEGRALIZAÇÃO CURRICULAR"
+  },
+  "texto": "Art. 24. Terá o seu programa automaticamente cancelado o aluno cuja integralização curricular não ocorrer no limite máximo estabelecido pelo projeto pedagógico do curso a que esteja vinculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 24",
+      "endereco": "Art. 24, caput",
+      "texto": "Terá o seu programa automaticamente cancelado o aluno cuja integralização curricular não ocorrer no limite máximo estabelecido pelo projeto pedagógico do curso a que esteja vinculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-24",
+  "anterior": 23,
+  "proximo": 25
+}

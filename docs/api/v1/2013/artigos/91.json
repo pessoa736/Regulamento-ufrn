@@ -1,0 +1,22 @@
+{
+  "numero": 91,
+  "rotulo": "Art. 91",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE"
+  },
+  "texto": "Art. 91. Entende-se por avaliação da aprendizagem o processo formativo contínuo que compreende diagnóstico, acompanhamento e somatório da aquisição de conhecimentos, habilidades e atitudes pelo estudante, mediado pelo professor em situação de ensino, expressa em seu rendimento acadêmico e na assiduidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 91",
+      "endereco": "Art. 91, caput",
+      "texto": "Entende-se por avaliação da aprendizagem o processo formativo contínuo que compreende diagnóstico, acompanhamento e somatório da aquisição de conhecimentos, habilidades e atitudes pelo estudante, mediado pelo professor em situação de ensino, expressa em seu rendimento acadêmico e na assiduidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-91",
+  "anterior": 90,
+  "proximo": 92
+}

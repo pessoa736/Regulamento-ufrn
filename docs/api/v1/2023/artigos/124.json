@@ -1,0 +1,23 @@
+{
+  "numero": 124,
+  "rotulo": "Art. 124",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO III - DA AVALIAÇÃO DE APRENDIZAGEM EM ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 124. As atividades acadêmicas que admitem registro de rendimento acadêmico são consolidadas com a situação final de aprovação ou reprovação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 124",
+      "endereco": "Art. 124, caput",
+      "texto": "As atividades acadêmicas que admitem registro de rendimento acadêmico são consolidadas com a situação final de aprovação ou reprovação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-124",
+  "anterior": 123,
+  "proximo": 125
+}

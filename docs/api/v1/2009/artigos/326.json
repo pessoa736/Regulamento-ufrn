@@ -1,0 +1,30 @@
+{
+  "numero": 326,
+  "rotulo": "Art. 326",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVII - DOS DOCUMENTOS OFICIAIS",
+    "capitulo": "CAPÍTULO I - DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 326. O histórico escolar é o documento que contém todas as informações relativas à vida acadêmica do aluno de curso de graduação, com padronização determinada por legislação federal.\nParágrafo único. Constarão do histórico escolar do aluno a Média de Conclusão - MC e a Média de Conclusão Normalizada (MCN).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 326",
+      "endereco": "Art. 326, caput",
+      "texto": "O histórico escolar é o documento que contém todas as informações relativas à vida acadêmica do aluno de curso de graduação, com padronização determinada por legislação federal.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 326, parágrafo único",
+      "texto": "Constarão do histórico escolar do aluno a Média de Conclusão - MC e a Média de Conclusão Normalizada (MCN).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-326",
+  "anterior": 325,
+  "proximo": 327
+}

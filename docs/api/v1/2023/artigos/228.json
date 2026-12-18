@@ -1,0 +1,44 @@
+{
+  "numero": 228,
+  "rotulo": "Art. 228",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIII - DA CONSOLIDAÇÃO DE TURMAS E ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 228. Para cada turma podem ser realizadas duas consolidações, a parcial e a final.\n§1º A consolidação parcial tem o objetivo de divulgar a média parcial dos estudantes após o registro do rendimento acadêmico e da frequência da última unidade avaliativa do componente curricular.\n§2º A consolidação final registra a situação de aprovação ou reprovação do estudante, após o registro da avaliação de reposição, caso ela ocorra.\n§3º A consolidação final é obrigatória mesmo que não haja avaliação de reposição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 228",
+      "endereco": "Art. 228, caput",
+      "texto": "Para cada turma podem ser realizadas duas consolidações, a parcial e a final.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 228, §1º",
+      "texto": "A consolidação parcial tem o objetivo de divulgar a média parcial dos estudantes após o registro do rendimento acadêmico e da frequência da última unidade avaliativa do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 228, §2º",
+      "texto": "A consolidação final registra a situação de aprovação ou reprovação do estudante, após o registro da avaliação de reposição, caso ela ocorra.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 228, §3º",
+      "texto": "A consolidação final é obrigatória mesmo que não haja avaliação de reposição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-228",
+  "anterior": 227,
+  "proximo": 229
+}

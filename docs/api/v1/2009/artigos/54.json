@@ -1,0 +1,23 @@
+{
+  "numero": 54,
+  "rotulo": "Art. 54",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DOS BLOCOS"
+  },
+  "texto": "Art. 54. Aplicam-se aos blocos, no que couber ou no que não for expressamente vedado, todas as disposições deste regulamento relativas a disciplinas ou módulos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 54",
+      "endereco": "Art. 54, caput",
+      "texto": "Aplicam-se aos blocos, no que couber ou no que não for expressamente vedado, todas as disposições deste regulamento relativas a disciplinas ou módulos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-54",
+  "anterior": 53,
+  "proximo": 55
+}

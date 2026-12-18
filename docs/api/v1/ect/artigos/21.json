@@ -1,0 +1,30 @@
+{
+  "numero": 21,
+  "rotulo": "Art. 21",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO V - DA DIRETORIA DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 21. A Diretoria é exercida pelo Diretor e pelo Vice-Diretor, escolhidos pela comunidade acadêmica da ECT (docentes, discentes e servidores técnico-administrativos), observada a legislação vigente.\nParágrafo único. Os cargos de Diretor e de Vice-Diretor da ECT são exercidos por professores lotados na própria Unidade Acadêmica Especializada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 21",
+      "endereco": "Art. 21, caput",
+      "texto": "A Diretoria é exercida pelo Diretor e pelo Vice-Diretor, escolhidos pela comunidade acadêmica da ECT (docentes, discentes e servidores técnico-administrativos), observada a legislação vigente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 21, parágrafo único",
+      "texto": "Os cargos de Diretor e de Vice-Diretor da ECT são exercidos por professores lotados na própria Unidade Acadêmica Especializada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-21",
+  "anterior": 20,
+  "proximo": 22
+}

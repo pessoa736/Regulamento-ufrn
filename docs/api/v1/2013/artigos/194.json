@@ -1,0 +1,79 @@
+{
+  "numero": 194,
+  "rotulo": "Art. 194",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - 12.3. DO ALUNO ESPECIAL EM COMPLEMENTAÇÃO DE ESTUDOS"
+  },
+  "texto": "Art. 194. O ingresso como aluno especial em complementação de estudos deve ser solicitado à PROGRAD, no prazo definido no Calendário Universitário, mediante apresentação dos seguintes documentos e informações:\na) diploma objeto da revalidação;\nb) histórico escolar na instituição de origem;\nc) parecer da comissão de revalidação, indicando a necessidade de complementação;\nd) plano de estudos pretendido;\ne) duração pretendida para os estudos, limitada ao máximo de 4 (quatro) períodos letivos consecutivos ou à duração máxima prevista no parecer da comissão de revalidação, o que for menor;\n§ 1º A seleção para admissão de novos alunos especiais em complementação de estudos é feita pela coordenação do curso que analisou o pedido de revalidação, levando em conta a disponibilidade de vagas nas turmas e a análise dos documentos apresentados.\n§ 2º O indeferimento da admissão deve ser justificado pela coordenação.\n§ 3º Na aceitação do novo aluno especial em complementação de estudos, a coordenação estabelece o prazo máximo de autorização para cursar disciplinas isoladas, fixado em número de períodos letivos regulares consecutivos e menor ou igual à solicitação inicial do candidato, sempre limitado a no máximo 4 (quatro) períodos letivos consecutivos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 194",
+      "endereco": "Art. 194, caput",
+      "texto": "O ingresso como aluno especial em complementação de estudos deve ser solicitado à PROGRAD, no prazo definido no Calendário Universitário, mediante apresentação dos seguintes documentos e informações:",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "endereco": "Art. 194, alínea a",
+      "texto": "diploma objeto da revalidação;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "endereco": "Art. 194, alínea b",
+      "texto": "histórico escolar na instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "endereco": "Art. 194, alínea c",
+      "texto": "parecer da comissão de revalidação, indicando a necessidade de complementação;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "d)",
+      "endereco": "Art. 194, alínea d",
+      "texto": "plano de estudos pretendido;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "e)",
+      "endereco": "Art. 194, alínea e",
+      "texto": "duração pretendida para os estudos, limitada ao máximo de 4 (quatro) períodos letivos consecutivos ou à duração máxima prevista no parecer da comissão de revalidação, o que for menor;",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 194, §1º",
+      "texto": "A seleção para admissão de novos alunos especiais em complementação de estudos é feita pela coordenação do curso que analisou o pedido de revalidação, levando em conta a disponibilidade de vagas nas turmas e a análise dos documentos apresentados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 194, §2º",
+      "texto": "O indeferimento da admissão deve ser justificado pela coordenação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 194, §3º",
+      "texto": "Na aceitação do novo aluno especial em complementação de estudos, a coordenação estabelece o prazo máximo de autorização para cursar disciplinas isoladas, fixado em número de períodos letivos regulares consecutivos e menor ou igual à solicitação inicial do candidato, sempre limitado a no máximo 4 (quatro) períodos letivos consecutivos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-194",
+  "anterior": 193,
+  "proximo": 195
+}

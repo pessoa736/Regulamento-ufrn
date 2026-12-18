@@ -1,0 +1,23 @@
+{
+  "numero": 291,
+  "rotulo": "Art. 291",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VIII - 15.8. DA SUSPENSÃO DE PROGRAMA"
+  },
+  "texto": "Art. 291. A Câmara de Graduação do CONSEPE pode conceder a suspensão de programa por um número de períodos superior ao limite fixado no § 1º do artigo 290 em casos justificados por razões de saúde, devidamente comprovadas pela Junta Médica da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 291",
+      "endereco": "Art. 291, caput",
+      "texto": "A Câmara de Graduação do CONSEPE pode conceder a suspensão de programa por um número de períodos superior ao limite fixado no § 1º do artigo 290 em casos justificados por razões de saúde, devidamente comprovadas pela Junta Médica da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-291",
+  "anterior": 290,
+  "proximo": 292
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 144,
+  "rotulo": "Art. 144",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO IV - 10.4. DA REOCUPAÇÃO DE VAGAS"
+  },
+  "texto": "Art. 144. A reocupação é a forma de ingresso para preenchimento de vagas residuais, definidas conforme o artigo 171.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 144",
+      "endereco": "Art. 144, caput",
+      "texto": "A reocupação é a forma de ingresso para preenchimento de vagas residuais, definidas conforme o artigo 171.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-144",
+  "anterior": 143,
+  "proximo": 145
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 284,
+  "rotulo": "Art. 284",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - 15.5. DA TURMA ESPECÍFICA"
+  },
+  "texto": "Art. 284. A quantidade de vagas em uma turma específica é de, no máximo, 4 (quatro) estudantes; ultrapassada essa quantidade, caso o pedido seja deferido, deve ser criada turma regular em horário compatível com os planos de matrícula dos requerentes.\nParágrafo único. Na impossibilidade de formação de turma regular, caberá à unidade de vinculação priorizar a matrícula na turma específica dos requerentes com possibilidade de conclusão no período corrente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 284",
+      "endereco": "Art. 284, caput",
+      "texto": "A quantidade de vagas em uma turma específica é de, no máximo, 4 (quatro) estudantes; ultrapassada essa quantidade, caso o pedido seja deferido, deve ser criada turma regular em horário compatível com os planos de matrícula dos requerentes.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 284, parágrafo único",
+      "texto": "Na impossibilidade de formação de turma regular, caberá à unidade de vinculação priorizar a matrícula na turma específica dos requerentes com possibilidade de conclusão no período corrente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-284",
+  "anterior": 283,
+  "proximo": 285
+}

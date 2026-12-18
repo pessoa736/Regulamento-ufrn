@@ -1,0 +1,44 @@
+{
+  "numero": 105,
+  "rotulo": "Art. 105",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 105. É considerado aprovado, quanto à avaliação de aprendizagem, o estudante que satisfaz um dos seguintes critérios:\nI – tem média parcial igual ou superior a 7,0 (sete); ou\nII – tem média parcial igual ou superior a 5,0 (cinco), com rendimento acadêmico igual ou superior a 3,0 (três) em todas as unidades.\nParágrafo único. O rendimento acadêmico final (média final) para os estudantes aprovados de acordo com os critérios deste artigo é igual à média parcial.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 105",
+      "endereco": "Art. 105, caput",
+      "texto": "É considerado aprovado, quanto à avaliação de aprendizagem, o estudante que satisfaz um dos seguintes critérios:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 105, I",
+      "texto": "tem média parcial igual ou superior a 7,0 (sete); ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 105, II",
+      "texto": "tem média parcial igual ou superior a 5,0 (cinco), com rendimento acadêmico igual ou superior a 3,0 (três) em todas as unidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 105, parágrafo único",
+      "texto": "O rendimento acadêmico final (média final) para os estudantes aprovados de acordo com os critérios deste artigo é igual à média parcial.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-105",
+  "anterior": 104,
+  "proximo": 106
+}

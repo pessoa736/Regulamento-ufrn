@@ -1,0 +1,40 @@
+{
+  "numero": 176,
+  "rotulo": "Art. 176",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO III - DO ALUNO EM MOBILIDADE ACADÊMICA",
+    "secao": "Seção I - Da mobilidade interna"
+  },
+  "texto": "Art. 176. Compete ao colegiado do curso de destino deliberar sobre a permissão para que o estudante curse componentes curriculares por meio da mobilidade interna voluntária.\nParágrafo único. A coordenação do curso de destino do curso deve encaminhar o processo à PROGRAD para registrar a mobilidade interna voluntária do estudante no sistema de gestão acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 176",
+      "endereco": "Art. 176, caput",
+      "texto": "Compete ao colegiado do curso de destino deliberar sobre a permissão para que o estudante curse componentes curriculares por meio da mobilidade interna voluntária.",
+      "nota": "Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "excluido",
+      "rotulo": "§1º e §2º",
+      "endereco": "Art. 176, §1º e §2º",
+      "texto": null,
+      "nota": "Excluídos pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 176, parágrafo único",
+      "texto": "A coordenação do curso de destino do curso deve encaminhar o processo à PROGRAD para registrar a mobilidade interna voluntária do estudante no sistema de gestão acadêmica.",
+      "nota": "Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-176",
+  "anterior": 175,
+  "proximo": 177
+}

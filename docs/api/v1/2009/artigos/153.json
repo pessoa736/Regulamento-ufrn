@@ -1,0 +1,59 @@
+{
+  "numero": 153,
+  "rotulo": "Art. 153",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO V - DO REINGRESSO DE GRADUADO"
+  },
+  "texto": "Art. 153. Somente poderá concorrer à seleção de que trata o Artigo 151 o candidato que, no período determinado pelo Calendário Universitário, apresentar requerimento ao DAE/PROGRAD, instruído com:\nI - diploma ou certificado de conclusão do curso;\nII - histórico escolar correspondente ao documento referido no Inciso I;\nIII - documento comprobatório do reconhecimento do curso;\nIV - comprovante de pagamento de taxa de inscrição, fixada pelo CONSAD e publicada pelo DAE/PROGRAD;\nParágrafo único. O candidato só poderá requerer uma inscrição de reingresso por cada processo seletivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 153",
+      "endereco": "Art. 153, caput",
+      "texto": "Somente poderá concorrer à seleção de que trata o Artigo 151 o candidato que, no período determinado pelo Calendário Universitário, apresentar requerimento ao DAE/PROGRAD, instruído com:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 153, I",
+      "texto": "diploma ou certificado de conclusão do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 153, II",
+      "texto": "histórico escolar correspondente ao documento referido no Inciso I;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 153, III",
+      "texto": "documento comprobatório do reconhecimento do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 153, IV",
+      "texto": "comprovante de pagamento de taxa de inscrição, fixada pelo CONSAD e publicada pelo DAE/PROGRAD;",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 153, parágrafo único",
+      "texto": "O candidato só poderá requerer uma inscrição de reingresso por cada processo seletivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-153",
+  "anterior": 152,
+  "proximo": 154
+}

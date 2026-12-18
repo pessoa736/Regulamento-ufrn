@@ -1,0 +1,44 @@
+{
+  "numero": 87,
+  "rotulo": "Art. 87",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS RELAÇÕES ENTRE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 87. A flexibilização de pré-requisito é a possibilidade de um estudante solicitar matrícula em um componente curricular obrigatório sem a prévia aprovação em um pré-requisito.\n§1º O estudante pode solicitar flexibilização de pré-requisito de um componente curricular, via sistema de gestão acadêmica, quando atendidas todas as condições exigidas no art. 88.\n§2º O pedido de flexibilização de pré-requisito referido no §1º somente será permitido para componentes curriculares cuja solicitação de matrícula seja realizada pelo estudante no sistema de gestão acadêmica.\n§3º Para os componentes curriculares cuja competência da matrícula seja da coordenação do curso, o pedido de flexibilização de pré-requisito será realizado via processo e analisado pela PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 87",
+      "endereco": "Art. 87, caput",
+      "texto": "A flexibilização de pré-requisito é a possibilidade de um estudante solicitar matrícula em um componente curricular obrigatório sem a prévia aprovação em um pré-requisito.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 87, §1º",
+      "texto": "O estudante pode solicitar flexibilização de pré-requisito de um componente curricular, via sistema de gestão acadêmica, quando atendidas todas as condições exigidas no art. 88.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 87, §2º",
+      "texto": "O pedido de flexibilização de pré-requisito referido no §1º somente será permitido para componentes curriculares cuja solicitação de matrícula seja realizada pelo estudante no sistema de gestão acadêmica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 87, §3º",
+      "texto": "Para os componentes curriculares cuja competência da matrícula seja da coordenação do curso, o pedido de flexibilização de pré-requisito será realizado via processo e analisado pela PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-87",
+  "anterior": 86,
+  "proximo": 88
+}

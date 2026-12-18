@@ -1,0 +1,71 @@
+{
+  "numero": 123,
+  "rotulo": "Art. 123",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VIII - 8. DA MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 123. São calculados os seguintes índices numéricos para avaliação do rendimento acadêmico acumulado do estudante:\nI – Média de Conclusão (MC);\nII – Média de Conclusão Normalizada (MCN);\nIII – Índice de Eficiência em Carga Horária (IECH);\nIV – Índice de Eficiência em Períodos Letivos (IEPL);\nV – Índice de Eficiência Acadêmica (IEA);\nVI – Índice de Eficiência Acadêmica Normalizado (IEAN).\nParágrafo único. O projeto pedagógico do curso pode prever o cálculo de outros índices.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 123",
+      "endereco": "Art. 123, caput",
+      "texto": "São calculados os seguintes índices numéricos para avaliação do rendimento acadêmico acumulado do estudante:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 123, I",
+      "texto": "Média de Conclusão (MC);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 123, II",
+      "texto": "Média de Conclusão Normalizada (MCN);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 123, III",
+      "texto": "Índice de Eficiência em Carga Horária (IECH);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 123, IV",
+      "texto": "Índice de Eficiência em Períodos Letivos (IEPL);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 123, V",
+      "texto": "Índice de Eficiência Acadêmica (IEA);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 123, VI",
+      "texto": "Índice de Eficiência Acadêmica Normalizado (IEAN).",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 123, parágrafo único",
+      "texto": "O projeto pedagógico do curso pode prever o cálculo de outros índices.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-123",
+  "anterior": 122,
+  "proximo": 124
+}

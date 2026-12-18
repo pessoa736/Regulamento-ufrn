@@ -1,0 +1,23 @@
+{
+  "numero": 13,
+  "rotulo": "Art. 13",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 13. Uma estrutura curricular possui, obrigatoriamente, carga horária mínima e componentes curriculares, a serem integralizados pelo aluno para o recebimento do grau relativo à modalidade de formação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 13",
+      "endereco": "Art. 13, caput",
+      "texto": "Uma estrutura curricular possui, obrigatoriamente, carga horária mínima e componentes curriculares, a serem integralizados pelo aluno para o recebimento do grau relativo à modalidade de formação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-13",
+  "anterior": 12,
+  "proximo": 14
+}

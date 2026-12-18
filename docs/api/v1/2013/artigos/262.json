@@ -1,0 +1,31 @@
+{
+  "numero": 262,
+  "rotulo": "Art. 262",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - 14.14. DA COLAÇÃO DE GRAU",
+    "secao": "Seção V - 14.14.5. DA CERTIFICAÇÃO DE ÊNFASE"
+  },
+  "texto": "Art. 262. Certificação de ênfase é o ato de registro de conclusão de ênfase pelo estudante que, após colação de grau em um curso, se vinculou por um novo programa a outra ênfase associada ao mesmo curso e integralizou essa ênfase.\nParágrafo único. A comprovação da integralização da ênfase se dá pela emissão de certificado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 262",
+      "endereco": "Art. 262, caput",
+      "texto": "Certificação de ênfase é o ato de registro de conclusão de ênfase pelo estudante que, após colação de grau em um curso, se vinculou por um novo programa a outra ênfase associada ao mesmo curso e integralizou essa ênfase.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 262, parágrafo único",
+      "texto": "A comprovação da integralização da ênfase se dá pela emissão de certificado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-262",
+  "anterior": 261,
+  "proximo": 263
+}

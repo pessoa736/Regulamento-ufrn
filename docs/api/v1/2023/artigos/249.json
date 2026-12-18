@@ -1,0 +1,67 @@
+{
+  "numero": 249,
+  "rotulo": "Art. 249",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO I - DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 249. O requerimento do interessado, solicitando aproveitamento de estudos, deverá ser instruído com:\nI - histórico escolar original atualizado, no qual constem os componentes curriculares cursados com suas respectivas cargas horárias e resultados obtidos;\nII - programa dos componentes curriculares objetos da solicitação;\nIII - comprovante de autorização ou reconhecimento do curso, quando realizado no Brasil; e\nIV - documento emitido por órgão competente do país de origem que comprove a regularidade da instituição, em caso de estudo realizado no exterior.\n§1º Quando se tratar de documento emitido em língua estrangeira, é obrigatória a tradução oficial juramentada em português, autenticada pelo representante diplomático brasileiro do país em que foi expedido.\n§2º O disposto no §1º deste artigo não se aplica às línguas francas utilizadas no ambiente de formação acadêmica e de produção de conhecimento universitário, que são o inglês, o francês e o espanhol.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 249",
+      "endereco": "Art. 249, caput",
+      "texto": "O requerimento do interessado, solicitando aproveitamento de estudos, deverá ser instruído com:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 249, I",
+      "texto": "histórico escolar original atualizado, no qual constem os componentes curriculares cursados com suas respectivas cargas horárias e resultados obtidos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 249, II",
+      "texto": "programa dos componentes curriculares objetos da solicitação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 249, III",
+      "texto": "comprovante de autorização ou reconhecimento do curso, quando realizado no Brasil; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 249, IV",
+      "texto": "documento emitido por órgão competente do país de origem que comprove a regularidade da instituição, em caso de estudo realizado no exterior.",
+      "nota": "Redação dada pela Resolução nº 019/2023-CONSEPE, de 26 de setembro de 2023, publicada no Boletim de Serviço nº 186/2023, de 29 de setembro de 2023"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 249, §1º",
+      "texto": "Quando se tratar de documento emitido em língua estrangeira, é obrigatória a tradução oficial juramentada em português, autenticada pelo representante diplomático brasileiro do país em que foi expedido.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 249, §2º",
+      "texto": "O disposto no §1º deste artigo não se aplica às línguas francas utilizadas no ambiente de formação acadêmica e de produção de conhecimento universitário, que são o inglês, o francês e o espanhol.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [
+    "019/2023-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-249",
+  "anterior": 248,
+  "proximo": 250
+}

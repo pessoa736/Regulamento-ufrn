@@ -1,0 +1,67 @@
+{
+  "numero": 75,
+  "rotulo": "Art. 75",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO IV - DO ESTÁGIO",
+    "subsecao": "SUBSEÇÃO II - DAS MODALIDADES DE ESTÁGIO"
+  },
+  "texto": "Art. 75. O estágio curricular obrigatório, para a sua regularidade, envolve:\nI - orientador de estágio;\nII - supervisor de campo;\nIII - coordenador de estágio, quando for o caso.\n§ 1º O orientador do estágio é um professor da UFRN responsável pelo acompanhamento didático-pedagógico do aluno durante a realização dessa atividade.\n§ 2º O supervisor de campo é um profissional lotado na unidade de realização do estágio, responsável neste local pelo acompanhamento do aluno durante o desenvolvimento dessa atividade.\n§ 3º O coordenador de estágio é um professor do quadro efetivo responsável pela administração dessa atividade e deve ser nomeado pela unidade acadêmica a qual ela se vincula, quando a unidade entender necessária a existência de um coordenador para o conjunto das atividades de estágio.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 75",
+      "endereco": "Art. 75, caput",
+      "texto": "O estágio curricular obrigatório, para a sua regularidade, envolve:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 75, I",
+      "texto": "orientador de estágio;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 75, II",
+      "texto": "supervisor de campo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 75, III",
+      "texto": "coordenador de estágio, quando for o caso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 75, §1º",
+      "texto": "O orientador do estágio é um professor da UFRN responsável pelo acompanhamento didático-pedagógico do aluno durante a realização dessa atividade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 75, §2º",
+      "texto": "O supervisor de campo é um profissional lotado na unidade de realização do estágio, responsável neste local pelo acompanhamento do aluno durante o desenvolvimento dessa atividade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 75, §3º",
+      "texto": "O coordenador de estágio é um professor do quadro efetivo responsável pela administração dessa atividade e deve ser nomeado pela unidade acadêmica a qual ela se vincula, quando a unidade entender necessária a existência de um coordenador para o conjunto das atividades de estágio.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-75",
+  "anterior": 74,
+  "proximo": 76
+}

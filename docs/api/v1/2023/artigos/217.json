@@ -1,0 +1,37 @@
+{
+  "numero": 217,
+  "rotulo": "Art. 217",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO VIII - DO AJUSTE DE TURMAS"
+  },
+  "texto": "Art. 217. O ajuste de turmas consiste em alterar o número de vagas, transferir estudantes entre turmas do mesmo componente e excluir turmas.\n§1º O ajuste de turma é realizado pela unidade acadêmica de vinculação do componente curricular após a solicitação de matrícula e de rematrícula, no prazo estabelecido no Calendário Universitário, ouvidas as coordenações dos cursos envolvidos.\n§2º No caso do ajuste realizado após a solicitação de rematrícula não é permitido realizar operações que alterem o status dos estudantes matriculados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 217",
+      "endereco": "Art. 217, caput",
+      "texto": "O ajuste de turmas consiste em alterar o número de vagas, transferir estudantes entre turmas do mesmo componente e excluir turmas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 217, §1º",
+      "texto": "O ajuste de turma é realizado pela unidade acadêmica de vinculação do componente curricular após a solicitação de matrícula e de rematrícula, no prazo estabelecido no Calendário Universitário, ouvidas as coordenações dos cursos envolvidos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 217, §2º",
+      "texto": "No caso do ajuste realizado após a solicitação de rematrícula não é permitido realizar operações que alterem o status dos estudantes matriculados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-217",
+  "anterior": 216,
+  "proximo": 218
+}

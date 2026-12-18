@@ -1,0 +1,32 @@
+{
+  "numero": 292,
+  "rotulo": "Art. 292",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XVI - DA MOBILIDADE INTERNA",
+    "subsecao": "SUBSEÇÃO II - DA MOBILIDADE INTERNA VOLUNTÁRIA"
+  },
+  "texto": "Art. 292. Os colegiados dos cursos nos Campi onde os alunos se encontram vinculados deverão estabelecer resoluções que normatizem internamente o processo seletivo para preenchimento das vagas.\nParágrafo único. O processo seletivo a que se refere o caput deste artigo será realizado pela Coordenação do Curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 292",
+      "endereco": "Art. 292, caput",
+      "texto": "Os colegiados dos cursos nos Campi onde os alunos se encontram vinculados deverão estabelecer resoluções que normatizem internamente o processo seletivo para preenchimento das vagas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 292, parágrafo único",
+      "texto": "O processo seletivo a que se refere o caput deste artigo será realizado pela Coordenação do Curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-292",
+  "anterior": 291,
+  "proximo": 293
+}

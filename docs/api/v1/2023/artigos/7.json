@@ -1,0 +1,44 @@
+{
+  "numero": 7,
+  "rotulo": "Art. 7º",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - DA CARACTERIZAÇÃO DOS CURSOS"
+  },
+  "texto": "Art. 7º Quanto ao grau concedido, os cursos podem ser de bacharelado, licenciatura ou tecnológico.\n§1º O bacharelado corresponde a um curso superior de formação científica ou humanística, que confere ao diplomado competências em determinado campo do saber para o exercício de atividade profissional, acadêmica ou cultural, sendo concedido o grau de bacharel, salvo nos casos em que a legislação específica determine título diverso.\n§2º A licenciatura corresponde a um curso superior que confere ao diplomado competências para atuar na docência da educação básica e da educação não formal, sendo concedido o grau de licenciado.\n§3º O curso superior de tecnologia confere formação especializada em áreas científicas e tecnológicas, proporcionando ao diplomado competências para atuar em áreas profissionais específicas, com o grau de tecnólogo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 7º",
+      "endereco": "Art. 7º, caput",
+      "texto": "Quanto ao grau concedido, os cursos podem ser de bacharelado, licenciatura ou tecnológico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 7º, §1º",
+      "texto": "O bacharelado corresponde a um curso superior de formação científica ou humanística, que confere ao diplomado competências em determinado campo do saber para o exercício de atividade profissional, acadêmica ou cultural, sendo concedido o grau de bacharel, salvo nos casos em que a legislação específica determine título diverso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 7º, §2º",
+      "texto": "A licenciatura corresponde a um curso superior que confere ao diplomado competências para atuar na docência da educação básica e da educação não formal, sendo concedido o grau de licenciado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 7º, §3º",
+      "texto": "O curso superior de tecnologia confere formação especializada em áreas científicas e tecnológicas, proporcionando ao diplomado competências para atuar em áreas profissionais específicas, com o grau de tecnólogo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-7",
+  "anterior": 6,
+  "proximo": 8
+}

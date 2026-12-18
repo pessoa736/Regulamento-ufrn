@@ -1,0 +1,31 @@
+{
+  "numero": 219,
+  "rotulo": "Art. 219",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - 14.4. DA CRIAÇÃO DE TURMAS",
+    "secao": "Seção I - 14.4.1. DAS TURMAS DE REPOSIÇÃO"
+  },
+  "texto": "Art. 219. Os procedimentos para solicitação e cadastramento da turma de reposição são os mesmos previstos para as turmas que não de reposição.\nParágrafo único. A análise do pedido de abertura de turma de reposição é feita pelo departamento ou unidade acadêmica especializada responsável pelo componente curricular, que levará em conta a possibilidade e conveniência do oferecimento de acordo com o planejamento da unidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 219",
+      "endereco": "Art. 219, caput",
+      "texto": "Os procedimentos para solicitação e cadastramento da turma de reposição são os mesmos previstos para as turmas que não de reposição.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 219, parágrafo único",
+      "texto": "A análise do pedido de abertura de turma de reposição é feita pelo departamento ou unidade acadêmica especializada responsável pelo componente curricular, que levará em conta a possibilidade e conveniência do oferecimento de acordo com o planejamento da unidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-219",
+  "anterior": 218,
+  "proximo": 220
+}

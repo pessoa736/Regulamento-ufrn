@@ -1,0 +1,38 @@
+{
+  "numero": 64,
+  "rotulo": "Art. 64",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO III - DAS ATIVIDADES ESPECIAIS COLETIVAS"
+  },
+  "texto": "Art. 64. Aplicam-se às atividades especiais coletivas os mesmos procedimentos e normas previstos para os componentes curriculares do tipo módulo, excetuando-se o fato que estas atividades, ao contrário dos módulos, contabilizam carga horária distinta para professores e alunos e permitem que, em determinados momentos, os professores e parte dos alunos possam não estar presentes à realização das atividades previstas para o componente curricular.\n§ 1º Serão formadas turmas para cumprimento das atividades especiais coletivas, podendo a matrícula nestas turmas ser feita diretamente pelos alunos no sistema de registro e controle acadêmico ou pela coordenação do curso, conforme previsto na definição do componente curricular.\n§ 2º Pode-se indicar mais de um professor responsável por uma turma de atividade especial coletiva, devendo a chefia da unidade responsável pela atividade indicar a divisão da carga horária docente entre os professores no ato do cadastramento da turma.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 64",
+      "endereco": "Art. 64, caput",
+      "texto": "Aplicam-se às atividades especiais coletivas os mesmos procedimentos e normas previstos para os componentes curriculares do tipo módulo, excetuando-se o fato que estas atividades, ao contrário dos módulos, contabilizam carga horária distinta para professores e alunos e permitem que, em determinados momentos, os professores e parte dos alunos possam não estar presentes à realização das atividades previstas para o componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 64, §1º",
+      "texto": "Serão formadas turmas para cumprimento das atividades especiais coletivas, podendo a matrícula nestas turmas ser feita diretamente pelos alunos no sistema de registro e controle acadêmico ou pela coordenação do curso, conforme previsto na definição do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 64, §2º",
+      "texto": "Pode-se indicar mais de um professor responsável por uma turma de atividade especial coletiva, devendo a chefia da unidade responsável pela atividade indicar a divisão da carga horária docente entre os professores no ato do cadastramento da turma.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-64",
+  "anterior": 63,
+  "proximo": 65
+}

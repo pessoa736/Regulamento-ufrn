@@ -1,0 +1,30 @@
+{
+  "numero": 312,
+  "rotulo": "Art. 312",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XIII - 15.13. DA MUDANÇA DE POLO"
+  },
+  "texto": "Art. 312. O registro da mudança de polo é de competência da PROGRAD, podendo ser delegado à Secretaria de Educação a Distância da UFRN ou à coordenação do curso.\nParágrafo único. A mudança de polo entra em vigor a partir do período de recesso escolar imediatamente posterior.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 312",
+      "endereco": "Art. 312, caput",
+      "texto": "O registro da mudança de polo é de competência da PROGRAD, podendo ser delegado à Secretaria de Educação a Distância da UFRN ou à coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 312, parágrafo único",
+      "texto": "A mudança de polo entra em vigor a partir do período de recesso escolar imediatamente posterior.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-312",
+  "anterior": 311,
+  "proximo": 313
+}

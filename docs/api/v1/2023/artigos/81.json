@@ -1,0 +1,31 @@
+{
+  "numero": 81,
+  "rotulo": "Art. 81",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção V - Do trabalho de conclusão de curso"
+  },
+  "texto": "Art. 81. O Trabalho de Conclusão de Curso deve ser desenvolvido sob a orientação de um docente da UFRN, sendo possível a participação de um coorientador.\nParágrafo único. A participação de coorientador será regulamentada em norma própria do colegiado de curso de graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 81",
+      "endereco": "Art. 81, caput",
+      "texto": "O Trabalho de Conclusão de Curso deve ser desenvolvido sob a orientação de um docente da UFRN, sendo possível a participação de um coorientador.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 81, parágrafo único",
+      "texto": "A participação de coorientador será regulamentada em norma própria do colegiado de curso de graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-81",
+  "anterior": 80,
+  "proximo": 82
+}

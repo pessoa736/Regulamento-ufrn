@@ -1,0 +1,38 @@
+{
+  "numero": 63,
+  "rotulo": "Art. 63",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO III - DAS ATIVIDADES ESPECIAIS COLETIVAS"
+  },
+  "texto": "Art. 63. As atividades especiais coletivas são as atividades acadêmicas específicas previstas no projeto pedagógico do curso em que um grupo de alunos cumpre as atividades previstas para aquele componente curricular sob a orientação ou supervisão de um ou mais de um professor da UFRN.\n§ 1º São caracterizadas como atividades especiais coletivas o estágio supervisionado orientado de forma coletiva e as atividades integradoras envolvendo grupos de alunos, além de outras atividades acadêmicas específicas que se enquadrem nas condições previstas no caput deste artigo.\n§ 2º As atividades especiais coletivas têm cargas horárias discente e docente definidas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 63",
+      "endereco": "Art. 63, caput",
+      "texto": "As atividades especiais coletivas são as atividades acadêmicas específicas previstas no projeto pedagógico do curso em que um grupo de alunos cumpre as atividades previstas para aquele componente curricular sob a orientação ou supervisão de um ou mais de um professor da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 63, §1º",
+      "texto": "São caracterizadas como atividades especiais coletivas o estágio supervisionado orientado de forma coletiva e as atividades integradoras envolvendo grupos de alunos, além de outras atividades acadêmicas específicas que se enquadrem nas condições previstas no caput deste artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 63, §2º",
+      "texto": "As atividades especiais coletivas têm cargas horárias discente e docente definidas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-63",
+  "anterior": 62,
+  "proximo": 64
+}

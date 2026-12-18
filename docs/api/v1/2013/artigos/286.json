@@ -1,0 +1,23 @@
+{
+  "numero": 286,
+  "rotulo": "Art. 286",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VI - 15.6. DO CANCELAMENTO DE MATRÍCULA"
+  },
+  "texto": "Art. 286. Cancelamento de matrícula é a desvinculação compulsória do estudante da turma referente ao componente curricular em que se encontra matriculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 286",
+      "endereco": "Art. 286, caput",
+      "texto": "Cancelamento de matrícula é a desvinculação compulsória do estudante da turma referente ao componente curricular em que se encontra matriculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-286",
+  "anterior": 285,
+  "proximo": 287
+}

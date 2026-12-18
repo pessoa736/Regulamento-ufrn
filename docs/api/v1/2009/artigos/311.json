@@ -1,0 +1,93 @@
+{
+  "numero": 311,
+  "rotulo": "Art. 311",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO II - DO CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 311. O cancelamento de programa ocorrerá nas seguintes situações:\nI - abandono de curso;\nII - decurso de prazo máximo para conclusão do curso;\nIII - solicitação espontânea;\nIV - transferência para outra IES;\nV - não regularização de transferência de outra IES para a UFRN;\nVI - efetivação de novo cadastro;\nVII - decisão administrativa;\nVIII - falecimento do aluno.\n§ 1º No ato do cadastramento, o aluno será notificado de todas as obrigações cujo não cumprimento acarreta cancelamento de programa, com a entrega de documento em que constem os limites aplicáveis, mediante assinatura de termo de recebimento.\n§ 2º Nos casos dos Incisos III e IV, o cancelamento de programa não será efetivado se o aluno estiver respondendo a processo disciplinar.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 311",
+      "endereco": "Art. 311, caput",
+      "texto": "O cancelamento de programa ocorrerá nas seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 311, I",
+      "texto": "abandono de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 311, II",
+      "texto": "decurso de prazo máximo para conclusão do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 311, III",
+      "texto": "solicitação espontânea;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 311, IV",
+      "texto": "transferência para outra IES;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 311, V",
+      "texto": "não regularização de transferência de outra IES para a UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 311, VI",
+      "texto": "efetivação de novo cadastro;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 311, VII",
+      "texto": "decisão administrativa;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 311, VIII",
+      "texto": "falecimento do aluno.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 311, §1º",
+      "texto": "No ato do cadastramento, o aluno será notificado de todas as obrigações cujo não cumprimento acarreta cancelamento de programa, com a entrega de documento em que constem os limites aplicáveis, mediante assinatura de termo de recebimento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 311, §2º",
+      "texto": "Nos casos dos Incisos III e IV, o cancelamento de programa não será efetivado se o aluno estiver respondendo a processo disciplinar.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-311",
+  "anterior": 310,
+  "proximo": 312
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 20,
+  "rotulo": "Art. 20",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO V - DA DIRETORIA DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 20. A Diretoria da ECT é responsável por dirigir, planejar, coordenar, orientar, avaliar, controlar, fiscalizar e zelar pelas atividades desta Unidade Acadêmica Especializada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 20",
+      "endereco": "Art. 20, caput",
+      "texto": "A Diretoria da ECT é responsável por dirigir, planejar, coordenar, orientar, avaliar, controlar, fiscalizar e zelar pelas atividades desta Unidade Acadêmica Especializada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-20",
+  "anterior": 19,
+  "proximo": 21
+}

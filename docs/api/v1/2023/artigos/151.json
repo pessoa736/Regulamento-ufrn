@@ -1,0 +1,23 @@
+{
+  "numero": 151,
+  "rotulo": "Art. 151",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO VI - DA PERMUTA DE SEDE"
+  },
+  "texto": "Art. 151. Em caso de deferimento, a vigência da permuta de sede se efetiva a partir do período letivo imediatamente posterior à concessão.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 151",
+      "endereco": "Art. 151, caput",
+      "texto": "Em caso de deferimento, a vigência da permuta de sede se efetiva a partir do período letivo imediatamente posterior à concessão.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-151",
+  "anterior": 150,
+  "proximo": 152
+}

@@ -1,0 +1,22 @@
+{
+  "numero": 93,
+  "rotulo": "Art. 93",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE"
+  },
+  "texto": "Art. 93. Entende-se por assiduidade do estudante a frequência às aulas e demais atividades presenciais exigidas em cada componente curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 93",
+      "endereco": "Art. 93, caput",
+      "texto": "Entende-se por assiduidade do estudante a frequência às aulas e demais atividades presenciais exigidas em cada componente curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-93",
+  "anterior": 92,
+  "proximo": 94
+}

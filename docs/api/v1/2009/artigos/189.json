@@ -1,0 +1,22 @@
+{
+  "numero": 189,
+  "rotulo": "Art. 189",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DO CADASTRAMENTO DE ALUNO"
+  },
+  "texto": "Art. 189. Para as formas de ingresso que admitam suplentes, a ocorrência do não cadastramento ou da não efetivação do vínculo com a matrícula implicará o remanejamento dos suplentes até o preenchimento das vagas disponíveis, segundo a ordem de classificação por curso/matriz curricular do processo seletivo respectivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 189",
+      "endereco": "Art. 189, caput",
+      "texto": "Para as formas de ingresso que admitam suplentes, a ocorrência do não cadastramento ou da não efetivação do vínculo com a matrícula implicará o remanejamento dos suplentes até o preenchimento das vagas disponíveis, segundo a ordem de classificação por curso/matriz curricular do processo seletivo respectivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-189",
+  "anterior": 188,
+  "proximo": 190
+}

@@ -1,0 +1,53 @@
+{
+  "numero": 70,
+  "rotulo": "Art. 70",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - 4.4.4. DO ESTÁGIO",
+    "subsecao": "Subseção I - Das Condições de Realização do Estágio"
+  },
+  "texto": "Art. 70. O estágio curricular, para a sua regularidade, envolve:\nI – orientador de estágio; e\nII – supervisor de campo.\n§ 1º O orientador do estágio é um professor da UFRN responsável pelo acompanhamento didático-pedagógico do estudante durante a realização dessa atividade.\n§ 2º O supervisor de campo é um profissional lotado na unidade de realização do estágio, responsável neste local pelo acompanhamento do estudante durante o desenvolvimento dessa atividade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 70",
+      "endereco": "Art. 70, caput",
+      "texto": "O estágio curricular, para a sua regularidade, envolve:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 70, I",
+      "texto": "orientador de estágio; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 70, II",
+      "texto": "supervisor de campo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 70, §1º",
+      "texto": "O orientador do estágio é um professor da UFRN responsável pelo acompanhamento didático-pedagógico do estudante durante a realização dessa atividade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 70, §2º",
+      "texto": "O supervisor de campo é um profissional lotado na unidade de realização do estágio, responsável neste local pelo acompanhamento do estudante durante o desenvolvimento dessa atividade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-70",
+  "anterior": 69,
+  "proximo": 71
+}

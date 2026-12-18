@@ -1,0 +1,50 @@
+{
+  "numero": 35,
+  "rotulo": "Art. 35",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 35. Os componentes curriculares são dos seguintes tipos:\nI – disciplinas;\nII – módulos;\nIII – blocos; ou\nIV – atividades acadêmicas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 35",
+      "endereco": "Art. 35, caput",
+      "texto": "Os componentes curriculares são dos seguintes tipos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 35, I",
+      "texto": "disciplinas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 35, II",
+      "texto": "módulos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 35, III",
+      "texto": "blocos; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 35, IV",
+      "texto": "atividades acadêmicas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-35",
+  "anterior": 34,
+  "proximo": 36
+}

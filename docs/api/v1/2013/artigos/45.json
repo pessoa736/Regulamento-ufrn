@@ -1,0 +1,30 @@
+{
+  "numero": 45,
+  "rotulo": "Art. 45",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - 4.1. DAS RELAÇÕES ENTRE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 45. As mudanças nos pré-requisitos, correquisitos e nas equivalências globais, bem como em outros elementos de caracterização de um componente curricular, são deliberadas pela plenária da unidade acadêmica à qual o componente curricular é vinculado, devendo a unidade levar em conta a implicação em todos os cursos que incluem o componente nas suas estruturas curriculares.\nParágrafo único. As equivalências específicas são implantadas ou modificadas quando previstas em um projeto pedagógico de curso, ou em suas alterações, ou mediante deliberação do colegiado do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 45",
+      "endereco": "Art. 45, caput",
+      "texto": "As mudanças nos pré-requisitos, correquisitos e nas equivalências globais, bem como em outros elementos de caracterização de um componente curricular, são deliberadas pela plenária da unidade acadêmica à qual o componente curricular é vinculado, devendo a unidade levar em conta a implicação em todos os cursos que incluem o componente nas suas estruturas curriculares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 45, parágrafo único",
+      "texto": "As equivalências específicas são implantadas ou modificadas quando previstas em um projeto pedagógico de curso, ou em suas alterações, ou mediante deliberação do colegiado do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-45",
+  "anterior": 44,
+  "proximo": 46
+}

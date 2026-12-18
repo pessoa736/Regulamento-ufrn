@@ -1,0 +1,23 @@
+{
+  "numero": 120,
+  "rotulo": "Art. 120",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS"
+  },
+  "texto": "Art. 120. O critério de assiduidade em uma disciplina presencial é satisfeito quando o estudante cumpre a frequência mínima correspondente a 75% (setenta e cinco por cento) da carga horária do componente curricular, considerando o rendimento acadêmico exigido.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 120",
+      "endereco": "Art. 120, caput",
+      "texto": "O critério de assiduidade em uma disciplina presencial é satisfeito quando o estudante cumpre a frequência mínima correspondente a 75% (setenta e cinco por cento) da carga horária do componente curricular, considerando o rendimento acadêmico exigido.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-120",
+  "anterior": 119,
+  "proximo": 121
+}

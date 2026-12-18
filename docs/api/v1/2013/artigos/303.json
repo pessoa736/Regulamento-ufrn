@@ -1,0 +1,30 @@
+{
+  "numero": 303,
+  "rotulo": "Art. 303",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XI - 15.11. DA MUDANÇA DE HABILITAÇÃO OU ÊNFASE"
+  },
+  "texto": "Art. 303. A mudança referida no artigo 302 deve ser solicitada de forma justificada pelo estudante junto à coordenação do curso, ficando sua aprovação condicionada a parecer favorável do colegiado do curso.\nParágrafo único. Em caso de deferimento, os registros relativos à mudança de habilitação são de competência da PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 303",
+      "endereco": "Art. 303, caput",
+      "texto": "A mudança referida no artigo 302 deve ser solicitada de forma justificada pelo estudante junto à coordenação do curso, ficando sua aprovação condicionada a parecer favorável do colegiado do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 303, parágrafo único",
+      "texto": "Em caso de deferimento, os registros relativos à mudança de habilitação são de competência da PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-303",
+  "anterior": 302,
+  "proximo": 304
+}

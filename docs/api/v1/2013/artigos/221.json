@@ -1,0 +1,44 @@
+{
+  "numero": 221,
+  "rotulo": "Art. 221",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - 14.5. DA MATRÍCULA"
+  },
+  "texto": "Art. 221. Os cursos devem estabelecer, no sistema oficial de registro e controle acadêmicos, limite máximo da quantidade de aulas semanais médias para o estudante por período letivo regular.\n§ 1º O maior valor possível para o limite máximo a ser estabelecido pelo curso é de 40 aulas para as matrizes curriculares que funcionam em mais de um turno, de 36 aulas para as matrizes curriculares de um único turno diurno e de 28 aulas para as matrizes curriculares de turno noturno, sendo permitido aos cursos estabelecerem limites máximos que sejam menores que estes valores.\n§ 2º O número de aulas de que trata este artigo é determinado a partir da soma da quantidade de aulas médias semanais de cada componente curricular em que o estudante está matriculado, calculado a partir da divisão por 15 (quinze) da carga horária das disciplinas, módulos e blocos e da parte da carga horária das atividades coletivas que é ministrada sob a forma de aulas.\n§ 3º Não são levadas em conta no cálculo da quantidade de aulas semanais médias do estudante as atividades autônomas, as atividades de orientação individual e a parte da carga horária das atividades coletivas que não é ministrada sob a forma de aulas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 221",
+      "endereco": "Art. 221, caput",
+      "texto": "Os cursos devem estabelecer, no sistema oficial de registro e controle acadêmicos, limite máximo da quantidade de aulas semanais médias para o estudante por período letivo regular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 221, §1º",
+      "texto": "O maior valor possível para o limite máximo a ser estabelecido pelo curso é de 40 aulas para as matrizes curriculares que funcionam em mais de um turno, de 36 aulas para as matrizes curriculares de um único turno diurno e de 28 aulas para as matrizes curriculares de turno noturno, sendo permitido aos cursos estabelecerem limites máximos que sejam menores que estes valores.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 221, §2º",
+      "texto": "O número de aulas de que trata este artigo é determinado a partir da soma da quantidade de aulas médias semanais de cada componente curricular em que o estudante está matriculado, calculado a partir da divisão por 15 (quinze) da carga horária das disciplinas, módulos e blocos e da parte da carga horária das atividades coletivas que é ministrada sob a forma de aulas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 221, §3º",
+      "texto": "Não são levadas em conta no cálculo da quantidade de aulas semanais médias do estudante as atividades autônomas, as atividades de orientação individual e a parte da carga horária das atividades coletivas que não é ministrada sob a forma de aulas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-221",
+  "anterior": 220,
+  "proximo": 222
+}

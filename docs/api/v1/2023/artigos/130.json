@@ -1,0 +1,64 @@
+{
+  "numero": 130,
+  "rotulo": "Art. 130",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VII - DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 130. São atribuições do orientador acadêmico:\nI - acompanhar o desenvolvimento acadêmico dos estudantes sob sua orientação;\nII - planejar, com o estudante, um fluxo curricular que propicie o melhor desempenho acadêmico do estudante, considerando a estrutura curricular do curso e os seus interesses e possibilidades;\nIII - orientar a tomada de decisão relativa à matrícula, trancamento e suspensão, além de outros atos de interesse acadêmico;\nIV - analisar as solicitações de matrícula e rematrícula dos estudantes em Regime de Acompanhamento Acadêmico; e\nV - outras atribuições previstas para esse regime, conforme art. 286 a 292.\nParágrafo único. A orientação acadêmica dos estudantes com Necessidades Educacionais Específicas deve ser realizada considerando sua condição e suas necessidades educacionais.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 130",
+      "endereco": "Art. 130, caput",
+      "texto": "São atribuições do orientador acadêmico:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 130, I",
+      "texto": "acompanhar o desenvolvimento acadêmico dos estudantes sob sua orientação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 130, II",
+      "texto": "planejar, com o estudante, um fluxo curricular que propicie o melhor desempenho acadêmico do estudante, considerando a estrutura curricular do curso e os seus interesses e possibilidades;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 130, III",
+      "texto": "orientar a tomada de decisão relativa à matrícula, trancamento e suspensão, além de outros atos de interesse acadêmico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 130, IV",
+      "texto": "analisar as solicitações de matrícula e rematrícula dos estudantes em Regime de Acompanhamento Acadêmico; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 130, V",
+      "texto": "outras atribuições previstas para esse regime, conforme art. 286 a 292.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 130, parágrafo único",
+      "texto": "A orientação acadêmica dos estudantes com Necessidades Educacionais Específicas deve ser realizada considerando sua condição e suas necessidades educacionais.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/07-orientacao-academica.md#art-130",
+  "anterior": 129,
+  "proximo": 131
+}

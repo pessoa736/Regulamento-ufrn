@@ -1,0 +1,30 @@
+{
+  "numero": 223,
+  "rotulo": "Art. 223",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - 14.5. DA MATRÍCULA"
+  },
+  "texto": "Art. 223. O orientador acadêmico ou a coordenação do curso podem autorizar a extrapolação do limite de aulas semanais médias para um determinado estudante em um período letivo específico, quando houver justificativa pedagógica válida ou no caso de estudantes concluintes naquele período letivo.\nParágrafo único. O colegiado de curso pode definir critérios gerais, válidos para todos os estudantes do curso, para a autorização de extrapolação do limite de aulas semanais médias.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 223",
+      "endereco": "Art. 223, caput",
+      "texto": "O orientador acadêmico ou a coordenação do curso podem autorizar a extrapolação do limite de aulas semanais médias para um determinado estudante em um período letivo específico, quando houver justificativa pedagógica válida ou no caso de estudantes concluintes naquele período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 223, parágrafo único",
+      "texto": "O colegiado de curso pode definir critérios gerais, válidos para todos os estudantes do curso, para a autorização de extrapolação do limite de aulas semanais médias.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-223",
+  "anterior": 222,
+  "proximo": 224
+}

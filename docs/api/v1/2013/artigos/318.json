@@ -1,0 +1,65 @@
+{
+  "numero": 318,
+  "rotulo": "Art. 318",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XV - 15.15. DO REGIME DE OBSERVAÇÃO DO DESEMPENHO ACADÊMICO"
+  },
+  "texto": "Art. 318. Na orientação acadêmica dos estudantes em regime de observação do desempenho acadêmico devem ser adotadas as seguintes condutas, além de outras que possam contribuir para melhorias do processo de integralização curricular:\nI – Realização obrigatória de reuniões periódicas entre o estudante e o orientador acadêmico, distribuídas ao longo do período letivo, para análise do desempenho nas avaliações e discussão das causas e possíveis soluções dos problemas enfrentados no período letivo anterior e no atual;\nII – Explicação e alerta sobre as possibilidades de cancelamento de curso por abandono, desempenho acadêmico insuficiente e decurso de prazo máximo;\nIII – Indicação de inclusão do estudante em eventuais mecanismos de reforço acadêmico existentes no curso, tais como programas de tutoria ou monitoria;\nIV – Acompanhamento junto aos professores dos componentes curriculares em que o estudante está matriculado, buscando verificar desempenho, diagnosticar problemas e buscar soluções; e\nV – Encaminhamento, caso necessário, para os setores da UFRN que oferecem programas e mecanismos de apoio e assistência estudantil, particularmente a Pró-Reitoria de Assuntos Estudantis e a CAENE.\nParágrafo único. Para os estudantes da modalidade a distância, parte ou a totalidade das condutas referentes à orientação acadêmica específica dos estudantes em regime de observação acadêmica pode ser assumida pelo tutor do polo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 318",
+      "endereco": "Art. 318, caput",
+      "texto": "Na orientação acadêmica dos estudantes em regime de observação do desempenho acadêmico devem ser adotadas as seguintes condutas, além de outras que possam contribuir para melhorias do processo de integralização curricular:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 318, I",
+      "texto": "Realização obrigatória de reuniões periódicas entre o estudante e o orientador acadêmico, distribuídas ao longo do período letivo, para análise do desempenho nas avaliações e discussão das causas e possíveis soluções dos problemas enfrentados no período letivo anterior e no atual;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 318, II",
+      "texto": "Explicação e alerta sobre as possibilidades de cancelamento de curso por abandono, desempenho acadêmico insuficiente e decurso de prazo máximo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 318, III",
+      "texto": "Indicação de inclusão do estudante em eventuais mecanismos de reforço acadêmico existentes no curso, tais como programas de tutoria ou monitoria;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 318, IV",
+      "texto": "Acompanhamento junto aos professores dos componentes curriculares em que o estudante está matriculado, buscando verificar desempenho, diagnosticar problemas e buscar soluções; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 318, V",
+      "texto": "Encaminhamento, caso necessário, para os setores da UFRN que oferecem programas e mecanismos de apoio e assistência estudantil, particularmente a Pró-Reitoria de Assuntos Estudantis e a CAENE.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 318, parágrafo único",
+      "texto": "Para os estudantes da modalidade a distância, parte ou a totalidade das condutas referentes à orientação acadêmica específica dos estudantes em regime de observação acadêmica pode ser assumida pelo tutor do polo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-318",
+  "anterior": 317,
+  "proximo": 319
+}

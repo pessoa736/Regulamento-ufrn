@@ -1,0 +1,58 @@
+{
+  "numero": 100,
+  "rotulo": "Art. 100",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 100. É permitido ao aluno, mediante requerimento fundamentado, solicitar revisão de rendimento escolar obtido em qualquer instrumento de avaliação da aprendizagem.\n§ 1º A revisão de rendimento escolar é requerida ao chefe de Departamento ou diretor da Unidade Acadêmica Especializada a que a disciplina esteja vinculada, no prazo máximo de 03 (três) dias úteis, contado este prazo a partir da divulgação e discussão dos resultados do respectivo rendimento.\n§ 2º A revisão de rendimento escolar é realizada por uma comissão formada por 03 (três) professores, preferencialmente da mesma disciplina ou de disciplinas correlatas, indicados pelo chefe do Departamento ou diretor da Unidade Acadêmica Especializada, sendo vedada a participação dos professores que corrigiram a avaliação em questão.\n§ 3º O professor da disciplina e o aluno devem ser informados, no prazo mínimo de 02 (dois) dias úteis, do horário e do local de realização da revisão, a fim de que possam expor seus argumentos perante a comissão de professores.\n§ 4º O resultado da revisão de rendimento escolar deve ser encaminhado ao Departamento ou Unidade Acadêmica Especializada a que a disciplina esteja vinculada, no prazo de 03 (três) dias úteis, em relato sumário.\n§ 5º O aluno ou o professor pode recorrer da decisão da comissão ao plenário do Departamento ou Unidade Acadêmica Especializada a que a disciplina esteja vinculada, tendo esta caráter conclusivo, no prazo máximo de 02 (dois) dias úteis após publicação, pela chefia de Departamento ou direção da Unidade Acadêmica Especializada, do relato sumário referido no §4º deste Artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 100",
+      "endereco": "Art. 100, caput",
+      "texto": "É permitido ao aluno, mediante requerimento fundamentado, solicitar revisão de rendimento escolar obtido em qualquer instrumento de avaliação da aprendizagem.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 100, §1º",
+      "texto": "A revisão de rendimento escolar é requerida ao chefe de Departamento ou diretor da Unidade Acadêmica Especializada a que a disciplina esteja vinculada, no prazo máximo de 03 (três) dias úteis, contado este prazo a partir da divulgação e discussão dos resultados do respectivo rendimento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 100, §2º",
+      "texto": "A revisão de rendimento escolar é realizada por uma comissão formada por 03 (três) professores, preferencialmente da mesma disciplina ou de disciplinas correlatas, indicados pelo chefe do Departamento ou diretor da Unidade Acadêmica Especializada, sendo vedada a participação dos professores que corrigiram a avaliação em questão.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 100, §3º",
+      "texto": "O professor da disciplina e o aluno devem ser informados, no prazo mínimo de 02 (dois) dias úteis, do horário e do local de realização da revisão, a fim de que possam expor seus argumentos perante a comissão de professores.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 100, §4º",
+      "texto": "O resultado da revisão de rendimento escolar deve ser encaminhado ao Departamento ou Unidade Acadêmica Especializada a que a disciplina esteja vinculada, no prazo de 03 (três) dias úteis, em relato sumário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 100, §5º",
+      "texto": "O aluno ou o professor pode recorrer da decisão da comissão ao plenário do Departamento ou Unidade Acadêmica Especializada a que a disciplina esteja vinculada, tendo esta caráter conclusivo, no prazo máximo de 02 (dois) dias úteis após publicação, pela chefia de Departamento ou direção da Unidade Acadêmica Especializada, do relato sumário referido no §4º deste Artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-100",
+  "anterior": 99,
+  "proximo": 101
+}

@@ -1,0 +1,65 @@
+{
+  "numero": 115,
+  "rotulo": "Art. 115",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS"
+  },
+  "texto": "Art. 115. O estudante que não atinge os critérios de aprovação definidos no art. 114 tem direito à realização de uma avaliação de reposição se todas as seguintes condições forem atendidas:\nI - o critério de assiduidade é satisfeito; e\nII - o estudante tem média parcial igual ou superior a 3,0 (três).\n§1º O estudante que não atinge os critérios de aprovação definidos no art. 114 e que não pode realizar avaliação de reposição é considerado reprovado, com média final igual à média parcial.\n§2º O estudante que atinge os critérios de aprovação definidos no art. 114, não tem direito a realizar avaliação de reposição.\n§3º Caso o estudante não realize alguma atividade avaliativa, porém atinja os critérios de aprovação definidos art. 114, não terá direito a realizar avaliação de reposição.\n§4º Nos casos de turmas que contenham apenas uma unidade avaliativa fica dispensada a exigência do critério estabelecido no inciso II deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 115",
+      "endereco": "Art. 115, caput",
+      "texto": "O estudante que não atinge os critérios de aprovação definidos no art. 114 tem direito à realização de uma avaliação de reposição se todas as seguintes condições forem atendidas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 115, I",
+      "texto": "o critério de assiduidade é satisfeito; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 115, II",
+      "texto": "o estudante tem média parcial igual ou superior a 3,0 (três).",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 115, §1º",
+      "texto": "O estudante que não atinge os critérios de aprovação definidos no art. 114 e que não pode realizar avaliação de reposição é considerado reprovado, com média final igual à média parcial.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 115, §2º",
+      "texto": "O estudante que atinge os critérios de aprovação definidos no art. 114, não tem direito a realizar avaliação de reposição.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 115, §3º",
+      "texto": "Caso o estudante não realize alguma atividade avaliativa, porém atinja os critérios de aprovação definidos art. 114, não terá direito a realizar avaliação de reposição.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 115, §4º",
+      "texto": "Nos casos de turmas que contenham apenas uma unidade avaliativa fica dispensada a exigência do critério estabelecido no inciso II deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-115",
+  "anterior": 114,
+  "proximo": 116
+}

@@ -1,0 +1,24 @@
+{
+  "numero": 256,
+  "rotulo": "Art. 256",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO VIII - DO CANCELAMENTO DE MATRÍCULA"
+  },
+  "texto": "Art. 256. Cancelamento de matrícula é a desvinculação compulsória do aluno da turma referente ao componente curricular em que se encontra matriculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 256",
+      "endereco": "Art. 256, caput",
+      "texto": "Cancelamento de matrícula é a desvinculação compulsória do aluno da turma referente ao componente curricular em que se encontra matriculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-256",
+  "anterior": 255,
+  "proximo": 257
+}

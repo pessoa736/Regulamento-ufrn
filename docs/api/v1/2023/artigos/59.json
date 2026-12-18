@@ -1,0 +1,59 @@
+{
+  "numero": 59,
+  "rotulo": "Art. 59",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção II - Das atividades de orientação individual"
+  },
+  "texto": "Art. 59. As atividades de orientação individual são aquelas que o estudante desempenha sob a orientação de um docente da UFRN:\n§1º As atividades de orientação individual possuem as seguintes características:\nI - são definidas em resolução do colegiado do curso e devem constar no respectivo Projeto Pedagógico de Curso;\nII - têm caráter obrigatório quando previstas nas Diretrizes Curriculares Nacionais - DCN do Curso ou por regulamentação do próprio curso; e\nIII - não é permitido formar turmas e a carga horária não é contabilizada como aula.\n§2º O rendimento acadêmico será registrado por meio de situação final de aprovação ou reprovação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 59",
+      "endereco": "Art. 59, caput",
+      "texto": "As atividades de orientação individual são aquelas que o estudante desempenha sob a orientação de um docente da UFRN:",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 59, §1º",
+      "texto": "As atividades de orientação individual possuem as seguintes características:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 59, §1º, I",
+      "texto": "são definidas em resolução do colegiado do curso e devem constar no respectivo Projeto Pedagógico de Curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 59, §1º, II",
+      "texto": "têm caráter obrigatório quando previstas nas Diretrizes Curriculares Nacionais - DCN do Curso ou por regulamentação do próprio curso; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 59, §1º, III",
+      "texto": "não é permitido formar turmas e a carga horária não é contabilizada como aula.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 59, §2º",
+      "texto": "O rendimento acadêmico será registrado por meio de situação final de aprovação ou reprovação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-59",
+  "anterior": 58,
+  "proximo": 60
+}

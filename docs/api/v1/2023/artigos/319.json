@@ -1,0 +1,30 @@
+{
+  "numero": 319,
+  "rotulo": "Art. 319",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO I - DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 319. O histórico escolar é o documento que contém as informações essenciais relativas à vida acadêmica do estudante de curso de graduação.\nParágrafo único. Após a emissão do diploma do curso de graduação do estudante, o histórico escolar associado a esse diploma não pode ter nenhum registro alterado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 319",
+      "endereco": "Art. 319, caput",
+      "texto": "O histórico escolar é o documento que contém as informações essenciais relativas à vida acadêmica do estudante de curso de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 319, parágrafo único",
+      "texto": "Após a emissão do diploma do curso de graduação do estudante, o histórico escolar associado a esse diploma não pode ter nenhum registro alterado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-319",
+  "anterior": 318,
+  "proximo": 320
+}

@@ -1,0 +1,36 @@
+{
+  "numero": 108,
+  "rotulo": "Art. 108",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM"
+  },
+  "texto": "Art. 108. A aferição da assiduidade do estudante consiste na verificação da frequência às aulas e às demais atividades presenciais exigidas em cada componente curricular.\n§1º O docente deve registrar, até a aula seguinte, a frequência do estudante no sistema de gestão acadêmica.\n§2º Nos cursos presenciais, a presença do estudante é registrada por sua frequência em cada hora-aula.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 108",
+      "endereco": "Art. 108, caput",
+      "texto": "A aferição da assiduidade do estudante consiste na verificação da frequência às aulas e às demais atividades presenciais exigidas em cada componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 108, §1º",
+      "texto": "O docente deve registrar, até a aula seguinte, a frequência do estudante no sistema de gestão acadêmica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 108, §2º",
+      "texto": "Nos cursos presenciais, a presença do estudante é registrada por sua frequência em cada hora-aula.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-108",
+  "anterior": 107,
+  "proximo": 109
+}

@@ -1,0 +1,66 @@
+{
+  "numero": 282,
+  "rotulo": "Art. 282",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XV - DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM OUTRA INSTITUIÇÃO DE ENSINO SUPERIOR"
+  },
+  "texto": "Art. 282. O requerimento para cursar componentes curriculares em outra instituição deverá ser instruído com:\nI - histórico escolar do requerente;\nII - programas dos componentes curriculares isolados de graduação, objeto do requerimento;\nIII - quando se tratar de instituição no Brasil, documento comprobatório do credenciamento da IES de destino e do reconhecimento do curso a que se destina; quando se tratar de instituição fora do país, cópia do acordo celebrado com a UFRN;\nIV - estrutura curricular;\nV - documento de quitação com o sistema de bibliotecas e demais serviços da UFRN.\nParágrafo único. Em caso de mobilidade estudantil nacional ou internacional, deverão ser anexados os documentos exigidos pelos instrumentos normativos específicos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 282",
+      "endereco": "Art. 282, caput",
+      "texto": "O requerimento para cursar componentes curriculares em outra instituição deverá ser instruído com:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 282, I",
+      "texto": "histórico escolar do requerente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 282, II",
+      "texto": "programas dos componentes curriculares isolados de graduação, objeto do requerimento;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 282, III",
+      "texto": "quando se tratar de instituição no Brasil, documento comprobatório do credenciamento da IES de destino e do reconhecimento do curso a que se destina; quando se tratar de instituição fora do país, cópia do acordo celebrado com a UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 282, IV",
+      "texto": "estrutura curricular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 282, V",
+      "texto": "documento de quitação com o sistema de bibliotecas e demais serviços da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 282, parágrafo único",
+      "texto": "Em caso de mobilidade estudantil nacional ou internacional, deverão ser anexados os documentos exigidos pelos instrumentos normativos específicos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-282",
+  "anterior": 281,
+  "proximo": 283
+}

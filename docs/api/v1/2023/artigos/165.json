@@ -1,0 +1,30 @@
+{
+  "numero": 165,
+  "rotulo": "Art. 165",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO I - DO ALUNO ESPECIAL"
+  },
+  "texto": "Art. 165. Os alunos especiais devem solicitar matrícula nos componentes curriculares integrantes do plano de estudos, na PROGRAD, nos períodos de matrícula estabelecidos no Calendário Universitário.\nParágrafo único. Para os alunos especiais não será exigido o cumprimento de pré-requisitos ou correquisitos na solicitação de matrícula.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 165",
+      "endereco": "Art. 165, caput",
+      "texto": "Os alunos especiais devem solicitar matrícula nos componentes curriculares integrantes do plano de estudos, na PROGRAD, nos períodos de matrícula estabelecidos no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 165, parágrafo único",
+      "texto": "Para os alunos especiais não será exigido o cumprimento de pré-requisitos ou correquisitos na solicitação de matrícula.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-165",
+  "anterior": 164,
+  "proximo": 166
+}

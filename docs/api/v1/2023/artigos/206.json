@@ -1,0 +1,37 @@
+{
+  "numero": 206,
+  "rotulo": "Art. 206",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - DA MATRÍCULA"
+  },
+  "texto": "Art. 206. Matrícula é o ato que vincula o estudante a componentes curriculares em um determinado período letivo.\n§1º Cabe à PROGRAD a definição dos procedimentos de matrícula, a coordenação do processo e o apoio administrativo durante sua efetivação.\n§2º O estudante somente poderá solicitar matrícula em turmas vinculadas a curso da mesma modalidade e campus ou polo ao qual está vinculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 206",
+      "endereco": "Art. 206, caput",
+      "texto": "Matrícula é o ato que vincula o estudante a componentes curriculares em um determinado período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 206, §1º",
+      "texto": "Cabe à PROGRAD a definição dos procedimentos de matrícula, a coordenação do processo e o apoio administrativo durante sua efetivação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 206, §2º",
+      "texto": "O estudante somente poderá solicitar matrícula em turmas vinculadas a curso da mesma modalidade e campus ou polo ao qual está vinculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-206",
+  "anterior": 205,
+  "proximo": 207
+}

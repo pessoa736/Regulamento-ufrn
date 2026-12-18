@@ -1,0 +1,23 @@
+{
+  "numero": 268,
+  "rotulo": "Art. 268",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - 15.1. DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 268. Decorrido o prazo do regime de exercícios domiciliares, ainda dentro do período letivo, o estudante se reintegra ao regime normal, submetendo-se à frequência e avaliação regulares dos componentes curriculares.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 268",
+      "endereco": "Art. 268, caput",
+      "texto": "Decorrido o prazo do regime de exercícios domiciliares, ainda dentro do período letivo, o estudante se reintegra ao regime normal, submetendo-se à frequência e avaliação regulares dos componentes curriculares.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-268",
+  "anterior": 267,
+  "proximo": 269
+}

@@ -1,0 +1,72 @@
+{
+  "numero": 39,
+  "rotulo": "Art. 39",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO VII - DOS LABORATÓRIOS E SUAS CHEFIAS"
+  },
+  "texto": "Art. 39. Aos Chefes de Laboratório compete:\nI – planejar, coordenar e avaliar as atividades definidas para o laboratório;\nII – elaborar o Plano Anual de Trabalho;\nIII – apoiar as atividades de ensino, pesquisa e extensão desenvolvidas nos laboratórios;\nIV – planejar e implementar, junto à Diretoria da ECT e aos docentes, atividades a serem desenvolvidas no âmbito do laboratório;\nV – propor normas e rotinas para funcionamento do laboratório, submetendo-as à aprovação do COLECT;\nVI – elaborar relatórios periódicos informando a respeito do andamento do setor, como também sugerir inovações para ele;\nVII – fiscalizar a aplicação das normas de segurança dos laboratórios.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 39",
+      "endereco": "Art. 39, caput",
+      "texto": "Aos Chefes de Laboratório compete:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 39, I",
+      "texto": "planejar, coordenar e avaliar as atividades definidas para o laboratório;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 39, II",
+      "texto": "elaborar o Plano Anual de Trabalho;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 39, III",
+      "texto": "apoiar as atividades de ensino, pesquisa e extensão desenvolvidas nos laboratórios;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 39, IV",
+      "texto": "planejar e implementar, junto à Diretoria da ECT e aos docentes, atividades a serem desenvolvidas no âmbito do laboratório;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 39, V",
+      "texto": "propor normas e rotinas para funcionamento do laboratório, submetendo-as à aprovação do COLECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 39, VI",
+      "texto": "elaborar relatórios periódicos informando a respeito do andamento do setor, como também sugerir inovações para ele;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 39, VII",
+      "texto": "fiscalizar a aplicação das normas de segurança dos laboratórios.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-39",
+  "anterior": 38,
+  "proximo": 40
+}

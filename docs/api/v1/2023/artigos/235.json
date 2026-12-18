@@ -1,0 +1,23 @@
+{
+  "numero": 235,
+  "rotulo": "Art. 235",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - DO PERÍODO LETIVO ESPECIAL DE FÉRIAS"
+  },
+  "texto": "Art. 235. A quantidade mínima de vagas abertas por turma em um componente curricular oferecido no período letivo especial de férias não pode ser inferior a 5 (cinco).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 235",
+      "endereco": "Art. 235, caput",
+      "texto": "A quantidade mínima de vagas abertas por turma em um componente curricular oferecido no período letivo especial de férias não pode ser inferior a 5 (cinco).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-235",
+  "anterior": 234,
+  "proximo": 236
+}

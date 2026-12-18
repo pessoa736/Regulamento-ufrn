@@ -1,0 +1,44 @@
+{
+  "numero": 14,
+  "rotulo": "Art. 14",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO IV - DAS CÂMARAS TEMÁTICAS DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 14 Compõem as Câmaras Temáticas da ECT os docentes efetivos lotados nessa Unidade Acadêmica Especializada e que integrem uma mesma área de atuação no ensino de graduação da ECT.\n§ 1º Cada docente efetivo da ECT deverá pertencer, primariamente, a uma das Câmaras Temáticas, sendo essa vinculação deliberada pelo CONECT.\n§ 2º É permitida a participação do docente em até duas Câmaras Temáticas, sendo a vinculação à segunda Câmara requerida pelo docente à Diretoria da ECT.\n§ 3º Para efeito da contabilização do número de docentes da Câmara Temática a que se refere o § 1º do artigo 13, será levada em consideração somente a quantidade de docentes que tiverem aquela Câmara Temática como vinculação primária.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 14",
+      "endereco": "Art. 14, caput",
+      "texto": "Compõem as Câmaras Temáticas da ECT os docentes efetivos lotados nessa Unidade Acadêmica Especializada e que integrem uma mesma área de atuação no ensino de graduação da ECT.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 14, §1º",
+      "texto": "Cada docente efetivo da ECT deverá pertencer, primariamente, a uma das Câmaras Temáticas, sendo essa vinculação deliberada pelo CONECT.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 14, §2º",
+      "texto": "É permitida a participação do docente em até duas Câmaras Temáticas, sendo a vinculação à segunda Câmara requerida pelo docente à Diretoria da ECT.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 14, §3º",
+      "texto": "Para efeito da contabilização do número de docentes da Câmara Temática a que se refere o § 1º do artigo 13, será levada em consideração somente a quantidade de docentes que tiverem aquela Câmara Temática como vinculação primária.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-14",
+  "anterior": 13,
+  "proximo": 15
+}

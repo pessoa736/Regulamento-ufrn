@@ -1,0 +1,23 @@
+{
+  "numero": 58,
+  "rotulo": "Art. 58",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS"
+  },
+  "texto": "Art. 58. A incorporação de uma atividade acadêmica específica a uma estrutura curricular de um curso é feita mediante aprovação no colegiado do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 58",
+      "endereco": "Art. 58, caput",
+      "texto": "A incorporação de uma atividade acadêmica específica a uma estrutura curricular de um curso é feita mediante aprovação no colegiado do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-58",
+  "anterior": 57,
+  "proximo": 59
+}

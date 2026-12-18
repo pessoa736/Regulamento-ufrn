@@ -1,0 +1,58 @@
+{
+  "numero": 25,
+  "rotulo": "Art. 25",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO V - DA DIRETORIA DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 25. À Secretaria Administrativa compete,:\nI – responsabilizar-se pelo expediente, comunicações, protocolo geral, recepção e arquivo da ECT e pela operacionalização dos serviços de comunicação da secretaria do CONECT e do COLECT;\nII – dar apoio às reuniões do CONECT, do COLECT e das Câmaras Temáticas da ECT;\nIII – supervisionar e acompanhar os serviços de reservas e locação de espaço físico, de reprografia, de contratos de serviços, de aquisição de material de consumo e de movimentação dos bens patrimoniais da ECT;\nIV – apoiar a Diretoria na elaboração de Planos de Ação, Relatórios de Gestão e outros documentos pertinentes;\nV – realizar outras atividades de mesma natureza inerentes ao setor delegadas pela Diretoria.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 25",
+      "endereco": "Art. 25, caput",
+      "texto": "À Secretaria Administrativa compete,:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 25, I",
+      "texto": "responsabilizar-se pelo expediente, comunicações, protocolo geral, recepção e arquivo da ECT e pela operacionalização dos serviços de comunicação da secretaria do CONECT e do COLECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 25, II",
+      "texto": "dar apoio às reuniões do CONECT, do COLECT e das Câmaras Temáticas da ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 25, III",
+      "texto": "supervisionar e acompanhar os serviços de reservas e locação de espaço físico, de reprografia, de contratos de serviços, de aquisição de material de consumo e de movimentação dos bens patrimoniais da ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 25, IV",
+      "texto": "apoiar a Diretoria na elaboração de Planos de Ação, Relatórios de Gestão e outros documentos pertinentes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 25, V",
+      "texto": "realizar outras atividades de mesma natureza inerentes ao setor delegadas pela Diretoria.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-25",
+  "anterior": 24,
+  "proximo": 26
+}

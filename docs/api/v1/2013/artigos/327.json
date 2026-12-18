@@ -1,0 +1,52 @@
+{
+  "numero": 327,
+  "rotulo": "Art. 327",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção III - 15.16.3. DO DESEMPENHO ACADÊMICO INSUFICIENTE"
+  },
+  "texto": "Art. 327. Caracteriza-se o desempenho acadêmico insuficiente quando, em um período letivo regular no qual o programa não está suspenso, ocorre uma ou mais das seguintes situações:\nI – Insucesso (trancamento e/ou reprovação) pela quarta vez ou mais, consecutiva ou não, em um mesmo componente curricular obrigatório ou seus equivalentes; ou\nII – Integralização de menos da metade da carga horária total da estrutura curricular na duração padrão prevista para o curso, caracterizada pelo IEPL (Índice de Eficiência em Períodos Letivos) acumulado igual ou inferior a 0,4 (quatro décimos) no último período letivo da duração padrão do curso ou posterior.\n§ 1º O desempenho acadêmico insuficiente é caracterizado após o término do período letivo regular em que ocorreu uma das situações previstas nos incisos I e II do caput deste artigo.\n§ 2º O cancelamento por desempenho acadêmico insuficiente é efetivado após notificação do estudante, feita através do mecanismo previsto para tal no sistema oficial de registro e controle acadêmico e transcurso de um prazo mínimo de uma semana para que o estudante possa apresentar recurso, caso deseje.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 327",
+      "endereco": "Art. 327, caput",
+      "texto": "Caracteriza-se o desempenho acadêmico insuficiente quando, em um período letivo regular no qual o programa não está suspenso, ocorre uma ou mais das seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 327, I",
+      "texto": "Insucesso (trancamento e/ou reprovação) pela quarta vez ou mais, consecutiva ou não, em um mesmo componente curricular obrigatório ou seus equivalentes; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 327, II",
+      "texto": "Integralização de menos da metade da carga horária total da estrutura curricular na duração padrão prevista para o curso, caracterizada pelo IEPL (Índice de Eficiência em Períodos Letivos) acumulado igual ou inferior a 0,4 (quatro décimos) no último período letivo da duração padrão do curso ou posterior.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 327, §1º",
+      "texto": "O desempenho acadêmico insuficiente é caracterizado após o término do período letivo regular em que ocorreu uma das situações previstas nos incisos I e II do caput deste artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 327, §2º",
+      "texto": "O cancelamento por desempenho acadêmico insuficiente é efetivado após notificação do estudante, feita através do mecanismo previsto para tal no sistema oficial de registro e controle acadêmico e transcurso de um prazo mínimo de uma semana para que o estudante possa apresentar recurso, caso deseje.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-327",
+  "anterior": 326,
+  "proximo": 328
+}

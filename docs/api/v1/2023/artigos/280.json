@@ -1,0 +1,51 @@
+{
+  "numero": 280,
+  "rotulo": "Art. 280",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO II - DA SUSPENSÃO DE CURSO"
+  },
+  "texto": "Art. 280. A suspensão de curso é a interrupção das atividades acadêmicas do estudante durante um período letivo regular, garantindo a manutenção do vínculo ao curso de graduação.\n§1º O limite máximo para suspensões de curso é de 4 (quatro) períodos letivos regulares, consecutivos ou não.\n§2º A suspensão de curso deve ser solicitada, a cada período letivo, dentro do prazo de 12 (doze) semanas, contado a partir do início do período letivo.\n§3º A suspensão de curso acarreta o cancelamento da matrícula do estudante em todos os componentes curriculares nos quais esteja matriculado.\n§4º Os períodos correspondentes à suspensão de curso não são contabilizados para efeito de contagem do prazo máximo de integralização curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 280",
+      "endereco": "Art. 280, caput",
+      "texto": "A suspensão de curso é a interrupção das atividades acadêmicas do estudante durante um período letivo regular, garantindo a manutenção do vínculo ao curso de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 280, §1º",
+      "texto": "O limite máximo para suspensões de curso é de 4 (quatro) períodos letivos regulares, consecutivos ou não.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 280, §2º",
+      "texto": "A suspensão de curso deve ser solicitada, a cada período letivo, dentro do prazo de 12 (doze) semanas, contado a partir do início do período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 280, §3º",
+      "texto": "A suspensão de curso acarreta o cancelamento da matrícula do estudante em todos os componentes curriculares nos quais esteja matriculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 280, §4º",
+      "texto": "Os períodos correspondentes à suspensão de curso não são contabilizados para efeito de contagem do prazo máximo de integralização curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-280",
+  "anterior": 279,
+  "proximo": 281
+}

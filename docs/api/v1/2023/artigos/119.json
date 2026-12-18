@@ -1,0 +1,37 @@
+{
+  "numero": 119,
+  "rotulo": "Art. 119",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS"
+  },
+  "texto": "Art. 119. Não deve ser realizada avaliação de reposição sem que a média parcial e a frequência dos estudantes tenham sido cadastradas no sistema de gestão acadêmica, sob pena de a referida avaliação ser anulada.\n§1º O pedido de anulação da avaliação pode ser realizado por qualquer estudante da turma, devendo ser protocolado na unidade acadêmica a qual o componente curricular é vinculado, no prazo máximo de até 1 (um) dia útil após a realização da atividade.\n§2º Compete à chefia da unidade acadêmica avaliar o pedido de anulação da atividade e, sendo constatado que as condições previstas no caput deste artigo não tenham sido cumpridas, determinar a anulação da atividade e a publicação imediata da média parcial e da frequência dos estudantes.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 119",
+      "endereco": "Art. 119, caput",
+      "texto": "Não deve ser realizada avaliação de reposição sem que a média parcial e a frequência dos estudantes tenham sido cadastradas no sistema de gestão acadêmica, sob pena de a referida avaliação ser anulada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 119, §1º",
+      "texto": "O pedido de anulação da avaliação pode ser realizado por qualquer estudante da turma, devendo ser protocolado na unidade acadêmica a qual o componente curricular é vinculado, no prazo máximo de até 1 (um) dia útil após a realização da atividade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 119, §2º",
+      "texto": "Compete à chefia da unidade acadêmica avaliar o pedido de anulação da atividade e, sendo constatado que as condições previstas no caput deste artigo não tenham sido cumpridas, determinar a anulação da atividade e a publicação imediata da média parcial e da frequência dos estudantes.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-119",
+  "anterior": 118,
+  "proximo": 120
+}

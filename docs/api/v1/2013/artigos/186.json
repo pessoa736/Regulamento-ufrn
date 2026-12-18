@@ -1,0 +1,44 @@
+{
+  "numero": 186,
+  "rotulo": "Art. 186",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 12.2. DO ALUNO ESPECIAL EM MOBILIDADE"
+  },
+  "texto": "Art. 186. O processamento da matrícula dos alunos especiais em mobilidade, com a consequente definição sobre a obtenção de vagas, é feito durante o período de processamento da matrícula dos alunos regulares.\nParágrafo único. No preenchimento das vagas, o aluno especial em mobilidade tem as seguintes prioridades, conforme a definição do artigo 227:\nI – Para os componentes que fazem parte do plano de estudos, a mesma prioridade que os estudantes nivelados (grupo I);\nII – Para os componentes que não fazem parte do plano de estudos, a mesma prioridade que os estudantes em recuperação (grupo III).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 186",
+      "endereco": "Art. 186, caput",
+      "texto": "O processamento da matrícula dos alunos especiais em mobilidade, com a consequente definição sobre a obtenção de vagas, é feito durante o período de processamento da matrícula dos alunos regulares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 186, parágrafo único",
+      "texto": "No preenchimento das vagas, o aluno especial em mobilidade tem as seguintes prioridades, conforme a definição do artigo 227:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 186, parágrafo único, I",
+      "texto": "Para os componentes que fazem parte do plano de estudos, a mesma prioridade que os estudantes nivelados (grupo I);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 186, parágrafo único, II",
+      "texto": "Para os componentes que não fazem parte do plano de estudos, a mesma prioridade que os estudantes em recuperação (grupo III).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-186",
+  "anterior": 185,
+  "proximo": 187
+}

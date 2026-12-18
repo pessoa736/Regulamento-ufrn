@@ -1,0 +1,29 @@
+{
+  "numero": 104,
+  "rotulo": "Art. 104",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM"
+  },
+  "texto": "Art. 104. O docente deve discutir com os estudantes os resultados obtidos nos instrumentos avaliativos ao final de cada unidade, apresentando as expectativas de respostas e elucidando as dúvidas dos estudantes.\nParágrafo único. O estudante terá direito de consultar o instrumento avaliativo após a sua correção, exceto nos casos em que o tipo do instrumento não permita.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 104",
+      "endereco": "Art. 104, caput",
+      "texto": "O docente deve discutir com os estudantes os resultados obtidos nos instrumentos avaliativos ao final de cada unidade, apresentando as expectativas de respostas e elucidando as dúvidas dos estudantes.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 104, parágrafo único",
+      "texto": "O estudante terá direito de consultar o instrumento avaliativo após a sua correção, exceto nos casos em que o tipo do instrumento não permita.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-104",
+  "anterior": 103,
+  "proximo": 105
+}

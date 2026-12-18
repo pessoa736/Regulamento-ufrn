@@ -1,0 +1,43 @@
+{
+  "numero": 5,
+  "rotulo": "Art. 5º",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO"
+  },
+  "texto": "Art. 5º A caracterização de um curso de graduação compreende nome, unidades de vinculação e município-sede.\n§ 1º Cada curso pode ser oferecido em turnos, modalidades e habilitações diversas, constituindo diferentes matrizes curriculares.\n§ 2º Define-se uma matriz curricular de um curso de graduação para cada combinação de turno, modalidade e habilitação.\n§ 3º Uma matriz curricular pode possuir mais de uma estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 5º",
+      "endereco": "Art. 5º, caput",
+      "texto": "A caracterização de um curso de graduação compreende nome, unidades de vinculação e município-sede.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 5º, §1º",
+      "texto": "Cada curso pode ser oferecido em turnos, modalidades e habilitações diversas, constituindo diferentes matrizes curriculares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 5º, §2º",
+      "texto": "Define-se uma matriz curricular de um curso de graduação para cada combinação de turno, modalidade e habilitação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 5º, §3º",
+      "texto": "Uma matriz curricular pode possuir mais de uma estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-5",
+  "anterior": 4,
+  "proximo": 6
+}

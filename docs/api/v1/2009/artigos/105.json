@@ -1,0 +1,23 @@
+{
+  "numero": 105,
+  "rotulo": "Art. 105",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 105. A presença do aluno é registrada por sua frequência em cada hora-aula.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 105",
+      "endereco": "Art. 105, caput",
+      "texto": "A presença do aluno é registrada por sua frequência em cada hora-aula.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-105",
+  "anterior": 104,
+  "proximo": 106
+}

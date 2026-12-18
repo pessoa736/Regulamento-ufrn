@@ -1,0 +1,23 @@
+{
+  "numero": 233,
+  "rotulo": "Art. 233",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - DO PERÍODO LETIVO ESPECIAL DE FÉRIAS"
+  },
+  "texto": "Art. 233. A oferta de turmas durante o período letivo especial de férias será realizada conforme o planejamento da unidade acadêmica de vinculação do componente curricular, e disponibilidade do docente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 233",
+      "endereco": "Art. 233, caput",
+      "texto": "A oferta de turmas durante o período letivo especial de férias será realizada conforme o planejamento da unidade acadêmica de vinculação do componente curricular, e disponibilidade do docente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-233",
+  "anterior": 232,
+  "proximo": 234
+}

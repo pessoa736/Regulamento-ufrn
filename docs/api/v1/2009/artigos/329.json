@@ -1,0 +1,44 @@
+{
+  "numero": 329,
+  "rotulo": "Art. 329",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVII - DOS DOCUMENTOS OFICIAIS",
+    "capitulo": "CAPÍTULO II - DOS DOCUMENTOS DE REGISTRO"
+  },
+  "texto": "Art. 329. Os documentos oficiais de registro concernentes ao ensino de graduação são:\nI - diários de turma;\nII - relatórios emitidos pelo sistema de registro e controle acadêmico.\nParágrafo único. A forma e o conteúdo dos documentos referidos nos incisos do caput deste artigo têm padronização definida pelo DAE/PROGRAD, de acordo com as prescrições legais.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 329",
+      "endereco": "Art. 329, caput",
+      "texto": "Os documentos oficiais de registro concernentes ao ensino de graduação são:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 329, I",
+      "texto": "diários de turma;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 329, II",
+      "texto": "relatórios emitidos pelo sistema de registro e controle acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 329, parágrafo único",
+      "texto": "A forma e o conteúdo dos documentos referidos nos incisos do caput deste artigo têm padronização definida pelo DAE/PROGRAD, de acordo com as prescrições legais.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-329",
+  "anterior": 328,
+  "proximo": 330
+}

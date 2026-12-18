@@ -1,0 +1,37 @@
+{
+  "numero": 95,
+  "rotulo": "Art. 95",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 95. Entende-se por rendimento escolar o resultado numérico da avaliação da aprendizagem do aluno.\n§ 1º Os registros do rendimento escolar serão realizados individualmente, independentemente dos instrumentos utilizados.\n§ 2º O rendimento escolar deve ser expresso em valores de 0 (zero) a 10 (dez), variando até a primeira casa decimal, após o arredondamento da segunda casa decimal.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 95",
+      "endereco": "Art. 95, caput",
+      "texto": "Entende-se por rendimento escolar o resultado numérico da avaliação da aprendizagem do aluno.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 95, §1º",
+      "texto": "Os registros do rendimento escolar serão realizados individualmente, independentemente dos instrumentos utilizados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 95, §2º",
+      "texto": "O rendimento escolar deve ser expresso em valores de 0 (zero) a 10 (dez), variando até a primeira casa decimal, após o arredondamento da segunda casa decimal.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-95",
+  "anterior": 94,
+  "proximo": 96
+}

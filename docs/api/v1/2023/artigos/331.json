@@ -1,0 +1,44 @@
+{
+  "numero": 331,
+  "rotulo": "Art. 331",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO IV - DO NOME SOCIAL"
+  },
+  "texto": "Art. 331. Nome social é o modo como a pessoa é reconhecida, identificada e denominada na sua comunidade e no meio social, uma vez que o nome oficial não reflete sua identidade.\n§1º É garantido o direito à inclusão e ao uso do nome social nos registros acadêmicos da UFRN, nos termos deste Regulamento.\n§2º A inclusão ou retirada do nome social é solicitada à PROGRAD, a qualquer tempo, passando a ser exibido em todos os documentos acadêmicos internos.\n§3º Garante-se ao estudante o direito de sempre ser chamado oralmente pelo nome social, sem menção ao nome civil.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 331",
+      "endereco": "Art. 331, caput",
+      "texto": "Nome social é o modo como a pessoa é reconhecida, identificada e denominada na sua comunidade e no meio social, uma vez que o nome oficial não reflete sua identidade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 331, §1º",
+      "texto": "É garantido o direito à inclusão e ao uso do nome social nos registros acadêmicos da UFRN, nos termos deste Regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 331, §2º",
+      "texto": "A inclusão ou retirada do nome social é solicitada à PROGRAD, a qualquer tempo, passando a ser exibido em todos os documentos acadêmicos internos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 331, §3º",
+      "texto": "Garante-se ao estudante o direito de sempre ser chamado oralmente pelo nome social, sem menção ao nome civil.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-331",
+  "anterior": 330,
+  "proximo": 332
+}

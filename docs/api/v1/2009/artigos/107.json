@@ -1,0 +1,30 @@
+{
+  "numero": 107,
+  "rotulo": "Art. 107",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 107. O aluno cuja média parcial for maior ou igual a 3,0 (três) e menor que 7,0 (sete) e que satisfaça os requisitos de assiduidade definidos no Artigo 106 terá direito à realização de uma avaliação final.\nParágrafo único. O prazo para realização da avaliação final é de, no mínimo, 03 (três) dias úteis, contados a partir da divulgação da média parcial do aluno.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 107",
+      "endereco": "Art. 107, caput",
+      "texto": "O aluno cuja média parcial for maior ou igual a 3,0 (três) e menor que 7,0 (sete) e que satisfaça os requisitos de assiduidade definidos no Artigo 106 terá direito à realização de uma avaliação final.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 107, parágrafo único",
+      "texto": "O prazo para realização da avaliação final é de, no mínimo, 03 (três) dias úteis, contados a partir da divulgação da média parcial do aluno.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-107",
+  "anterior": 106,
+  "proximo": 108
+}

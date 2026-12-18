@@ -1,0 +1,45 @@
+{
+  "numero": 218,
+  "rotulo": "Art. 218",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - 14.4. DA CRIAÇÃO DE TURMAS",
+    "secao": "Seção I - 14.4.1. DAS TURMAS DE REPOSIÇÃO"
+  },
+  "texto": "Art. 218. A turma de reposição tem as seguintes particularidades, com relação às turmas que não são de reposição:\nI – devem ser adotadas metodologias de ensino-aprendizagem e de avaliação que levem em conta que os estudantes da turma já assistiram às aulas e foram avaliados em uma turma não de reposição;\nII – pode não ser exigida, a critério do professor, a verificação de assiduidade para aprovação; e\nIII – o percentual da carga horária ministrada e contabilizada através de atividades a distância ou outras formas não presenciais de ensino pode exceder o limite previsto no artigo 47, mesmo para componentes curriculares presenciais para os quais esta possibilidade não esteja prevista no programa.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 218",
+      "endereco": "Art. 218, caput",
+      "texto": "A turma de reposição tem as seguintes particularidades, com relação às turmas que não são de reposição:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 218, I",
+      "texto": "devem ser adotadas metodologias de ensino-aprendizagem e de avaliação que levem em conta que os estudantes da turma já assistiram às aulas e foram avaliados em uma turma não de reposição;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 218, II",
+      "texto": "pode não ser exigida, a critério do professor, a verificação de assiduidade para aprovação; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 218, III",
+      "texto": "o percentual da carga horária ministrada e contabilizada através de atividades a distância ou outras formas não presenciais de ensino pode exceder o limite previsto no artigo 47, mesmo para componentes curriculares presenciais para os quais esta possibilidade não esteja prevista no programa.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-218",
+  "anterior": 217,
+  "proximo": 219
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 12,
+  "rotulo": "Art. 12",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 12. A organização de estrutura curricular deve pautar-se pelo princípio da flexibilização curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 12",
+      "endereco": "Art. 12, caput",
+      "texto": "A organização de estrutura curricular deve pautar-se pelo princípio da flexibilização curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-12",
+  "anterior": 11,
+  "proximo": 13
+}

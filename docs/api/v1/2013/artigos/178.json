@@ -1,0 +1,23 @@
+{
+  "numero": 178,
+  "rotulo": "Art. 178",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - 12.1. DO ALUNO ESPECIAL ORDINÁRIO"
+  },
+  "texto": "Art. 178. É permitido o ingresso na UFRN, sob a condição de aluno especial ordinário, aos portadores de título superior de graduação legalmente reconhecido, mediante aprovação em seleção.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 178",
+      "endereco": "Art. 178, caput",
+      "texto": "É permitido o ingresso na UFRN, sob a condição de aluno especial ordinário, aos portadores de título superior de graduação legalmente reconhecido, mediante aprovação em seleção.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-178",
+  "anterior": 177,
+  "proximo": 179
+}

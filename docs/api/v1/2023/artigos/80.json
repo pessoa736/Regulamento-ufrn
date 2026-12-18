@@ -1,0 +1,52 @@
+{
+  "numero": 80,
+  "rotulo": "Art. 80",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção V - Do trabalho de conclusão de curso"
+  },
+  "texto": "Art. 80. O Trabalho de Conclusão de Curso é uma atividade acadêmica que consiste na sistematização, registro e apresentação de conhecimentos culturais, científicos ou técnicos, produzidos na área do curso, devendo:\nI - prever carga horária;\nII - resultar em um produto final;\nIII - ser submetido à banca avaliadora; e\nIV - ter o rendimento acadêmico registrado por meio de situação final de aprovação ou reprovação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 80",
+      "endereco": "Art. 80, caput",
+      "texto": "O Trabalho de Conclusão de Curso é uma atividade acadêmica que consiste na sistematização, registro e apresentação de conhecimentos culturais, científicos ou técnicos, produzidos na área do curso, devendo:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 80, I",
+      "texto": "prever carga horária;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 80, II",
+      "texto": "resultar em um produto final;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 80, III",
+      "texto": "ser submetido à banca avaliadora; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 80, IV",
+      "texto": "ter o rendimento acadêmico registrado por meio de situação final de aprovação ou reprovação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-80",
+  "anterior": 79,
+  "proximo": 81
+}

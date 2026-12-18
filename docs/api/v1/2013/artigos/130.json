@@ -1,0 +1,22 @@
+{
+  "numero": 130,
+  "rotulo": "Art. 130",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IX - 9. DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 130. A orientação acadêmica tem como objetivo contribuir para a integração dos estudantes à vida universitária, orientando-os quanto às atividades acadêmicas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 130",
+      "endereco": "Art. 130, caput",
+      "texto": "A orientação acadêmica tem como objetivo contribuir para a integração dos estudantes à vida universitária, orientando-os quanto às atividades acadêmicas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-130",
+  "anterior": 129,
+  "proximo": 131
+}

@@ -1,0 +1,25 @@
+{
+  "numero": 75,
+  "rotulo": "Art. 75",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - 4.4.4. DO ESTÁGIO",
+    "subsecao": "Subseção I - Das Condições de Realização do Estágio"
+  },
+  "texto": "Art. 75. O estagiário deve, em qualquer situação, estar segurado contra acidentes pessoais.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 75",
+      "endereco": "Art. 75, caput",
+      "texto": "O estagiário deve, em qualquer situação, estar segurado contra acidentes pessoais.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-75",
+  "anterior": 74,
+  "proximo": 76
+}

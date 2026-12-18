@@ -1,0 +1,25 @@
+{
+  "numero": 306,
+  "rotulo": "Art. 306",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO I - DA CONCLUSÃO DE CURSO",
+    "secao": "SEÇÃO I - DA COLAÇÃO DE GRAU",
+    "subsecao": "SUBSEÇÃO II - DAS SESSÕES INDIVIDUAIS DE COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 306. As sessões individuais de colação de grau previstas no Artigo 305 deste regulamento serão realizadas no gabinete do reitor, do diretor do Centro ou da Unidade Acadêmica Especializada, conforme modelo de cerimonial definido em norma específica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 306",
+      "endereco": "Art. 306, caput",
+      "texto": "As sessões individuais de colação de grau previstas no Artigo 305 deste regulamento serão realizadas no gabinete do reitor, do diretor do Centro ou da Unidade Acadêmica Especializada, conforme modelo de cerimonial definido em norma específica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-306",
+  "anterior": 305,
+  "proximo": 307
+}

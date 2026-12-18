@@ -1,0 +1,24 @@
+{
+  "numero": 281,
+  "rotulo": "Art. 281",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XV - DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM OUTRA INSTITUIÇÃO DE ENSINO SUPERIOR"
+  },
+  "texto": "Art. 281. Para que o aluno possa se beneficiar da possibilidade de cursar componentes curriculares em outras instituições, deverá apresentar, previamente, requerimento à Coordenação do Curso ao qual esteja vinculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 281",
+      "endereco": "Art. 281, caput",
+      "texto": "Para que o aluno possa se beneficiar da possibilidade de cursar componentes curriculares em outras instituições, deverá apresentar, previamente, requerimento à Coordenação do Curso ao qual esteja vinculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-281",
+  "anterior": 280,
+  "proximo": 282
+}

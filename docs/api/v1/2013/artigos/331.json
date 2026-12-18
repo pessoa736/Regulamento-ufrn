@@ -1,0 +1,31 @@
+{
+  "numero": 331,
+  "rotulo": "Art. 331",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção IV - 15.16.4. DAS OUTRAS FORMAS DE CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 331. O programa é cancelado caso o estudante efetue novo cadastro na UFRN.\nParágrafo único. Quando o novo cadastro corresponde a programa cujas atividades serão iniciadas em período letivo futuro, o cancelamento só ocorre no período letivo de início efetivo das atividades.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 331",
+      "endereco": "Art. 331, caput",
+      "texto": "O programa é cancelado caso o estudante efetue novo cadastro na UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 331, parágrafo único",
+      "texto": "Quando o novo cadastro corresponde a programa cujas atividades serão iniciadas em período letivo futuro, o cancelamento só ocorre no período letivo de início efetivo das atividades.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-331",
+  "anterior": 330,
+  "proximo": 332
+}

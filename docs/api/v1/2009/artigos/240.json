@@ -1,0 +1,24 @@
+{
+  "numero": 240,
+  "rotulo": "Art. 240",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO V - DA OFERTA DE COMPONENTES CURRICULARES EM PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS"
+  },
+  "texto": "Art. 240. No processamento das matrículas do período letivo especial de férias, a ordem de prioridades do Artigo 203 obedecerá à sequência II, III, I, IV e V.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 240",
+      "endereco": "Art. 240, caput",
+      "texto": "No processamento das matrículas do período letivo especial de férias, a ordem de prioridades do Artigo 203 obedecerá à sequência II, III, I, IV e V.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-240",
+  "anterior": 239,
+  "proximo": 241
+}

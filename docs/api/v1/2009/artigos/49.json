@@ -1,0 +1,23 @@
+{
+  "numero": 49,
+  "rotulo": "Art. 49",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DOS BLOCOS"
+  },
+  "texto": "Art. 49. O bloco é composto de subunidades articuladas que funcionam, no que couber, com características de disciplinas ou módulos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 49",
+      "endereco": "Art. 49, caput",
+      "texto": "O bloco é composto de subunidades articuladas que funcionam, no que couber, com características de disciplinas ou módulos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-49",
+  "anterior": 48,
+  "proximo": 50
+}

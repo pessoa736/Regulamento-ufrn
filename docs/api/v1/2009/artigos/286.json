@@ -1,0 +1,45 @@
+{
+  "numero": 286,
+  "rotulo": "Art. 286",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XVI - DA MOBILIDADE INTERNA"
+  },
+  "texto": "Art. 286. Entende-se por mobilidade interna a permissão, por no máximo três períodos letivos regulares, para que alunos vinculados a um curso de um Campus qualquer da UFRN possam matricular-se em componentes curriculares de curso que confira título e habilitação iguais ao primeiro em outro campus desta instituição, e que se insiram em uma das seguintes situações:\nI - mobilidade interna compulsória: quando o aluno servidor público, ocupante de cargo efetivo, for realizar estágio ou treinamento, ou for transferido temporariamente ou for posto à disposição de outros órgãos por tempo determinado, acarretando mudança de endereço em cidades diferentes;\nII - mobilidade interna voluntária: quando o aluno for selecionado pelo seu curso no Campus de origem para ocupação de vagas, destinadas à mobilidade interna, abertas pelo outro curso no Campus de destino.\nParágrafo único. Aplica-se também o disposto no Inciso I aos alunos legalmente dependentes de servidor público, quando comprovada a mudança temporária do domicílio.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 286",
+      "endereco": "Art. 286, caput",
+      "texto": "Entende-se por mobilidade interna a permissão, por no máximo três períodos letivos regulares, para que alunos vinculados a um curso de um Campus qualquer da UFRN possam matricular-se em componentes curriculares de curso que confira título e habilitação iguais ao primeiro em outro campus desta instituição, e que se insiram em uma das seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 286, I",
+      "texto": "mobilidade interna compulsória: quando o aluno servidor público, ocupante de cargo efetivo, for realizar estágio ou treinamento, ou for transferido temporariamente ou for posto à disposição de outros órgãos por tempo determinado, acarretando mudança de endereço em cidades diferentes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 286, II",
+      "texto": "mobilidade interna voluntária: quando o aluno for selecionado pelo seu curso no Campus de origem para ocupação de vagas, destinadas à mobilidade interna, abertas pelo outro curso no Campus de destino.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 286, parágrafo único",
+      "texto": "Aplica-se também o disposto no Inciso I aos alunos legalmente dependentes de servidor público, quando comprovada a mudança temporária do domicílio.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-286",
+  "anterior": 285,
+  "proximo": 287
+}

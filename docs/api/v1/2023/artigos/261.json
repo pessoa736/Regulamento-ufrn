@@ -1,0 +1,44 @@
+{
+  "numero": 261,
+  "rotulo": "Art. 261",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO III - DA TRANSIÇÃO ENTRE ESTRUTURAS CURRICULARES"
+  },
+  "texto": "Art. 261. A solicitação de transição curricular realizada pelo estudante somente é concedida mediante parecer favorável do colegiado do curso.\n§1º A transição de estrutura curricular deve ser solicitada em prazo definido pela coordenação de curso e encaminhada à PROGRAD até a data estabelecida no Calendário Universitário.\n§2º A implantação do registro na nova estrutura curricular é realizada pela PROGRAD no prazo estabelecido no Calendário Universitário.\n§3º O ingresso na nova estrutura curricular entra em vigor no período letivo posterior ao da solicitação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 261",
+      "endereco": "Art. 261, caput",
+      "texto": "A solicitação de transição curricular realizada pelo estudante somente é concedida mediante parecer favorável do colegiado do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 261, §1º",
+      "texto": "A transição de estrutura curricular deve ser solicitada em prazo definido pela coordenação de curso e encaminhada à PROGRAD até a data estabelecida no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 261, §2º",
+      "texto": "A implantação do registro na nova estrutura curricular é realizada pela PROGRAD no prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 261, §3º",
+      "texto": "O ingresso na nova estrutura curricular entra em vigor no período letivo posterior ao da solicitação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-261",
+  "anterior": 260,
+  "proximo": 262
+}

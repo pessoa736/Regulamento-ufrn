@@ -1,0 +1,71 @@
+{
+  "numero": 2,
+  "rotulo": "Art. 2º",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO I - DA NATUREZA, DAS FINALIDADES E DOS OBJETIVOS"
+  },
+  "texto": "Art. 2º A ECT orienta-se pela Lei Federal nº 9.394, de 20 de dezembro de 1996, pelo Estatuto e pelo Regimento Geral da UFRN, bem como pelas demais legislações aplicáveis, buscando alcançar os seguintes objetivos:\nI – desenvolver ações de ensino, pesquisa e extensão em Ciências e Tecnologia que, por sua complexidade e abrangência, venham a requerer estrutura administrativa própria;\nII – dar suporte ao desenvolvimento das atividades acadêmicas de ensino, pesquisa e extensão dos cursos de Graduação e de Pós-Graduação vinculados à referida Unidade;\nIII – promover a integração entre as áreas temáticas que integram o conhecimento em Ciências e Tecnologia, mediante a implantação de processos integrativos entre os corpos docente, discente e técnico-administrativo da Unidade, visando a uma ambiência institucional valorizadora da convivência e do mérito acadêmico;\nIV – estruturar grupos de pesquisa internos à Unidade e fomentar a participação de seus membros docentes e discentes em Grupos e Núcleos Interdisciplinares de Pesquisa da UFRN;\nV – promover o desenvolvimento dos Cursos de Graduação e dos Programas de Pós-Graduação de suas respectivas áreas, integrando a iniciação científica, a iniciação tecnológica, as atividades de estágio dos estudantes, assim como outras atividades necessárias à formação discente;\nVI – desenvolver, aplicar, avaliar e aperfeiçoar métodos e técnicas inovadoras no processo de formação em Ciências Exatas e Tecnologia, considerando o ensino-aprendizagem como objeto permanente e relevante de pesquisa;\nVII – estimular a prática de atividades de extensão e empreender, com observância da política de extensão da UFRN, novas formas de inserção e de relacionamento da sua comunidade acadêmica com a sociedade e suas instituições.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 2º",
+      "endereco": "Art. 2º, caput",
+      "texto": "A ECT orienta-se pela Lei Federal nº 9.394, de 20 de dezembro de 1996, pelo Estatuto e pelo Regimento Geral da UFRN, bem como pelas demais legislações aplicáveis, buscando alcançar os seguintes objetivos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 2º, I",
+      "texto": "desenvolver ações de ensino, pesquisa e extensão em Ciências e Tecnologia que, por sua complexidade e abrangência, venham a requerer estrutura administrativa própria;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 2º, II",
+      "texto": "dar suporte ao desenvolvimento das atividades acadêmicas de ensino, pesquisa e extensão dos cursos de Graduação e de Pós-Graduação vinculados à referida Unidade;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 2º, III",
+      "texto": "promover a integração entre as áreas temáticas que integram o conhecimento em Ciências e Tecnologia, mediante a implantação de processos integrativos entre os corpos docente, discente e técnico-administrativo da Unidade, visando a uma ambiência institucional valorizadora da convivência e do mérito acadêmico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 2º, IV",
+      "texto": "estruturar grupos de pesquisa internos à Unidade e fomentar a participação de seus membros docentes e discentes em Grupos e Núcleos Interdisciplinares de Pesquisa da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 2º, V",
+      "texto": "promover o desenvolvimento dos Cursos de Graduação e dos Programas de Pós-Graduação de suas respectivas áreas, integrando a iniciação científica, a iniciação tecnológica, as atividades de estágio dos estudantes, assim como outras atividades necessárias à formação discente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 2º, VI",
+      "texto": "desenvolver, aplicar, avaliar e aperfeiçoar métodos e técnicas inovadoras no processo de formação em Ciências Exatas e Tecnologia, considerando o ensino-aprendizagem como objeto permanente e relevante de pesquisa;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 2º, VII",
+      "texto": "estimular a prática de atividades de extensão e empreender, com observância da política de extensão da UFRN, novas formas de inserção e de relacionamento da sua comunidade acadêmica com a sociedade e suas instituições.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-2",
+  "anterior": 1,
+  "proximo": 3
+}

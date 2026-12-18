@@ -1,0 +1,52 @@
+{
+  "numero": 139,
+  "rotulo": "Art. 139",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO III - DA TRANSFERÊNCIA VOLUNTÁRIA"
+  },
+  "texto": "Art. 139. Transferência voluntária é o ato decorrente da transferência, para a UFRN, do vínculo que o aluno de curso de graduação mantém com a instituição de origem nacional mediante ocupação de vagas específicas e aprovação em processo seletivo próprio.\n§ 1º Nas vagas abertas em cursos de formação em ciclo único, a transferência voluntária dar-se-á do curso/modalidade/habilitação, ao qual o aluno encontra-se vinculado, para o mesmo curso/modalidade/habilitação na UFRN; nas vagas abertas em cursos de primeiro e segundo ciclos, o edital fixará as possibilidades de transferência.\n§ 2º Define-se por instituição de origem aquela à qual o aluno encontra-se regularmente vinculado.\n§ 3º O curso na instituição de origem deverá ser legalmente reconhecido ou autorizado.\n§ 4º Os alunos da UFRN podem se candidatar às vagas de transferência voluntária com o fim de transferir seu vínculo de um curso de uma cidade-sede para curso em outra cidade-sede que outorgue o mesmo título.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 139",
+      "endereco": "Art. 139, caput",
+      "texto": "Transferência voluntária é o ato decorrente da transferência, para a UFRN, do vínculo que o aluno de curso de graduação mantém com a instituição de origem nacional mediante ocupação de vagas específicas e aprovação em processo seletivo próprio.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 139, §1º",
+      "texto": "Nas vagas abertas em cursos de formação em ciclo único, a transferência voluntária dar-se-á do curso/modalidade/habilitação, ao qual o aluno encontra-se vinculado, para o mesmo curso/modalidade/habilitação na UFRN; nas vagas abertas em cursos de primeiro e segundo ciclos, o edital fixará as possibilidades de transferência.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 139, §2º",
+      "texto": "Define-se por instituição de origem aquela à qual o aluno encontra-se regularmente vinculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 139, §3º",
+      "texto": "O curso na instituição de origem deverá ser legalmente reconhecido ou autorizado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 139, §4º",
+      "texto": "Os alunos da UFRN podem se candidatar às vagas de transferência voluntária com o fim de transferir seu vínculo de um curso de uma cidade-sede para curso em outra cidade-sede que outorgue o mesmo título.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-139",
+  "anterior": 138,
+  "proximo": 140
+}

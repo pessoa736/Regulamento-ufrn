@@ -1,0 +1,24 @@
+{
+  "numero": 214,
+  "rotulo": "Art. 214",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO II - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM MÓDULOS E BLOCOS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES"
+  },
+  "texto": "Art. 214. O processo de matrícula em disciplinas e de formação, exclusão e consolidação de turmas estabelecido na Seção I deste Capítulo se aplica, em sua totalidade, à matrícula em módulos e blocos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 214",
+      "endereco": "Art. 214, caput",
+      "texto": "O processo de matrícula em disciplinas e de formação, exclusão e consolidação de turmas estabelecido na Seção I deste Capítulo se aplica, em sua totalidade, à matrícula em módulos e blocos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-214",
+  "anterior": 213,
+  "proximo": 215
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 167,
+  "rotulo": "Art. 167",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO II - DO ALUNO EM COMPLEMENTAÇÃO DE ESTUDOS"
+  },
+  "texto": "Art. 167. É permitido, aos portadores de diploma de graduação emitido no exterior que estejam em processo de revalidação do diploma, o ingresso sob a condição de aluno em complementação de estudos na UFRN.\nParágrafo único. Esta permissão se aplica aos requerentes que, após a análise acadêmica do processo de revalidação, tenham a indicação da Comissão de Revalidação para realizar complementação de estudos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 167",
+      "endereco": "Art. 167, caput",
+      "texto": "É permitido, aos portadores de diploma de graduação emitido no exterior que estejam em processo de revalidação do diploma, o ingresso sob a condição de aluno em complementação de estudos na UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 167, parágrafo único",
+      "texto": "Esta permissão se aplica aos requerentes que, após a análise acadêmica do processo de revalidação, tenham a indicação da Comissão de Revalidação para realizar complementação de estudos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-167",
+  "anterior": 166,
+  "proximo": 168
+}

@@ -1,0 +1,37 @@
+{
+  "numero": 165,
+  "rotulo": "Art. 165",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO IX - 10.9. DA REOPÇÃO"
+  },
+  "texto": "Art. 165. A reopção só pode ser concedida uma única vez, e se o interessado atende as seguintes condições:\nI - ter integralizado, na estrutura curricular a que esteja vinculado, pelo menos 15% (quinze por cento) da carga horária mínima; e\nII - possuir vínculo ativo há mais de dois períodos letivos regulares, sem incluir períodos suspensos ou aqueles em que o interessado não integralizou nenhuma carga horária.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 165",
+      "endereco": "Art. 165, caput",
+      "texto": "A reopção só pode ser concedida uma única vez, e se o interessado atende as seguintes condições:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 165, I",
+      "texto": "ter integralizado, na estrutura curricular a que esteja vinculado, pelo menos 15% (quinze por cento) da carga horária mínima; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 165, II",
+      "texto": "possuir vínculo ativo há mais de dois períodos letivos regulares, sem incluir períodos suspensos ou aqueles em que o interessado não integralizou nenhuma carga horária.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-165",
+  "anterior": 164,
+  "proximo": 166
+}

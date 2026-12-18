@@ -1,0 +1,22 @@
+{
+  "numero": 334,
+  "rotulo": "Art. 334",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 334. Componentes curriculares que estejam cadastrados como disciplinas em discordância com o disposto no art. 51 devem ser transformados pela PROGRAD no tipo de componente curricular adequado para representar sua natureza e incorporados às estruturas curriculares das quais fazem parte.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 334",
+      "endereco": "Art. 334, caput",
+      "texto": "Componentes curriculares que estejam cadastrados como disciplinas em discordância com o disposto no art. 51 devem ser transformados pela PROGRAD no tipo de componente curricular adequado para representar sua natureza e incorporados às estruturas curriculares das quais fazem parte.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/16-disposicoes-finais-e-transitorias.md#art-334",
+  "anterior": 333,
+  "proximo": 335
+}

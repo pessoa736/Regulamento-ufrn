@@ -1,0 +1,24 @@
+{
+  "numero": 163,
+  "rotulo": "Art. 163",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO VI - DA REMOÇÃO"
+  },
+  "texto": "Art. 163. Os processos deverão ser protocolados conjuntamente no DAE/PROGRAD, que os encaminhará para deliberação pela Câmara de Graduação do CONSEPE.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 163",
+      "endereco": "Art. 163, caput",
+      "texto": "Os processos deverão ser protocolados conjuntamente no DAE/PROGRAD, que os encaminhará para deliberação pela Câmara de Graduação do CONSEPE.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-163",
+  "anterior": 162,
+  "proximo": 164
+}

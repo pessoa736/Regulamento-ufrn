@@ -1,0 +1,24 @@
+{
+  "numero": 235,
+  "rotulo": "Art. 235",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO III - DA DISPENSA DE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 235. As disposições relativas à dispensa de componentes curriculares não se aplicam às atividades acadêmicas específicas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 235",
+      "endereco": "Art. 235, caput",
+      "texto": "As disposições relativas à dispensa de componentes curriculares não se aplicam às atividades acadêmicas específicas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-235",
+  "anterior": 234,
+  "proximo": 236
+}

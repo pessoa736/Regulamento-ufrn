@@ -1,0 +1,24 @@
+{
+  "numero": 180,
+  "rotulo": "Art. 180",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO III - DO ALUNO EM MOBILIDADE ACADÊMICA",
+    "secao": "Seção II - Da mobilidade externa nacional e internacional"
+  },
+  "texto": "Art. 180. A solicitação de ingresso e os critérios de admissão dos estudantes em mobilidade externa, nacional e internacional, são regidos por regulamentação específica e acordos celebrados entre a UFRN e as instituições de origem.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 180",
+      "endereco": "Art. 180, caput",
+      "texto": "A solicitação de ingresso e os critérios de admissão dos estudantes em mobilidade externa, nacional e internacional, são regidos por regulamentação específica e acordos celebrados entre a UFRN e as instituições de origem.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-180",
+  "anterior": 179,
+  "proximo": 181
+}

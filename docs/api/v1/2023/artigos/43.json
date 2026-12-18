@@ -1,0 +1,106 @@
+{
+  "numero": 43,
+  "rotulo": "Art. 43",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 43. A carga horária de um componente curricular é a quantidade total de horas a serem cumpridas pelo estudante para sua integralização, e pode ser composta por um ou mais dos seguintes tipos:\nI - carga horária teórica de aula: corresponde à quantidade de horas de aula teórica a ser cumprida pelo estudante, sendo necessária a presença do docente;\nII - carga horária prática de aula: corresponde à quantidade de horas de aula prática a ser cumprida pelo estudante, sendo necessária a presença do docente;\nIII - carga horária de aula extensionista: corresponde à quantidade de horas a ser cumprida pelo estudante por meio de atividades acadêmicas que envolvam a comunidade externa e que estejam vinculadas à formação do estudante, sendo necessária a presença do docente;\nIV - carga horária de orientação ao discente: corresponde à quantidade de horas de atividade prática a ser cumprida pelo estudante no campo profissional sem, necessariamente, a presença do docente;\nV - carga horária à distância: corresponde à quantidade de horas a ser cumprida pelo estudante na qual a mediação didático-pedagógica no processo de ensino-aprendizagem ocorre com a utilização de meios e tecnologias de informação e comunicação, com estudantes e docentes desenvolvendo atividades educativas em lugares ou tempo diversos; e\nVI - carga horária extensionista de orientação ao discente: corresponde à quantidade de horas de atividade prática extensionista a ser cumprida pelo estudante no campo profissional sem, necessariamente, a presença do docente;\nVII - carga horária de orientação docente: corresponde à quantidade de horas dedicadas pelo docente à orientação dos estudantes nos componentes curriculares que possuem essa característica.\n§1º A soma das cargas horárias descritas nos incisos I a VI não poderá ultrapassar a carga horária total do componente curricular.\n§2º A carga horária descrita no inciso VI deve ser distribuída de acordo com o previsto nos incisos de I a V.\n§3º A carga horária de orientação docente definida no inciso VII é limitada ao percentual de até 50% (cinquenta por cento) da carga horária total do componente curricular em atividade individual.\n§4º Nas atividades coletivas, a carga horária de orientação docente definida no inciso VII poderá ser menor ou igual à carga horária de orientação ao discente.\n§5º Nos componentes com carga horária a distância pode estar prevista a obrigatoriedade de momentos presenciais destinados a avaliações da aprendizagem e atividades práticas de ensino, que devem ser realizadas no polo de apoio presencial ou no campus de funcionamento do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 43",
+      "endereco": "Art. 43, caput",
+      "texto": "A carga horária de um componente curricular é a quantidade total de horas a serem cumpridas pelo estudante para sua integralização, e pode ser composta por um ou mais dos seguintes tipos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 43, I",
+      "texto": "carga horária teórica de aula: corresponde à quantidade de horas de aula teórica a ser cumprida pelo estudante, sendo necessária a presença do docente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 43, II",
+      "texto": "carga horária prática de aula: corresponde à quantidade de horas de aula prática a ser cumprida pelo estudante, sendo necessária a presença do docente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 43, III",
+      "texto": "carga horária de aula extensionista: corresponde à quantidade de horas a ser cumprida pelo estudante por meio de atividades acadêmicas que envolvam a comunidade externa e que estejam vinculadas à formação do estudante, sendo necessária a presença do docente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 43, IV",
+      "texto": "carga horária de orientação ao discente: corresponde à quantidade de horas de atividade prática a ser cumprida pelo estudante no campo profissional sem, necessariamente, a presença do docente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 43, V",
+      "texto": "carga horária à distância: corresponde à quantidade de horas a ser cumprida pelo estudante na qual a mediação didático-pedagógica no processo de ensino-aprendizagem ocorre com a utilização de meios e tecnologias de informação e comunicação, com estudantes e docentes desenvolvendo atividades educativas em lugares ou tempo diversos; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 43, VI",
+      "texto": "carga horária extensionista de orientação ao discente: corresponde à quantidade de horas de atividade prática extensionista a ser cumprida pelo estudante no campo profissional sem, necessariamente, a presença do docente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 43, VII",
+      "texto": "carga horária de orientação docente: corresponde à quantidade de horas dedicadas pelo docente à orientação dos estudantes nos componentes curriculares que possuem essa característica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 43, §1º",
+      "texto": "A soma das cargas horárias descritas nos incisos I a VI não poderá ultrapassar a carga horária total do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 43, §2º",
+      "texto": "A carga horária descrita no inciso VI deve ser distribuída de acordo com o previsto nos incisos de I a V.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 43, §3º",
+      "texto": "A carga horária de orientação docente definida no inciso VII é limitada ao percentual de até 50% (cinquenta por cento) da carga horária total do componente curricular em atividade individual.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 43, §4º",
+      "texto": "Nas atividades coletivas, a carga horária de orientação docente definida no inciso VII poderá ser menor ou igual à carga horária de orientação ao discente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 43, §5º",
+      "texto": "Nos componentes com carga horária a distância pode estar prevista a obrigatoriedade de momentos presenciais destinados a avaliações da aprendizagem e atividades práticas de ensino, que devem ser realizadas no polo de apoio presencial ou no campus de funcionamento do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-43",
+  "anterior": 42,
+  "proximo": 44
+}

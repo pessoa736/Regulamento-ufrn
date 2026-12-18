@@ -1,0 +1,24 @@
+{
+  "numero": 260,
+  "rotulo": "Art. 260",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO IX - DO TRANCAMENTO DE MATRÍCULA"
+  },
+  "texto": "Art. 260. É permitido o trancamento de matrícula em módulo ou em atividades especiais coletivas, aplicando-se neste caso o disposto nos Artigos 257 e 258.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 260",
+      "endereco": "Art. 260, caput",
+      "texto": "É permitido o trancamento de matrícula em módulo ou em atividades especiais coletivas, aplicando-se neste caso o disposto nos Artigos 257 e 258.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-260",
+  "anterior": 259,
+  "proximo": 261
+}

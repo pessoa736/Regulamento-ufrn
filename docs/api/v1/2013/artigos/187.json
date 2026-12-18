@@ -1,0 +1,23 @@
+{
+  "numero": 187,
+  "rotulo": "Art. 187",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 12.2. DO ALUNO ESPECIAL EM MOBILIDADE"
+  },
+  "texto": "Art. 187. Os alunos especiais em mobilidade, embora não possam solicitar o oferecimento, podem se matricular em turma que venha a ser oferecida nos períodos letivos especiais de férias, desde que o componente curricular integre seu plano de estudos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 187",
+      "endereco": "Art. 187, caput",
+      "texto": "Os alunos especiais em mobilidade, embora não possam solicitar o oferecimento, podem se matricular em turma que venha a ser oferecida nos períodos letivos especiais de férias, desde que o componente curricular integre seu plano de estudos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-187",
+  "anterior": 186,
+  "proximo": 188
+}

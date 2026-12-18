@@ -1,0 +1,44 @@
+{
+  "numero": 175,
+  "rotulo": "Art. 175",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - DAS FORMAS ESPECIAIS DE INGRESSO"
+  },
+  "texto": "Art. 175. As formas especiais de ingresso são:\nI - aluno especial;\nII - aluno em mobilidade nacional ou internacional;\nIII - as definidas em Legislação Federal.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 175",
+      "endereco": "Art. 175, caput",
+      "texto": "As formas especiais de ingresso são:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 175, I",
+      "texto": "aluno especial;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 175, II",
+      "texto": "aluno em mobilidade nacional ou internacional;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 175, III",
+      "texto": "as definidas em Legislação Federal.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-175",
+  "anterior": 174,
+  "proximo": 176
+}

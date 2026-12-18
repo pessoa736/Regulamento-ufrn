@@ -1,0 +1,25 @@
+{
+  "numero": 72,
+  "rotulo": "Art. 72",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - 4.4.4. DO ESTÁGIO",
+    "subsecao": "Subseção I - Das Condições de Realização do Estágio"
+  },
+  "texto": "Art. 72. O acompanhamento e a avaliação do estágio são responsabilidade do professor orientador, sendo solicitada a participação do supervisor de campo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 72",
+      "endereco": "Art. 72, caput",
+      "texto": "O acompanhamento e a avaliação do estágio são responsabilidade do professor orientador, sendo solicitada a participação do supervisor de campo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-72",
+  "anterior": 71,
+  "proximo": 73
+}

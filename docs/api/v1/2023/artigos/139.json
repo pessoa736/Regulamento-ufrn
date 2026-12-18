@@ -1,0 +1,72 @@
+{
+  "numero": 139,
+  "rotulo": "Art. 139",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO IV - DO PROCESSO SELETIVO DE REOCUPAÇÃO DE VAGAS RESIDUAIS"
+  },
+  "texto": "Art. 139. Para participar do Processo Seletivo de Reocupação de Vagas Residuais o candidato deve atender a uma das seguintes condições:\nI - possuir vínculo ativo com curso de graduação, legalmente autorizado ou reconhecido, ofertado por Instituição de Ensino Superior brasileira;\nII - ser portador de diploma de graduação, em curso legalmente autorizado, reconhecido ou revalidado; ou\nIII - ser ex-estudante da UFRN e ter tido seu curso cancelado por abandono de curso, por decurso de prazo ou por insuficiência de desempenho acadêmico.\n§1º Os estudantes com vínculo ativo na UFRN não podem concorrer para o mesmo curso ao qual estão vinculados.\n§2º Os estudantes com vínculo ativo em outra IES somente podem concorrer para o mesmo curso ao qual estão vinculados, devendo apresentar o mesmo rótulo, de acordo com a classificação estabelecida pelo Ministério da Educação.\n§3º Os portadores de diploma de curso de graduação não podem concorrer para o mesmo curso que já concluíram.\n§4º O edital do processo seletivo poderá prever outras condições a serem satisfeitas pelos candidatos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 139",
+      "endereco": "Art. 139, caput",
+      "texto": "Para participar do Processo Seletivo de Reocupação de Vagas Residuais o candidato deve atender a uma das seguintes condições:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 139, I",
+      "texto": "possuir vínculo ativo com curso de graduação, legalmente autorizado ou reconhecido, ofertado por Instituição de Ensino Superior brasileira;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 139, II",
+      "texto": "ser portador de diploma de graduação, em curso legalmente autorizado, reconhecido ou revalidado; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 139, III",
+      "texto": "ser ex-estudante da UFRN e ter tido seu curso cancelado por abandono de curso, por decurso de prazo ou por insuficiência de desempenho acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 139, §1º",
+      "texto": "Os estudantes com vínculo ativo na UFRN não podem concorrer para o mesmo curso ao qual estão vinculados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 139, §2º",
+      "texto": "Os estudantes com vínculo ativo em outra IES somente podem concorrer para o mesmo curso ao qual estão vinculados, devendo apresentar o mesmo rótulo, de acordo com a classificação estabelecida pelo Ministério da Educação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 139, §3º",
+      "texto": "Os portadores de diploma de curso de graduação não podem concorrer para o mesmo curso que já concluíram.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 139, §4º",
+      "texto": "O edital do processo seletivo poderá prever outras condições a serem satisfeitas pelos candidatos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-139",
+  "anterior": 138,
+  "proximo": 140
+}

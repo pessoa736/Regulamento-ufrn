@@ -1,0 +1,30 @@
+{
+  "numero": 14,
+  "rotulo": "Art. 14",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - DA MATRIZ CURRICULAR"
+  },
+  "texto": "Art. 14. Ênfase é uma especificação de conteúdo associada a um determinado curso de graduação, destinada a aprofundar a formação do egresso em uma subárea específica do conhecimento ou a permitir uma transição curricular adequada de um curso de formação generalista para um curso de formação associada.\nParágrafo único. É vedado o registro de ênfase no diploma do estudante.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 14",
+      "endereco": "Art. 14, caput",
+      "texto": "Ênfase é uma especificação de conteúdo associada a um determinado curso de graduação, destinada a aprofundar a formação do egresso em uma subárea específica do conhecimento ou a permitir uma transição curricular adequada de um curso de formação generalista para um curso de formação associada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 14, parágrafo único",
+      "texto": "É vedado o registro de ênfase no diploma do estudante.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-14",
+  "anterior": 13,
+  "proximo": 15
+}

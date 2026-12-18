@@ -1,0 +1,32 @@
+{
+  "numero": 198,
+  "rotulo": "Art. 198",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO III - DO CADASTRAMENTO DE TURMAS"
+  },
+  "texto": "Art. 198. É de competência do Departamento ou Unidade Acadêmica Especializada determinar o docente, espaço físico, horário e a quantidade de vagas concedidas, bem como garantir a reserva destas para o curso, turno, modalidade e habilitação ou ênfase que as solicitou.\nParágrafo único. No caso do horário, a determinação referida no caput deste artigo só poderá ser diferente da solicitada pela Coordenação do Curso se for feita de comum acordo com esta última.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 198",
+      "endereco": "Art. 198, caput",
+      "texto": "É de competência do Departamento ou Unidade Acadêmica Especializada determinar o docente, espaço físico, horário e a quantidade de vagas concedidas, bem como garantir a reserva destas para o curso, turno, modalidade e habilitação ou ênfase que as solicitou.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 198, parágrafo único",
+      "texto": "No caso do horário, a determinação referida no caput deste artigo só poderá ser diferente da solicitada pela Coordenação do Curso se for feita de comum acordo com esta última.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-198",
+  "anterior": 197,
+  "proximo": 199
+}

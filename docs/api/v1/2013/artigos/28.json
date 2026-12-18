@@ -1,0 +1,30 @@
+{
+  "numero": 28,
+  "rotulo": "Art. 28",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO V - 3.5. DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 28. A estrutura curricular organiza-se de forma sequenciada em níveis, que devem ser, preferencialmente, obedecidos pelos estudantes para a integralização curricular, cada um dos quais correspondendo a um período letivo regular.\nParágrafo único. Os componentes curriculares optativos e complementares não se vinculam a um nível específico da estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 28",
+      "endereco": "Art. 28, caput",
+      "texto": "A estrutura curricular organiza-se de forma sequenciada em níveis, que devem ser, preferencialmente, obedecidos pelos estudantes para a integralização curricular, cada um dos quais correspondendo a um período letivo regular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 28, parágrafo único",
+      "texto": "Os componentes curriculares optativos e complementares não se vinculam a um nível específico da estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-28",
+  "anterior": 27,
+  "proximo": 29
+}

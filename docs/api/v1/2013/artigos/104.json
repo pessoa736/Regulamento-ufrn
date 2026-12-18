@@ -1,0 +1,30 @@
+{
+  "numero": 104,
+  "rotulo": "Art. 104",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 104. Em cada componente curricular, a média parcial é calculada pela média aritmética dos rendimentos escolares obtidos em cada unidade.\nParágrafo único. A média parcial é divulgada simultaneamente com a divulgação do resultado do rendimento acadêmico da última unidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 104",
+      "endereco": "Art. 104, caput",
+      "texto": "Em cada componente curricular, a média parcial é calculada pela média aritmética dos rendimentos escolares obtidos em cada unidade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 104, parágrafo único",
+      "texto": "A média parcial é divulgada simultaneamente com a divulgação do resultado do rendimento acadêmico da última unidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-104",
+  "anterior": 103,
+  "proximo": 105
+}

@@ -1,0 +1,65 @@
+{
+  "numero": 30,
+  "rotulo": "Art. 30",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO VI - DOS CURSOS DE GRADUAÇÃO E DOS PROGRAMAS DE PÓS-GRADUAÇÃO"
+  },
+  "texto": "Art. 30. A ECT oferecerá cursos de Graduação e Programas de Pós-Graduação de três categorias, de acordo com a legislação em vigor:\nI – cursos de Graduação, abertos a candidatos que tenham concluído o ensino médio ou equivalente e tenham sido classificados em processo seletivo de acordo com as normas vigentes na Instituição.\nII – cursos de Pós-Graduação, abertos a candidatos diplomados em cursos de Graduação e que atendam aos requisitos curriculares devidamente aprovados pelas instâncias competentes da Universidade, compreendendo:\na) cursos e programas de Pós-Graduação stricto sensu, ou seja, Mestrado e Doutorado;\nb) cursos e programas de Pós-Graduação lato sensu, ou seja, de especialização e/ou de aperfeiçoamento.\nIII – cursos de extensão, abertos a candidatos que atendam aos requisitos estabelecidos em cada projeto aprovado pelos competentes Conselhos da UFRN.\nParágrafo único. A ECT pode ofertar cursos de curta duração, além dos cursos de Graduação de duração plena, de acordo com as normas específicas da Universidade e a legislação em vigor.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 30",
+      "endereco": "Art. 30, caput",
+      "texto": "A ECT oferecerá cursos de Graduação e Programas de Pós-Graduação de três categorias, de acordo com a legislação em vigor:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 30, I",
+      "texto": "cursos de Graduação, abertos a candidatos que tenham concluído o ensino médio ou equivalente e tenham sido classificados em processo seletivo de acordo com as normas vigentes na Instituição.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 30, II",
+      "texto": "cursos de Pós-Graduação, abertos a candidatos diplomados em cursos de Graduação e que atendam aos requisitos curriculares devidamente aprovados pelas instâncias competentes da Universidade, compreendendo:",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "endereco": "Art. 30, II, alínea a",
+      "texto": "cursos e programas de Pós-Graduação stricto sensu, ou seja, Mestrado e Doutorado;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "endereco": "Art. 30, II, alínea b",
+      "texto": "cursos e programas de Pós-Graduação lato sensu, ou seja, de especialização e/ou de aperfeiçoamento.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 30, III",
+      "texto": "cursos de extensão, abertos a candidatos que atendam aos requisitos estabelecidos em cada projeto aprovado pelos competentes Conselhos da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 30, parágrafo único",
+      "texto": "A ECT pode ofertar cursos de curta duração, além dos cursos de Graduação de duração plena, de acordo com as normas específicas da Universidade e a legislação em vigor.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-30",
+  "anterior": 29,
+  "proximo": 31
+}

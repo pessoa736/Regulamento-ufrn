@@ -1,0 +1,43 @@
+{
+  "numero": 45,
+  "rotulo": "Art. 45",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 45. Os componentes curriculares podem ser do tipo:\nI - disciplina;\nII - bloco; ou\nIII - atividade acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 45",
+      "endereco": "Art. 45, caput",
+      "texto": "Os componentes curriculares podem ser do tipo:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 45, I",
+      "texto": "disciplina;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 45, II",
+      "texto": "bloco; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 45, III",
+      "texto": "atividade acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-45",
+  "anterior": 44,
+  "proximo": 46
+}

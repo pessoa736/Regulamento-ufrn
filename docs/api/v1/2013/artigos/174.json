@@ -1,0 +1,22 @@
+{
+  "numero": 174,
+  "rotulo": "Art. 174",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO"
+  },
+  "texto": "Art. 174. A integralização de componentes curriculares isolados, na condição de aluno especial, não assegura direito à obtenção de diploma ou certificado de graduação, exceto nos casos em que haja acordos específicos de mobilidade com dupla titulação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 174",
+      "endereco": "Art. 174, caput",
+      "texto": "A integralização de componentes curriculares isolados, na condição de aluno especial, não assegura direito à obtenção de diploma ou certificado de graduação, exceto nos casos em que haja acordos específicos de mobilidade com dupla titulação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-174",
+  "anterior": 173,
+  "proximo": 175
+}

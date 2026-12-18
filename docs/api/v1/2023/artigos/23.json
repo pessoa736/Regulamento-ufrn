@@ -1,0 +1,37 @@
+{
+  "numero": 23,
+  "rotulo": "Art. 23",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO"
+  },
+  "texto": "Art. 23. A alteração do Projeto Pedagógico do Curso poderá ocorrer em dois formatos:\nI - atualização: compreende alterações no planejamento estrutural e funcional do curso, modificando a dinâmica da formação proposta; e\nII - ajuste: compreende alterações pontuais, de baixo impacto, que não alterem a dinâmica da formação proposta.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 23",
+      "endereco": "Art. 23, caput",
+      "texto": "A alteração do Projeto Pedagógico do Curso poderá ocorrer em dois formatos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 23, I",
+      "texto": "atualização: compreende alterações no planejamento estrutural e funcional do curso, modificando a dinâmica da formação proposta; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 23, II",
+      "texto": "ajuste: compreende alterações pontuais, de baixo impacto, que não alterem a dinâmica da formação proposta.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-23",
+  "anterior": 22,
+  "proximo": 24
+}

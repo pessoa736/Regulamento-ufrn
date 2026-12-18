@@ -1,0 +1,44 @@
+{
+  "numero": 322,
+  "rotulo": "Art. 322",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO II - DOS DOCUMENTOS DE REGISTRO"
+  },
+  "texto": "Art. 322. Os documentos oficiais de registro concernentes ao ensino de graduação são emitidos pelo sistema de gestão acadêmica e podem ser de duas categorias:\nI - diários de turma; e\nII - relatórios.\nParágrafo único. A forma e o conteúdo dos documentos referidos nos incisos I e II têm padronização definida pela PROGRAD, de acordo com a legislação pertinente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 322",
+      "endereco": "Art. 322, caput",
+      "texto": "Os documentos oficiais de registro concernentes ao ensino de graduação são emitidos pelo sistema de gestão acadêmica e podem ser de duas categorias:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 322, I",
+      "texto": "diários de turma; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 322, II",
+      "texto": "relatórios.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 322, parágrafo único",
+      "texto": "A forma e o conteúdo dos documentos referidos nos incisos I e II têm padronização definida pela PROGRAD, de acordo com a legislação pertinente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-322",
+  "anterior": 321,
+  "proximo": 323
+}

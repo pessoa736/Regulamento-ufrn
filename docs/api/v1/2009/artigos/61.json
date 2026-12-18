@@ -1,0 +1,45 @@
+{
+  "numero": 61,
+  "rotulo": "Art. 61",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO I - DAS ATIVIDADES ACADÊMICAS INDIVIDUAIS"
+  },
+  "texto": "Art. 61. As atividades acadêmicas individuais são as atividades acadêmicas específicas que o aluno desempenha sem participação ou orientação de um professor da UFRN e que, no entendimento do projeto pedagógico do curso, contribuem para sua formação e devem ser registradas no histórico escolar.\n§ 1º São caracterizadas como atividades acadêmicas individuais as atividades complementares realizadas por livre iniciativa do aluno, tais como cursos, participações em eventos e publicações, além de outras atividades acadêmicas específicas que se enquadrem nas condições previstas no caput deste artigo.\n§ 2º Também podem ser cadastradas como atividades acadêmicas individuais as atividades complementares nas quais, apesar de haver a participação ou orientação de professores, o esforço docente já esteja sendo computado por outros meios no sistema de registro e controle.\n§ 3º As atividades acadêmicas individuais não possuem carga horária docente associada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 61",
+      "endereco": "Art. 61, caput",
+      "texto": "As atividades acadêmicas individuais são as atividades acadêmicas específicas que o aluno desempenha sem participação ou orientação de um professor da UFRN e que, no entendimento do projeto pedagógico do curso, contribuem para sua formação e devem ser registradas no histórico escolar.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 61, §1º",
+      "texto": "São caracterizadas como atividades acadêmicas individuais as atividades complementares realizadas por livre iniciativa do aluno, tais como cursos, participações em eventos e publicações, além de outras atividades acadêmicas específicas que se enquadrem nas condições previstas no caput deste artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 61, §2º",
+      "texto": "Também podem ser cadastradas como atividades acadêmicas individuais as atividades complementares nas quais, apesar de haver a participação ou orientação de professores, o esforço docente já esteja sendo computado por outros meios no sistema de registro e controle.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 61, §3º",
+      "texto": "As atividades acadêmicas individuais não possuem carga horária docente associada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-61",
+  "anterior": 60,
+  "proximo": 62
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 316,
+  "rotulo": "Art. 316",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO II - DO CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 316. Terá seu programa cancelado o aluno que for transferido para outra IES.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 316",
+      "endereco": "Art. 316, caput",
+      "texto": "Terá seu programa cancelado o aluno que for transferido para outra IES.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-316",
+  "anterior": 315,
+  "proximo": 317
+}

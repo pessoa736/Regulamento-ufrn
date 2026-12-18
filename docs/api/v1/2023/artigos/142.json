@@ -1,0 +1,44 @@
+{
+  "numero": 142,
+  "rotulo": "Art. 142",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 142. Transferência compulsória é a forma de ingresso decorrente da transferência para a UFRN do vínculo que o estudante de curso de graduação possui com Instituição de Ensino Superior - IES de origem nacional ou estrangeira, independente da existência de vaga e de prazo para solicitação.\n§1º Define-se por instituição de origem aquela à qual o estudante encontra-se vinculado por ocasião da solicitação.\n§2º Pode ser concedida transferência compulsória a um estudante vinculado a um curso de um município sede para curso em outro município sede, ambos da UFRN, desde que sejam preenchidos os mesmos requisitos exigidos para transferência compulsória entre instituições distintas.\n§3º O pedido de transferência é julgado pela Câmara de Graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 142",
+      "endereco": "Art. 142, caput",
+      "texto": "Transferência compulsória é a forma de ingresso decorrente da transferência para a UFRN do vínculo que o estudante de curso de graduação possui com Instituição de Ensino Superior - IES de origem nacional ou estrangeira, independente da existência de vaga e de prazo para solicitação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 142, §1º",
+      "texto": "Define-se por instituição de origem aquela à qual o estudante encontra-se vinculado por ocasião da solicitação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 142, §2º",
+      "texto": "Pode ser concedida transferência compulsória a um estudante vinculado a um curso de um município sede para curso em outro município sede, ambos da UFRN, desde que sejam preenchidos os mesmos requisitos exigidos para transferência compulsória entre instituições distintas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 142, §3º",
+      "texto": "O pedido de transferência é julgado pela Câmara de Graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-142",
+  "anterior": 141,
+  "proximo": 143
+}

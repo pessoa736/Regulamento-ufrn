@@ -1,0 +1,51 @@
+{
+  "numero": 51,
+  "rotulo": "Art. 51",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - DAS DISCIPLINAS"
+  },
+  "texto": "Art. 51. A disciplina presencial requer o cadastro de um horário que cumpra a carga horária total do componente, destinada às atividades presenciais.\n§1º A carga horária a ser cumprida, conforme descrito no caput pode ser distribuída ao longo de todo o período letivo vigente ou em período inferior.\n§2º A duração da disciplina deve obedecer os limites do período letivo previstos no Calendário Universitário.\n§3º O horário de que trata o caput pode ser fixo ou variável ao longo da duração do componente curricular.\n§4º O docente deve cumprir o horário cadastrado no sistema de gestão acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 51",
+      "endereco": "Art. 51, caput",
+      "texto": "A disciplina presencial requer o cadastro de um horário que cumpra a carga horária total do componente, destinada às atividades presenciais.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 51, §1º",
+      "texto": "A carga horária a ser cumprida, conforme descrito no caput pode ser distribuída ao longo de todo o período letivo vigente ou em período inferior.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 51, §2º",
+      "texto": "A duração da disciplina deve obedecer os limites do período letivo previstos no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 51, §3º",
+      "texto": "O horário de que trata o caput pode ser fixo ou variável ao longo da duração do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 51, §4º",
+      "texto": "O docente deve cumprir o horário cadastrado no sistema de gestão acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-51",
+  "anterior": 50,
+  "proximo": 52
+}

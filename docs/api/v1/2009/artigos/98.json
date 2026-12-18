@@ -1,0 +1,30 @@
+{
+  "numero": 98,
+  "rotulo": "Art. 98",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 98. O professor deve discutir os resultados obtidos em cada instrumento de avaliação junto aos alunos, esclarecendo as dúvidas relativas às notas, às competências, às habilidades e aos conteúdos avaliados.\nParágrafo único. A discussão referida no caput deste artigo será realizada por ocasião da publicação dos resultados e, quando couber, o aluno terá vista dos instrumentos de avaliação, devendo devolvê-los imediatamente após o fim da discussão.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 98",
+      "endereco": "Art. 98, caput",
+      "texto": "O professor deve discutir os resultados obtidos em cada instrumento de avaliação junto aos alunos, esclarecendo as dúvidas relativas às notas, às competências, às habilidades e aos conteúdos avaliados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 98, parágrafo único",
+      "texto": "A discussão referida no caput deste artigo será realizada por ocasião da publicação dos resultados e, quando couber, o aluno terá vista dos instrumentos de avaliação, devendo devolvê-los imediatamente após o fim da discussão.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-98",
+  "anterior": 97,
+  "proximo": 99
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 342,
+  "rotulo": "Art. 342",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO I - 16.1. DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 342. O histórico escolar é o documento que contem as informações essenciais relativas à vida acadêmica do estudante de curso de graduação.\nParágrafo único. Constam do histórico escolar do estudante a Média de Conclusão (MC) e a Média de Conclusão Normalizada (MCN).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 342",
+      "endereco": "Art. 342, caput",
+      "texto": "O histórico escolar é o documento que contem as informações essenciais relativas à vida acadêmica do estudante de curso de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 342, parágrafo único",
+      "texto": "Constam do histórico escolar do estudante a Média de Conclusão (MC) e a Média de Conclusão Normalizada (MCN).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-342",
+  "anterior": 341,
+  "proximo": 343
+}

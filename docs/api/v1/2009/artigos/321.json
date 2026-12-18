@@ -1,0 +1,100 @@
+{
+  "numero": 321,
+  "rotulo": "Art. 321",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVII - DOS DOCUMENTOS OFICIAIS",
+    "capitulo": "CAPÍTULO I - DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 321. Os documentos oficiais expedidos pela UFRN concernentes ao ensino de graduação são:\nI - diploma de conclusão de curso;\nII - diploma de mérito estudantil;\nIII - certificado de conclusão de curso;\nIV - certificado de conclusão de ênfase;\nV - histórico escolar;\nVI - declarações e certidões;\nVII - atestado de matrícula.\n§ 1º A forma e o conteúdo dos documentos referidos nos incisos do caput deste artigo, com exceção dos relativos ao Inciso VI, têm padronização definida pelo DAE/PROGRAD, de acordo com as prescrições legais.\n§ 2º A expedição dos documentos listados nos Incisos I, II, III e IV do caput deste artigo é de competência exclusiva do DAE/PROGRAD.\n§ 3º A expedição dos documentos listados nos Incisos V e VII é de responsabilidade do próprio interessado, utilizando os recursos de emissão e autenticação de documentos do sistema de registro e controle acadêmico da UFRN.\n§ 4º A expedição dos documentos listados no Inciso VI compete às coordenações de curso, aos departamentos acadêmicos, aos centros acadêmicos, às unidades acadêmicas especializadas, aos docentes e à PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 321",
+      "endereco": "Art. 321, caput",
+      "texto": "Os documentos oficiais expedidos pela UFRN concernentes ao ensino de graduação são:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 321, I",
+      "texto": "diploma de conclusão de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 321, II",
+      "texto": "diploma de mérito estudantil;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 321, III",
+      "texto": "certificado de conclusão de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 321, IV",
+      "texto": "certificado de conclusão de ênfase;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 321, V",
+      "texto": "histórico escolar;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 321, VI",
+      "texto": "declarações e certidões;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 321, VII",
+      "texto": "atestado de matrícula.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 321, §1º",
+      "texto": "A forma e o conteúdo dos documentos referidos nos incisos do caput deste artigo, com exceção dos relativos ao Inciso VI, têm padronização definida pelo DAE/PROGRAD, de acordo com as prescrições legais.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 321, §2º",
+      "texto": "A expedição dos documentos listados nos Incisos I, II, III e IV do caput deste artigo é de competência exclusiva do DAE/PROGRAD.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 321, §3º",
+      "texto": "A expedição dos documentos listados nos Incisos V e VII é de responsabilidade do próprio interessado, utilizando os recursos de emissão e autenticação de documentos do sistema de registro e controle acadêmico da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 321, §4º",
+      "texto": "A expedição dos documentos listados no Inciso VI compete às coordenações de curso, aos departamentos acadêmicos, aos centros acadêmicos, às unidades acadêmicas especializadas, aos docentes e à PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-321",
+  "anterior": 320,
+  "proximo": 322
+}

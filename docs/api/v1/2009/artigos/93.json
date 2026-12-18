@@ -1,0 +1,23 @@
+{
+  "numero": 93,
+  "rotulo": "Art. 93",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 93. Entende-se por assiduidade do aluno a frequência às aulas teóricas e práticas, bem como às demais atividades exigidas em cada disciplina.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 93",
+      "endereco": "Art. 93, caput",
+      "texto": "Entende-se por assiduidade do aluno a frequência às aulas teóricas e práticas, bem como às demais atividades exigidas em cada disciplina.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-93",
+  "anterior": 92,
+  "proximo": 94
+}

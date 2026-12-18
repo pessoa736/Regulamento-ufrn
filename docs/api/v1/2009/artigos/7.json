@@ -1,0 +1,23 @@
+{
+  "numero": 7,
+  "rotulo": "Art. 7º",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - DAS UNIDADES DE VINCULAÇÃO E DA SEDE"
+  },
+  "texto": "Art. 7º O município-sede é aquele onde, predominantemente, ocorrem as atividades do curso de graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 7º",
+      "endereco": "Art. 7º, caput",
+      "texto": "O município-sede é aquele onde, predominantemente, ocorrem as atividades do curso de graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-7",
+  "anterior": 6,
+  "proximo": 8
+}

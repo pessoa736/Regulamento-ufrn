@@ -1,0 +1,86 @@
+{
+  "numero": 24,
+  "rotulo": "Art. 24",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO V - DA DIRETORIA DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 24. À Secretaria Acadêmica Integrada, setor de apoio administrativo às Coordenações dos Cursos de Graduação e de Programas de Pós-Graduação vinculados à ECT, compete:\nI – prover e zelar pelo expediente, comunicações, protocolo geral, recepção, arquivo e controle das Coordenações dos Cursos e pela operacionalização dos serviços de comunicação com a secretaria administrativa;\nII – encaminhar processos referentes a assuntos acadêmicos;\nIII – atender aos alunos dos cursos de Graduação e de Pós-Graduação vinculados à ECT;\nIV – dar suporte a outras atividades de natureza acadêmica no âmbito da ECT;\nV – organizar reuniões dos Colegiados de Cursos de Graduação e de Programas de Pós-Graduação e dos Núcleos Docentes Estruturantes (NDE);\nVI – apoiar docentes e Coordenadores de Curso no âmbito de atividades que visem ao desenvolvimento ou aperfeiçoamento de técnicas e métodos de ensino-aprendizagem;\nVII – manter, junto aos Núcleos Docentes Estruturantes, um sistema de acompanhamento e de avaliação permanentes da implantação dos Projetos Pedagógicos de Cursos;\nVIII – apresentar, com base em informações prestadas pelas respectivas Coordenações, relatórios anuais de desempenho acadêmico dos diversos Cursos;\nIX – realizar outras atividades de mesma natureza inerente ao setor delegadas pela Diretoria da ECT ou pelas Coordenações de Cursos de Graduação e de Programas de Pós-Graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 24",
+      "endereco": "Art. 24, caput",
+      "texto": "À Secretaria Acadêmica Integrada, setor de apoio administrativo às Coordenações dos Cursos de Graduação e de Programas de Pós-Graduação vinculados à ECT, compete:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 24, I",
+      "texto": "prover e zelar pelo expediente, comunicações, protocolo geral, recepção, arquivo e controle das Coordenações dos Cursos e pela operacionalização dos serviços de comunicação com a secretaria administrativa;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 24, II",
+      "texto": "encaminhar processos referentes a assuntos acadêmicos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 24, III",
+      "texto": "atender aos alunos dos cursos de Graduação e de Pós-Graduação vinculados à ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 24, IV",
+      "texto": "dar suporte a outras atividades de natureza acadêmica no âmbito da ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 24, V",
+      "texto": "organizar reuniões dos Colegiados de Cursos de Graduação e de Programas de Pós-Graduação e dos Núcleos Docentes Estruturantes (NDE);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 24, VI",
+      "texto": "apoiar docentes e Coordenadores de Curso no âmbito de atividades que visem ao desenvolvimento ou aperfeiçoamento de técnicas e métodos de ensino-aprendizagem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 24, VII",
+      "texto": "manter, junto aos Núcleos Docentes Estruturantes, um sistema de acompanhamento e de avaliação permanentes da implantação dos Projetos Pedagógicos de Cursos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 24, VIII",
+      "texto": "apresentar, com base em informações prestadas pelas respectivas Coordenações, relatórios anuais de desempenho acadêmico dos diversos Cursos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "endereco": "Art. 24, IX",
+      "texto": "realizar outras atividades de mesma natureza inerente ao setor delegadas pela Diretoria da ECT ou pelas Coordenações de Cursos de Graduação e de Programas de Pós-Graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-24",
+  "anterior": 23,
+  "proximo": 25
+}

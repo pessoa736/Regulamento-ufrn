@@ -1,0 +1,23 @@
+{
+  "numero": 17,
+  "rotulo": "Art. 17",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - DA CRIAÇÃO, DA SUSPENSÃO E DA EXTINÇÃO"
+  },
+  "texto": "Art. 17. Compete à Câmara de Graduação do CONSEPE analisar o projeto de criação do curso, devendo deliberar e emitir parecer quanto à sua criação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 17",
+      "endereco": "Art. 17, caput",
+      "texto": "Compete à Câmara de Graduação do CONSEPE analisar o projeto de criação do curso, devendo deliberar e emitir parecer quanto à sua criação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-17",
+  "anterior": 16,
+  "proximo": 18
+}

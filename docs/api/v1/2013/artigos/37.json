@@ -1,0 +1,57 @@
+{
+  "numero": 37,
+  "rotulo": "Art. 37",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 37. Para os componentes curriculares nos quais há formação de turmas, cada turma deve ser detalhada por um plano de curso que contenha:\nI – metodologia;\nII – procedimentos de avaliação da aprendizagem;\nIII – referências; e\nIV – cronograma das aulas e avaliações.\nParágrafo único. Nas turmas nas quais estão matriculados estudantes com necessidades educacionais especiais, o plano de curso deve prever as adaptações necessárias nas metodologias de ensino e de avaliação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 37",
+      "endereco": "Art. 37, caput",
+      "texto": "Para os componentes curriculares nos quais há formação de turmas, cada turma deve ser detalhada por um plano de curso que contenha:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 37, I",
+      "texto": "metodologia;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 37, II",
+      "texto": "procedimentos de avaliação da aprendizagem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 37, III",
+      "texto": "referências; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 37, IV",
+      "texto": "cronograma das aulas e avaliações.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 37, parágrafo único",
+      "texto": "Nas turmas nas quais estão matriculados estudantes com necessidades educacionais especiais, o plano de curso deve prever as adaptações necessárias nas metodologias de ensino e de avaliação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-37",
+  "anterior": 36,
+  "proximo": 38
+}

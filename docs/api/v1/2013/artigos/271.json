@@ -1,0 +1,65 @@
+{
+  "numero": 271,
+  "rotulo": "Art. 271",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO II - 15.2. DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 271. O requerimento do interessado, solicitando aproveitamento de estudos, deverá ser instruído com:\nI – histórico escolar atualizado, no qual constem os componentes curriculares cursados com suas respectivas cargas horárias e resultados obtidos;\nII – programa dos componentes curriculares cursados com aprovação;\nIII – prova de autorização ou reconhecimento do curso, quando realizado no Brasil; e\nIV – documento emitido por órgão competente, do país de origem, que comprove ser estudo em curso de graduação de instituição de ensino superior ou em curso de pós-graduação em sentido estrito, quando realizado no exterior.\n§ 1º Quando se tratar de documento oriundo de instituição estrangeira, é obrigatória a tradução oficial juramentada em português, autenticada pelo representante diplomático brasileiro do país em que foi expedido.\n§ 2º Os componentes curriculares são registrados com código e carga horária dos seus correspondentes na UFRN, com a menção de que foram aproveitados e não sendo atribuídas nota, frequência e período letivo de integralização.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 271",
+      "endereco": "Art. 271, caput",
+      "texto": "O requerimento do interessado, solicitando aproveitamento de estudos, deverá ser instruído com:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 271, I",
+      "texto": "histórico escolar atualizado, no qual constem os componentes curriculares cursados com suas respectivas cargas horárias e resultados obtidos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 271, II",
+      "texto": "programa dos componentes curriculares cursados com aprovação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 271, III",
+      "texto": "prova de autorização ou reconhecimento do curso, quando realizado no Brasil; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 271, IV",
+      "texto": "documento emitido por órgão competente, do país de origem, que comprove ser estudo em curso de graduação de instituição de ensino superior ou em curso de pós-graduação em sentido estrito, quando realizado no exterior.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 271, §1º",
+      "texto": "Quando se tratar de documento oriundo de instituição estrangeira, é obrigatória a tradução oficial juramentada em português, autenticada pelo representante diplomático brasileiro do país em que foi expedido.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 271, §2º",
+      "texto": "Os componentes curriculares são registrados com código e carga horária dos seus correspondentes na UFRN, com a menção de que foram aproveitados e não sendo atribuídas nota, frequência e período letivo de integralização.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-271",
+  "anterior": 270,
+  "proximo": 272
+}

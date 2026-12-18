@@ -1,0 +1,30 @@
+{
+  "numero": 278,
+  "rotulo": "Art. 278",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO IV - 15.4. DA DISPENSA DE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 278. Não pode haver dispensa de um componente curricular no qual o estudante tenha sido reprovado, tenha trancado matrícula ou esteja matriculado, tanto no próprio componente curricular quanto em componente curricular equivalente.\nParágrafo único. Admite-se o pedido de dispensa de um componente curricular no qual o estudante esteja matriculado caso o discente esteja no seu primeiro período no curso e o componente curricular seja previsto para o primeiro nível da estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 278",
+      "endereco": "Art. 278, caput",
+      "texto": "Não pode haver dispensa de um componente curricular no qual o estudante tenha sido reprovado, tenha trancado matrícula ou esteja matriculado, tanto no próprio componente curricular quanto em componente curricular equivalente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 278, parágrafo único",
+      "texto": "Admite-se o pedido de dispensa de um componente curricular no qual o estudante esteja matriculado caso o discente esteja no seu primeiro período no curso e o componente curricular seja previsto para o primeiro nível da estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-278",
+  "anterior": 277,
+  "proximo": 279
+}

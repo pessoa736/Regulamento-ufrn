@@ -1,0 +1,44 @@
+{
+  "numero": 9,
+  "rotulo": "Art. 9º",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - 3.1. DA CARACTERIZAÇÃO DOS CURSOS"
+  },
+  "texto": "Art. 9º Quanto ao grau concedido, os cursos podem ser de bacharelado, licenciatura ou tecnologia.\n§ 1º O bacharelado é um curso superior generalista, de formação científica ou humanística, que confere ao diplomado competências em determinado campo do saber para o exercício de atividade profissional, acadêmica ou cultural, concedendo o grau de bacharel ou, quando houver legislação específica que assim o determine, o título específico relacionado à formação.\n§ 2º A licenciatura é um curso superior que confere ao diplomado competências para atuar como professor na educação básica, com o grau de licenciado.\n§ 3º Os cursos superiores de tecnologia dão formação especializada em áreas científicas e tecnológicas, que conferem ao diplomado competências para atuar em áreas profissionais específicas, caracterizadas por eixos tecnológicos, com o grau de tecnólogo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 9º",
+      "endereco": "Art. 9º, caput",
+      "texto": "Quanto ao grau concedido, os cursos podem ser de bacharelado, licenciatura ou tecnologia.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 9º, §1º",
+      "texto": "O bacharelado é um curso superior generalista, de formação científica ou humanística, que confere ao diplomado competências em determinado campo do saber para o exercício de atividade profissional, acadêmica ou cultural, concedendo o grau de bacharel ou, quando houver legislação específica que assim o determine, o título específico relacionado à formação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 9º, §2º",
+      "texto": "A licenciatura é um curso superior que confere ao diplomado competências para atuar como professor na educação básica, com o grau de licenciado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 9º, §3º",
+      "texto": "Os cursos superiores de tecnologia dão formação especializada em áreas científicas e tecnológicas, que conferem ao diplomado competências para atuar em áreas profissionais específicas, caracterizadas por eixos tecnológicos, com o grau de tecnólogo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-9",
+  "anterior": 8,
+  "proximo": 10
+}

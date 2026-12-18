@@ -1,0 +1,37 @@
+{
+  "numero": 43,
+  "rotulo": "Art. 43",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - 4.1. DAS RELAÇÕES ENTRE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 43. As equivalências podem ter um período letivo final de vigência, estabelecido no momento da definição da equivalência ou posteriormente, após o qual permanecerão válidos os efeitos gerados por componentes curriculares equivalentes integralizados até aquele período letivo, mas que não mais serão considerados equivalentes se a matrícula ocorrer após o prazo de vigência.\n§ 1º Uma equivalência, uma vez estabelecida, não pode ser eliminada, sendo, contudo, possível fixar o prazo de vigência para eliminar seu efeito a partir do período letivo seguinte.\n§ 2º Nenhuma alteração do período letivo final de vigência pode resultar em eliminação do efeito da equivalência que é válido para o período letivo em curso ou anterior.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 43",
+      "endereco": "Art. 43, caput",
+      "texto": "As equivalências podem ter um período letivo final de vigência, estabelecido no momento da definição da equivalência ou posteriormente, após o qual permanecerão válidos os efeitos gerados por componentes curriculares equivalentes integralizados até aquele período letivo, mas que não mais serão considerados equivalentes se a matrícula ocorrer após o prazo de vigência.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 43, §1º",
+      "texto": "Uma equivalência, uma vez estabelecida, não pode ser eliminada, sendo, contudo, possível fixar o prazo de vigência para eliminar seu efeito a partir do período letivo seguinte.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 43, §2º",
+      "texto": "Nenhuma alteração do período letivo final de vigência pode resultar em eliminação do efeito da equivalência que é válido para o período letivo em curso ou anterior.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-43",
+  "anterior": 42,
+  "proximo": 44
+}

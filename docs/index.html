@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regulamento da UFRN: consulta e API</title>
+<meta name="description" content="Consulte qualquer artigo do regulamento da graduação da UFRN ou use a API em JSON. Projeto pessoal, não oficial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#fff; --tinta:#1b1d22; --apagado:#5c616b; --linha:#c9ccd3;
+  --emenda:#1226aa; --emenda-fundo:#eaedfb; --campo:#f3f4f6;
+  --titulo:"Archivo",system-ui,sans-serif; --texto:"Literata",Georgia,serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --papel:#1a1d24; --tinta:#e7e9ee; --apagado:#a0a6b2; --linha:#3b404b;
+  --emenda:#a9b6ff; --emenda-fundo:#252c4d; --campo:#242832;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:1.0625rem/1.62 var(--texto);-webkit-text-size-adjust:100%}
+main,footer{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--emenda);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--emenda);outline-offset:2px}
+h1{font:600 1rem/1.3 var(--titulo);margin:0;padding:1.5rem 0 0}
+h2{font:700 1.5rem/1.2 var(--titulo);font-stretch:88%;margin:0 0 .75rem}
+p{max-width:40rem;margin:0 0 1rem}
+
+.pedido{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1em .28em;margin:2rem 0 1.5rem;
+  font:800 clamp(2.5rem,11vw,6rem)/1.05 var(--titulo);font-stretch:78%;letter-spacing:-.015em}
+.pedido input,.pedido select{font:inherit;font-stretch:inherit;letter-spacing:inherit;color:var(--emenda);background:none;
+  border:0;border-bottom:.07em solid var(--emenda);border-radius:0;padding:0;margin:0}
+.pedido input{width:2.1em;text-align:center;-moz-appearance:textfield}
+.pedido input::-webkit-inner-spin-button{-webkit-appearance:none}
+.pedido select{font-size:.5em;max-width:100%;padding-bottom:.1em;cursor:pointer;align-self:baseline}
+.pedido option{font-size:1rem;color:#1b1d22;background:#fff}
+
+.leitura{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;border-top:3px solid var(--tinta);padding-top:1.25rem}
+.leitura>*{min-width:0}
+.onde{font:500 .875rem/1.45 var(--titulo);color:var(--apagado);margin-bottom:1.25rem}
+.revogado{font:600 1rem/1.4 var(--titulo);border-left:6px solid var(--tinta);padding:.2rem 0 .2rem .8rem}
+.disp{margin:0 0 .85rem;max-width:42rem;overflow-wrap:break-word}
+.disp b{font:700 .97em var(--titulo)}
+.inciso{padding-left:1.4rem}.alinea{padding-left:2.8rem}
+.mudou{background:var(--emenda-fundo);padding:.6rem .8rem;margin-left:-.8rem}
+.mudou.inciso{margin-left:.6rem}
+.nota{display:block;font:500 .84rem/1.45 var(--titulo);color:var(--emenda);margin-top:.35rem}
+.passos{display:flex;gap:.6rem;margin-top:1.5rem;flex-wrap:wrap}
+button{font:600 1rem/1 var(--titulo);color:var(--tinta);background:none;border:2px solid var(--tinta);padding:.75rem 1rem;min-height:44px;cursor:pointer}
+button:hover:not(:disabled){background:var(--tinta);color:var(--papel)}
+button:disabled{opacity:.35;cursor:default}
+
+.resposta{font-family:var(--titulo)}
+.resposta h2{font-size:1.125rem}
+.rota{display:block;font:.875rem/1.5 var(--mono);overflow-wrap:anywhere;margin-bottom:.75rem}
+pre{margin:0;background:var(--campo);font:.8125rem/1.55 var(--mono);padding:1rem;overflow:auto;max-height:26rem;white-space:pre-wrap;overflow-wrap:anywhere}
+
+section{padding:3.5rem 0 0}
+.busca{display:flex;max-width:42rem;border:2px solid var(--tinta)}
+.busca input{flex:1;min-width:0;font:1.0625rem var(--titulo);color:inherit;background:none;border:0;padding:.8rem}
+.estado{font:500 .95rem var(--titulo);color:var(--apagado);margin:.75rem 0}
+.achados{list-style:none;margin:0;padding:0;max-width:42rem}
+.achados button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--linha);padding:.8rem 0;font:400 1rem/1.5 var(--texto)}
+.achados button:hover:not(:disabled){background:var(--campo);color:inherit}
+.achados b{font:700 1rem var(--titulo);display:block}
+mark{background:var(--emenda-fundo);color:var(--emenda);font-weight:600}
+dl{margin:0;max-width:46rem}
+dt{font:.9375rem/1.5 var(--mono);overflow-wrap:anywhere;border-top:1px solid var(--linha);padding-top:.7rem}
+dd{margin:.15rem 0 .8rem}
+footer{font:400 .95rem/1.55 var(--titulo);color:var(--apagado);padding-top:3rem;padding-bottom:3rem}
+@media (min-width:56rem){
+  .leitura{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:3rem}
+  .resposta{position:sticky;top:1rem;align-self:start}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Regulamento da graduação da UFRN, em JSON</h1>
+
+<form class="pedido" id="pedido">
+  <label for="num">Art.</label>
+  <input id="num" type="number" inputmode="numeric" min="1" value="114" aria-describedby="onde">
+  <select id="doc" aria-label="Documento">
+    <option value="2023">do regulamento atual</option>
+    <option value="2013">do regulamento de 2013</option>
+    <option value="2009">do regulamento de 2009</option>
+    <option value="ect">do regimento da ECT</option>
+  </select>
+</form>
+
+<div class="leitura">
+  <article aria-live="polite">
+    <p class="onde" id="onde"></p>
+    <div id="artigo"><noscript>Ative o JavaScript para consultar por aqui, ou abra os arquivos JSON direto.</noscript></div>
+    <div class="passos">
+      <button type="button" id="ant">Artigo anterior</button>
+      <button type="button" id="prox">Próximo artigo</button>
+    </div>
+  </article>
+  <div class="resposta">
+    <h2>Resposta da API</h2>
+    <a class="rota" id="rota" href="api/v1/index.json">api/v1/index.json</a>
+    <pre id="json" tabindex="0" aria-label="JSON do artigo"></pre>
+  </div>
+</div>
+
+<section>
+  <h2><label for="q">Buscar por palavra</label></h2>
+  <div class="busca"><input id="q" type="search" placeholder="trancamento, reposição, IEA" autocomplete="off"></div>
+  <p class="estado" id="estado" role="status">A busca usa o documento escolhido no topo e ignora acentos.</p>
+  <ul class="achados" id="achados"></ul>
+</section>
+
+<section>
+  <h2>Endereços</h2>
+  <p>São arquivos prontos: só leitura, sem chave e sem cadastro. Funcionam de qualquer site. Troque <code>{doc}</code> por <code>2023</code>, <code>2013</code>, <code>2009</code> ou <code>ect</code>.</p>
+  <dl>
+    <dt><a href="api/v1/index.json">api/v1/index.json</a></dt><dd>Lista os documentos, com período de vigência e situação. O campo <code>atual</code> diz qual está valendo.</dd>
+    <dt>api/v1/{doc}/index.json</dt><dd>Títulos, capítulos e seções, com os artigos de cada um.</dd>
+    <dt>api/v1/{doc}/artigos/{numero}.json</dt><dd>Um artigo, separado em caput, parágrafos, incisos e alíneas.</dd>
+    <dt>api/v1/{doc}/artigos.json</dt><dd>Todos os artigos de uma vez, cerca de 500 KB. Bom para busca.</dd>
+    <dt>api/v1/{doc}/anexos.json</dt><dd>Horários de aula e fórmulas dos índices, em Markdown. O regimento da ECT não tem.</dd>
+    <dt><a href="api/v1/alteracoes.json">api/v1/alteracoes.json</a></dt><dd>O que mudou no regulamento atual, com o texto de antes e o de depois.</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Exemplo</h2>
+  <pre id="exemplo" tabindex="0"></pre>
+</section>
+</main>
+<footer>
+  <p>Projeto pessoal, sem vínculo com a UFRN. Confira o PDF oficial antes de usar em requerimento ou recurso.</p>
+  <p><a href="https://github.com/pessoa736/Regulamento-ufrn">Código e textos no GitHub</a></p>
+</footer>
+
+<script>
+const $ = id => document.getElementById(id), API = "api/v1/";
+const TOTAL = {2023:340, 2013:365, 2009:346, ect:41};
+const AVISO = {2013:"Revogado. Valeu de 2014.1 até 2023.2.", 2009:"Revogado. Valeu de 2010.1 até 2013.2."};
+const cache = {};
+let atual = null, pedido = 0;
+
+function el(tag, classe, texto) {
+  const e = document.createElement(tag);
+  if (classe) e.className = classe;
+  if (texto != null) e.textContent = texto;
+  return e;
+}
+
+async function abrir(doc, n, rolar) {
+  const vez = ++pedido, caixa = $("artigo");
+  $("doc").value = doc; $("num").max = TOTAL[doc]; $("num").value = n;
+  if (!(Number.isInteger(n) && n >= 1 && n <= TOTAL[doc])) {
+    atual = null;
+    $("onde").textContent = ""; $("json").textContent = "";
+    caixa.replaceChildren(el("p", "", `Este documento vai do artigo 1 ao ${TOTAL[doc]}. Escolha um número nesse intervalo.`));
+    $("ant").disabled = $("prox").disabled = true;
+    return;
+  }
+  const rota = `${API}${doc}/artigos/${n}.json`;
+  $("rota").href = $("rota").textContent = rota;
+  let a;
+  try {
+    const r = await fetch(rota);
+    if (!r.ok) throw 0;
+    a = await r.json();
+  } catch {
+    if (vez === pedido) caixa.replaceChildren(el("p", "", "O artigo não carregou. Verifique a conexão e tente de novo."));
+    return;
+  }
+  if (vez !== pedido) return;
+  atual = a;
+  $("onde").textContent = Object.values(a.contexto).join(" / ");
+  const partes = [];
+  if (AVISO[doc]) partes.push(el("p", "revogado", AVISO[doc]));
+  for (const d of a.dispositivos) {
+    const p = el("p", `disp ${d.tipo}${d.nota ? " mudou" : ""}`);
+    if (d.tipo === "excluido") {
+      const s = el("s", "", d.rotulo); p.append(s);
+    } else {
+      p.append(el("b", "", d.rotulo + (d.tipo === "inciso" ? " -" : "")), " " + d.texto);
+    }
+    if (d.nota) p.append(el("span", "nota", d.nota));
+    partes.push(p);
+  }
+  caixa.replaceChildren(...partes);
+  $("json").textContent = JSON.stringify(a, null, 2); $("json").scrollTop = 0;
+  $("ant").disabled = !a.anterior; $("prox").disabled = !a.proximo;
+  history.replaceState(null, "", `#${doc}/${n}`);
+  if (rolar) $("pedido").scrollIntoView({block:"start"});
+}
+
+const simples = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+async function buscar() {
+  const q = $("q").value.trim(), doc = $("doc").value, lista = $("achados");
+  if (simples(q).length < 3) {
+    lista.replaceChildren();
+    $("estado").textContent = q ? "Digite pelo menos 3 letras." : "A busca usa o documento escolhido no topo e ignora acentos.";
+    return;
+  }
+  try {
+    cache[doc] ??= (await (await fetch(`${API}${doc}/artigos.json`)).json())
+      .map(a => ({...a, texto: a.texto.normalize("NFC"), chave: simples(a.texto)}));
+  } catch { $("estado").textContent = "A busca não carregou. Verifique a conexão e tente de novo."; return; }
+  if (q !== $("q").value.trim() || doc !== $("doc").value) return;
+  const k = simples(q), achou = cache[doc].filter(a => a.chave.includes(k));
+  $("estado").textContent = achou.length
+    ? `${achou.length} ${achou.length > 1 ? "artigos" : "artigo"} com “${q}”${achou.length > 40 ? ", mostrando os 40 primeiros" : ""}.`
+    : `Nenhum artigo com “${q}”. Tente só o começo da palavra.`;
+  lista.replaceChildren(...achou.slice(0, 40).map(a => {
+    const i = a.chave.indexOf(k), de = Math.max(0, i - 60), b = el("button"), li = el("li");
+    b.type = "button";
+    b.append(el("b", "", a.rotulo), (de ? "…" + a.texto.slice(de, i) : a.texto.slice(0, i).replace(/^Art\.? ?\d+º?\.? ?/, "")), el("mark", "", a.texto.slice(i, i + k.length)),
+      a.texto.slice(i + k.length, i + k.length + 110) + "…");
+    b.onclick = () => abrir(doc, a.numero, true);
+    li.append(b);
+    return li;
+  }));
+}
+
+let espera;
+$("pedido").onsubmit = e => { e.preventDefault(); abrir($("doc").value, $("num").valueAsNumber); $("num").blur(); };
+$("num").oninput = () => { clearTimeout(espera); espera = setTimeout(() => { if ($("num").value) abrir($("doc").value, $("num").valueAsNumber); }, 250); };
+$("doc").onchange = () => { abrir($("doc").value, Math.min($("num").valueAsNumber || 1, TOTAL[$("doc").value])); buscar(); };
+$("q").oninput = () => { clearTimeout(espera); espera = setTimeout(buscar, 200); };
+$("ant").onclick = () => atual?.anterior && abrir(atual.documento, atual.anterior, true);
+$("prox").onclick = () => atual?.proximo && abrir(atual.documento, atual.proximo, true);
+function daURL() {
+  const m = location.hash.match(/^#(2023|2013|2009|ect)\/(\d+)$/);
+  abrir(m ? m[1] : "2023", m ? +m[2] : 114);
+}
+addEventListener("hashchange", daURL);
+$("exemplo").textContent = `const base = "${new URL(API, location.href.split("#")[0])}";
+const artigo = await fetch(base + "2023/artigos/114.json").then(r => r.json());
+
+console.log(artigo.rotulo);             // Art. 114
+console.log(artigo.contexto.titulo);    // TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM
+for (const d of artigo.dispositivos) {
+  console.log(d.endereco, d.texto);
+}`;
+daURL();
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "numero": 25,
+  "rotulo": "Art. 25",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO V - 3.5. DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 25. A carga horária a ser cumprida exclusivamente através de componentes curriculares optativos em toda estrutura curricular não pode ser inferior a 10% (dez por cento) da carga horária total da estrutura curricular.\n§ 1º Na estrutura curricular, o conjunto de componentes optativos dentre os quais o estudante pode escolher deve ter uma carga horária somada pelo menos 50% superior à carga horária mínima a ser cumprida.\n§ 2º O curso pode fracionar a carga horária optativa exigida, estabelecendo grupos de componentes curriculares optativos e determinando o cumprimento de uma carga horária mínima e, opcionalmente, máxima dentre os componentes do grupo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 25",
+      "endereco": "Art. 25, caput",
+      "texto": "A carga horária a ser cumprida exclusivamente através de componentes curriculares optativos em toda estrutura curricular não pode ser inferior a 10% (dez por cento) da carga horária total da estrutura curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 25, §1º",
+      "texto": "Na estrutura curricular, o conjunto de componentes optativos dentre os quais o estudante pode escolher deve ter uma carga horária somada pelo menos 50% superior à carga horária mínima a ser cumprida.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 25, §2º",
+      "texto": "O curso pode fracionar a carga horária optativa exigida, estabelecendo grupos de componentes curriculares optativos e determinando o cumprimento de uma carga horária mínima e, opcionalmente, máxima dentre os componentes do grupo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-25",
+  "anterior": 24,
+  "proximo": 26
+}

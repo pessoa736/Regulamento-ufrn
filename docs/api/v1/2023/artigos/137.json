@@ -1,0 +1,37 @@
+{
+  "numero": 137,
+  "rotulo": "Art. 137",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO III - DO REINGRESSO ESPECÍFICO"
+  },
+  "texto": "Art. 137. O Reingresso Específico é um processo seletivo próprio que permite aos egressos de curso de formação generalista ingressarem em curso de formação associada a ele vinculado, conforme art. 5º, §2º.\n§1º O curso que admitir a forma de ingresso prevista no caput, deverá definir por meio de Resolução aprovada em seu Colegiado o curso ou os cursos de formação generalista que lhes devem ser associados.\n§2º O Processo Seletivo para Reingresso Específico é disciplinado por edital publicado pela PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 137",
+      "endereco": "Art. 137, caput",
+      "texto": "O Reingresso Específico é um processo seletivo próprio que permite aos egressos de curso de formação generalista ingressarem em curso de formação associada a ele vinculado, conforme art. 5º, §2º.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 137, §1º",
+      "texto": "O curso que admitir a forma de ingresso prevista no caput, deverá definir por meio de Resolução aprovada em seu Colegiado o curso ou os cursos de formação generalista que lhes devem ser associados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 137, §2º",
+      "texto": "O Processo Seletivo para Reingresso Específico é disciplinado por edital publicado pela PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-137",
+  "anterior": 136,
+  "proximo": 138
+}

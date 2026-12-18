@@ -1,0 +1,23 @@
+{
+  "numero": 288,
+  "rotulo": "Art. 288",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VII - 15.7. DO TRANCAMENTO DE MATRÍCULA"
+  },
+  "texto": "Art. 288. Só é permitido trancamento de matrícula uma única vez no mesmo componente curricular, em períodos letivos consecutivos ou não.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 288",
+      "endereco": "Art. 288, caput",
+      "texto": "Só é permitido trancamento de matrícula uma única vez no mesmo componente curricular, em períodos letivos consecutivos ou não.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-288",
+  "anterior": 287,
+  "proximo": 289
+}

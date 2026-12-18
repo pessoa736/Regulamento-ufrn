@@ -1,0 +1,73 @@
+{
+  "numero": 86,
+  "rotulo": "Art. 86",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO VI - DAS ATIVIDADES COMPLEMENTARES"
+  },
+  "texto": "Art. 86. As atividades complementares constituem um conjunto de estratégias didático-pedagógicas que permitem, no âmbito do currículo, a articulação entre teoria e prática e a complementação dos saberes e habilidades necessários, a serem desenvolvidas durante o período de formação do estudante.\n§ 1º São consideradas atividades complementares:\nI - atividades de iniciação à docência;\nII - atividades de iniciação à pesquisa;\nIII - atividades de extensão;\nIV - produção técnica ou científica;\nV - outras atividades estabelecidas pelo projeto pedagógico de cada curso.\n§ 2º A normatização das atividades complementares é de competência do respectivo órgão que as coordena.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 86",
+      "endereco": "Art. 86, caput",
+      "texto": "As atividades complementares constituem um conjunto de estratégias didático-pedagógicas que permitem, no âmbito do currículo, a articulação entre teoria e prática e a complementação dos saberes e habilidades necessários, a serem desenvolvidas durante o período de formação do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 86, §1º",
+      "texto": "São consideradas atividades complementares:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 86, §1º, I",
+      "texto": "atividades de iniciação à docência;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 86, §1º, II",
+      "texto": "atividades de iniciação à pesquisa;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 86, §1º, III",
+      "texto": "atividades de extensão;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 86, §1º, IV",
+      "texto": "produção técnica ou científica;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 86, §1º, V",
+      "texto": "outras atividades estabelecidas pelo projeto pedagógico de cada curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 86, §2º",
+      "texto": "A normatização das atividades complementares é de competência do respectivo órgão que as coordena.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-86",
+  "anterior": 85,
+  "proximo": 87
+}

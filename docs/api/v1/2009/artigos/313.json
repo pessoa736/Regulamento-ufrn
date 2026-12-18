@@ -1,0 +1,44 @@
+{
+  "numero": 313,
+  "rotulo": "Art. 313",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO II - DO CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 313. Caracteriza-se abandono de curso por parte do aluno quando, em um período letivo regular no qual o programa não esteja trancado, ocorrer uma das seguintes situações:\nI - a não efetivação de matrícula, tal como descrito no Artigo 202 e parágrafos;\nII - o trancamento de matrícula ou reprovação em todos os componentes curriculares nos quais o aluno esteja matriculado, sem que haja trancamento de programa a posteriori conforme previsto no Artigo 264.\nParágrafo único. O abandono de curso acarreta cancelamento de programa no período letivo regular em que ele for caracterizado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 313",
+      "endereco": "Art. 313, caput",
+      "texto": "Caracteriza-se abandono de curso por parte do aluno quando, em um período letivo regular no qual o programa não esteja trancado, ocorrer uma das seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 313, I",
+      "texto": "a não efetivação de matrícula, tal como descrito no Artigo 202 e parágrafos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 313, II",
+      "texto": "o trancamento de matrícula ou reprovação em todos os componentes curriculares nos quais o aluno esteja matriculado, sem que haja trancamento de programa a posteriori conforme previsto no Artigo 264.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 313, parágrafo único",
+      "texto": "O abandono de curso acarreta cancelamento de programa no período letivo regular em que ele for caracterizado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-313",
+  "anterior": 312,
+  "proximo": 314
+}

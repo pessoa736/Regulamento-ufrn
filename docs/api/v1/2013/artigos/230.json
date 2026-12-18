@@ -1,0 +1,23 @@
+{
+  "numero": 230,
+  "rotulo": "Art. 230",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO VIII - 14.8. DO PROCESSAMENTO"
+  },
+  "texto": "Art. 230. Em período definido no Calendário Universitário, efetua-se o processamento eletrônico das matrículas dos estudantes, de acordo com os critérios de preenchimento de vagas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 230",
+      "endereco": "Art. 230, caput",
+      "texto": "Em período definido no Calendário Universitário, efetua-se o processamento eletrônico das matrículas dos estudantes, de acordo com os critérios de preenchimento de vagas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-230",
+  "anterior": 229,
+  "proximo": 231
+}

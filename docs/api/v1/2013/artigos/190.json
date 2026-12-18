@@ -1,0 +1,52 @@
+{
+  "numero": 190,
+  "rotulo": "Art. 190",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 12.2. DO ALUNO ESPECIAL EM MOBILIDADE",
+    "secao": "Seção II - 12.2.2. DA MOBILIDADE INTERNA"
+  },
+  "texto": "Art. 190. Entende-se por mobilidade interna a permissão para que estudante vinculado a um curso de um campus da UFRN possa se matricular em componentes curriculares de curso que confira título e habilitação iguais ao primeiro em outro campus da instituição, inserindo-se em uma das seguintes situações:\nI – mobilidade interna compulsória: quando o estudante servidor público, ocupante de cargo efetivo, for realizar estágio ou treinamento, ou for transferido temporariamente ou for posto à disposição de outros órgãos por tempo determinado, acarretando mudança de endereço em cidades diferentes; ou\nII – mobilidade interna voluntária: quando o estudante for selecionado pelo seu curso no campus de origem para ocupação de vagas, destinadas à mobilidade interna, abertas pelo outro curso no campus de destino, por no máximo três períodos letivos regulares.\n§ 1º A mobilidade interna não se aplica a cursos na modalidade a distância.\n§2º O estudante em mobilidade interna é considerado como aluno especial com relação ao curso no campus de destino, enquanto no curso do campus original é tratado como estudante com permissão para cursar disciplinas em mobilidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 190",
+      "endereco": "Art. 190, caput",
+      "texto": "Entende-se por mobilidade interna a permissão para que estudante vinculado a um curso de um campus da UFRN possa se matricular em componentes curriculares de curso que confira título e habilitação iguais ao primeiro em outro campus da instituição, inserindo-se em uma das seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 190, I",
+      "texto": "mobilidade interna compulsória: quando o estudante servidor público, ocupante de cargo efetivo, for realizar estágio ou treinamento, ou for transferido temporariamente ou for posto à disposição de outros órgãos por tempo determinado, acarretando mudança de endereço em cidades diferentes; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 190, II",
+      "texto": "mobilidade interna voluntária: quando o estudante for selecionado pelo seu curso no campus de origem para ocupação de vagas, destinadas à mobilidade interna, abertas pelo outro curso no campus de destino, por no máximo três períodos letivos regulares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 190, §1º",
+      "texto": "A mobilidade interna não se aplica a cursos na modalidade a distância.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 190, §2º",
+      "texto": "O estudante em mobilidade interna é considerado como aluno especial com relação ao curso no campus de destino, enquanto no curso do campus original é tratado como estudante com permissão para cursar disciplinas em mobilidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-190",
+  "anterior": 189,
+  "proximo": 191
+}

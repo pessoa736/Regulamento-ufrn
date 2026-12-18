@@ -1,0 +1,65 @@
+{
+  "numero": 20,
+  "rotulo": "Art. 20",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - DA CRIAÇÃO, DA SUSPENSÃO E DA EXTINÇÃO"
+  },
+  "texto": "Art. 20. Um curso, habilitação, ênfase ou turno de funcionamento é considerado:\nI - ativos: quando estão em funcionamento regular, tendo oferecido vagas iniciais de ingresso em algum dos dois últimos anos ou possuem alunos ativos;\nII - suspensos: quando deixaram de oferecer vagas iniciais e não possuem estudante ativo no ano de referência da suspensão, mas podem ser reativados a critério da instituição;\nIII - em extinção: quando estão em processo de desativação, não tendo disponibilizado vagas iniciais nos dois últimos anos, mantendo apenas atividades acadêmicas que proporcionem a conclusão para os estudantes ativos nele cadastrados; ou\nIV - extintos: quando não oferecem novas vagas para qualquer processo seletivo, não possuem estudante ativo cadastrado e não serão reativados.\n§1º A situação prevista no inciso II somente será aplicada a cursos que não possuem oferta regular.\n§2º O curso em situação de extinção passará à situação de extinto a partir do momento em que não existam mais estudantes ativos nele cadastrados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 20",
+      "endereco": "Art. 20, caput",
+      "texto": "Um curso, habilitação, ênfase ou turno de funcionamento é considerado:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 20, I",
+      "texto": "ativos: quando estão em funcionamento regular, tendo oferecido vagas iniciais de ingresso em algum dos dois últimos anos ou possuem alunos ativos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 20, II",
+      "texto": "suspensos: quando deixaram de oferecer vagas iniciais e não possuem estudante ativo no ano de referência da suspensão, mas podem ser reativados a critério da instituição;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 20, III",
+      "texto": "em extinção: quando estão em processo de desativação, não tendo disponibilizado vagas iniciais nos dois últimos anos, mantendo apenas atividades acadêmicas que proporcionem a conclusão para os estudantes ativos nele cadastrados; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 20, IV",
+      "texto": "extintos: quando não oferecem novas vagas para qualquer processo seletivo, não possuem estudante ativo cadastrado e não serão reativados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 20, §1º",
+      "texto": "A situação prevista no inciso II somente será aplicada a cursos que não possuem oferta regular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 20, §2º",
+      "texto": "O curso em situação de extinção passará à situação de extinto a partir do momento em que não existam mais estudantes ativos nele cadastrados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-20",
+  "anterior": 19,
+  "proximo": 21
+}

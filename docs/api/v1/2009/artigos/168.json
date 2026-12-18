@@ -1,0 +1,24 @@
+{
+  "numero": 168,
+  "rotulo": "Art. 168",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO VII - DA REOPÇÃO"
+  },
+  "texto": "Art. 168. Cabe à COMPERVE a execução do processo seletivo de reopção.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 168",
+      "endereco": "Art. 168, caput",
+      "texto": "Cabe à COMPERVE a execução do processo seletivo de reopção.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-168",
+  "anterior": 167,
+  "proximo": 169
+}

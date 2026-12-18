@@ -1,0 +1,24 @@
+{
+  "numero": 236,
+  "rotulo": "Art. 236",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO IV - DA VALIDAÇÃO DE ATIVIDADES ACADÊMICAS ESPECÍFICAS"
+  },
+  "texto": "Art. 236. A validação de atividade acadêmica específica implica o reconhecimento do cumprimento da mesma pelo aluno, proporcionando-lhe o direito ao registro e contabilização da carga horária.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 236",
+      "endereco": "Art. 236, caput",
+      "texto": "A validação de atividade acadêmica específica implica o reconhecimento do cumprimento da mesma pelo aluno, proporcionando-lhe o direito ao registro e contabilização da carga horária.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-236",
+  "anterior": 235,
+  "proximo": 237
+}

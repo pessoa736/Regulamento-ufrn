@@ -1,0 +1,45 @@
+{
+  "numero": 216,
+  "rotulo": "Art. 216",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - 14.4. DA CRIAÇÃO DE TURMAS",
+    "secao": "Seção I - 14.4.1. DAS TURMAS DE REPOSIÇÃO"
+  },
+  "texto": "Art. 216. A turma de reposição se destina a facilitar o processo de ensino-aprendizagem para grupos de estudantes que já cursaram, sem sucesso, uma turma regular do componente curricular.\n§ 1º Turmas de reposição podem ser abertas tanto nos períodos letivos regulares quanto nos períodos letivos especiais de férias.\n§ 2º Só pode existir turma de reposição com pelo menos 5 (cinco) estudantes matriculados, devendo, em caso contrário, a turma ser fechada ou convertida em turma regular.\n§ 3º Em um período letivo regular no qual um componente curricular obrigatório deve necessariamente ser oferecido para algum curso/matriz curricular, só pode ser aberta turma de reposição desse componente caso também seja aberta ao menos uma turma regular do mesmo componente no turno previsto para aquele curso/matriz curricular, com número de vagas igual ou superior às vagas iniciais oferecidas pelo curso/matriz curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 216",
+      "endereco": "Art. 216, caput",
+      "texto": "A turma de reposição se destina a facilitar o processo de ensino-aprendizagem para grupos de estudantes que já cursaram, sem sucesso, uma turma regular do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 216, §1º",
+      "texto": "Turmas de reposição podem ser abertas tanto nos períodos letivos regulares quanto nos períodos letivos especiais de férias.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 216, §2º",
+      "texto": "Só pode existir turma de reposição com pelo menos 5 (cinco) estudantes matriculados, devendo, em caso contrário, a turma ser fechada ou convertida em turma regular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 216, §3º",
+      "texto": "Em um período letivo regular no qual um componente curricular obrigatório deve necessariamente ser oferecido para algum curso/matriz curricular, só pode ser aberta turma de reposição desse componente caso também seja aberta ao menos uma turma regular do mesmo componente no turno previsto para aquele curso/matriz curricular, com número de vagas igual ou superior às vagas iniciais oferecidas pelo curso/matriz curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-216",
+  "anterior": 215,
+  "proximo": 217
+}

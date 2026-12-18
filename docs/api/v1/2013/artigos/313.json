@@ -1,0 +1,30 @@
+{
+  "numero": 313,
+  "rotulo": "Art. 313",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XIV - 15.14. DA RETIFICAÇÃO DE REGISTROS"
+  },
+  "texto": "Art. 313. A retificação de registros acadêmicos, relativos ao desempenho do estudante em componentes curriculares, somente pode ocorrer quando constatada divergência entre os assentamentos oficiais ou erros do professor responsável.\nParágrafo único. Cabe ao professor responsável pela turma, com a concordância do chefe do departamento ou diretor da unidade acadêmica especializada, requerer a retificação pretendida à PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 313",
+      "endereco": "Art. 313, caput",
+      "texto": "A retificação de registros acadêmicos, relativos ao desempenho do estudante em componentes curriculares, somente pode ocorrer quando constatada divergência entre os assentamentos oficiais ou erros do professor responsável.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 313, parágrafo único",
+      "texto": "Cabe ao professor responsável pela turma, com a concordância do chefe do departamento ou diretor da unidade acadêmica especializada, requerer a retificação pretendida à PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-313",
+  "anterior": 312,
+  "proximo": 314
+}

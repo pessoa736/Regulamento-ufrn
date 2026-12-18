@@ -1,0 +1,61 @@
+{
+  "numero": 175,
+  "rotulo": "Art. 175",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO III - DO ALUNO EM MOBILIDADE ACADÊMICA",
+    "secao": "Seção I - Da mobilidade interna"
+  },
+  "texto": "Art. 175. A mobilidade interna voluntária deve ser solicitada pelo interessado à coordenação do curso de origem, no prazo estabelecido no Calendário Universitário, mediante apresentação dos seguintes documentos:\nI - requerimento com justificativa; e\nII - plano de estudos informando o número de períodos letivos que pretende cursar na unidade de destino.\n§ 1º O estudante somente pode cursar componentes curriculares por meio da mobilidade interna voluntária por, no máximo, 3 (três) períodos letivos regulares.\n§ 2º Após análise e inserção de parecer, a coordenação do curso de origem deve encaminhar o processo para a coordenação do curso de destino.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 175",
+      "endereco": "Art. 175, caput",
+      "texto": "A mobilidade interna voluntária deve ser solicitada pelo interessado à coordenação do curso de origem, no prazo estabelecido no Calendário Universitário, mediante apresentação dos seguintes documentos:",
+      "nota": "Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 175, I",
+      "texto": "requerimento com justificativa; e",
+      "nota": "Incluídos pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 175, II",
+      "texto": "plano de estudos informando o número de períodos letivos que pretende cursar na unidade de destino.",
+      "nota": "Incluídos pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "excluido",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 175, parágrafo único",
+      "texto": null,
+      "nota": "Excluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 175, §1º",
+      "texto": "O estudante somente pode cursar componentes curriculares por meio da mobilidade interna voluntária por, no máximo, 3 (três) períodos letivos regulares.",
+      "nota": "Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 175, §2º",
+      "texto": "Após análise e inserção de parecer, a coordenação do curso de origem deve encaminhar o processo para a coordenação do curso de destino.",
+      "nota": "Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-175",
+  "anterior": 174,
+  "proximo": 176
+}

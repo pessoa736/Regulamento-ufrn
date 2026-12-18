@@ -1,0 +1,23 @@
+{
+  "numero": 149,
+  "rotulo": "Art. 149",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 149. Compete à PROGRAD providenciar a tramitação da documentação pertinente à transferência compulsória entre as instituições de ensino superior, de acordo com a legislação vigente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 149",
+      "endereco": "Art. 149, caput",
+      "texto": "Compete à PROGRAD providenciar a tramitação da documentação pertinente à transferência compulsória entre as instituições de ensino superior, de acordo com a legislação vigente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-149",
+  "anterior": 148,
+  "proximo": 150
+}

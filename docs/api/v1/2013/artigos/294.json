@@ -1,0 +1,58 @@
+{
+  "numero": 294,
+  "rotulo": "Art. 294",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VIII - 15.8. DA SUSPENSÃO DE PROGRAMA"
+  },
+  "texto": "Art. 294. A suspensão de programa referente a um período letivo regular também pode ser solicitada a posteriori, desde que as seguintes condições sejam todas satisfeitas:\nI – o estudante não conseguiu adicionar nenhuma carga horária ao seu processo de integralização curricular no período, em razão de insucesso em todos os componentes curriculares nos quais se matriculou;\nII – em ao menos um dos componentes curriculares no qual estava matriculado, o estudante satisfez tanto o critério de assiduidade quanto obteve média final maior que 0 (zero);\nIII – o limite máximo para suspensões previsto no § 1º do artigo 290 é observado; e\nIV – o pedido de suspensão de programa a posteriori é feito no período determinado no Calendário Universitário.\nParágrafo único. A matrícula no período letivo em ao menos uma atividade acadêmica que não forma turma e cuja matrícula é feita pela coordenação elimina a exigência de cumprimento da condição do inciso II do caput deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 294",
+      "endereco": "Art. 294, caput",
+      "texto": "A suspensão de programa referente a um período letivo regular também pode ser solicitada a posteriori, desde que as seguintes condições sejam todas satisfeitas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 294, I",
+      "texto": "o estudante não conseguiu adicionar nenhuma carga horária ao seu processo de integralização curricular no período, em razão de insucesso em todos os componentes curriculares nos quais se matriculou;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 294, II",
+      "texto": "em ao menos um dos componentes curriculares no qual estava matriculado, o estudante satisfez tanto o critério de assiduidade quanto obteve média final maior que 0 (zero);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 294, III",
+      "texto": "o limite máximo para suspensões previsto no § 1º do artigo 290 é observado; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 294, IV",
+      "texto": "o pedido de suspensão de programa a posteriori é feito no período determinado no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 294, parágrafo único",
+      "texto": "A matrícula no período letivo em ao menos uma atividade acadêmica que não forma turma e cuja matrícula é feita pela coordenação elimina a exigência de cumprimento da condição do inciso II do caput deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-294",
+  "anterior": 293,
+  "proximo": 295
+}

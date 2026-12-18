@@ -1,0 +1,30 @@
+{
+  "numero": 236,
+  "rotulo": "Art. 236",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - DO PERÍODO LETIVO ESPECIAL DE FÉRIAS"
+  },
+  "texto": "Art. 236. Cada estudante pode solicitar matrícula em até 2 (dois) componentes curriculares por período letivo especial de férias.\nParágrafo único. Não é permitido o trancamento de matrícula em turma no período letivo especial de férias.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 236",
+      "endereco": "Art. 236, caput",
+      "texto": "Cada estudante pode solicitar matrícula em até 2 (dois) componentes curriculares por período letivo especial de férias.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 236, parágrafo único",
+      "texto": "Não é permitido o trancamento de matrícula em turma no período letivo especial de férias.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-236",
+  "anterior": 235,
+  "proximo": 237
+}

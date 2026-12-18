@@ -1,0 +1,24 @@
+{
+  "numero": 167,
+  "rotulo": "Art. 167",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO VII - DA REOPÇÃO"
+  },
+  "texto": "Art. 167. As normas de reopção, válidas apenas para o ano a que se referem, são definidas por edital publicado pelo DAE/PROGRAD específico para este fim.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 167",
+      "endereco": "Art. 167, caput",
+      "texto": "As normas de reopção, válidas apenas para o ano a que se referem, são definidas por edital publicado pelo DAE/PROGRAD específico para este fim.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-167",
+  "anterior": 166,
+  "proximo": 168
+}

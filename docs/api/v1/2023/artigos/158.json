@@ -1,0 +1,50 @@
+{
+  "numero": 158,
+  "rotulo": "Art. 158",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IX - DA OFERTA DE VAGAS"
+  },
+  "texto": "Art. 158. A oferta de vagas residuais será definida em norma específica.\n§1º Entende-se por vagas residuais as vagas geradas por cancelamentos de programa, nos termos do art. 294, e as vagas não ocupadas no processo seletivo referente à forma principal de ingresso no curso.\n§2º Os cancelamentos de curso por decurso de prazo não geram vagas residuais.\n§3º Somente serão consideradas as vagas resultantes de cancelamentos de estudantes que ingressaram por meio da forma principal de ingresso no curso.\n§4º As vagas resultantes de cancelamentos de estudantes no primeiro período letivo do curso que foram repostas com candidatos oriundos do cadastro de reserva não são consideradas vagas residuais.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 158",
+      "endereco": "Art. 158, caput",
+      "texto": "A oferta de vagas residuais será definida em norma específica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 158, §1º",
+      "texto": "Entende-se por vagas residuais as vagas geradas por cancelamentos de programa, nos termos do art. 294, e as vagas não ocupadas no processo seletivo referente à forma principal de ingresso no curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 158, §2º",
+      "texto": "Os cancelamentos de curso por decurso de prazo não geram vagas residuais.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 158, §3º",
+      "texto": "Somente serão consideradas as vagas resultantes de cancelamentos de estudantes que ingressaram por meio da forma principal de ingresso no curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 158, §4º",
+      "texto": "As vagas resultantes de cancelamentos de estudantes no primeiro período letivo do curso que foram repostas com candidatos oriundos do cadastro de reserva não são consideradas vagas residuais.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/09-oferta-de-vagas.md#art-158",
+  "anterior": 157,
+  "proximo": 159
+}

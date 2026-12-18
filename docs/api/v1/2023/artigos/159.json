@@ -1,0 +1,64 @@
+{
+  "numero": 159,
+  "rotulo": "Art. 159",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IX - DA OFERTA DE VAGAS"
+  },
+  "texto": "Art. 159. A proposta de alteração nas vagas iniciais para os cursos de graduação de oferta regular deve seguir os seguintes trâmites:\nI - ser aprovada pelo colegiado do curso;\nII - ser submetida à apreciação das plenárias de departamentos ou unidades acadêmicas especializadas que ofertam turmas aos cursos para se pronunciarem acerca dos recursos humanos disponíveis;\nIII - ser submetida à apreciação do conselho da unidade ao qual o curso é vinculado, que emitirá parecer sobre a nova demanda;\nIV - ser analisada pela PROGRAD e, posteriormente, deliberada pelo CONSEPE.\n§1º A aprovação da proposta de alteração de vagas de que trata o caput deste artigo implica ajuste do Projeto Pedagógico de Curso, conforme art. 25.\n§2º Somente podem alterar as vagas iniciais os cursos legalmente reconhecidos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 159",
+      "endereco": "Art. 159, caput",
+      "texto": "A proposta de alteração nas vagas iniciais para os cursos de graduação de oferta regular deve seguir os seguintes trâmites:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 159, I",
+      "texto": "ser aprovada pelo colegiado do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 159, II",
+      "texto": "ser submetida à apreciação das plenárias de departamentos ou unidades acadêmicas especializadas que ofertam turmas aos cursos para se pronunciarem acerca dos recursos humanos disponíveis;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 159, III",
+      "texto": "ser submetida à apreciação do conselho da unidade ao qual o curso é vinculado, que emitirá parecer sobre a nova demanda;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 159, IV",
+      "texto": "ser analisada pela PROGRAD e, posteriormente, deliberada pelo CONSEPE.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 159, §1º",
+      "texto": "A aprovação da proposta de alteração de vagas de que trata o caput deste artigo implica ajuste do Projeto Pedagógico de Curso, conforme art. 25.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 159, §2º",
+      "texto": "Somente podem alterar as vagas iniciais os cursos legalmente reconhecidos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/09-oferta-de-vagas.md#art-159",
+  "anterior": 158,
+  "proximo": 160
+}

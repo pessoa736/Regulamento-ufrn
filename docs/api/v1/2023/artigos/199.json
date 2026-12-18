@@ -1,0 +1,51 @@
+{
+  "numero": 199,
+  "rotulo": "Art. 199",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - DA TURMA ESPECÍFICA"
+  },
+  "texto": "Art. 199. A turma específica é uma turma de caráter especial ofertada para atendimento de demanda de estudantes que, por algum impedimento ou situação excepcional, não possam solicitar matrícula em uma turma regular.\n§1º A turma específica deve seguir todas as premissas e os requisitos de uma turma regular, com exceção da exigência de fixação de horário, sendo necessário o cumprimento da carga horária total do componente curricular.\n§2º A turma específica é solicitada pelo estudante à unidade acadêmica de vinculação do componente curricular, por meio do sistema de gestão acadêmica, no prazo estabelecido no Calendário Universitário.\n§3º A unidade acadêmica de vinculação do componente curricular deve dar preferência, sempre que possível, ao atendimento do pleito por meio da abertura de turma regular.\n§4º A abertura de turma específica é restrita aos períodos letivos regulares, não se aplicando aos períodos letivos especiais de férias.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 199",
+      "endereco": "Art. 199, caput",
+      "texto": "A turma específica é uma turma de caráter especial ofertada para atendimento de demanda de estudantes que, por algum impedimento ou situação excepcional, não possam solicitar matrícula em uma turma regular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 199, §1º",
+      "texto": "A turma específica deve seguir todas as premissas e os requisitos de uma turma regular, com exceção da exigência de fixação de horário, sendo necessário o cumprimento da carga horária total do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 199, §2º",
+      "texto": "A turma específica é solicitada pelo estudante à unidade acadêmica de vinculação do componente curricular, por meio do sistema de gestão acadêmica, no prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 199, §3º",
+      "texto": "A unidade acadêmica de vinculação do componente curricular deve dar preferência, sempre que possível, ao atendimento do pleito por meio da abertura de turma regular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 199, §4º",
+      "texto": "A abertura de turma específica é restrita aos períodos letivos regulares, não se aplicando aos períodos letivos especiais de férias.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-199",
+  "anterior": 198,
+  "proximo": 200
+}

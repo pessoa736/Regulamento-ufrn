@@ -1,0 +1,24 @@
+{
+  "numero": 249,
+  "rotulo": "Art. 249",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO V - DA OFERTA DE COMPONENTES CURRICULARES EM PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS"
+  },
+  "texto": "Art. 249. As disposições relativas à oferta de componentes curriculares em período letivo especial de férias aplicam-se aos módulos, blocos e atividades especiais coletivas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 249",
+      "endereco": "Art. 249, caput",
+      "texto": "As disposições relativas à oferta de componentes curriculares em período letivo especial de férias aplicam-se aos módulos, blocos e atividades especiais coletivas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-249",
+  "anterior": 248,
+  "proximo": 250
+}

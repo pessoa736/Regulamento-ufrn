@@ -1,0 +1,44 @@
+{
+  "numero": 203,
+  "rotulo": "Art. 203",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - DA TURMA ESPECÍFICA"
+  },
+  "texto": "Art. 203. A análise do pedido de abertura de turma específica é realizada pela unidade acadêmica de vinculação do componente curricular, que avaliará a possibilidade e conveniência da oferta, de acordo com o planejamento da unidade e priorizando as solicitações dos requerentes com possibilidade de conclusão de curso no período vigente.\n§1º A análise deve considerar se o componente curricular envolve procedimentos de ensino-aprendizagem compatíveis com a turma específica.\n§2º Somente pode ser aberta uma única turma específica do mesmo componente curricular por período letivo.\n§3º A análise deve levar em consideração se o componente curricular, ou qualquer componente equivalente, não está sendo ofertado no período letivo vigente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 203",
+      "endereco": "Art. 203, caput",
+      "texto": "A análise do pedido de abertura de turma específica é realizada pela unidade acadêmica de vinculação do componente curricular, que avaliará a possibilidade e conveniência da oferta, de acordo com o planejamento da unidade e priorizando as solicitações dos requerentes com possibilidade de conclusão de curso no período vigente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 203, §1º",
+      "texto": "A análise deve considerar se o componente curricular envolve procedimentos de ensino-aprendizagem compatíveis com a turma específica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 203, §2º",
+      "texto": "Somente pode ser aberta uma única turma específica do mesmo componente curricular por período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 203, §3º",
+      "texto": "A análise deve levar em consideração se o componente curricular, ou qualquer componente equivalente, não está sendo ofertado no período letivo vigente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-203",
+  "anterior": 202,
+  "proximo": 204
+}

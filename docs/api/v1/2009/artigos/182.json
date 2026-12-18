@@ -1,0 +1,38 @@
+{
+  "numero": 182,
+  "rotulo": "Art. 182",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - DAS FORMAS ESPECIAIS DE INGRESSO",
+    "secao": "SEÇÃO I - DO ALUNO ESPECIAL"
+  },
+  "texto": "Art. 182. O limite máximo de matrícula em componentes curriculares isolados é de 02 (duas) por período letivo, não podendo ultrapassar o total de 04 (quatro) períodos letivos consecutivos ou alternados.\n§ 1º A matrícula em componentes curriculares isolados fica condicionada ao deferimento do Departamento, Unidade Acadêmica Especializada ou do DAE/PROGRAD, conforme o caso, às exigências dos pré-requisitos e correquisitos, ao número de vagas disponíveis e à compatibilidade de horários.\n§ 2º O indeferimento do Departamento deverá ser proferido em despacho justificado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 182",
+      "endereco": "Art. 182, caput",
+      "texto": "O limite máximo de matrícula em componentes curriculares isolados é de 02 (duas) por período letivo, não podendo ultrapassar o total de 04 (quatro) períodos letivos consecutivos ou alternados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 182, §1º",
+      "texto": "A matrícula em componentes curriculares isolados fica condicionada ao deferimento do Departamento, Unidade Acadêmica Especializada ou do DAE/PROGRAD, conforme o caso, às exigências dos pré-requisitos e correquisitos, ao número de vagas disponíveis e à compatibilidade de horários.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 182, §2º",
+      "texto": "O indeferimento do Departamento deverá ser proferido em despacho justificado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-182",
+  "anterior": 181,
+  "proximo": 183
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 212,
+  "rotulo": "Art. 212",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - DA MATRÍCULA"
+  },
+  "texto": "Art. 212. Nas atividades que não formam turma, a matrícula do estudante deve ser realizada pela coordenação do curso, no prazo estabelecido no Calendário Universitário.\nParágrafo único. A realização da matrícula deve ser solicitada à coordenação do curso pelo estudante.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 212",
+      "endereco": "Art. 212, caput",
+      "texto": "Nas atividades que não formam turma, a matrícula do estudante deve ser realizada pela coordenação do curso, no prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 212, parágrafo único",
+      "texto": "A realização da matrícula deve ser solicitada à coordenação do curso pelo estudante.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-212",
+  "anterior": 211,
+  "proximo": 213
+}

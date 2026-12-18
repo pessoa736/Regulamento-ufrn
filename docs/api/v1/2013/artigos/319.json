@@ -1,0 +1,30 @@
+{
+  "numero": 319,
+  "rotulo": "Art. 319",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 319. Cancelamento de programa é a desvinculação de aluno regular do curso de graduação sem que tenha integralizado as exigências mínimas para sua conclusão.\nParágrafo único. O cancelamento de programa acarreta o cancelamento da matrícula em todos os componentes curriculares nos quais o estudante está matriculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 319",
+      "endereco": "Art. 319, caput",
+      "texto": "Cancelamento de programa é a desvinculação de aluno regular do curso de graduação sem que tenha integralizado as exigências mínimas para sua conclusão.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 319, parágrafo único",
+      "texto": "O cancelamento de programa acarreta o cancelamento da matrícula em todos os componentes curriculares nos quais o estudante está matriculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-319",
+  "anterior": 318,
+  "proximo": 320
+}

@@ -1,0 +1,36 @@
+{
+  "numero": 172,
+  "rotulo": "Art. 172",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO"
+  },
+  "texto": "Art. 172. O estudante de graduação admitido através de qualquer uma das formas especiais de ingresso, que não estabelecem vínculo com curso, será denominado aluno especial de graduação.\n§ 1º O aluno especial perde esta condição quando se cadastra como aluno regular de graduação.\n§ 2º A aceitação como aluno especial não dá nenhuma garantia de futura matrícula ou de existência de vaga nas turmas dos componentes curriculares pretendidos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 172",
+      "endereco": "Art. 172, caput",
+      "texto": "O estudante de graduação admitido através de qualquer uma das formas especiais de ingresso, que não estabelecem vínculo com curso, será denominado aluno especial de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 172, §1º",
+      "texto": "O aluno especial perde esta condição quando se cadastra como aluno regular de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 172, §2º",
+      "texto": "A aceitação como aluno especial não dá nenhuma garantia de futura matrícula ou de existência de vaga nas turmas dos componentes curriculares pretendidos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-172",
+  "anterior": 171,
+  "proximo": 173
+}

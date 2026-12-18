@@ -1,0 +1,22 @@
+{
+  "numero": 124,
+  "rotulo": "Art. 124",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO X - DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 124. As atividades dos orientadores acadêmicos serão acompanhadas pelo colegiado de curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 124",
+      "endereco": "Art. 124, caput",
+      "texto": "As atividades dos orientadores acadêmicos serão acompanhadas pelo colegiado de curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-124",
+  "anterior": 123,
+  "proximo": 125
+}

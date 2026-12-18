@@ -1,0 +1,24 @@
+{
+  "numero": 60,
+  "rotulo": "Art. 60",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção III - Das atividades coletivas"
+  },
+  "texto": "Art. 60. As atividades coletivas são realizadas conjuntamente sob a forma de aula e de orientação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 60",
+      "endereco": "Art. 60, caput",
+      "texto": "As atividades coletivas são realizadas conjuntamente sob a forma de aula e de orientação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-60",
+  "anterior": 59,
+  "proximo": 61
+}

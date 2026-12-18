@@ -1,0 +1,39 @@
+{
+  "numero": 76,
+  "rotulo": "Art. 76",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios",
+    "subsecao": "Subseção II - Da realização do estágio"
+  },
+  "texto": "Art. 76. O estagiário deve, em qualquer situação, estar segurado contra acidentes pessoais.\n§1º Nos estágios obrigatórios, a UFRN poderá assumir a contratação de seguro pessoal do estagiário.\n§2º Nos estágios não obrigatórios, cabe à concedente do estágio providenciar seguro contra acidentes pessoais em favor do estudante.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 76",
+      "endereco": "Art. 76, caput",
+      "texto": "O estagiário deve, em qualquer situação, estar segurado contra acidentes pessoais.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 76, §1º",
+      "texto": "Nos estágios obrigatórios, a UFRN poderá assumir a contratação de seguro pessoal do estagiário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 76, §2º",
+      "texto": "Nos estágios não obrigatórios, cabe à concedente do estágio providenciar seguro contra acidentes pessoais em favor do estudante.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-76",
+  "anterior": 75,
+  "proximo": 77
+}

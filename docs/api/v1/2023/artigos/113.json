@@ -1,0 +1,23 @@
+{
+  "numero": 113,
+  "rotulo": "Art. 113",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS"
+  },
+  "texto": "Art. 113. O rendimento acadêmico nas disciplinas que têm previsão de nota deve ser expresso em valores numéricos de 0 (zero) a 10 (dez), variando até a primeira casa decimal.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 113",
+      "endereco": "Art. 113, caput",
+      "texto": "O rendimento acadêmico nas disciplinas que têm previsão de nota deve ser expresso em valores numéricos de 0 (zero) a 10 (dez), variando até a primeira casa decimal.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-113",
+  "anterior": 112,
+  "proximo": 114
+}

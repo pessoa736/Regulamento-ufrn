@@ -1,0 +1,37 @@
+{
+  "numero": 43,
+  "rotulo": "Art. 43",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - DAS DISCIPLINAS"
+  },
+  "texto": "Art. 43. Disciplina é um conjunto sistematizado de conhecimentos a serem ministrados por um ou mais docentes, sob a forma de aulas, com uma carga horária semanal e semestral pré-determinada, em um período letivo.\n§ 1º Só podem ser cadastrados como disciplinas os componentes curriculares em que sejam oferecidas aulas semanais em horário fixo ao longo de todo o período letivo, com presença obrigatória do professor e dos alunos às aulas, não sendo permitido o cadastramento como disciplinas de componentes tais como estágios, trabalhos de conclusão de curso e outros componentes curriculares que fogem ao modelo tradicional de disciplinas.\n§ 2º Em uma disciplina, até o máximo de 20% (vinte por cento) da carga horária poderá ser ministrada e contabilizada através de atividades a distância ou outras formas não presenciais de ensino, desde que esta possibilidade esteja prevista no programa do componente curricular aprovado pela unidade de vinculação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 43",
+      "endereco": "Art. 43, caput",
+      "texto": "Disciplina é um conjunto sistematizado de conhecimentos a serem ministrados por um ou mais docentes, sob a forma de aulas, com uma carga horária semanal e semestral pré-determinada, em um período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 43, §1º",
+      "texto": "Só podem ser cadastrados como disciplinas os componentes curriculares em que sejam oferecidas aulas semanais em horário fixo ao longo de todo o período letivo, com presença obrigatória do professor e dos alunos às aulas, não sendo permitido o cadastramento como disciplinas de componentes tais como estágios, trabalhos de conclusão de curso e outros componentes curriculares que fogem ao modelo tradicional de disciplinas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 43, §2º",
+      "texto": "Em uma disciplina, até o máximo de 20% (vinte por cento) da carga horária poderá ser ministrada e contabilizada através de atividades a distância ou outras formas não presenciais de ensino, desde que esta possibilidade esteja prevista no programa do componente curricular aprovado pela unidade de vinculação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-43",
+  "anterior": 42,
+  "proximo": 44
+}

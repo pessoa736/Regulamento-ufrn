@@ -1,0 +1,51 @@
+{
+  "numero": 152,
+  "rotulo": "Art. 152",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - 10.5. DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 152. O benefício do artigo 151 é extensivo a dependente de servidor público federal ou militar das Forças Armadas que for estudante universitário e que viver em sua companhia na data da transferência ou remoção ex officio, nos termos do referido artigo.\nParágrafo único. Entende-se por dependente do servidor:\nI – o cônjuge ou companheiro em união estável;\nII – os filhos, com idade até 24 (vinte e quatro) anos; ou\nIII – os tutelados e curatelados, com idade até 24 (vinte e quatro) anos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 152",
+      "endereco": "Art. 152, caput",
+      "texto": "O benefício do artigo 151 é extensivo a dependente de servidor público federal ou militar das Forças Armadas que for estudante universitário e que viver em sua companhia na data da transferência ou remoção ex officio, nos termos do referido artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 152, parágrafo único",
+      "texto": "Entende-se por dependente do servidor:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 152, parágrafo único, I",
+      "texto": "o cônjuge ou companheiro em união estável;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 152, parágrafo único, II",
+      "texto": "os filhos, com idade até 24 (vinte e quatro) anos; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 152, parágrafo único, III",
+      "texto": "os tutelados e curatelados, com idade até 24 (vinte e quatro) anos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-152",
+  "anterior": 151,
+  "proximo": 153
+}

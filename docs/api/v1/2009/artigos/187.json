@@ -1,0 +1,29 @@
+{
+  "numero": 187,
+  "rotulo": "Art. 187",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DO CADASTRAMENTO DE ALUNO"
+  },
+  "texto": "Art. 187. Cadastramento é o ato pelo qual o candidato se vincula provisoriamente a UFRN, mediante acesso por uma forma de ingresso legalmente reconhecida.\nParágrafo único. A efetivação do vínculo ocorrerá com a matrícula correspondente ao período letivo de entrada do aluno cadastrado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 187",
+      "endereco": "Art. 187, caput",
+      "texto": "Cadastramento é o ato pelo qual o candidato se vincula provisoriamente a UFRN, mediante acesso por uma forma de ingresso legalmente reconhecida.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 187, parágrafo único",
+      "texto": "A efetivação do vínculo ocorrerá com a matrícula correspondente ao período letivo de entrada do aluno cadastrado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-187",
+  "anterior": 186,
+  "proximo": 188
+}

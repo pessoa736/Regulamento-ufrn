@@ -1,0 +1,29 @@
+{
+  "numero": 187,
+  "rotulo": "Art. 187",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XI - DA MOBILIDADE ACADÊMICA PARA ESTUDANTES DA UFRN"
+  },
+  "texto": "Art. 187. Para que possa se beneficiar da possibilidade de cursar componentes curriculares em outras instituições, o estudante deve apresentar a documentação exigida em norma específica à coordenação do curso.\nParágrafo único. Os aspectos formais do pedido de permissão para cursar componentes curriculares em mobilidade nacional serão analisados pela PROGRAD, e em mobilidade internacional, pela Secretaria de Relações Internacionais.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 187",
+      "endereco": "Art. 187, caput",
+      "texto": "Para que possa se beneficiar da possibilidade de cursar componentes curriculares em outras instituições, o estudante deve apresentar a documentação exigida em norma específica à coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 187, parágrafo único",
+      "texto": "Os aspectos formais do pedido de permissão para cursar componentes curriculares em mobilidade nacional serão analisados pela PROGRAD, e em mobilidade internacional, pela Secretaria de Relações Internacionais.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/11-mobilidade-academica-para-estudantes-da-ufrn.md#art-187",
+  "anterior": 186,
+  "proximo": 188
+}

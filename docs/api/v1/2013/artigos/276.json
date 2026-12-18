@@ -1,0 +1,58 @@
+{
+  "numero": 276,
+  "rotulo": "Art. 276",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO IV - 15.4. DA DISPENSA DE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 276. É permitida ao aluno regular, com comprovado conhecimento em um determinado conteúdo, a dispensa de cursar o componente curricular correlato necessário à integralização curricular, mediante aprovação por banca composta de três professores da área de conhecimento do componente curricular objeto da solicitação, nomeada pelo chefe do departamento ou diretor da unidade acadêmica especializada a que o componente curricular esteja vinculado.\n§ 1º A dispensa do componente curricular implica a sua integralização e a contabilização da carga horária, não sendo atribuídas nota, frequência e período letivo de integralização.\n§ 2º Na solicitação da dispensa, o estudante deve explicitar e comprovar, caso aplicável, de que forma considera ter adquirido o conhecimento dos conteúdos do componente curricular.\n§ 3º O instrumento da dispensa de componentes curriculares não pode ser utilizado quando o conhecimento do conteúdo houver sido adquirido através de componentes curriculares cursados em outra instituição de ensino superior ou na UFRN, aplicando-se neste caso as regras referentes ao aproveitamento ou à incorporação de estudos.\n§ 4º A banca de professores avalia o estudante por meio de instrumentos compatíveis com a natureza do componente curricular.\n§ 5º O indeferimento da dispensa deve ser fundamentado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 276",
+      "endereco": "Art. 276, caput",
+      "texto": "É permitida ao aluno regular, com comprovado conhecimento em um determinado conteúdo, a dispensa de cursar o componente curricular correlato necessário à integralização curricular, mediante aprovação por banca composta de três professores da área de conhecimento do componente curricular objeto da solicitação, nomeada pelo chefe do departamento ou diretor da unidade acadêmica especializada a que o componente curricular esteja vinculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 276, §1º",
+      "texto": "A dispensa do componente curricular implica a sua integralização e a contabilização da carga horária, não sendo atribuídas nota, frequência e período letivo de integralização.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 276, §2º",
+      "texto": "Na solicitação da dispensa, o estudante deve explicitar e comprovar, caso aplicável, de que forma considera ter adquirido o conhecimento dos conteúdos do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 276, §3º",
+      "texto": "O instrumento da dispensa de componentes curriculares não pode ser utilizado quando o conhecimento do conteúdo houver sido adquirido através de componentes curriculares cursados em outra instituição de ensino superior ou na UFRN, aplicando-se neste caso as regras referentes ao aproveitamento ou à incorporação de estudos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 276, §4º",
+      "texto": "A banca de professores avalia o estudante por meio de instrumentos compatíveis com a natureza do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 276, §5º",
+      "texto": "O indeferimento da dispensa deve ser fundamentado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-276",
+  "anterior": 275,
+  "proximo": 277
+}

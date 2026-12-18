@@ -1,0 +1,24 @@
+{
+  "numero": 88,
+  "rotulo": "Art. 88",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO VI - DAS ATIVIDADES COMPLEMENTARES"
+  },
+  "texto": "Art. 88. As atividades complementares serão caracterizadas normalmente como atividades acadêmicas individuais, cabendo eventualmente a caracterização como atividades de orientação individual ou atividades especiais coletivas quando a natureza da atividade complementar assim o justificar.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 88",
+      "endereco": "Art. 88, caput",
+      "texto": "As atividades complementares serão caracterizadas normalmente como atividades acadêmicas individuais, cabendo eventualmente a caracterização como atividades de orientação individual ou atividades especiais coletivas quando a natureza da atividade complementar assim o justificar.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-88",
+  "anterior": 87,
+  "proximo": 89
+}

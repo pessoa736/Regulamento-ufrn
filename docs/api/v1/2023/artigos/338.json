@@ -1,0 +1,22 @@
+{
+  "numero": 338,
+  "rotulo": "Art. 338",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 338. Os colegiados de curso devem adequar seus projetos pedagógicos e estruturas curriculares a este Regulamento até o término do período letivo 2024.2.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 338",
+      "endereco": "Art. 338, caput",
+      "texto": "Os colegiados de curso devem adequar seus projetos pedagógicos e estruturas curriculares a este Regulamento até o término do período letivo 2024.2.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/16-disposicoes-finais-e-transitorias.md#art-338",
+  "anterior": 337,
+  "proximo": 339
+}

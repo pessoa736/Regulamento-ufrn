@@ -1,0 +1,30 @@
+{
+  "numero": 26,
+  "rotulo": "Art. 26",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VI - DA INTEGRALIZAÇÃO CURRICULAR"
+  },
+  "texto": "Art. 26. Cabe ao Departamento de Administração Escolar - DAE da PROGRAD acompanhar, semestralmente, o cumprimento dos limites fixados para a integralização curricular de todos os alunos vinculados à UFRN, expedindo a relação daqueles que se encontram prestes a alcançar o limite máximo.\nParágrafo único. A relação de alunos referida neste artigo será publicada pelo DAE, em prazo nunca inferior a 30 (trinta) dias antecedentes ao início do período letivo subsequente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 26",
+      "endereco": "Art. 26, caput",
+      "texto": "Cabe ao Departamento de Administração Escolar - DAE da PROGRAD acompanhar, semestralmente, o cumprimento dos limites fixados para a integralização curricular de todos os alunos vinculados à UFRN, expedindo a relação daqueles que se encontram prestes a alcançar o limite máximo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 26, parágrafo único",
+      "texto": "A relação de alunos referida neste artigo será publicada pelo DAE, em prazo nunca inferior a 30 (trinta) dias antecedentes ao início do período letivo subsequente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-26",
+  "anterior": 25,
+  "proximo": 27
+}

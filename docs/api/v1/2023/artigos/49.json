@@ -1,0 +1,22 @@
+{
+  "numero": 49,
+  "rotulo": "Art. 49",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 49. A modalidade de oferta de um componente curricular pode ser presencial ou a distância, conforme definido no Projeto Pedagógico do Curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 49",
+      "endereco": "Art. 49, caput",
+      "texto": "A modalidade de oferta de um componente curricular pode ser presencial ou a distância, conforme definido no Projeto Pedagógico do Curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-49",
+  "anterior": 48,
+  "proximo": 50
+}

@@ -1,0 +1,25 @@
+{
+  "numero": 195,
+  "rotulo": "Art. 195",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO II - DA CONCESSÃO DAS VAGAS"
+  },
+  "texto": "Art. 195. O Departamento ou Unidade Acadêmica Especializada, no prazo determinado para o planejamento de ofertas, responderá à coordenação do curso acerca das turmas solicitadas, sendo compulsório o oferecimento de disciplinas obrigatórias necessárias à integralização curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 195",
+      "endereco": "Art. 195, caput",
+      "texto": "O Departamento ou Unidade Acadêmica Especializada, no prazo determinado para o planejamento de ofertas, responderá à coordenação do curso acerca das turmas solicitadas, sendo compulsório o oferecimento de disciplinas obrigatórias necessárias à integralização curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-195",
+  "anterior": 194,
+  "proximo": 196
+}

@@ -1,0 +1,99 @@
+{
+  "numero": 137,
+  "rotulo": "Art. 137",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO"
+  },
+  "texto": "Art. 137. São formas regulares de ingresso:\nI – sistema de seleção unificado para ingresso no ensino superior, estabelecido pelo Ministério da Educação;\nII – reingresso de segundo ciclo;\nIII – vestibular;\nIV – reocupação de vagas;\nV – transferência compulsória;\nVI – transferência voluntária;\nVII – reingresso de graduado;\nVIII – permuta de sede;\nIX – reopção;\nX – reintegração; e\nXI – outras formas de ingresso, definidas mediante convênio ou determinadas por lei.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 137",
+      "endereco": "Art. 137, caput",
+      "texto": "São formas regulares de ingresso:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 137, I",
+      "texto": "sistema de seleção unificado para ingresso no ensino superior, estabelecido pelo Ministério da Educação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 137, II",
+      "texto": "reingresso de segundo ciclo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 137, III",
+      "texto": "vestibular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 137, IV",
+      "texto": "reocupação de vagas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 137, V",
+      "texto": "transferência compulsória;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 137, VI",
+      "texto": "transferência voluntária;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 137, VII",
+      "texto": "reingresso de graduado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 137, VIII",
+      "texto": "permuta de sede;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "endereco": "Art. 137, IX",
+      "texto": "reopção;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "X",
+      "endereco": "Art. 137, X",
+      "texto": "reintegração; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "XI",
+      "endereco": "Art. 137, XI",
+      "texto": "outras formas de ingresso, definidas mediante convênio ou determinadas por lei.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-137",
+  "anterior": 136,
+  "proximo": 138
+}

@@ -1,0 +1,44 @@
+{
+  "numero": 89,
+  "rotulo": "Art. 89",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS RELAÇÕES ENTRE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 89. Um componente curricular é correquisito de outro quando o conteúdo ou as atividades do segundo complementam o conteúdo ou as atividades do primeiro.\n§1º O deferimento da solicitação de matrícula no primeiro componente curricular é condição exigida para o deferimento da solicitação de matrícula no segundo.\n§2º A exclusão da matrícula ou trancamento do primeiro componente curricular implica a exclusão ou trancamento do segundo, respectivamente.\n§3º O segundo componente curricular só pode ser incluído em uma estrutura curricular se o primeiro também estiver incluído em um nível igual da mesma estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 89",
+      "endereco": "Art. 89, caput",
+      "texto": "Um componente curricular é correquisito de outro quando o conteúdo ou as atividades do segundo complementam o conteúdo ou as atividades do primeiro.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 89, §1º",
+      "texto": "O deferimento da solicitação de matrícula no primeiro componente curricular é condição exigida para o deferimento da solicitação de matrícula no segundo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 89, §2º",
+      "texto": "A exclusão da matrícula ou trancamento do primeiro componente curricular implica a exclusão ou trancamento do segundo, respectivamente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 89, §3º",
+      "texto": "O segundo componente curricular só pode ser incluído em uma estrutura curricular se o primeiro também estiver incluído em um nível igual da mesma estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-89",
+  "anterior": 88,
+  "proximo": 90
+}

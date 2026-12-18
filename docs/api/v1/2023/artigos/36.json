@@ -1,0 +1,45 @@
+{
+  "numero": 36,
+  "rotulo": "Art. 36",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO",
+    "secao": "Seção II - Da inserção da carga horária extensionista curricular"
+  },
+  "texto": "Art. 36. A carga horária de extensão pode ser incluída nas estruturas curriculares por meio de:\nI - componentes curriculares, obrigatórios ou optativos com carga horária total ou parcial de ações extensionistas; e\nII - carga horária complementar, limitada à quantidade de horas prevista no Projeto Pedagógico de Curso.\nParágrafo único. Para efeitos do cumprimento dos 10% (dez por cento) da carga horária extensionista, a carga horária complementar é contabilizada exclusivamente para o estudante participante da equipe organizadora da ação de extensão.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 36",
+      "endereco": "Art. 36, caput",
+      "texto": "A carga horária de extensão pode ser incluída nas estruturas curriculares por meio de:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 36, I",
+      "texto": "componentes curriculares, obrigatórios ou optativos com carga horária total ou parcial de ações extensionistas; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 36, II",
+      "texto": "carga horária complementar, limitada à quantidade de horas prevista no Projeto Pedagógico de Curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 36, parágrafo único",
+      "texto": "Para efeitos do cumprimento dos 10% (dez por cento) da carga horária extensionista, a carga horária complementar é contabilizada exclusivamente para o estudante participante da equipe organizadora da ação de extensão.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-36",
+  "anterior": 35,
+  "proximo": 37
+}

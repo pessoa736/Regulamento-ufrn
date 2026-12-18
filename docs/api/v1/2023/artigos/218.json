@@ -1,0 +1,23 @@
+{
+  "numero": 218,
+  "rotulo": "Art. 218",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IX - DO PROCESSAMENTO"
+  },
+  "texto": "Art. 218. O processamento das solicitações de matrícula é a efetivação da matrícula dos estudantes nas turmas, de acordo com a ordem de preenchimento das vagas definida no art. 215.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 218",
+      "endereco": "Art. 218, caput",
+      "texto": "O processamento das solicitações de matrícula é a efetivação da matrícula dos estudantes nas turmas, de acordo com a ordem de preenchimento das vagas definida no art. 215.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-218",
+  "anterior": 217,
+  "proximo": 219
+}

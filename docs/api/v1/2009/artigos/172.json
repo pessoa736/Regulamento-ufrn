@@ -1,0 +1,24 @@
+{
+  "numero": 172,
+  "rotulo": "Art. 172",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO IX - DAS FORMAS REGULARES DE INGRESSO DEFINIDAS POR MEIO DE CONVÊNIOS OU DETERMINADAS POR LEI"
+  },
+  "texto": "Art. 172. A UFRN poderá estabelecer formas regulares de ingresso mediante a celebração de acordos ou convênios com instituições nacionais ou estrangeiras.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 172",
+      "endereco": "Art. 172, caput",
+      "texto": "A UFRN poderá estabelecer formas regulares de ingresso mediante a celebração de acordos ou convênios com instituições nacionais ou estrangeiras.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-172",
+  "anterior": 171,
+  "proximo": 173
+}

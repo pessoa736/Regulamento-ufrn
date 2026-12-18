@@ -1,0 +1,65 @@
+{
+  "numero": 99,
+  "rotulo": "Art. 99",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 99. O rendimento escolar de cada unidade é calculado a partir dos resultados obtidos nas avaliações da aprendizagem realizadas na unidade, cálculo este definido previamente pelo professor e divulgado no programa da disciplina.\n§ 1º A divulgação do rendimento escolar deve ser obrigatoriamente feita através do sistema de registro e controle acadêmico.\n§ 2º É obrigatória a divulgação do rendimento escolar da unidade, pelo professor da disciplina, no prazo máximo de 10 (dez) dias úteis, contado este prazo a partir da realização da última avaliação da unidade, ressalvados os limites de datas do Calendário Universitário. No caso de ser a última unidade, o prazo fica reduzido para 03 (três) dias úteis.\n§ 3º Não deve ser realizada nenhuma avaliação relativa a uma determinada unidade, sem que o rendimento escolar da unidade anterior tenha sido divulgado pelo professor, sob pena da referida avaliação ser anulada.\n§ 4º O pedido de anulação deverá ser protocolado, por qualquer aluno da turma, no Departamento ou Unidade Acadêmica Especializada, no prazo máximo de até 03 (três) dias úteis após a realização da avaliação objeto da anulação.\n§ 5º Constatada a não divulgação dos resultados da unidade anterior, o chefe de Departamento ou diretor da Unidade Acadêmica Especializada deverá anular a avaliação e determinar a publicação dos resultados da unidade anterior no prazo máximo de 03 (três) dias úteis.\n§ 6º No ato da divulgação do rendimento escolar de uma unidade, o professor já deve ter registrado no sistema de registro e controle acadêmico as faltas do aluno naquela unidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 99",
+      "endereco": "Art. 99, caput",
+      "texto": "O rendimento escolar de cada unidade é calculado a partir dos resultados obtidos nas avaliações da aprendizagem realizadas na unidade, cálculo este definido previamente pelo professor e divulgado no programa da disciplina.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 99, §1º",
+      "texto": "A divulgação do rendimento escolar deve ser obrigatoriamente feita através do sistema de registro e controle acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 99, §2º",
+      "texto": "É obrigatória a divulgação do rendimento escolar da unidade, pelo professor da disciplina, no prazo máximo de 10 (dez) dias úteis, contado este prazo a partir da realização da última avaliação da unidade, ressalvados os limites de datas do Calendário Universitário. No caso de ser a última unidade, o prazo fica reduzido para 03 (três) dias úteis.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 99, §3º",
+      "texto": "Não deve ser realizada nenhuma avaliação relativa a uma determinada unidade, sem que o rendimento escolar da unidade anterior tenha sido divulgado pelo professor, sob pena da referida avaliação ser anulada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 99, §4º",
+      "texto": "O pedido de anulação deverá ser protocolado, por qualquer aluno da turma, no Departamento ou Unidade Acadêmica Especializada, no prazo máximo de até 03 (três) dias úteis após a realização da avaliação objeto da anulação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 99, §5º",
+      "texto": "Constatada a não divulgação dos resultados da unidade anterior, o chefe de Departamento ou diretor da Unidade Acadêmica Especializada deverá anular a avaliação e determinar a publicação dos resultados da unidade anterior no prazo máximo de 03 (três) dias úteis.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§6º",
+      "endereco": "Art. 99, §6º",
+      "texto": "No ato da divulgação do rendimento escolar de uma unidade, o professor já deve ter registrado no sistema de registro e controle acadêmico as faltas do aluno naquela unidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-99",
+  "anterior": 98,
+  "proximo": 100
+}

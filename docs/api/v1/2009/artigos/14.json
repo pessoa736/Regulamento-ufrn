@@ -1,0 +1,44 @@
+{
+  "numero": 14,
+  "rotulo": "Art. 14",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 14. Os componentes curriculares, relativos a cada estrutura curricular, podem ser:\nI - obrigatórios, quando o seu cumprimento é indispensável à integralização curricular;\nII - optativos, quando integram a respectiva estrutura curricular, devendo ser cumpridos pelo aluno mediante escolha, a partir de um conjunto de opções, e totalizando uma carga horária mínima para integralização curricular estabelecida no projeto pedagógico do curso.\nParágrafo único. O curso pode estabelecer grupos de componentes curriculares optativos e determinar o cumprimento de uma carga horária mínima dentre os componentes do grupo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 14",
+      "endereco": "Art. 14, caput",
+      "texto": "Os componentes curriculares, relativos a cada estrutura curricular, podem ser:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 14, I",
+      "texto": "obrigatórios, quando o seu cumprimento é indispensável à integralização curricular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 14, II",
+      "texto": "optativos, quando integram a respectiva estrutura curricular, devendo ser cumpridos pelo aluno mediante escolha, a partir de um conjunto de opções, e totalizando uma carga horária mínima para integralização curricular estabelecida no projeto pedagógico do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 14, parágrafo único",
+      "texto": "O curso pode estabelecer grupos de componentes curriculares optativos e determinar o cumprimento de uma carga horária mínima dentre os componentes do grupo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-14",
+  "anterior": 13,
+  "proximo": 15
+}

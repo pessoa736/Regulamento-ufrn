@@ -1,0 +1,132 @@
+{
+  "id": "ect",
+  "nome": "Regimento Interno da Escola de Ciências e Tecnologia (ECT)",
+  "resolucao": "029/2015-CONSUNI",
+  "data": "2015-12-07",
+  "situacao": null,
+  "vigencia": null,
+  "revogada_por": null,
+  "total_artigos": 41,
+  "pdf": "https://www.ect.ufrn.br/wp-content/uploads/2024/01/regimento-interno-ECT.pdf",
+  "sha256_pdf": "8ddd290811c4f5baddb5ac56506ea7f77696e2b657fcc4d6d84c627d9d165df3",
+  "links": {
+    "indice": "ect/index.json",
+    "artigos": "ect/artigos.json",
+    "artigo": "ect/artigos/{numero}.json",
+    "anexos": null
+  },
+  "estrutura": [
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO I - DA NATUREZA, DAS FINALIDADES E DOS OBJETIVOS",
+      "artigos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+      "artigos": []
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO I - DA COMPOSIÇÃO GERAL DA ESTRUTURA ORGANIZACIONAL",
+      "artigos": [
+        5
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO II - DO CONSELHO DA UNIDADE ACADÊMICA",
+      "artigos": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO III - DO COLEGIADO GESTOR DA ECT",
+      "artigos": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO IV - DAS CÂMARAS TEMÁTICAS DA ESCOLA DE CIÊNCIAS E TECNOLOGIA",
+      "artigos": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO V - DA DIRETORIA DA ESCOLA DE CIÊNCIAS E TECNOLOGIA",
+      "artigos": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO VI - DOS CURSOS DE GRADUAÇÃO E DOS PROGRAMAS DE PÓS-GRADUAÇÃO",
+      "artigos": [
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO I - DO COLEGIADO DO CURSO DE GRADUAÇÃO EM CIÊNCIA E TECNOLOGIA",
+      "artigos": [
+        32
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO II - DA COORDENAÇÃO DE CURSO DE GRADUAÇÃO E DE PROGRAMA DE PÓS-GRADUAÇÃO",
+      "artigos": [
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO VII - DOS LABORATÓRIOS E SUAS CHEFIAS",
+      "artigos": [
+        38,
+        39
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO III - DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS",
+      "artigos": [
+        40,
+        41
+      ]
+    }
+  ]
+}

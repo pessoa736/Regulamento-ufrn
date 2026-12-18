@@ -1,0 +1,37 @@
+{
+  "numero": 102,
+  "rotulo": "Art. 102",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 102. Não deve ser realizada nenhuma avaliação relativa a uma determinada unidade sem que o rendimento acadêmico da unidade anterior tenha sido devidamente divulgado pelo professor, sob pena da referida avaliação ser anulada.\n§ 1º O pedido de anulação pode ser feito por qualquer estudante da turma, na unidade acadêmica de vinculação, no prazo máximo de até 3 (três) dias úteis após a realização da avaliação objeto da anulação.\n§ 2º Constatado que os resultados da unidade anterior não foram devidamente divulgados, o chefe da unidade acadêmica de vinculação deve anular a avaliação e determinar a publicação dos resultados da unidade anterior no prazo máximo de 3 (três) dias úteis.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 102",
+      "endereco": "Art. 102, caput",
+      "texto": "Não deve ser realizada nenhuma avaliação relativa a uma determinada unidade sem que o rendimento acadêmico da unidade anterior tenha sido devidamente divulgado pelo professor, sob pena da referida avaliação ser anulada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 102, §1º",
+      "texto": "O pedido de anulação pode ser feito por qualquer estudante da turma, na unidade acadêmica de vinculação, no prazo máximo de até 3 (três) dias úteis após a realização da avaliação objeto da anulação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 102, §2º",
+      "texto": "Constatado que os resultados da unidade anterior não foram devidamente divulgados, o chefe da unidade acadêmica de vinculação deve anular a avaliação e determinar a publicação dos resultados da unidade anterior no prazo máximo de 3 (três) dias úteis.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-102",
+  "anterior": 101,
+  "proximo": 103
+}

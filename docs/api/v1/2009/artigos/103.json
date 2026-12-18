@@ -1,0 +1,23 @@
+{
+  "numero": 103,
+  "rotulo": "Art. 103",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 103. É aprovado na disciplina o aluno que obtiver média parcial igual ou superior a 7,0 (sete), desde que os requisitos de assiduidade do Artigo 106 sejam satisfeitos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 103",
+      "endereco": "Art. 103, caput",
+      "texto": "É aprovado na disciplina o aluno que obtiver média parcial igual ou superior a 7,0 (sete), desde que os requisitos de assiduidade do Artigo 106 sejam satisfeitos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-103",
+  "anterior": 102,
+  "proximo": 104
+}

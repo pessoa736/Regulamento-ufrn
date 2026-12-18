@@ -1,0 +1,66 @@
+{
+  "numero": 176,
+  "rotulo": "Art. 176",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - DAS FORMAS ESPECIAIS DE INGRESSO",
+    "secao": "SEÇÃO I - DO ALUNO ESPECIAL"
+  },
+  "texto": "Art. 176. É permitido o ingresso na UFRN, sem a prestação de processo seletivo, sob a condição de aluno especial, para matrícula unicamente em componentes curriculares isolados de graduação nos períodos letivos regulares, em prazo definido no Calendário Universitário, aos seguintes interessados:\nI - portador de diploma em curso superior de graduação legalmente reconhecido;\nII - aluno regular vinculado a curso de graduação legalmente reconhecido ou autorizado de outra instituição de ensino superior, legalmente reconhecida, fora da área de atuação da UFRN.\nParágrafo único. Para o aluno referido no Inciso II do caput deste artigo, far-se-ão indispensáveis os seguintes requisitos:\nI - mínimo de 01 (um) ano cursado na instituição de origem, com integralização de todos os componentes curriculares previstos na estrutura curricular para o 1º ano do respectivo curso;\nII - máximo de 01(uma) reprovação em componente curricular por período letivo;\nIII - autorização do setor competente da instituição de origem para cada período de solicitação de matrícula, garantindo o aproveitamento, pela instituição de origem, dos componentes curriculares cursados na UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 176",
+      "endereco": "Art. 176, caput",
+      "texto": "É permitido o ingresso na UFRN, sem a prestação de processo seletivo, sob a condição de aluno especial, para matrícula unicamente em componentes curriculares isolados de graduação nos períodos letivos regulares, em prazo definido no Calendário Universitário, aos seguintes interessados:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 176, I",
+      "texto": "portador de diploma em curso superior de graduação legalmente reconhecido;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 176, II",
+      "texto": "aluno regular vinculado a curso de graduação legalmente reconhecido ou autorizado de outra instituição de ensino superior, legalmente reconhecida, fora da área de atuação da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 176, parágrafo único",
+      "texto": "Para o aluno referido no Inciso II do caput deste artigo, far-se-ão indispensáveis os seguintes requisitos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 176, parágrafo único, I",
+      "texto": "mínimo de 01 (um) ano cursado na instituição de origem, com integralização de todos os componentes curriculares previstos na estrutura curricular para o 1º ano do respectivo curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 176, parágrafo único, II",
+      "texto": "máximo de 01(uma) reprovação em componente curricular por período letivo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 176, parágrafo único, III",
+      "texto": "autorização do setor competente da instituição de origem para cada período de solicitação de matrícula, garantindo o aproveitamento, pela instituição de origem, dos componentes curriculares cursados na UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-176",
+  "anterior": 175,
+  "proximo": 177
+}

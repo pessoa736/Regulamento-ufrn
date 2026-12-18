@@ -1,0 +1,23 @@
+{
+  "numero": 320,
+  "rotulo": "Art. 320",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO I - DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 320. O atestado de matrícula é o documento que comprova a matrícula do estudante em componentes curriculares de um determinado período letivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 320",
+      "endereco": "Art. 320, caput",
+      "texto": "O atestado de matrícula é o documento que comprova a matrícula do estudante em componentes curriculares de um determinado período letivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-320",
+  "anterior": 319,
+  "proximo": 321
+}

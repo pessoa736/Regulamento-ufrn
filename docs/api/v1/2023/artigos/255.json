@@ -1,0 +1,58 @@
+{
+  "numero": 255,
+  "rotulo": "Art. 255",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO II - DA DISPENSA DE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 255. Para obter a dispensa de cursar o componente curricular, o estudante deve comprovar conhecimento do conteúdo necessário à sua integralização, mediante submissão à banca composta por 3 (três) docentes da área de conhecimento do componente curricular objeto da solicitação.\n§1º Na solicitação da dispensa o estudante deve explicitar e comprovar, caso aplicável, de que forma considera ter adquirido o conhecimento dos conteúdos do componente curricular.\n§2º A banca de docentes, nomeada pela chefia da unidade acadêmica de vinculação do componente curricular, deve avaliar o estudante por meio de instrumentos compatíveis com a natureza do componente curricular.\n§3º A aprovação da dispensa de componente curricular implica na sua integralização e contabilização da carga horária, não sendo atribuídos nota e frequência.\n§4º O instrumento da dispensa de componente curricular não pode ser utilizado quando o conhecimento do conteúdo houver sido adquirido por meio de componentes curriculares cursados em nível de graduação em outra Instituição de Ensino Superior - IES ou na UFRN, aplicando-se nestes casos as regras referentes ao aproveitamento ou à incorporação de estudos.\n§5º O indeferimento da dispensa deve ser fundamentado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 255",
+      "endereco": "Art. 255, caput",
+      "texto": "Para obter a dispensa de cursar o componente curricular, o estudante deve comprovar conhecimento do conteúdo necessário à sua integralização, mediante submissão à banca composta por 3 (três) docentes da área de conhecimento do componente curricular objeto da solicitação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 255, §1º",
+      "texto": "Na solicitação da dispensa o estudante deve explicitar e comprovar, caso aplicável, de que forma considera ter adquirido o conhecimento dos conteúdos do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 255, §2º",
+      "texto": "A banca de docentes, nomeada pela chefia da unidade acadêmica de vinculação do componente curricular, deve avaliar o estudante por meio de instrumentos compatíveis com a natureza do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 255, §3º",
+      "texto": "A aprovação da dispensa de componente curricular implica na sua integralização e contabilização da carga horária, não sendo atribuídos nota e frequência.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 255, §4º",
+      "texto": "O instrumento da dispensa de componente curricular não pode ser utilizado quando o conhecimento do conteúdo houver sido adquirido por meio de componentes curriculares cursados em nível de graduação em outra Instituição de Ensino Superior - IES ou na UFRN, aplicando-se nestes casos as regras referentes ao aproveitamento ou à incorporação de estudos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 255, §5º",
+      "texto": "O indeferimento da dispensa deve ser fundamentado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-255",
+  "anterior": 254,
+  "proximo": 256
+}

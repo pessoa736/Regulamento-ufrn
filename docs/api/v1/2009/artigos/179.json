@@ -1,0 +1,24 @@
+{
+  "numero": 179,
+  "rotulo": "Art. 179",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - DAS FORMAS ESPECIAIS DE INGRESSO",
+    "secao": "SEÇÃO I - DO ALUNO ESPECIAL"
+  },
+  "texto": "Art. 179. O oferecimento de componentes curriculares para alunos especiais poderá ser suspenso por tempo determinado mediante solicitação justificada e aprovada pelo plenário do Departamento e homologado pelo CONSEPE.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 179",
+      "endereco": "Art. 179, caput",
+      "texto": "O oferecimento de componentes curriculares para alunos especiais poderá ser suspenso por tempo determinado mediante solicitação justificada e aprovada pelo plenário do Departamento e homologado pelo CONSEPE.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-179",
+  "anterior": 178,
+  "proximo": 180
+}

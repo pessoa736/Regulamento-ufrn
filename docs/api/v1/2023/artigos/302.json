@@ -1,0 +1,52 @@
+{
+  "numero": 302,
+  "rotulo": "Art. 302",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - DO CANCELAMENTO DE CURSO",
+    "secao": "Seção III - Da insuficiência de desempenho acadêmico"
+  },
+  "texto": "Art. 302. O vínculo do estudante será cancelado por insuficiência de desempenho acadêmico quando não tiver integralizado, no mínimo, 40% (quarenta por cento) da carga horária total da estrutura curricular na duração padrão prevista para o curso.\n§1º A insuficiência de desempenho acadêmico é verificada após o término do período letivo regular, que corresponde ao último período letivo da duração padrão do curso do estudante.\n§2º O estudante com possibilidade de cancelamento por insuficiência de desempenho será notificado durante o período letivo regular definido no §1º, por meio do sistema de gestão acadêmica, para apresentar justificativa fundamentada e comprovada por documentos para análise pela PROGRAD.\n§3º Não serão contabilizados, para fins de duração padrão prevista para o curso, os períodos letivos que o estudante tenha realizado suspensão de curso.\n§4º O cancelamento por insuficiência de desempenho acadêmico será realizado no prazo estabelecido no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 302",
+      "endereco": "Art. 302, caput",
+      "texto": "O vínculo do estudante será cancelado por insuficiência de desempenho acadêmico quando não tiver integralizado, no mínimo, 40% (quarenta por cento) da carga horária total da estrutura curricular na duração padrão prevista para o curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 302, §1º",
+      "texto": "A insuficiência de desempenho acadêmico é verificada após o término do período letivo regular, que corresponde ao último período letivo da duração padrão do curso do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 302, §2º",
+      "texto": "O estudante com possibilidade de cancelamento por insuficiência de desempenho será notificado durante o período letivo regular definido no §1º, por meio do sistema de gestão acadêmica, para apresentar justificativa fundamentada e comprovada por documentos para análise pela PROGRAD.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 302, §3º",
+      "texto": "Não serão contabilizados, para fins de duração padrão prevista para o curso, os períodos letivos que o estudante tenha realizado suspensão de curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 302, §4º",
+      "texto": "O cancelamento por insuficiência de desempenho acadêmico será realizado no prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-302",
+  "anterior": 301,
+  "proximo": 303
+}

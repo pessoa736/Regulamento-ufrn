@@ -1,0 +1,60 @@
+{
+  "numero": 287,
+  "rotulo": "Art. 287",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XVI - DA MOBILIDADE INTERNA",
+    "subsecao": "SUBSEÇÃO I - DA MOBILIDADE INTERNA COMPULSÓRIA"
+  },
+  "texto": "Art. 287. Nos casos de mobilidade interna compulsória, o aluno deverá solicitar permissão para cursar componentes curriculares em outro Campus no prazo estabelecido no Calendário Universitário, junto à Coordenação do Curso a que está vinculado, instruindo o pedido com:\nI - documento comprobatório do ato administrativo correspondente à movimentação específica;\nII - documento comprobatório de ocupação de cargo efetivo na Administração Pública;\nIII - declaração da entidade pública de destino, comprovando o exercício das atividades com menção do período de sua realização;\nIV - histórico escolar;\nV - comprovação de dependência, para os casos do parágrafo único do Artigo 286.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 287",
+      "endereco": "Art. 287, caput",
+      "texto": "Nos casos de mobilidade interna compulsória, o aluno deverá solicitar permissão para cursar componentes curriculares em outro Campus no prazo estabelecido no Calendário Universitário, junto à Coordenação do Curso a que está vinculado, instruindo o pedido com:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 287, I",
+      "texto": "documento comprobatório do ato administrativo correspondente à movimentação específica;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 287, II",
+      "texto": "documento comprobatório de ocupação de cargo efetivo na Administração Pública;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 287, III",
+      "texto": "declaração da entidade pública de destino, comprovando o exercício das atividades com menção do período de sua realização;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 287, IV",
+      "texto": "histórico escolar;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 287, V",
+      "texto": "comprovação de dependência, para os casos do parágrafo único do Artigo 286.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-287",
+  "anterior": 286,
+  "proximo": 288
+}

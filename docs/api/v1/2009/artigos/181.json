@@ -1,0 +1,38 @@
+{
+  "numero": 181,
+  "rotulo": "Art. 181",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - DAS FORMAS ESPECIAIS DE INGRESSO",
+    "secao": "SEÇÃO I - DO ALUNO ESPECIAL"
+  },
+  "texto": "Art. 181. A matrícula em componentes curriculares isolados de graduação é de competência:\nI - dos Departamentos ou Unidades Acadêmicas Especializadas responsáveis componentes curriculares solicitados, para os candidatos a que se refere o Inciso I do Artigo 176;\nII - do DAE/PROGRAD, para os candidatos a que se refere o Inciso II do Artigo 176 e para componentes curriculares vinculados a coordenações de cursos, após consulta a estas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 181",
+      "endereco": "Art. 181, caput",
+      "texto": "A matrícula em componentes curriculares isolados de graduação é de competência:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 181, I",
+      "texto": "dos Departamentos ou Unidades Acadêmicas Especializadas responsáveis componentes curriculares solicitados, para os candidatos a que se refere o Inciso I do Artigo 176;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 181, II",
+      "texto": "do DAE/PROGRAD, para os candidatos a que se refere o Inciso II do Artigo 176 e para componentes curriculares vinculados a coordenações de cursos, após consulta a estas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-181",
+  "anterior": 180,
+  "proximo": 182
+}

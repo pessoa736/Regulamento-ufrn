@@ -1,0 +1,23 @@
+{
+  "numero": 153,
+  "rotulo": "Art. 153",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO VII - DAS OUTRAS FORMAS DE INGRESSO"
+  },
+  "texto": "Art. 153. As formas de ingresso definidas por legislação federal seguem os procedimentos por ela definidos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 153",
+      "endereco": "Art. 153, caput",
+      "texto": "As formas de ingresso definidas por legislação federal seguem os procedimentos por ela definidos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-153",
+  "anterior": 152,
+  "proximo": 154
+}

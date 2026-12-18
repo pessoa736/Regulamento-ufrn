@@ -1,0 +1,23 @@
+{
+  "numero": 237,
+  "rotulo": "Art. 237",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - DO PERÍODO LETIVO ESPECIAL DE FÉRIAS"
+  },
+  "texto": "Art. 237. Não se aplicam às turmas ofertadas nos períodos letivos especiais de férias as exigências e prazos previstos nos art. 48, 105, 106 e 118 deste Regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 237",
+      "endereco": "Art. 237, caput",
+      "texto": "Não se aplicam às turmas ofertadas nos períodos letivos especiais de férias as exigências e prazos previstos nos art. 48, 105, 106 e 118 deste Regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-237",
+  "anterior": 236,
+  "proximo": 238
+}

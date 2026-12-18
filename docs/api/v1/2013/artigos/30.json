@@ -1,0 +1,23 @@
+{
+  "numero": 30,
+  "rotulo": "Art. 30",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VI - 3.6. DA INTEGRALIZAÇÃO CURRICULAR"
+  },
+  "texto": "Art. 30. Integralização curricular de uma estrutura curricular é o cumprimento, pelo estudante, da carga horária e dos componentes curriculares mínimos exigidos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 30",
+      "endereco": "Art. 30, caput",
+      "texto": "Integralização curricular de uma estrutura curricular é o cumprimento, pelo estudante, da carga horária e dos componentes curriculares mínimos exigidos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-30",
+  "anterior": 29,
+  "proximo": 31
+}

@@ -1,0 +1,53 @@
+{
+  "numero": 73,
+  "rotulo": "Art. 73",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios",
+    "subsecao": "Subseção II - Da realização do estágio"
+  },
+  "texto": "Art. 73. Para a sua regularidade, o estágio curricular envolve:\nI - orientador de estágio; e\nII - supervisor de campo ou preceptor.\n§1º O orientador do estágio é um docente da UFRN responsável pelo acompanhamento didático-pedagógico do estudante durante a realização da atividade.\n§2º O supervisor de campo ou preceptor é um profissional lotado na unidade de realização do estágio, responsável, neste local, pelo acompanhamento do estudante durante o desenvolvimento da atividade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 73",
+      "endereco": "Art. 73, caput",
+      "texto": "Para a sua regularidade, o estágio curricular envolve:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 73, I",
+      "texto": "orientador de estágio; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 73, II",
+      "texto": "supervisor de campo ou preceptor.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 73, §1º",
+      "texto": "O orientador do estágio é um docente da UFRN responsável pelo acompanhamento didático-pedagógico do estudante durante a realização da atividade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 73, §2º",
+      "texto": "O supervisor de campo ou preceptor é um profissional lotado na unidade de realização do estágio, responsável, neste local, pelo acompanhamento do estudante durante o desenvolvimento da atividade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-73",
+  "anterior": 72,
+  "proximo": 74
+}

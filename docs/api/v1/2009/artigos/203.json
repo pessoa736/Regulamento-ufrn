@@ -1,0 +1,81 @@
+{
+  "numero": 203,
+  "rotulo": "Art. 203",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO VI - DO PREENCHIMENTO DE VAGAS NAS TURMAS"
+  },
+  "texto": "Art. 203. O preenchimento das vagas nas turmas de disciplinas oferecidas nos períodos letivos regulares, durante a matrícula e no ajuste da mesma, será efetuado considerando a reserva de vagas, mediante a seguinte ordem de prioridade:\nI - aluno nivelado: corresponde àquele cuja disciplina objeto da matrícula pertença, na estrutura curricular a que esteja vinculado, ao nível correspondente ao período letivo a ser utilizado pelo aluno para cursar;\nII - aluno formando: corresponde àquele não nivelado, mas cuja matrícula objeto da disciplina o torne formando no período letivo respectivo ao da matrícula;\nIII - aluno em recuperação: corresponde ao aluno não formando cuja disciplina objeto da matrícula seja, na estrutura curricular a que esteja vinculado o aluno, de um nível anterior ao período letivo a ser utilizado pelo aluno para cursar;\nIV - aluno adiantando: corresponde ao aluno não formando cuja disciplina objeto da matrícula seja, na estrutura curricular a que esteja vinculado o aluno, de um nível posterior ao período letivo a ser utilizado pelo aluno para cursar;\nV - aluno cursando componente curricular eletivo: corresponde ao aluno cuja disciplina objeto da matrícula não pertença a qualquer estrutura curricular do curso a que esteja vinculado o aluno e não o torne formando.\n§ 1º Os alunos com ingresso por vestibular, no seu primeiro período letivo, têm prioridade sobre os demais alunos para os componentes curriculares do primeiro nível da estrutura curricular a qual estão vinculados.\n§ 2º Em cada nível da ordem de prioridades, o IEA será o critério de desempate entre os alunos.\n§ 3º No caso do aluno cujo perfil inicial seja diferente de 0 (zero), o período letivo a ser por ele utilizado para cursar, a que fazem referência os Incisos I, III e IV do caput deste artigo, será a soma do perfil inicial mais o número de períodos letivos regulares cursados na UFRN relativos ao programa atual.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 203",
+      "endereco": "Art. 203, caput",
+      "texto": "O preenchimento das vagas nas turmas de disciplinas oferecidas nos períodos letivos regulares, durante a matrícula e no ajuste da mesma, será efetuado considerando a reserva de vagas, mediante a seguinte ordem de prioridade:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 203, I",
+      "texto": "aluno nivelado: corresponde àquele cuja disciplina objeto da matrícula pertença, na estrutura curricular a que esteja vinculado, ao nível correspondente ao período letivo a ser utilizado pelo aluno para cursar;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 203, II",
+      "texto": "aluno formando: corresponde àquele não nivelado, mas cuja matrícula objeto da disciplina o torne formando no período letivo respectivo ao da matrícula;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 203, III",
+      "texto": "aluno em recuperação: corresponde ao aluno não formando cuja disciplina objeto da matrícula seja, na estrutura curricular a que esteja vinculado o aluno, de um nível anterior ao período letivo a ser utilizado pelo aluno para cursar;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 203, IV",
+      "texto": "aluno adiantando: corresponde ao aluno não formando cuja disciplina objeto da matrícula seja, na estrutura curricular a que esteja vinculado o aluno, de um nível posterior ao período letivo a ser utilizado pelo aluno para cursar;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 203, V",
+      "texto": "aluno cursando componente curricular eletivo: corresponde ao aluno cuja disciplina objeto da matrícula não pertença a qualquer estrutura curricular do curso a que esteja vinculado o aluno e não o torne formando.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 203, §1º",
+      "texto": "Os alunos com ingresso por vestibular, no seu primeiro período letivo, têm prioridade sobre os demais alunos para os componentes curriculares do primeiro nível da estrutura curricular a qual estão vinculados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 203, §2º",
+      "texto": "Em cada nível da ordem de prioridades, o IEA será o critério de desempate entre os alunos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 203, §3º",
+      "texto": "No caso do aluno cujo perfil inicial seja diferente de 0 (zero), o período letivo a ser por ele utilizado para cursar, a que fazem referência os Incisos I, III e IV do caput deste artigo, será a soma do perfil inicial mais o número de períodos letivos regulares cursados na UFRN relativos ao programa atual.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-203",
+  "anterior": 202,
+  "proximo": 204
+}

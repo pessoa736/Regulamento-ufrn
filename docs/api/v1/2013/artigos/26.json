@@ -1,0 +1,107 @@
+{
+  "numero": 26,
+  "rotulo": "Art. 26",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO V - 3.5. DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 26. Podem ser incluídos como componentes curriculares complementares:\nI – atividade de iniciação à docência;\nII – atividade de iniciação à pesquisa;\nIII – atividade de extensão;\nIV – atividade não obrigatória de iniciação profissional, incluindo estágio não obrigatório e participação em empresa júnior;\nV – produção técnica, científica ou artística;\nVI – participação em evento ou seminário técnico, científico, artístico e/ou esportivo; ou\nVII – outra atividade estabelecida pelo projeto pedagógico de cada curso.\n§ 1º A normatização da contabilização da carga horária complementar é de competência da coordenação do curso.\n§ 2º A carga horária a ser cumprida exclusivamente através de componentes curriculares complementares em toda estrutura curricular não pode ser inferior a 5% (cinco por cento) ou superior a 20% (vinte por cento) da carga horária total da estrutura curricular.\n§ 3º Componentes curriculares do tipo disciplina, módulo ou bloco e atividades do tipo trabalho de conclusão de curso ou estágio obrigatório não podem ser incluídos na contabilização da carga horária complementar.\n§ 4º O curso pode fracionar a carga horária complementar exigida, estabelecendo grupos de componentes curriculares complementares e determinando o cumprimento de uma carga horária mínima e, opcionalmente, máxima dentre os componentes do grupo.\n§ 5ª Nos bacharelados, o limite máximo de 20% (vinte por cento) da carga horária total da estrutura curricular que pode ser cumprida através das atividades complementares deve incluir todos os componentes curriculares que não são executados sob a forma de aulas, inclusive estágios obrigatórios ou não, salvo nos casos de determinações legais em contrário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 26",
+      "endereco": "Art. 26, caput",
+      "texto": "Podem ser incluídos como componentes curriculares complementares:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 26, I",
+      "texto": "atividade de iniciação à docência;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 26, II",
+      "texto": "atividade de iniciação à pesquisa;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 26, III",
+      "texto": "atividade de extensão;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 26, IV",
+      "texto": "atividade não obrigatória de iniciação profissional, incluindo estágio não obrigatório e participação em empresa júnior;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 26, V",
+      "texto": "produção técnica, científica ou artística;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 26, VI",
+      "texto": "participação em evento ou seminário técnico, científico, artístico e/ou esportivo; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 26, VII",
+      "texto": "outra atividade estabelecida pelo projeto pedagógico de cada curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 26, §1º",
+      "texto": "A normatização da contabilização da carga horária complementar é de competência da coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 26, §2º",
+      "texto": "A carga horária a ser cumprida exclusivamente através de componentes curriculares complementares em toda estrutura curricular não pode ser inferior a 5% (cinco por cento) ou superior a 20% (vinte por cento) da carga horária total da estrutura curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 26, §3º",
+      "texto": "Componentes curriculares do tipo disciplina, módulo ou bloco e atividades do tipo trabalho de conclusão de curso ou estágio obrigatório não podem ser incluídos na contabilização da carga horária complementar.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 26, §4º",
+      "texto": "O curso pode fracionar a carga horária complementar exigida, estabelecendo grupos de componentes curriculares complementares e determinando o cumprimento de uma carga horária mínima e, opcionalmente, máxima dentre os componentes do grupo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5ª",
+      "endereco": "Art. 26, §5ª",
+      "texto": "Nos bacharelados, o limite máximo de 20% (vinte por cento) da carga horária total da estrutura curricular que pode ser cumprida através das atividades complementares deve incluir todos os componentes curriculares que não são executados sob a forma de aulas, inclusive estágios obrigatórios ou não, salvo nos casos de determinações legais em contrário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-26",
+  "anterior": 25,
+  "proximo": 27
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 304,
+  "rotulo": "Art. 304",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XI - 15.11. DA MUDANÇA DE HABILITAÇÃO OU ÊNFASE"
+  },
+  "texto": "Art. 304. A mudança de ênfase dentro de um curso implica a desvinculação do estudante da estrutura curricular de origem e sua vinculação à estrutura curricular que corresponde à nova ênfase, mantendo-se a mesma matrícula e período letivo de ingresso anterior.\nParágrafo único. Situações de compulsoriedade da mudança de ênfase podem ser previstas nos projetos pedagógicos dos cursos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 304",
+      "endereco": "Art. 304, caput",
+      "texto": "A mudança de ênfase dentro de um curso implica a desvinculação do estudante da estrutura curricular de origem e sua vinculação à estrutura curricular que corresponde à nova ênfase, mantendo-se a mesma matrícula e período letivo de ingresso anterior.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 304, parágrafo único",
+      "texto": "Situações de compulsoriedade da mudança de ênfase podem ser previstas nos projetos pedagógicos dos cursos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-304",
+  "anterior": 303,
+  "proximo": 305
+}

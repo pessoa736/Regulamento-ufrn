@@ -1,0 +1,86 @@
+{
+  "numero": 129,
+  "rotulo": "Art. 129",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO"
+  },
+  "texto": "Art. 129. São formas regulares de ingresso:\nI - vestibular;\nII - transferência compulsória;\nIII - transferência voluntária;\nIV - reingresso de segundo ciclo;\nV - reingresso de graduado;\nVI - remoção;\nVII - reopção;\nVIII - reintegração;\nIX - outras, definidas mediante convênio ou determinadas por lei.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 129",
+      "endereco": "Art. 129, caput",
+      "texto": "São formas regulares de ingresso:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 129, I",
+      "texto": "vestibular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 129, II",
+      "texto": "transferência compulsória;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 129, III",
+      "texto": "transferência voluntária;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 129, IV",
+      "texto": "reingresso de segundo ciclo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 129, V",
+      "texto": "reingresso de graduado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 129, VI",
+      "texto": "remoção;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 129, VII",
+      "texto": "reopção;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 129, VIII",
+      "texto": "reintegração;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "endereco": "Art. 129, IX",
+      "texto": "outras, definidas mediante convênio ou determinadas por lei.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-129",
+  "anterior": 128,
+  "proximo": 130
+}

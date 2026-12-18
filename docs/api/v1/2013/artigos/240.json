@@ -1,0 +1,30 @@
+{
+  "numero": 240,
+  "rotulo": "Art. 240",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XII - 14.12. DA MATRÍCULA E DA CONSOLIDAÇÃO DAS ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 240. A matrícula em atividade autônoma ou em atividade de orientação individual é de competência da coordenação do curso e feita de forma individual para cada estudante.\nParágrafo único. A matrícula em atividade acadêmica que não forma turmas não obedece necessariamente ao prazo de matrícula previsto para as turmas no Calendário Universitário, podendo ser realizada ao longo do período letivo regular, desde que não exceda seu término ou anteceda o término do período letivo regular anterior.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 240",
+      "endereco": "Art. 240, caput",
+      "texto": "A matrícula em atividade autônoma ou em atividade de orientação individual é de competência da coordenação do curso e feita de forma individual para cada estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 240, parágrafo único",
+      "texto": "A matrícula em atividade acadêmica que não forma turmas não obedece necessariamente ao prazo de matrícula previsto para as turmas no Calendário Universitário, podendo ser realizada ao longo do período letivo regular, desde que não exceda seu término ou anteceda o término do período letivo regular anterior.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-240",
+  "anterior": 239,
+  "proximo": 241
+}

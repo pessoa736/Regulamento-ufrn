@@ -1,0 +1,51 @@
+{
+  "numero": 272,
+  "rotulo": "Art. 272",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO II - 15.2. DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 272. O aproveitamento de estudos é apreciado pelo coordenador do curso.\n§ 1º O coordenador do curso pode solicitar pronunciamento do departamento ou unidade acadêmica especializada responsável pelo componente curricular, caso julgue necessário.\n§ 2º O aproveitamento é efetuado quando o programa do componente curricular cursado na instituição de origem corresponde a 75% (setenta e cinco por cento) ou mais do conteúdo e da carga horária do componente curricular da UFRN.\n§ 3º É permitida a combinação de mais de um componente curricular cursado na instituição de origem, ou de partes deles, para atender as condições de aproveitamento.\n§ 4º O aproveitamento como bloco ocorre se cada subunidade do mesmo atender aos requisitos de aproveitamento definidos no § 2º deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 272",
+      "endereco": "Art. 272, caput",
+      "texto": "O aproveitamento de estudos é apreciado pelo coordenador do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 272, §1º",
+      "texto": "O coordenador do curso pode solicitar pronunciamento do departamento ou unidade acadêmica especializada responsável pelo componente curricular, caso julgue necessário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 272, §2º",
+      "texto": "O aproveitamento é efetuado quando o programa do componente curricular cursado na instituição de origem corresponde a 75% (setenta e cinco por cento) ou mais do conteúdo e da carga horária do componente curricular da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 272, §3º",
+      "texto": "É permitida a combinação de mais de um componente curricular cursado na instituição de origem, ou de partes deles, para atender as condições de aproveitamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 272, §4º",
+      "texto": "O aproveitamento como bloco ocorre se cada subunidade do mesmo atender aos requisitos de aproveitamento definidos no § 2º deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-272",
+  "anterior": 271,
+  "proximo": 273
+}

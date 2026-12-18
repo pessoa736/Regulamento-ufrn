@@ -1,0 +1,36 @@
+{
+  "numero": 106,
+  "rotulo": "Art. 106",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM"
+  },
+  "texto": "Art. 106. Em caso de descumprimento do estabelecido no art. 105, o instrumento avaliativo aplicado é passível de anulação.\n§1º O pedido de anulação do resultado do instrumento avaliativo pode ser realizado por qualquer estudante da turma, devendo ser protocolado na unidade acadêmica a qual o componente curricular é vinculado, no prazo máximo de até 3 (três) dias úteis após a aplicação do instrumento objeto da anulação.\n§2º Compete à chefia da unidade acadêmica avaliar a pertinência do pedido de anulação referido no §1º deste artigo e, sendo constatado que os resultados da unidade anterior não foram divulgados em tempo hábil, anular o resultado do instrumento avaliativo, determinando a publicação dos resultados da unidade anterior no prazo máximo de até 3 (três) dias úteis.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 106",
+      "endereco": "Art. 106, caput",
+      "texto": "Em caso de descumprimento do estabelecido no art. 105, o instrumento avaliativo aplicado é passível de anulação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 106, §1º",
+      "texto": "O pedido de anulação do resultado do instrumento avaliativo pode ser realizado por qualquer estudante da turma, devendo ser protocolado na unidade acadêmica a qual o componente curricular é vinculado, no prazo máximo de até 3 (três) dias úteis após a aplicação do instrumento objeto da anulação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 106, §2º",
+      "texto": "Compete à chefia da unidade acadêmica avaliar a pertinência do pedido de anulação referido no §1º deste artigo e, sendo constatado que os resultados da unidade anterior não foram divulgados em tempo hábil, anular o resultado do instrumento avaliativo, determinando a publicação dos resultados da unidade anterior no prazo máximo de até 3 (três) dias úteis.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-106",
+  "anterior": 105,
+  "proximo": 107
+}

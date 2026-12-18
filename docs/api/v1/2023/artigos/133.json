@@ -1,0 +1,22 @@
+{
+  "numero": 133,
+  "rotulo": "Art. 133",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO"
+  },
+  "texto": "Art. 133. O estudante não pode estar vinculado simultaneamente a mais de um curso de graduação na UFRN nem a mais de uma matriz curricular do mesmo curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 133",
+      "endereco": "Art. 133, caput",
+      "texto": "O estudante não pode estar vinculado simultaneamente a mais de um curso de graduação na UFRN nem a mais de uma matriz curricular do mesmo curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-133",
+  "anterior": 132,
+  "proximo": 134
+}

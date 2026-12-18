@@ -1,0 +1,72 @@
+{
+  "numero": 335,
+  "rotulo": "Art. 335",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVII - 15.17. DOS ESTUDANTES COM NECESSIDADES EDUCACIONAIS ESPECIAIS"
+  },
+  "texto": "Art. 335. Com relação ao ensino de graduação, são assegurados aos estudantes com NEE os seguintes direitos:\nI – atendimento educacional condizente com suas necessidades educacionais especiais;\nII – mediadores para a compreensão da escrita e da fala nas atividades acadêmicas;\nIII – adaptação do material pedagógico e dos equipamentos;\nIV – metodologia de ensino adaptada;\nV – formas adaptadas de avaliação do rendimento acadêmico e de correção dos instrumentos de avaliação, de acordo com a NEE;\nVI – tempo adicional de 50% (cinquenta por cento) para a realização das atividades de avaliação que têm duração limitada, conforme a NEE apresentada; e\nVII – possibilidade de solicitação de mudança de curso, em área afim, em caso de aquisição de deficiência permanente após o ingresso na universidade que inviabilize sua permanência no curso de origem, a ser analisada pela Câmara de Graduação após parecer favorável da CAENE.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 335",
+      "endereco": "Art. 335, caput",
+      "texto": "Com relação ao ensino de graduação, são assegurados aos estudantes com NEE os seguintes direitos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 335, I",
+      "texto": "atendimento educacional condizente com suas necessidades educacionais especiais;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 335, II",
+      "texto": "mediadores para a compreensão da escrita e da fala nas atividades acadêmicas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 335, III",
+      "texto": "adaptação do material pedagógico e dos equipamentos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 335, IV",
+      "texto": "metodologia de ensino adaptada;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 335, V",
+      "texto": "formas adaptadas de avaliação do rendimento acadêmico e de correção dos instrumentos de avaliação, de acordo com a NEE;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 335, VI",
+      "texto": "tempo adicional de 50% (cinquenta por cento) para a realização das atividades de avaliação que têm duração limitada, conforme a NEE apresentada; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 335, VII",
+      "texto": "possibilidade de solicitação de mudança de curso, em área afim, em caso de aquisição de deficiência permanente após o ingresso na universidade que inviabilize sua permanência no curso de origem, a ser analisada pela Câmara de Graduação após parecer favorável da CAENE.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-335",
+  "anterior": 334,
+  "proximo": 336
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 353,
+  "rotulo": "Art. 353",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO III - 16.3. DO NOME SOCIAL"
+  },
+  "texto": "Art. 353. O nome social é o único exibido em documentos de uso interno, tais como diários de classe, fichas e cadastros, formulários, listas de presença, divulgação de notas e resultados de editais, tanto os impressos quanto os emitidos eletronicamente pelo sistema oficial de registro e controle acadêmico.\nParágrafo único. Garante-se ao estudante o direito de sempre ser chamado oralmente pelo nome social, sem menção ao nome civil, inclusive na frequência de classe e em solenidades como colação de grau, defesa de monografia, entrega de certificados, declarações e eventos congêneres.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 353",
+      "endereco": "Art. 353, caput",
+      "texto": "O nome social é o único exibido em documentos de uso interno, tais como diários de classe, fichas e cadastros, formulários, listas de presença, divulgação de notas e resultados de editais, tanto os impressos quanto os emitidos eletronicamente pelo sistema oficial de registro e controle acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 353, parágrafo único",
+      "texto": "Garante-se ao estudante o direito de sempre ser chamado oralmente pelo nome social, sem menção ao nome civil, inclusive na frequência de classe e em solenidades como colação de grau, defesa de monografia, entrega de certificados, declarações e eventos congêneres.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-353",
+  "anterior": 352,
+  "proximo": 354
+}

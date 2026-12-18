@@ -1,0 +1,30 @@
+{
+  "numero": 21,
+  "rotulo": "Art. 21",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - DA CRIAÇÃO, DA SUSPENSÃO E DA EXTINÇÃO"
+  },
+  "texto": "Art. 21. A criação e extinção de habilitação ou ênfase ou a alteração de turno de funcionamento em curso de graduação já existente somente pode ocorrer por deliberação do CONSEPE.\nParágrafo único. O colegiado do curso, o conselho de centro ou da unidade acadêmica especializada, a PROGRAD e a Câmara de Graduação devem se pronunciar nos processos de criação e extinção de habilitação ou ênfase ou a alteração de turno de funcionamento em curso de graduação já existente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 21",
+      "endereco": "Art. 21, caput",
+      "texto": "A criação e extinção de habilitação ou ênfase ou a alteração de turno de funcionamento em curso de graduação já existente somente pode ocorrer por deliberação do CONSEPE.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 21, parágrafo único",
+      "texto": "O colegiado do curso, o conselho de centro ou da unidade acadêmica especializada, a PROGRAD e a Câmara de Graduação devem se pronunciar nos processos de criação e extinção de habilitação ou ênfase ou a alteração de turno de funcionamento em curso de graduação já existente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-21",
+  "anterior": 20,
+  "proximo": 22
+}

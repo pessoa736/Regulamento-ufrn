@@ -1,0 +1,29 @@
+{
+  "numero": 339,
+  "rotulo": "Art. 339",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XIX - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 339. As disposições relativas a projeto pedagógico aplicam-se, no que couberem, aos cursos que ainda não possuem proposta curricular estruturada sob esta forma.\nParágrafo único. Os cursos que ainda não possuem projeto pedagógico aprovado pelo CONSEPE deverão apresentá-lo à consideração do CONSEPE no prazo máximo de 06 (seis) meses após a entrada em vigor deste regulamento, sob pena de suspensão de oferta de vagas nos vestibulares subsequentes.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 339",
+      "endereco": "Art. 339, caput",
+      "texto": "As disposições relativas a projeto pedagógico aplicam-se, no que couberem, aos cursos que ainda não possuem proposta curricular estruturada sob esta forma.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 339, parágrafo único",
+      "texto": "Os cursos que ainda não possuem projeto pedagógico aprovado pelo CONSEPE deverão apresentá-lo à consideração do CONSEPE no prazo máximo de 06 (seis) meses após a entrada em vigor deste regulamento, sob pena de suspensão de oferta de vagas nos vestibulares subsequentes.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-339",
+  "anterior": 338,
+  "proximo": 340
+}

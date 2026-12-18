@@ -1,0 +1,37 @@
+{
+  "numero": 39,
+  "rotulo": "Art. 39",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - 4.1. DAS RELAÇÕES ENTRE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 39. Um componente curricular é pré-requisito de outro quando o conteúdo ou as atividades do primeiro são indispensáveis para o aprendizado do conteúdo ou para a execução das atividades do segundo.\n§ 1º A matrícula no segundo componente curricular é condicionada à aprovação no primeiro, excetuando-se a situação prevista no artigo 40.\n§ 2º O segundo componente curricular só pode ser incluído em uma estrutura curricular se o primeiro também estiver incluído em um nível anterior da mesma estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 39",
+      "endereco": "Art. 39, caput",
+      "texto": "Um componente curricular é pré-requisito de outro quando o conteúdo ou as atividades do primeiro são indispensáveis para o aprendizado do conteúdo ou para a execução das atividades do segundo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 39, §1º",
+      "texto": "A matrícula no segundo componente curricular é condicionada à aprovação no primeiro, excetuando-se a situação prevista no artigo 40.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 39, §2º",
+      "texto": "O segundo componente curricular só pode ser incluído em uma estrutura curricular se o primeiro também estiver incluído em um nível anterior da mesma estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-39",
+  "anterior": 38,
+  "proximo": 40
+}

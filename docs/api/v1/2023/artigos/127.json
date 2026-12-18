@@ -1,0 +1,22 @@
+{
+  "numero": 127,
+  "rotulo": "Art. 127",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VII - DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 127. A orientação acadêmica tem como objetivo acompanhar a trajetória acadêmica dos estudantes nos cursos de graduação, contribuindo com a sua inserção e permanência, com êxito na vida acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 127",
+      "endereco": "Art. 127, caput",
+      "texto": "A orientação acadêmica tem como objetivo acompanhar a trajetória acadêmica dos estudantes nos cursos de graduação, contribuindo com a sua inserção e permanência, com êxito na vida acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/07-orientacao-academica.md#art-127",
+  "anterior": 126,
+  "proximo": 128
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 208,
+  "rotulo": "Art. 208",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - DA MATRÍCULA"
+  },
+  "texto": "Art. 208. A solicitação de matrícula em turmas deve ser realizada pelos estudantes no sistema de gestão acadêmica, em cada período letivo, exclusivamente, nos prazos estabelecidos no Calendário Universitário.\nParágrafo único. Os estudantes ingressantes terão a matrícula realizada de forma automática conforme §2º, do art. 192.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 208",
+      "endereco": "Art. 208, caput",
+      "texto": "A solicitação de matrícula em turmas deve ser realizada pelos estudantes no sistema de gestão acadêmica, em cada período letivo, exclusivamente, nos prazos estabelecidos no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 208, parágrafo único",
+      "texto": "Os estudantes ingressantes terão a matrícula realizada de forma automática conforme §2º, do art. 192.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-208",
+  "anterior": 207,
+  "proximo": 209
+}

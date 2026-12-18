@@ -1,0 +1,31 @@
+{
+  "numero": 145,
+  "rotulo": "Art. 145",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO IV - DO REINGRESSO DE SEGUNDO CICLO"
+  },
+  "texto": "Art. 145. O reingresso de segundo ciclo é a forma de ingresso acessível exclusivamente aos egressos dos cursos de primeiro ciclo da UFRN para se vincularem a um curso de segundo ciclo também da UFRN.\nParágrafo único. Podem solicitar reingresso de segundo ciclo os já graduados nos cursos de primeiro ciclo da UFRN bem como os alunos que apresentem condições de formatura satisfeitas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 145",
+      "endereco": "Art. 145, caput",
+      "texto": "O reingresso de segundo ciclo é a forma de ingresso acessível exclusivamente aos egressos dos cursos de primeiro ciclo da UFRN para se vincularem a um curso de segundo ciclo também da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 145, parágrafo único",
+      "texto": "Podem solicitar reingresso de segundo ciclo os já graduados nos cursos de primeiro ciclo da UFRN bem como os alunos que apresentem condições de formatura satisfeitas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-145",
+  "anterior": 144,
+  "proximo": 146
+}

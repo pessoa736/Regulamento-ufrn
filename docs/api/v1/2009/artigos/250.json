@@ -1,0 +1,24 @@
+{
+  "numero": 250,
+  "rotulo": "Art. 250",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO VI - DA REALIZAÇÃO DE ATIVIDADES ACADÊMICAS ESPECÍFICAS EM PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS"
+  },
+  "texto": "Art. 250. Atividades acadêmicas específicas poderão ser realizadas em períodos letivos especiais de férias, mediante solicitação do aluno e parecer favorável da Coordenação do Curso e do órgão a que esteja vinculada a atividade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 250",
+      "endereco": "Art. 250, caput",
+      "texto": "Atividades acadêmicas específicas poderão ser realizadas em períodos letivos especiais de férias, mediante solicitação do aluno e parecer favorável da Coordenação do Curso e do órgão a que esteja vinculada a atividade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-250",
+  "anterior": 249,
+  "proximo": 251
+}

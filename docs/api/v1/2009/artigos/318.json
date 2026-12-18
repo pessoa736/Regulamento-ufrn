@@ -1,0 +1,30 @@
+{
+  "numero": 318,
+  "rotulo": "Art. 318",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO II - DO CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 318. O programa será automaticamente cancelado caso o aluno efetue novo cadastro.\nParágrafo único. Quando o novo cadastro corresponder a programa cujas atividades só serão iniciadas em período letivo futuro, o cancelamento só ocorrerá no período letivo de início efetivo das atividades.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 318",
+      "endereco": "Art. 318, caput",
+      "texto": "O programa será automaticamente cancelado caso o aluno efetue novo cadastro.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 318, parágrafo único",
+      "texto": "Quando o novo cadastro corresponder a programa cujas atividades só serão iniciadas em período letivo futuro, o cancelamento só ocorrerá no período letivo de início efetivo das atividades.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-318",
+  "anterior": 317,
+  "proximo": 319
+}

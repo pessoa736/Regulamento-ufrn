@@ -1,0 +1,30 @@
+{
+  "numero": 100,
+  "rotulo": "Art. 100",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 100. O rendimento acadêmico de cada unidade é calculado a partir dos rendimentos acadêmicos nas avaliações da aprendizagem realizadas na unidade, cálculo este definido previamente pelo professor e divulgado no plano de curso do componente curricular.\nParágrafo único. O número das avaliações da aprendizagem aplicadas em cada unidade pode variar, de acordo com as especificidades do componente curricular e o plano de curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 100",
+      "endereco": "Art. 100, caput",
+      "texto": "O rendimento acadêmico de cada unidade é calculado a partir dos rendimentos acadêmicos nas avaliações da aprendizagem realizadas na unidade, cálculo este definido previamente pelo professor e divulgado no plano de curso do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 100, parágrafo único",
+      "texto": "O número das avaliações da aprendizagem aplicadas em cada unidade pode variar, de acordo com as especificidades do componente curricular e o plano de curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-100",
+  "anterior": 99,
+  "proximo": 101
+}

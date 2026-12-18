@@ -1,0 +1,23 @@
+{
+  "numero": 332,
+  "rotulo": "Art. 332",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO IV - DO NOME SOCIAL"
+  },
+  "texto": "Art. 332. O diploma de conclusão de curso, o histórico escolar, os certificados, as certidões e os demais documentos oficiais podem ser emitidos com o nome social, se requerido pelo interessado, acompanhado do nome civil.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 332",
+      "endereco": "Art. 332, caput",
+      "texto": "O diploma de conclusão de curso, o histórico escolar, os certificados, as certidões e os demais documentos oficiais podem ser emitidos com o nome social, se requerido pelo interessado, acompanhado do nome civil.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-332",
+  "anterior": 331,
+  "proximo": 333
+}

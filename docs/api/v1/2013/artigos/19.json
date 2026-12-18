@@ -1,0 +1,31 @@
+{
+  "numero": 19,
+  "rotulo": "Art. 19",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - 3.4. DA MATRIZ CURRICULAR",
+    "secao": "Seção II - 3.4.2. DA HABILITAÇÃO E DA ÊNFASE"
+  },
+  "texto": "Art. 19. Ênfase é uma especificação de conteúdo associada a um determinado curso de graduação, destinada a aprofundar a formação do egresso em uma subárea específica do conhecimento ou a permitir uma transição curricular adequada de um curso de primeiro ciclo para um curso de segundo ciclo.\nParágrafo único. Uma ênfase é composta de um conjunto de componentes curriculares obrigatórios ou optativos, sendo vedado seu registro no diploma do estudante.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 19",
+      "endereco": "Art. 19, caput",
+      "texto": "Ênfase é uma especificação de conteúdo associada a um determinado curso de graduação, destinada a aprofundar a formação do egresso em uma subárea específica do conhecimento ou a permitir uma transição curricular adequada de um curso de primeiro ciclo para um curso de segundo ciclo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 19, parágrafo único",
+      "texto": "Uma ênfase é composta de um conjunto de componentes curriculares obrigatórios ou optativos, sendo vedado seu registro no diploma do estudante.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-19",
+  "anterior": 18,
+  "proximo": 20
+}

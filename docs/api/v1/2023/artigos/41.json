@@ -1,0 +1,29 @@
+{
+  "numero": 41,
+  "rotulo": "Art. 41",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 41. Componentes curriculares são as unidades de estruturação didático-pedagógica que compõem as estruturas curriculares.\nParágrafo único. O componente curricular é vinculado a uma unidade acadêmica, responsável pela sua oferta nos períodos letivos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 41",
+      "endereco": "Art. 41, caput",
+      "texto": "Componentes curriculares são as unidades de estruturação didático-pedagógica que compõem as estruturas curriculares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 41, parágrafo único",
+      "texto": "O componente curricular é vinculado a uma unidade acadêmica, responsável pela sua oferta nos períodos letivos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-41",
+  "anterior": 40,
+  "proximo": 42
+}

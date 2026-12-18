@@ -1,0 +1,44 @@
+{
+  "numero": 284,
+  "rotulo": "Art. 284",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO III - DA RENOVAÇÃO DE CURSO"
+  },
+  "texto": "Art. 284. A renovação de curso consiste na permanência do vínculo do estudante aprovado por meio de processo seletivo para ingresso no mesmo curso, mesmo que de turno diferente:\nI - ao qual está vinculado; ou\nII - no qual teve o vínculo cancelado nas condições estabelecidas no art. 294, incisos I, II e IV no período letivo imediatamente anterior.\nParágrafo único. Será inserida no histórico escolar do estudante a observação de que o vínculo foi renovado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 284",
+      "endereco": "Art. 284, caput",
+      "texto": "A renovação de curso consiste na permanência do vínculo do estudante aprovado por meio de processo seletivo para ingresso no mesmo curso, mesmo que de turno diferente:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 284, I",
+      "texto": "ao qual está vinculado; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 284, II",
+      "texto": "no qual teve o vínculo cancelado nas condições estabelecidas no art. 294, incisos I, II e IV no período letivo imediatamente anterior.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 284, parágrafo único",
+      "texto": "Será inserida no histórico escolar do estudante a observação de que o vínculo foi renovado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-284",
+  "anterior": 283,
+  "proximo": 285
+}

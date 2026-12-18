@@ -1,0 +1,25 @@
+{
+  "numero": 144,
+  "rotulo": "Art. 144",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 144. A transferência de que trata o art. 142 é extensiva a dependente de servidor público federal, militar das Forças Armadas, policial militar ou militar do corpo de bombeiros do Estado que seja estudante universitário na data da transferência ou remoção de ofício, nos termos do referido artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 144",
+      "endereco": "Art. 144, caput",
+      "texto": "A transferência de que trata o art. 142 é extensiva a dependente de servidor público federal, militar das Forças Armadas, policial militar ou militar do corpo de bombeiros do Estado que seja estudante universitário na data da transferência ou remoção de ofício, nos termos do referido artigo.",
+      "nota": "Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-144",
+  "anterior": 143,
+  "proximo": 145
+}

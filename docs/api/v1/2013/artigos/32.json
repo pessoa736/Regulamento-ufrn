@@ -1,0 +1,30 @@
+{
+  "numero": 32,
+  "rotulo": "Art. 32",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VII - 3.7. DO PROGRAMA"
+  },
+  "texto": "Art. 32. Programa é o vínculo do estudante ao curso/matriz curricular, efetivado mediante cumprimento, no período letivo correspondente à admissão no curso, dos compromissos e formalidades necessários para ingresso na UFRN.\nParágrafo único. O estudante não pode estar vinculado simultaneamente a mais de um curso de graduação na UFRN nem a mais de uma matriz curricular do mesmo curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 32",
+      "endereco": "Art. 32, caput",
+      "texto": "Programa é o vínculo do estudante ao curso/matriz curricular, efetivado mediante cumprimento, no período letivo correspondente à admissão no curso, dos compromissos e formalidades necessários para ingresso na UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 32, parágrafo único",
+      "texto": "O estudante não pode estar vinculado simultaneamente a mais de um curso de graduação na UFRN nem a mais de uma matriz curricular do mesmo curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-32",
+  "anterior": 31,
+  "proximo": 33
+}

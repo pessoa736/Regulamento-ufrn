@@ -1,0 +1,72 @@
+{
+  "numero": 238,
+  "rotulo": "Art. 238",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XV - DA COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 238. A colação de grau é o ato formal pelo qual é outorgado o grau correspondente ao curso concluído pelo estudante, conforme art. 39, podendo ser de um dos seguintes tipos:\nI - sessão solene coletiva;\nII - sessão solene por curso; e\nIII - sessão simples.\n§ 1º Sessão solene coletiva é aquela realizada com a participação de mais de um curso do mesmo Centro ou Unidade Acadêmica Especializada.\n§ 2º Sessão solene por curso é aquela realizada para um curso específico.\n§ 3º Sessão simples é aquela realizada de forma individual para atendimento de situação extraordinária do estudante formando ou na impossibilidade de ocorrência de sessão solene.\n§ 4º Os formatos das sessões de colação de grau serão disciplinados em norma específica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 238",
+      "endereco": "Art. 238, caput",
+      "texto": "A colação de grau é o ato formal pelo qual é outorgado o grau correspondente ao curso concluído pelo estudante, conforme art. 39, podendo ser de um dos seguintes tipos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 238, I",
+      "texto": "sessão solene coletiva;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 238, II",
+      "texto": "sessão solene por curso; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 238, III",
+      "texto": "sessão simples.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 238, §1º",
+      "texto": "Sessão solene coletiva é aquela realizada com a participação de mais de um curso do mesmo Centro ou Unidade Acadêmica Especializada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 238, §2º",
+      "texto": "Sessão solene por curso é aquela realizada para um curso específico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 238, §3º",
+      "texto": "Sessão simples é aquela realizada de forma individual para atendimento de situação extraordinária do estudante formando ou na impossibilidade de ocorrência de sessão solene.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 238, §4º",
+      "texto": "Os formatos das sessões de colação de grau serão disciplinados em norma específica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-238",
+  "anterior": 237,
+  "proximo": 239
+}

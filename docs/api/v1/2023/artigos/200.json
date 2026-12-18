@@ -1,0 +1,51 @@
+{
+  "numero": 200,
+  "rotulo": "Art. 200",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - DA TURMA ESPECÍFICA"
+  },
+  "texto": "Art. 200. A abertura de turma específica somente pode ser solicitada quando atendidos todos os seguintes requisitos:\nI - o estudante já cumpriu pelo menos 75% (setenta e cinco por cento) da carga horária da sua estrutura curricular;\nII - a solicitação de abertura de turma específica diz respeito a, no máximo, 2 (dois) componentes curriculares por período letivo;\nIII - o componente curricular é obrigatório na estrutura curricular do estudante; e\nIV - o número total de componentes curriculares cursados em turma específica não excede 4 (quatro) ao longo do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 200",
+      "endereco": "Art. 200, caput",
+      "texto": "A abertura de turma específica somente pode ser solicitada quando atendidos todos os seguintes requisitos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 200, I",
+      "texto": "o estudante já cumpriu pelo menos 75% (setenta e cinco por cento) da carga horária da sua estrutura curricular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 200, II",
+      "texto": "a solicitação de abertura de turma específica diz respeito a, no máximo, 2 (dois) componentes curriculares por período letivo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 200, III",
+      "texto": "o componente curricular é obrigatório na estrutura curricular do estudante; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 200, IV",
+      "texto": "o número total de componentes curriculares cursados em turma específica não excede 4 (quatro) ao longo do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-200",
+  "anterior": 199,
+  "proximo": 201
+}

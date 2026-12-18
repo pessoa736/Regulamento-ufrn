@@ -1,0 +1,38 @@
+{
+  "numero": 241,
+  "rotulo": "Art. 241",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XV - DA COLAÇÃO DE GRAU",
+    "secao": "Seção I - Das sessões solenes de colação de grau"
+  },
+  "texto": "Art. 241. As sessões solenes serão coordenadas pela direção do centro ou da unidade acadêmica especializada, em articulação com as coordenações de cursos e com os formandos, sob orientação do Cerimonial do Gabinete do Reitor, observadas as normas estabelecidas sobre a matéria.\n§ 1º Para os cursos da modalidade a distância, além das unidades previstas no caput deste artigo, a Secretaria de Educação a Distância - SEDIS participará da organização das sessões coletivas de colação de grau.\n§ 2º Caso o número de concluintes do curso seja inferior a 5 (cinco), a colação de grau deve ser realizada sob a forma de sessão simples, exceto quando a solenidade for sessão solene coletiva.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 241",
+      "endereco": "Art. 241, caput",
+      "texto": "As sessões solenes serão coordenadas pela direção do centro ou da unidade acadêmica especializada, em articulação com as coordenações de cursos e com os formandos, sob orientação do Cerimonial do Gabinete do Reitor, observadas as normas estabelecidas sobre a matéria.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 241, §1º",
+      "texto": "Para os cursos da modalidade a distância, além das unidades previstas no caput deste artigo, a Secretaria de Educação a Distância - SEDIS participará da organização das sessões coletivas de colação de grau.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 241, §2º",
+      "texto": "Caso o número de concluintes do curso seja inferior a 5 (cinco), a colação de grau deve ser realizada sob a forma de sessão simples, exceto quando a solenidade for sessão solene coletiva.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-241",
+  "anterior": 240,
+  "proximo": 242
+}

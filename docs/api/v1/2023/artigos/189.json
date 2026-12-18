@@ -1,0 +1,22 @@
+{
+  "numero": 189,
+  "rotulo": "Art. 189",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XI - DA MOBILIDADE ACADÊMICA PARA ESTUDANTES DA UFRN"
+  },
+  "texto": "Art. 189. Os períodos letivos durante os quais o estudante esteve em mobilidade em outra instituição não são contados no cálculo do número de períodos letivos para classificar o estudante como nivelado, em recuperação ou adiantado com relação à sua estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 189",
+      "endereco": "Art. 189, caput",
+      "texto": "Os períodos letivos durante os quais o estudante esteve em mobilidade em outra instituição não são contados no cálculo do número de períodos letivos para classificar o estudante como nivelado, em recuperação ou adiantado com relação à sua estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/11-mobilidade-academica-para-estudantes-da-ufrn.md#art-189",
+  "anterior": 188,
+  "proximo": 190
+}

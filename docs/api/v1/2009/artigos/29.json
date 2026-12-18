@@ -1,0 +1,23 @@
+{
+  "numero": 29,
+  "rotulo": "Art. 29",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VIII - DO PROJETO PEDAGÓGICO"
+  },
+  "texto": "Art. 29. O projeto pedagógico é condição indispensável à criação, estruturação e funcionamento do curso de graduação, sendo sua diretriz primordial.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 29",
+      "endereco": "Art. 29, caput",
+      "texto": "O projeto pedagógico é condição indispensável à criação, estruturação e funcionamento do curso de graduação, sendo sua diretriz primordial.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-29",
+  "anterior": 28,
+  "proximo": 30
+}

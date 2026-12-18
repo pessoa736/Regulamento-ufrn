@@ -1,0 +1,24 @@
+{
+  "numero": 326,
+  "rotulo": "Art. 326",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção III - 15.16.3. DO DESEMPENHO ACADÊMICO INSUFICIENTE"
+  },
+  "texto": "Art. 326. Tem o seu programa cancelado o estudante cujo desempenho acadêmico é considerado insuficiente para conclusão do curso ao qual está vinculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 326",
+      "endereco": "Art. 326, caput",
+      "texto": "Tem o seu programa cancelado o estudante cujo desempenho acadêmico é considerado insuficiente para conclusão do curso ao qual está vinculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-326",
+  "anterior": 325,
+  "proximo": 327
+}

@@ -1,0 +1,37 @@
+{
+  "numero": 325,
+  "rotulo": "Art. 325",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO III - DA GESTÃO DE DOCUMENTOS ACADÊMICOS"
+  },
+  "texto": "Art. 325. A gestão de documentos acadêmicos é o conjunto de procedimentos que assegura o monitoramento das fases referentes ao seu ciclo de vida.\n§1º A gestão de documentos acadêmicos referentes ao ensino de graduação da UFRN segue o estabelecido em normas específicas e deve ser realizada em formato eletrônico.\n§2º A Superintendência de Tecnologia da Informação - STI é responsável pela infraestrutura necessária para o armazenamento dos documentos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 325",
+      "endereco": "Art. 325, caput",
+      "texto": "A gestão de documentos acadêmicos é o conjunto de procedimentos que assegura o monitoramento das fases referentes ao seu ciclo de vida.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 325, §1º",
+      "texto": "A gestão de documentos acadêmicos referentes ao ensino de graduação da UFRN segue o estabelecido em normas específicas e deve ser realizada em formato eletrônico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 325, §2º",
+      "texto": "A Superintendência de Tecnologia da Informação - STI é responsável pela infraestrutura necessária para o armazenamento dos documentos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-325",
+  "anterior": 324,
+  "proximo": 326
+}

@@ -1,0 +1,37 @@
+{
+  "numero": 116,
+  "rotulo": "Art. 116",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO III - 7.3. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM BLOCOS"
+  },
+  "texto": "Art. 116. Para aprovação em um bloco, o estudante deve satisfazer, pelo mesmo critério aplicado às disciplinas e módulos, os requisitos de aprovação tanto na avaliação de aprendizagem quanto na de assiduidade em cada uma de suas subunidades.\n§ 1º A média de aprovação no bloco será a média ponderada das aprovações nas subunidades, considerando como pesos suas respectivas cargas horárias.\n§ 2º A não aprovação no bloco implica a necessidade de repetição de todas as subunidades em outro período letivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 116",
+      "endereco": "Art. 116, caput",
+      "texto": "Para aprovação em um bloco, o estudante deve satisfazer, pelo mesmo critério aplicado às disciplinas e módulos, os requisitos de aprovação tanto na avaliação de aprendizagem quanto na de assiduidade em cada uma de suas subunidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 116, §1º",
+      "texto": "A média de aprovação no bloco será a média ponderada das aprovações nas subunidades, considerando como pesos suas respectivas cargas horárias.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 116, §2º",
+      "texto": "A não aprovação no bloco implica a necessidade de repetição de todas as subunidades em outro período letivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-116",
+  "anterior": 115,
+  "proximo": 117
+}

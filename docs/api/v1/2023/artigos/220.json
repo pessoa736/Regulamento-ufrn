@@ -1,0 +1,23 @@
+{
+  "numero": 220,
+  "rotulo": "Art. 220",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO X - DA MATRÍCULA EXTRAORDINÁRIA"
+  },
+  "texto": "Art. 220. É a possibilidade de ocupação de vagas, porventura ainda existentes, nas turmas após o processamento da rematrícula.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 220",
+      "endereco": "Art. 220, caput",
+      "texto": "É a possibilidade de ocupação de vagas, porventura ainda existentes, nas turmas após o processamento da rematrícula.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-220",
+  "anterior": 219,
+  "proximo": 221
+}

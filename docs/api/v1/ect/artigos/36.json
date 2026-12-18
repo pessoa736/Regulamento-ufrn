@@ -1,0 +1,24 @@
+{
+  "numero": 36,
+  "rotulo": "Art. 36",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO VI - DOS CURSOS DE GRADUAÇÃO E DOS PROGRAMAS DE PÓS-GRADUAÇÃO",
+    "secao": "SEÇÃO II - DA COORDENAÇÃO DE CURSO DE GRADUAÇÃO E DE PROGRAMA DE PÓS-GRADUAÇÃO"
+  },
+  "texto": "Art. 36. O Vice-Coordenador é o substituto do Coordenador em todas as suas tarefas e funções, em suas faltas e/ou impedimentos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 36",
+      "endereco": "Art. 36, caput",
+      "texto": "O Vice-Coordenador é o substituto do Coordenador em todas as suas tarefas e funções, em suas faltas e/ou impedimentos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-36",
+  "anterior": 35,
+  "proximo": 37
+}

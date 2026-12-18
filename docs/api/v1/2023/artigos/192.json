@@ -1,0 +1,37 @@
+{
+  "numero": 192,
+  "rotulo": "Art. 192",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO I - DO CADASTRAMENTO"
+  },
+  "texto": "Art. 192. O cadastramento é o ato pelo qual o candidato apresenta à PROGRAD os documentos exigidos para ingresso na UFRN.\n§1º O cadastramento é disciplinado por edital próprio, vinculado ao respectivo processo seletivo.\n§2º A efetivação do vínculo do candidato ocorre com a realização automática das matrículas em turmas, pela PROGRAD, no início do período letivo de seu ingresso na instituição, conforme datas previstas no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 192",
+      "endereco": "Art. 192, caput",
+      "texto": "O cadastramento é o ato pelo qual o candidato apresenta à PROGRAD os documentos exigidos para ingresso na UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 192, §1º",
+      "texto": "O cadastramento é disciplinado por edital próprio, vinculado ao respectivo processo seletivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 192, §2º",
+      "texto": "A efetivação do vínculo do candidato ocorre com a realização automática das matrículas em turmas, pela PROGRAD, no início do período letivo de seu ingresso na instituição, conforme datas previstas no Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-192",
+  "anterior": 191,
+  "proximo": 193
+}

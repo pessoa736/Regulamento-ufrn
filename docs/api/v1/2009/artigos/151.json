@@ -1,0 +1,38 @@
+{
+  "numero": 151,
+  "rotulo": "Art. 151",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO V - DO REINGRESSO DE GRADUADO"
+  },
+  "texto": "Art. 151. O reingresso de graduado será concedido mediante realização de processo seletivo próprio e ocupação de vagas específicas, podendo se configurar em duas situações;\nI - para vinculação do candidato a outro curso de graduação;\nII - para vinculação do candidato a outra ênfase, habilitação ou modalidade do mesmo curso por ele concluído.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 151",
+      "endereco": "Art. 151, caput",
+      "texto": "O reingresso de graduado será concedido mediante realização de processo seletivo próprio e ocupação de vagas específicas, podendo se configurar em duas situações;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 151, I",
+      "texto": "para vinculação do candidato a outro curso de graduação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 151, II",
+      "texto": "para vinculação do candidato a outra ênfase, habilitação ou modalidade do mesmo curso por ele concluído.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-151",
+  "anterior": 150,
+  "proximo": 152
+}

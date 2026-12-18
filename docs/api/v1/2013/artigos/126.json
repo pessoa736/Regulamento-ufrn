@@ -1,0 +1,29 @@
+{
+  "numero": 126,
+  "rotulo": "Art. 126",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VIII - 8. DA MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 126. O Índice de Eficiência em Carga Horária (IECH) é a divisão da carga horária com aprovação pela carga horária utilizada, conforme procedimento de cálculo definido no Anexo II do presente Regulamento.\nParágrafo único. O IECH tem valor mínimo limitado a 0,3 (três décimos).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 126",
+      "endereco": "Art. 126, caput",
+      "texto": "O Índice de Eficiência em Carga Horária (IECH) é a divisão da carga horária com aprovação pela carga horária utilizada, conforme procedimento de cálculo definido no Anexo II do presente Regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 126, parágrafo único",
+      "texto": "O IECH tem valor mínimo limitado a 0,3 (três décimos).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-126",
+  "anterior": 125,
+  "proximo": 127
+}

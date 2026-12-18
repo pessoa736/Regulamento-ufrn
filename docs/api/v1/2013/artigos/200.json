@@ -1,0 +1,29 @@
+{
+  "numero": 200,
+  "rotulo": "Art. 200",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIII - 13. DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM MOBILIDADE"
+  },
+  "texto": "Art. 200. A permissão de que trata o artigo 199 é concedida por até três períodos letivos regulares, para instituições no país, ou segundo os termos do acordo, para as instituições fora do país.\nParágrafo único. A soma dos períodos de mobilidade de qualquer natureza - interna, nacional ou internacional - não pode ultrapassar os três períodos estipulados no caput deste artigo, exceto nos casos em que o acordo de mobilidade permita a dupla titulação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 200",
+      "endereco": "Art. 200, caput",
+      "texto": "A permissão de que trata o artigo 199 é concedida por até três períodos letivos regulares, para instituições no país, ou segundo os termos do acordo, para as instituições fora do país.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 200, parágrafo único",
+      "texto": "A soma dos períodos de mobilidade de qualquer natureza - interna, nacional ou internacional - não pode ultrapassar os três períodos estipulados no caput deste artigo, exceto nos casos em que o acordo de mobilidade permita a dupla titulação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-200",
+  "anterior": 199,
+  "proximo": 201
+}

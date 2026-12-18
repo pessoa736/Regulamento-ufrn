@@ -1,0 +1,23 @@
+{
+  "numero": 8,
+  "rotulo": "Art. 8º",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO II - DO CONSELHO DA UNIDADE ACADÊMICA"
+  },
+  "texto": "Art. 8º O Conselho da ECT se reunirá, ordinariamente, uma vez a cada semestre.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 8º",
+      "endereco": "Art. 8º, caput",
+      "texto": "O Conselho da ECT se reunirá, ordinariamente, uma vez a cada semestre.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-8",
+  "anterior": 7,
+  "proximo": 9
+}

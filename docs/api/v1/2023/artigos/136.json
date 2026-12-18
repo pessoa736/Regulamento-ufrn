@@ -1,0 +1,30 @@
+{
+  "numero": 136,
+  "rotulo": "Art. 136",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - DO PROCESSO SELETIVO ESPECÍFICO"
+  },
+  "texto": "Art. 136. O Processo Seletivo Específico é realizado para atender à oferta de vagas em cursos que necessitam de um processo seletivo com características próprias ou é utilizado para cursos que não tenham oferta regular, observando-se normas específicas e válidas somente para o processo seletivo em questão.\nParágrafo único. O processo seletivo a que se refere o caput é coordenado, preferencialmente, pelo Núcleo Permanente de Concursos - COMPERVE.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 136",
+      "endereco": "Art. 136, caput",
+      "texto": "O Processo Seletivo Específico é realizado para atender à oferta de vagas em cursos que necessitam de um processo seletivo com características próprias ou é utilizado para cursos que não tenham oferta regular, observando-se normas específicas e válidas somente para o processo seletivo em questão.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 136, parágrafo único",
+      "texto": "O processo seletivo a que se refere o caput é coordenado, preferencialmente, pelo Núcleo Permanente de Concursos - COMPERVE.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-136",
+  "anterior": 135,
+  "proximo": 137
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 346,
+  "rotulo": "Art. 346",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO II - 16.2. DOS DOCUMENTOS DE REGISTRO"
+  },
+  "texto": "Art. 346. Os diários de turma são documentos de preenchimento obrigatório, em que se registram informações referentes à frequência, notas dos estudantes e conteúdos ministrados em cada turma, no decorrer do período letivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 346",
+      "endereco": "Art. 346, caput",
+      "texto": "Os diários de turma são documentos de preenchimento obrigatório, em que se registram informações referentes à frequência, notas dos estudantes e conteúdos ministrados em cada turma, no decorrer do período letivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-346",
+  "anterior": 345,
+  "proximo": 347
+}

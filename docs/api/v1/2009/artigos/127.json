@@ -1,0 +1,36 @@
+{
+  "numero": 127,
+  "rotulo": "Art. 127",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO"
+  },
+  "texto": "Art. 127. As formas de ingresso para o ensino de graduação podem ser:\nI - regulares;\nII - especiais.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 127",
+      "endereco": "Art. 127, caput",
+      "texto": "As formas de ingresso para o ensino de graduação podem ser:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 127, I",
+      "texto": "regulares;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 127, II",
+      "texto": "especiais.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-127",
+  "anterior": 126,
+  "proximo": 128
+}

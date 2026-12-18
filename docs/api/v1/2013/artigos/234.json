@@ -1,0 +1,23 @@
+{
+  "numero": 234,
+  "rotulo": "Art. 234",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IX - 14.9. DA REMATRÍCULA"
+  },
+  "texto": "Art. 234. No caso de haver no máximo 4 (quatro) estudantes matriculados em uma turma regular após o processamento da rematrícula, ela pode ser convertida em uma turma específica pelo departamento ou unidade acadêmica especializada, independentemente de os estudantes satisfazerem os requisitos para solicitação de turma específica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 234",
+      "endereco": "Art. 234, caput",
+      "texto": "No caso de haver no máximo 4 (quatro) estudantes matriculados em uma turma regular após o processamento da rematrícula, ela pode ser convertida em uma turma específica pelo departamento ou unidade acadêmica especializada, independentemente de os estudantes satisfazerem os requisitos para solicitação de turma específica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-234",
+  "anterior": 233,
+  "proximo": 235
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 182,
+  "rotulo": "Art. 182",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - 12.1. DO ALUNO ESPECIAL ORDINÁRIO"
+  },
+  "texto": "Art. 182. O processamento da matrícula dos alunos especiais ordinários, com a consequente definição sobre a obtenção de vagas, é feito durante o período de processamento da rematrícula dos alunos regulares.\nParágrafo único. No preenchimento das vagas, os alunos especiais ordinários têm a mesma prioridade que os estudantes solicitando matrícula em disciplinas eletivas, integrando o grupo V definido no artigo 227.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 182",
+      "endereco": "Art. 182, caput",
+      "texto": "O processamento da matrícula dos alunos especiais ordinários, com a consequente definição sobre a obtenção de vagas, é feito durante o período de processamento da rematrícula dos alunos regulares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 182, parágrafo único",
+      "texto": "No preenchimento das vagas, os alunos especiais ordinários têm a mesma prioridade que os estudantes solicitando matrícula em disciplinas eletivas, integrando o grupo V definido no artigo 227.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-182",
+  "anterior": 181,
+  "proximo": 183
+}

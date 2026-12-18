@@ -1,0 +1,24 @@
+{
+  "numero": 330,
+  "rotulo": "Art. 330",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção IV - 15.16.4. DAS OUTRAS FORMAS DE CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 330. É cancelado o programa do estudante transferido, voluntariamente ou compulsoriamente, com vínculo efetivado por meio de cadastramento e confirmação de presença, cuja documentação de transferência não foi recebida pela UFRN no prazo legalmente determinado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 330",
+      "endereco": "Art. 330, caput",
+      "texto": "É cancelado o programa do estudante transferido, voluntariamente ou compulsoriamente, com vínculo efetivado por meio de cadastramento e confirmação de presença, cuja documentação de transferência não foi recebida pela UFRN no prazo legalmente determinado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-330",
+  "anterior": 329,
+  "proximo": 331
+}

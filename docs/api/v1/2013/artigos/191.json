@@ -1,0 +1,31 @@
+{
+  "numero": 191,
+  "rotulo": "Art. 181",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 12.2. DO ALUNO ESPECIAL EM MOBILIDADE",
+    "secao": "Seção II - 12.2.2. DA MOBILIDADE INTERNA"
+  },
+  "texto": "Art. 181. Nos casos de mobilidade interna compulsória, adotam-se as exigências, normas e procedimentos similares aos definidos para a transferência compulsória, com a exceção que a mudança de campus é temporária.\nParágrafo único. Aplica-se a possibilidade de mobilidade interna compulsória também aos estudantes legalmente dependentes de servidor público, quando comprovada a mudança temporária do domicílio.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 181",
+      "endereco": "Art. 181, caput",
+      "texto": "Nos casos de mobilidade interna compulsória, adotam-se as exigências, normas e procedimentos similares aos definidos para a transferência compulsória, com a exceção que a mudança de campus é temporária.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 181, parágrafo único",
+      "texto": "Aplica-se a possibilidade de mobilidade interna compulsória também aos estudantes legalmente dependentes de servidor público, quando comprovada a mudança temporária do domicílio.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-191",
+  "anterior": 190,
+  "proximo": 192
+}

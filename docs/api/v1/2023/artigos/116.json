@@ -1,0 +1,44 @@
+{
+  "numero": 116,
+  "rotulo": "Art. 116",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS"
+  },
+  "texto": "Art. 116. Para o estudante que realiza avaliação de reposição, o rendimento acadêmico obtido nesta avaliação substitui o menor rendimento acadêmico obtido em uma das unidades avaliativas.\n§1º A avaliação de reposição substitui a nota de somente uma das unidades avaliativas.\n§2º É facultado ao docente utilizar um instrumento de avaliação único para todos os estudantes que fazem avaliação de reposição ou adotar instrumentos de avaliação distintos relacionados aos conteúdos de cada uma das unidades.\n§3º Não há mecanismo de reposição de nota para o estudante que não comparece à avaliação de reposição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 116",
+      "endereco": "Art. 116, caput",
+      "texto": "Para o estudante que realiza avaliação de reposição, o rendimento acadêmico obtido nesta avaliação substitui o menor rendimento acadêmico obtido em uma das unidades avaliativas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 116, §1º",
+      "texto": "A avaliação de reposição substitui a nota de somente uma das unidades avaliativas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 116, §2º",
+      "texto": "É facultado ao docente utilizar um instrumento de avaliação único para todos os estudantes que fazem avaliação de reposição ou adotar instrumentos de avaliação distintos relacionados aos conteúdos de cada uma das unidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 116, §3º",
+      "texto": "Não há mecanismo de reposição de nota para o estudante que não comparece à avaliação de reposição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-116",
+  "anterior": 115,
+  "proximo": 117
+}

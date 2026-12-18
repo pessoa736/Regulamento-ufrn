@@ -1,0 +1,30 @@
+{
+  "numero": 323,
+  "rotulo": "Art. 323",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO II - DOS DOCUMENTOS DE REGISTRO"
+  },
+  "texto": "Art. 323. Os diários de turma são documentos em que se registram, no decorrer do período letivo, informações referentes à frequência, nota ou situação de aprovação ou reprovação dos estudantes, além dos conteúdos ministrados em cada turma, conforme plano de ensino registrado.\nParágrafo único. O preenchimento dos diários de turma, realizado no sistema de gestão acadêmica, é obrigatório e de responsabilidade dos docentes cadastrados na turma.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 323",
+      "endereco": "Art. 323, caput",
+      "texto": "Os diários de turma são documentos em que se registram, no decorrer do período letivo, informações referentes à frequência, nota ou situação de aprovação ou reprovação dos estudantes, além dos conteúdos ministrados em cada turma, conforme plano de ensino registrado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 323, parágrafo único",
+      "texto": "O preenchimento dos diários de turma, realizado no sistema de gestão acadêmica, é obrigatório e de responsabilidade dos docentes cadastrados na turma.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-323",
+  "anterior": 322,
+  "proximo": 324
+}

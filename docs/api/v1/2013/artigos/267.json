@@ -1,0 +1,30 @@
+{
+  "numero": 267,
+  "rotulo": "Art. 267",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - 15.1. DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 267. Encerrado o regime de exercícios domiciliares, o estudante fica obrigado a realizar as avaliações para verificação do rendimento acadêmico que não tenham sido realizadas.\nParágrafo único. A realização das avaliações não pode ultrapassar 30 (trinta) dias contados a partir do término do período do regime de exercícios domiciliares.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 267",
+      "endereco": "Art. 267, caput",
+      "texto": "Encerrado o regime de exercícios domiciliares, o estudante fica obrigado a realizar as avaliações para verificação do rendimento acadêmico que não tenham sido realizadas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 267, parágrafo único",
+      "texto": "A realização das avaliações não pode ultrapassar 30 (trinta) dias contados a partir do término do período do regime de exercícios domiciliares.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-267",
+  "anterior": 266,
+  "proximo": 268
+}

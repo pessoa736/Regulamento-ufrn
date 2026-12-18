@@ -1,0 +1,24 @@
+{
+  "numero": 61,
+  "rotulo": "Art. 61",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção III - Das atividades coletivas"
+  },
+  "texto": "Art. 61. No que se refere à carga horária ministrada sob a forma de aulas, aplicam-se às atividades coletivas as mesmas normas previstas para os componentes curriculares do tipo disciplina.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 61",
+      "endereco": "Art. 61, caput",
+      "texto": "No que se refere à carga horária ministrada sob a forma de aulas, aplicam-se às atividades coletivas as mesmas normas previstas para os componentes curriculares do tipo disciplina.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-61",
+  "anterior": 60,
+  "proximo": 62
+}

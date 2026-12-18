@@ -1,0 +1,37 @@
+{
+  "numero": 169,
+  "rotulo": "Art. 169",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO II - DO ALUNO EM COMPLEMENTAÇÃO DE ESTUDOS"
+  },
+  "texto": "Art. 169. A análise da admissão de alunos em complementação de estudos é realizada pelas unidades acadêmicas responsáveis pelos componentes curriculares que devem ser cursados pelo requerente.\n§1º Nos casos em que a indicação de estudos complementares for realizada por comissão de revalidação da UFRN, a instituição deve garantir a matrícula nos componentes curriculares que compõem o plano de estudos do requerente.\n§2º O indeferimento da admissão de aluno em complementação de estudos deve ser justificado pela unidade acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 169",
+      "endereco": "Art. 169, caput",
+      "texto": "A análise da admissão de alunos em complementação de estudos é realizada pelas unidades acadêmicas responsáveis pelos componentes curriculares que devem ser cursados pelo requerente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 169, §1º",
+      "texto": "Nos casos em que a indicação de estudos complementares for realizada por comissão de revalidação da UFRN, a instituição deve garantir a matrícula nos componentes curriculares que compõem o plano de estudos do requerente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 169, §2º",
+      "texto": "O indeferimento da admissão de aluno em complementação de estudos deve ser justificado pela unidade acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-169",
+  "anterior": 168,
+  "proximo": 170
+}

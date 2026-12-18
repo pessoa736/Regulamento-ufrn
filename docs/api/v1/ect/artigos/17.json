@@ -1,0 +1,44 @@
+{
+  "numero": 17,
+  "rotulo": "Art. 17",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO IV - DAS CÂMARAS TEMÁTICAS DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 17. Ao Presidente da Câmara Temática compete:\nI – convocar e presidir as reuniões plenárias da Câmara Temática;\nII – assegurar o cumprimento das atribuições delegadas à Câmara Temática;\nIII – encaminhar as decisões tomadas à Diretoria da Unidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 17",
+      "endereco": "Art. 17, caput",
+      "texto": "Ao Presidente da Câmara Temática compete:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 17, I",
+      "texto": "convocar e presidir as reuniões plenárias da Câmara Temática;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 17, II",
+      "texto": "assegurar o cumprimento das atribuições delegadas à Câmara Temática;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 17, III",
+      "texto": "encaminhar as decisões tomadas à Diretoria da Unidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-17",
+  "anterior": 16,
+  "proximo": 18
+}

@@ -1,0 +1,65 @@
+{
+  "numero": 146,
+  "rotulo": "Art. 146",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO IV - 10.4. DA REOCUPAÇÃO DE VAGAS"
+  },
+  "texto": "Art. 146. O candidato à reocupação de vagas deve atender uma das seguintes condições:\nI – possuir vínculo ativo com curso de graduação, legalmente autorizado ou reconhecido, ministrado por instituição nacional de ensino superior;\nII – ser portador de diploma de curso de graduação, legalmente reconhecido;\nIII – ser ex-estudante da UFRN e ter tido seu programa cancelado, desde que esta possibilidade esteja explicitamente prevista no edital e que sejam obedecidas eventuais outras condições exigidas no edital.\n§ 1º Os estudantes com vínculo ativo com a UFRN não podem concorrer no processo seletivo de reocupação de vagas para o mesmo curso ao qual estão vinculados.\n§ 2º Os portadores de diploma de curso de graduação não podem concorrer no processo seletivo de reocupação de vagas para o mesmo curso que já concluíram, exceto para conclusão de outra habilitação ou ênfase e caso essa possibilidade esteja explicitamente prevista no edital.\n§ 3º O edital poderá prever outras condições a serem satisfeitas pelos candidatos às vagas, em todos os cursos ou em cursos específicos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 146",
+      "endereco": "Art. 146, caput",
+      "texto": "O candidato à reocupação de vagas deve atender uma das seguintes condições:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 146, I",
+      "texto": "possuir vínculo ativo com curso de graduação, legalmente autorizado ou reconhecido, ministrado por instituição nacional de ensino superior;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 146, II",
+      "texto": "ser portador de diploma de curso de graduação, legalmente reconhecido;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 146, III",
+      "texto": "ser ex-estudante da UFRN e ter tido seu programa cancelado, desde que esta possibilidade esteja explicitamente prevista no edital e que sejam obedecidas eventuais outras condições exigidas no edital.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 146, §1º",
+      "texto": "Os estudantes com vínculo ativo com a UFRN não podem concorrer no processo seletivo de reocupação de vagas para o mesmo curso ao qual estão vinculados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 146, §2º",
+      "texto": "Os portadores de diploma de curso de graduação não podem concorrer no processo seletivo de reocupação de vagas para o mesmo curso que já concluíram, exceto para conclusão de outra habilitação ou ênfase e caso essa possibilidade esteja explicitamente prevista no edital.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 146, §3º",
+      "texto": "O edital poderá prever outras condições a serem satisfeitas pelos candidatos às vagas, em todos os cursos ou em cursos específicos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-146",
+  "anterior": 145,
+  "proximo": 147
+}

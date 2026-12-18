@@ -1,0 +1,46 @@
+{
+  "numero": 248,
+  "rotulo": "Art. 248",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO I - DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 248. Os estudos realizados por estudantes em Instituições de Ensino Superior - IES, nacionais ou estrangeiras, em cursos de educação profissional técnica de nível médio, de graduação e de pós-graduação stricto sensu, podem ser aproveitados na UFRN, nos cursos de graduação, nos termos deste regulamento.\n§1º O aproveitamento somente pode ocorrer para componentes curriculares cursados nos 15 (quinze) anos anteriores ao ingresso do estudante no curso atual na UFRN, com aprovação pela instituição de origem.\n§ 2º Os cursos nacionais de educação profissional técnica de nível médio, de graduação ou pós-graduação a que se refere o caput deste artigo devem ser legalmente reconhecidos ou autorizados para que se proceda o aproveitamento.\n§ 3º Não pode haver aproveitamento de atividades acadêmicas, exceto para as atividades coletivas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 248",
+      "endereco": "Art. 248, caput",
+      "texto": "Os estudos realizados por estudantes em Instituições de Ensino Superior - IES, nacionais ou estrangeiras, em cursos de educação profissional técnica de nível médio, de graduação e de pós-graduação stricto sensu, podem ser aproveitados na UFRN, nos cursos de graduação, nos termos deste regulamento.",
+      "nota": "Redação dada pela Resolução nº 019/2023-CONSEPE, de 26 de setembro de 2023, publicada no Boletim de Serviço nº 186/2023, de 29 de setembro de 2023"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 248, §1º",
+      "texto": "O aproveitamento somente pode ocorrer para componentes curriculares cursados nos 15 (quinze) anos anteriores ao ingresso do estudante no curso atual na UFRN, com aprovação pela instituição de origem.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 248, §2º",
+      "texto": "Os cursos nacionais de educação profissional técnica de nível médio, de graduação ou pós-graduação a que se refere o caput deste artigo devem ser legalmente reconhecidos ou autorizados para que se proceda o aproveitamento.",
+      "nota": "Redação dada pela Resolução nº 019/2023-CONSEPE, de 26 de setembro de 2023, publicada no Boletim de Serviço nº 186/2023, de 29 de setembro de 2023"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 248, §3º",
+      "texto": "Não pode haver aproveitamento de atividades acadêmicas, exceto para as atividades coletivas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [
+    "019/2023-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-248",
+  "anterior": 247,
+  "proximo": 249
+}

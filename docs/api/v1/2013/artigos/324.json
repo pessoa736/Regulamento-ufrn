@@ -1,0 +1,52 @@
+{
+  "numero": 324,
+  "rotulo": "Art. 324",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção II - 15.16.2. DO DECURSO DE PRAZO MÁXIMO"
+  },
+  "texto": "Art. 324. No período letivo regular correspondente à duração máxima para integralização curricular, a PROGRAD pode conceder ao estudante prorrogação do limite para conclusão do curso, na proporção de:\nI – até 50% (cinquenta por cento) da duração padrão fixada para a conclusão do curso, para os estudantes com necessidades educacionais especiais ou com afecções congênitas ou adquiridas, que importem na necessidade de um tempo maior para conclusão do curso, mediante avaliação da CAENE ou da Junta Médica da UFRN;\nII – até 2 (dois) períodos letivos, nos demais casos.\n§ 1º A prorrogação só pode ser concedida caso a coordenação do curso consiga elaborar um cronograma que demonstre a viabilidade de conclusão no prazo definido no inciso I ou II do caput deste artigo, sem incluir a necessidade de cursar componentes curriculares em períodos letivos especiais de férias e levando em conta as exigências de pré-requisitos e correquisitos.\n§ 2º Os eventuais períodos letivos adicionais de suspensão de programa, concedidos em caráter excepcional na forma do artigo 282, são abatidos do limite máximo previsto no inciso I do caput deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 324",
+      "endereco": "Art. 324, caput",
+      "texto": "No período letivo regular correspondente à duração máxima para integralização curricular, a PROGRAD pode conceder ao estudante prorrogação do limite para conclusão do curso, na proporção de:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 324, I",
+      "texto": "até 50% (cinquenta por cento) da duração padrão fixada para a conclusão do curso, para os estudantes com necessidades educacionais especiais ou com afecções congênitas ou adquiridas, que importem na necessidade de um tempo maior para conclusão do curso, mediante avaliação da CAENE ou da Junta Médica da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 324, II",
+      "texto": "até 2 (dois) períodos letivos, nos demais casos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 324, §1º",
+      "texto": "A prorrogação só pode ser concedida caso a coordenação do curso consiga elaborar um cronograma que demonstre a viabilidade de conclusão no prazo definido no inciso I ou II do caput deste artigo, sem incluir a necessidade de cursar componentes curriculares em períodos letivos especiais de férias e levando em conta as exigências de pré-requisitos e correquisitos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 324, §2º",
+      "texto": "Os eventuais períodos letivos adicionais de suspensão de programa, concedidos em caráter excepcional na forma do artigo 282, são abatidos do limite máximo previsto no inciso I do caput deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-324",
+  "anterior": 323,
+  "proximo": 325
+}

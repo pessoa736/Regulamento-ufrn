@@ -1,0 +1,72 @@
+{
+  "numero": 310,
+  "rotulo": "Art. 310",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VI - DOS ESTUDANTES COM NECESSIDADES EDUCACIONAIS ESPECÍFICAS"
+  },
+  "texto": "Art. 310. Compete aos docentes:\nI - identificar, por meio da turma virtual, os estudantes com Necessidades Educacionais Específicas;\nII - realizar leitura do parecer educacional emitido pela SIA no sistema de gestão acadêmica;\nIII - realizar planejamento pedagógico considerando as Necessidades Educacionais Específicas do corpo discente, e, no caso dos estudantes acompanhados pela SIA, nortear-se pelas recomendações contidas no parecer educacional;\nIV - participar dos processos formativos ofertados pela UFRN no campo da inclusão e acessibilidade;\nV - desenvolver processos de avaliação do rendimento acadêmico e estratégias adequadas às Necessidades Educacionais Específicas dos estudantes;\nVI - garantir tempo adicional de 50% (cinquenta por cento) para a realização das atividades de avaliação, conforme a necessidade educacional específica apresentada; e\nVII - utilizar materiais pedagógicos e metodologias de ensino acessíveis.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 310",
+      "endereco": "Art. 310, caput",
+      "texto": "Compete aos docentes:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 310, I",
+      "texto": "identificar, por meio da turma virtual, os estudantes com Necessidades Educacionais Específicas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 310, II",
+      "texto": "realizar leitura do parecer educacional emitido pela SIA no sistema de gestão acadêmica;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 310, III",
+      "texto": "realizar planejamento pedagógico considerando as Necessidades Educacionais Específicas do corpo discente, e, no caso dos estudantes acompanhados pela SIA, nortear-se pelas recomendações contidas no parecer educacional;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 310, IV",
+      "texto": "participar dos processos formativos ofertados pela UFRN no campo da inclusão e acessibilidade;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 310, V",
+      "texto": "desenvolver processos de avaliação do rendimento acadêmico e estratégias adequadas às Necessidades Educacionais Específicas dos estudantes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 310, VI",
+      "texto": "garantir tempo adicional de 50% (cinquenta por cento) para a realização das atividades de avaliação, conforme a necessidade educacional específica apresentada; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 310, VII",
+      "texto": "utilizar materiais pedagógicos e metodologias de ensino acessíveis.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-310",
+  "anterior": 309,
+  "proximo": 311
+}

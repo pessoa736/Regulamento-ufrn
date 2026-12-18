@@ -1,0 +1,29 @@
+{
+  "numero": 154,
+  "rotulo": "Art. 154",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IX - DA OFERTA DE VAGAS"
+  },
+  "texto": "Art. 154. O número de vagas iniciais do curso é definido em seu Projeto Pedagógico.\nParágrafo único. As vagas devem ser distribuídas por matriz curricular e período letivo de ingresso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 154",
+      "endereco": "Art. 154, caput",
+      "texto": "O número de vagas iniciais do curso é definido em seu Projeto Pedagógico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 154, parágrafo único",
+      "texto": "As vagas devem ser distribuídas por matriz curricular e período letivo de ingresso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/09-oferta-de-vagas.md#art-154",
+  "anterior": 153,
+  "proximo": 155
+}

@@ -1,0 +1,31 @@
+{
+  "numero": 244,
+  "rotulo": "Art. 244",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XV - DA COLAÇÃO DE GRAU",
+    "secao": "Seção II - Das sessões simples de colação de grau"
+  },
+  "texto": "Art. 244. As sessões simples de colação de grau podem ser realizadas quando justificadas pelo requerente, por meio de comprovação apresentada à PROGRAD.\nParágrafo único. Compete à PROGRAD definir, em norma específica, os documentos e procedimentos exigidos para as solicitações de sessão simples de colação de grau.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 244",
+      "endereco": "Art. 244, caput",
+      "texto": "As sessões simples de colação de grau podem ser realizadas quando justificadas pelo requerente, por meio de comprovação apresentada à PROGRAD.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 244, parágrafo único",
+      "texto": "Compete à PROGRAD definir, em norma específica, os documentos e procedimentos exigidos para as solicitações de sessão simples de colação de grau.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-244",
+  "anterior": 243,
+  "proximo": 245
+}

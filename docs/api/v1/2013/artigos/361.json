@@ -1,0 +1,22 @@
+{
+  "numero": 361,
+  "rotulo": "Art. 361",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVII - 17. DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 361. Os Colegiados de curso devem adequar seus projetos pedagógicos e estruturas curriculares a este Regulamento até o término do período letivo 2014.2.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 361",
+      "endereco": "Art. 361, caput",
+      "texto": "Os Colegiados de curso devem adequar seus projetos pedagógicos e estruturas curriculares a este Regulamento até o término do período letivo 2014.2.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-361",
+  "anterior": 360,
+  "proximo": 362
+}

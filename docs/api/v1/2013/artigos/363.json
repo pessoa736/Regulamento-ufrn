@@ -1,0 +1,22 @@
+{
+  "numero": 363,
+  "rotulo": "Art. 363",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVII - 17. DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 363. Componentes curriculares que estejam cadastrados como disciplinas ou módulos em discordância com o disposto no § 1º do artigo 46 e no § 1º do artigo 51 devem ser transformados pela PROGRAD no tipo de componente curricular adequado para representar sua natureza e incorporados às estruturas curriculares dos quais fazem parte.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 363",
+      "endereco": "Art. 363, caput",
+      "texto": "Componentes curriculares que estejam cadastrados como disciplinas ou módulos em discordância com o disposto no § 1º do artigo 46 e no § 1º do artigo 51 devem ser transformados pela PROGRAD no tipo de componente curricular adequado para representar sua natureza e incorporados às estruturas curriculares dos quais fazem parte.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-363",
+  "anterior": 362,
+  "proximo": 364
+}

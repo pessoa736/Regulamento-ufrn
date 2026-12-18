@@ -1,0 +1,23 @@
+{
+  "numero": 327,
+  "rotulo": "Art. 327",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVII - DOS DOCUMENTOS OFICIAIS",
+    "capitulo": "CAPÍTULO I - DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 327. Declarações e certidões serão expedidas para atestar qualquer situação relativa a estudantes de cursos de graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 327",
+      "endereco": "Art. 327, caput",
+      "texto": "Declarações e certidões serão expedidas para atestar qualquer situação relativa a estudantes de cursos de graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-327",
+  "anterior": 326,
+  "proximo": 328
+}

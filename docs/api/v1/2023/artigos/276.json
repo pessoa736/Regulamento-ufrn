@@ -1,0 +1,30 @@
+{
+  "numero": 276,
+  "rotulo": "Art. 276",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - DO REGIME DE EXERCÍCIOS ESPECÍFICOS"
+  },
+  "texto": "Art. 276. É vedada a participação do estudante em regime de exercícios específicos em qualquer atividade presencial do componente curricular durante a vigência do regime.\nParágrafo único. As faltas relativas aos dias em que o estudante estiver em regime de exercícios específicos devem ser registradas no diário de classe, sendo compensadas no momento de consolidação da turma ou na retificação de registros.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 276",
+      "endereco": "Art. 276, caput",
+      "texto": "É vedada a participação do estudante em regime de exercícios específicos em qualquer atividade presencial do componente curricular durante a vigência do regime.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 276, parágrafo único",
+      "texto": "As faltas relativas aos dias em que o estudante estiver em regime de exercícios específicos devem ser registradas no diário de classe, sendo compensadas no momento de consolidação da turma ou na retificação de registros.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-276",
+  "anterior": 275,
+  "proximo": 277
+}

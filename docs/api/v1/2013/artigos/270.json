@@ -1,0 +1,44 @@
+{
+  "numero": 270,
+  "rotulo": "Art. 270",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO II - 15.2. DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 270. Os estudos realizados por estudantes em instituições de ensino superior, nacionais ou estrangeiras, em cursos de graduação ou pós-graduação em sentido estrito, podem ser aproveitados pela UFRN.\n§ 1º O aproveitamento de que trata o presente artigo somente pode ocorrer para estudos realizados antes do período letivo de ingresso do estudante no programa atual na UFRN.\n§ 2º Não pode haver aproveitamento de atividades acadêmicas, exceto para as atividades coletivas.\n§ 3º Os cursos nacionais de graduação ou pós-graduação a que se refere o caput deste artigo devem ser legalmente reconhecidos ou autorizados para que se proceda ao aproveitamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 270",
+      "endereco": "Art. 270, caput",
+      "texto": "Os estudos realizados por estudantes em instituições de ensino superior, nacionais ou estrangeiras, em cursos de graduação ou pós-graduação em sentido estrito, podem ser aproveitados pela UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 270, §1º",
+      "texto": "O aproveitamento de que trata o presente artigo somente pode ocorrer para estudos realizados antes do período letivo de ingresso do estudante no programa atual na UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 270, §2º",
+      "texto": "Não pode haver aproveitamento de atividades acadêmicas, exceto para as atividades coletivas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 270, §3º",
+      "texto": "Os cursos nacionais de graduação ou pós-graduação a que se refere o caput deste artigo devem ser legalmente reconhecidos ou autorizados para que se proceda ao aproveitamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-270",
+  "anterior": 269,
+  "proximo": 271
+}

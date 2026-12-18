@@ -1,0 +1,43 @@
+{
+  "numero": 334,
+  "rotulo": "Art. 334",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVIII - DA GUARDA DE DOCUMENTOS"
+  },
+  "texto": "Art. 334. Na UFRN, a guarda de documentos relativos ao ensino de graduação é responsabilidade das seguintes instâncias acadêmico-administrativas:\nI - PROGRAD;\nII - Departamentos acadêmicos e Unidades Acadêmicas Especializadas;\nIII - Coordenações de Cursos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 334",
+      "endereco": "Art. 334, caput",
+      "texto": "Na UFRN, a guarda de documentos relativos ao ensino de graduação é responsabilidade das seguintes instâncias acadêmico-administrativas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 334, I",
+      "texto": "PROGRAD;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 334, II",
+      "texto": "Departamentos acadêmicos e Unidades Acadêmicas Especializadas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 334, III",
+      "texto": "Coordenações de Cursos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-334",
+  "anterior": 333,
+  "proximo": 335
+}

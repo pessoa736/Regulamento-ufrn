@@ -1,0 +1,23 @@
+{
+  "numero": 125,
+  "rotulo": "Art. 125",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO III - DA AVALIAÇÃO DE APRENDIZAGEM EM ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 125. As atividades acadêmicas cujo rendimento acadêmico seja registrado com a situação final de aprovação ou reprovação não seguem as condições estabelecidas nos art. 113 a 121.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 125",
+      "endereco": "Art. 125, caput",
+      "texto": "As atividades acadêmicas cujo rendimento acadêmico seja registrado com a situação final de aprovação ou reprovação não seguem as condições estabelecidas nos art. 113 a 121.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-125",
+  "anterior": 124,
+  "proximo": 126
+}

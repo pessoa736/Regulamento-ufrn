@@ -1,0 +1,23 @@
+{
+  "numero": 292,
+  "rotulo": "Art. 292",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO IV - DO REGIME DE ACOMPANHAMENTO ACADÊMICO"
+  },
+  "texto": "Art. 292. O registro do Regime de Acompanhamento Acadêmico será excluído do histórico escolar do estudante com o status formado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 292",
+      "endereco": "Art. 292, caput",
+      "texto": "O registro do Regime de Acompanhamento Acadêmico será excluído do histórico escolar do estudante com o status formado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-292",
+  "anterior": 291,
+  "proximo": 293
+}

@@ -1,0 +1,25 @@
+{
+  "numero": 76,
+  "rotulo": "Art. 76",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO IV - DO ESTÁGIO",
+    "subsecao": "SUBSEÇÃO II - DAS MODALIDADES DE ESTÁGIO"
+  },
+  "texto": "Art. 76. A avaliação do estágio é responsabilidade do professor orientador, sendo solicitada a participação do supervisor de campo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 76",
+      "endereco": "Art. 76, caput",
+      "texto": "A avaliação do estágio é responsabilidade do professor orientador, sendo solicitada a participação do supervisor de campo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-76",
+  "anterior": 75,
+  "proximo": 77
+}

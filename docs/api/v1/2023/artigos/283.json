@@ -1,0 +1,30 @@
+{
+  "numero": 283,
+  "rotulo": "Art. 283",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO II - DA SUSPENSÃO DE CURSO"
+  },
+  "texto": "Art. 283. A suspensão de curso é solicitada pelo estudante no sistema de gestão acadêmica, e somente será permitida se o estudante não possuir nenhuma pendência relativa ao sistema de bibliotecas e demais serviços da UFRN.\nParágrafo único. A suspensão de curso só é efetivada 5 (cinco) dias após a solicitação, sendo facultado ao estudante desistir da suspensão durante esse período.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 283",
+      "endereco": "Art. 283, caput",
+      "texto": "A suspensão de curso é solicitada pelo estudante no sistema de gestão acadêmica, e somente será permitida se o estudante não possuir nenhuma pendência relativa ao sistema de bibliotecas e demais serviços da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 283, parágrafo único",
+      "texto": "A suspensão de curso só é efetivada 5 (cinco) dias após a solicitação, sendo facultado ao estudante desistir da suspensão durante esse período.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-283",
+  "anterior": 282,
+  "proximo": 284
+}

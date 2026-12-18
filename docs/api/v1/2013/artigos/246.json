@@ -1,0 +1,30 @@
+{
+  "numero": 246,
+  "rotulo": "Art. 246",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIII - 14.13. DOS PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS"
+  },
+  "texto": "Art. 246. O número de aulas, por componente curricular, em um período letivo especial de férias, não pode exceder o limite de 4 (quatro) aulas por turno e 6 (seis) aulas diárias.\nParágrafo único. Só podem ser oferecidos em período letivo especial de férias os componentes curriculares cuja carga horária de aulas possa ser cumprida dentro do prazo previsto no Calendário Universitário para as turmas de férias, respeitando os limites estabelecidos no caput deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 246",
+      "endereco": "Art. 246, caput",
+      "texto": "O número de aulas, por componente curricular, em um período letivo especial de férias, não pode exceder o limite de 4 (quatro) aulas por turno e 6 (seis) aulas diárias.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 246, parágrafo único",
+      "texto": "Só podem ser oferecidos em período letivo especial de férias os componentes curriculares cuja carga horária de aulas possa ser cumprida dentro do prazo previsto no Calendário Universitário para as turmas de férias, respeitando os limites estabelecidos no caput deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-246",
+  "anterior": 245,
+  "proximo": 247
+}

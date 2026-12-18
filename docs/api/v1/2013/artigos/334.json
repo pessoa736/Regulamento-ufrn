@@ -1,0 +1,58 @@
+{
+  "numero": 334,
+  "rotulo": "Art. 334",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVII - 15.17. DOS ESTUDANTES COM NECESSIDADES EDUCACIONAIS ESPECIAIS"
+  },
+  "texto": "Art. 334. São considerados estudantes com necessidades educacionais especiais (NEE) aqueles que necessitem de procedimentos ou recursos educacionais especiais decorrentes de:\nI – deficiência nas áreas auditiva, visual, física, intelectual ou múltipla;\nII – transtornos globais do desenvolvimento;\nIII – altas habilidades; ou\nIV – transtornos ou dificuldades secundárias de aprendizagem.\nParágrafo único. O registro das necessidades educacionais especiais do estudante é de competência da Comissão Permanente de Apoio ao Estudante com Necessidades Educacionais Especiais – CAENE, através da análise de laudos emitidos por profissionais habilitados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 334",
+      "endereco": "Art. 334, caput",
+      "texto": "São considerados estudantes com necessidades educacionais especiais (NEE) aqueles que necessitem de procedimentos ou recursos educacionais especiais decorrentes de:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 334, I",
+      "texto": "deficiência nas áreas auditiva, visual, física, intelectual ou múltipla;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 334, II",
+      "texto": "transtornos globais do desenvolvimento;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 334, III",
+      "texto": "altas habilidades; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 334, IV",
+      "texto": "transtornos ou dificuldades secundárias de aprendizagem.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 334, parágrafo único",
+      "texto": "O registro das necessidades educacionais especiais do estudante é de competência da Comissão Permanente de Apoio ao Estudante com Necessidades Educacionais Especiais – CAENE, através da análise de laudos emitidos por profissionais habilitados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-334",
+  "anterior": 333,
+  "proximo": 335
+}

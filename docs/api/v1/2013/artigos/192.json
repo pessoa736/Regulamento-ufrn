@@ -1,0 +1,38 @@
+{
+  "numero": 192,
+  "rotulo": "Art. 192",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 12.2. DO ALUNO ESPECIAL EM MOBILIDADE",
+    "secao": "Seção II - 12.2.2. DA MOBILIDADE INTERNA"
+  },
+  "texto": "Art. 192. As vagas destinadas à mobilidade interna voluntária são abertas pelos colegiados dos cursos nos campi de destino, na mesma época em que são por eles definidas as vagas referentes às diversas formas de ingresso.\n§ 1º O número de vagas para mobilidade interna voluntária deve corresponder a, no máximo, 5% (cinco por cento) das vagas abertas para a última seleção, pela forma principal de ingresso ou pelo reingresso de segundo ciclo, por período letivo/matriz curricular.\n§ 2º Os colegiados dos cursos nos campi onde os estudantes se encontram vinculados devem definir um processo seletivo para preenchimento das vagas, baseado em critérios de mérito acadêmico e dispensável quando o número de interessados, após ampla divulgação, não exceder o número de vagas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 192",
+      "endereco": "Art. 192, caput",
+      "texto": "As vagas destinadas à mobilidade interna voluntária são abertas pelos colegiados dos cursos nos campi de destino, na mesma época em que são por eles definidas as vagas referentes às diversas formas de ingresso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 192, §1º",
+      "texto": "O número de vagas para mobilidade interna voluntária deve corresponder a, no máximo, 5% (cinco por cento) das vagas abertas para a última seleção, pela forma principal de ingresso ou pelo reingresso de segundo ciclo, por período letivo/matriz curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 192, §2º",
+      "texto": "Os colegiados dos cursos nos campi onde os estudantes se encontram vinculados devem definir um processo seletivo para preenchimento das vagas, baseado em critérios de mérito acadêmico e dispensável quando o número de interessados, após ampla divulgação, não exceder o número de vagas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-192",
+  "anterior": 191,
+  "proximo": 193
+}

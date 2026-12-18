@@ -1,0 +1,31 @@
+{
+  "numero": 185,
+  "rotulo": "Art. 185",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - DAS FORMAS ESPECIAIS DE INGRESSO",
+    "secao": "SEÇÃO II - DO ALUNO EM MOBILIDADE NACIONAL OU INTERNACIONAL"
+  },
+  "texto": "Art. 185. É permitido o ingresso na UFRN, sem a prestação de processo seletivo e sob a condição de aluno em mobilidade, aos alunos amparados por acordos celebrados pela UFRN com instituições nacionais ou estrangeiras.\nParágrafo único. Os alunos em mobilidade serão regidos por regulamentação específica e pelos acordos celebrados com suas instituições de origem.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 185",
+      "endereco": "Art. 185, caput",
+      "texto": "É permitido o ingresso na UFRN, sem a prestação de processo seletivo e sob a condição de aluno em mobilidade, aos alunos amparados por acordos celebrados pela UFRN com instituições nacionais ou estrangeiras.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 185, parágrafo único",
+      "texto": "Os alunos em mobilidade serão regidos por regulamentação específica e pelos acordos celebrados com suas instituições de origem.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-185",
+  "anterior": 184,
+  "proximo": 186
+}

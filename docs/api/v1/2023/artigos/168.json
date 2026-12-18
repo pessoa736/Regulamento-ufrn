@@ -1,0 +1,39 @@
+{
+  "numero": 168,
+  "rotulo": "Art. 168",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO II - DO ALUNO EM COMPLEMENTAÇÃO DE ESTUDOS"
+  },
+  "texto": "Art. 168. O ingresso como aluno em complementação de estudos deve ser solicitado à Pró-Reitoria de Graduação - PROGRAD, até o final do período letivo anterior ao que o interessado pretende cursar os componentes curriculares.\n§1º Para solicitar a complementação de estudos, o requerente deve apresentar o parecer da comissão de revalidação e o plano de estudos pretendido.\n§2º O aluno em complementação de estudos pode cursar componentes curriculares por até 4 (quatro) períodos letivos consecutivos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 168",
+      "endereco": "Art. 168, caput",
+      "texto": "O ingresso como aluno em complementação de estudos deve ser solicitado à Pró-Reitoria de Graduação - PROGRAD, até o final do período letivo anterior ao que o interessado pretende cursar os componentes curriculares.",
+      "nota": "Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 168, §1º",
+      "texto": "Para solicitar a complementação de estudos, o requerente deve apresentar o parecer da comissão de revalidação e o plano de estudos pretendido.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 168, §2º",
+      "texto": "O aluno em complementação de estudos pode cursar componentes curriculares por até 4 (quatro) períodos letivos consecutivos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-168",
+  "anterior": 167,
+  "proximo": 169
+}

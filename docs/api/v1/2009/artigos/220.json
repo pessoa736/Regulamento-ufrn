@@ -1,0 +1,24 @@
+{
+  "numero": 220,
+  "rotulo": "Art. 220",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO I - DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 220. Os exercícios domiciliares não se aplicam aos componentes curriculares que impliquem exposição do requerente a situações insalubres, como também aos de caráter experimental ou de atuação prática.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 220",
+      "endereco": "Art. 220, caput",
+      "texto": "Os exercícios domiciliares não se aplicam aos componentes curriculares que impliquem exposição do requerente a situações insalubres, como também aos de caráter experimental ou de atuação prática.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-220",
+  "anterior": 219,
+  "proximo": 221
+}

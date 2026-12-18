@@ -1,0 +1,58 @@
+{
+  "numero": 23,
+  "rotulo": "Art. 23",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VI - DA INTEGRALIZAÇÃO CURRICULAR"
+  },
+  "texto": "Art. 23. A integralização curricular dos cursos de graduação deve ocorrer dentro de limites mínimo e máximo fixados para a estrutura curricular de cada curso.\n§ 1º O projeto pedagógico do curso deve estabelecer um prazo médio e os limites mínimo e máximo para integralização curricular.\n§ 2º Os limites mínimo e máximo e o prazo médio constantes do projeto pedagógico do curso são fixados em quantidade de períodos letivos regulares.\n§ 3º O limite máximo não pode exceder em mais de 60% (sessenta por cento) o prazo médio.\n§ 4º Para os alunos que ingressam no curso por outras formas que não sejam o vestibular ou reingresso de segundo ciclo e para os alunos que aproveitam componentes curriculares cursados antes do ingresso no curso, o projeto pedagógico do curso, como regra geral, e a Câmara de Graduação do CONSEPE, em casos específicos, podem fixar um limite máximo para integralização curricular menor que o limite geral.\n§ 5º Os períodos correspondentes ao trancamento de programa não serão computados para efeito de contagem do limite máximo para integralização curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 23",
+      "endereco": "Art. 23, caput",
+      "texto": "A integralização curricular dos cursos de graduação deve ocorrer dentro de limites mínimo e máximo fixados para a estrutura curricular de cada curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 23, §1º",
+      "texto": "O projeto pedagógico do curso deve estabelecer um prazo médio e os limites mínimo e máximo para integralização curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 23, §2º",
+      "texto": "Os limites mínimo e máximo e o prazo médio constantes do projeto pedagógico do curso são fixados em quantidade de períodos letivos regulares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 23, §3º",
+      "texto": "O limite máximo não pode exceder em mais de 60% (sessenta por cento) o prazo médio.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 23, §4º",
+      "texto": "Para os alunos que ingressam no curso por outras formas que não sejam o vestibular ou reingresso de segundo ciclo e para os alunos que aproveitam componentes curriculares cursados antes do ingresso no curso, o projeto pedagógico do curso, como regra geral, e a Câmara de Graduação do CONSEPE, em casos específicos, podem fixar um limite máximo para integralização curricular menor que o limite geral.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 23, §5º",
+      "texto": "Os períodos correspondentes ao trancamento de programa não serão computados para efeito de contagem do limite máximo para integralização curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-23",
+  "anterior": 22,
+  "proximo": 24
+}

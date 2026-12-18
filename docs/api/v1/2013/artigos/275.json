@@ -1,0 +1,30 @@
+{
+  "numero": 275,
+  "rotulo": "Art. 275",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO III - 15.3. DA INCORPORAÇÃO DE ESTUDOS"
+  },
+  "texto": "Art. 275. Os estudos realizados por estudantes com permissão para cursar componentes curriculares em mobilidade podem ser incorporados ao seu histórico escolar, nos termos do artigo 204.\nParágrafo único. Os componentes curriculares são incorporados ao histórico escolar no período letivo em que foram integralizados na outra instituição, com código e carga horária dos seus correspondentes na UFRN e não sendo atribuídas nota e frequência.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 275",
+      "endereco": "Art. 275, caput",
+      "texto": "Os estudos realizados por estudantes com permissão para cursar componentes curriculares em mobilidade podem ser incorporados ao seu histórico escolar, nos termos do artigo 204.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 275, parágrafo único",
+      "texto": "Os componentes curriculares são incorporados ao histórico escolar no período letivo em que foram integralizados na outra instituição, com código e carga horária dos seus correspondentes na UFRN e não sendo atribuídas nota e frequência.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-275",
+  "anterior": 274,
+  "proximo": 276
+}

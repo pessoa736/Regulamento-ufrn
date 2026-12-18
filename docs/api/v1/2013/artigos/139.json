@@ -1,0 +1,23 @@
+{
+  "numero": 139,
+  "rotulo": "Art. 139",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - 10.2. DO REINGRESSO DE SEGUNDO CICLO"
+  },
+  "texto": "Art. 139. O reingresso de segundo ciclo é a forma de ingresso acessível exclusivamente aos egressos dos cursos de primeiro ciclo da UFRN para se vincularem a um curso de segundo ciclo também da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 139",
+      "endereco": "Art. 139, caput",
+      "texto": "O reingresso de segundo ciclo é a forma de ingresso acessível exclusivamente aos egressos dos cursos de primeiro ciclo da UFRN para se vincularem a um curso de segundo ciclo também da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-139",
+  "anterior": 138,
+  "proximo": 140
+}

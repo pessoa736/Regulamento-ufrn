@@ -1,0 +1,36 @@
+{
+  "numero": 320,
+  "rotulo": "Art. 320",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVII - DOS DOCUMENTOS OFICIAIS"
+  },
+  "texto": "Art. 320. Os documentos oficiais relativos à graduação são de dois tipos:\nI - documentos expedidos;\nII - documentos de registro.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 320",
+      "endereco": "Art. 320, caput",
+      "texto": "Os documentos oficiais relativos à graduação são de dois tipos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 320, I",
+      "texto": "documentos expedidos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 320, II",
+      "texto": "documentos de registro.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-320",
+  "anterior": 319,
+  "proximo": 321
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 121,
+  "rotulo": "Art. 121",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO V - 7.5. DA AVALIAÇÃO DA ASSIDUIDADE EM ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 121. Nas atividades acadêmicas que requerem o cumprimento pelo estudante de uma carga horária pré-determinada e que não são ministradas sob a forma de aulas, tais como estágios caracterizados como atividades de orientação individual, a aprovação no componente curricular depende da integralização de toda a carga horária exigida.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 121",
+      "endereco": "Art. 121, caput",
+      "texto": "Nas atividades acadêmicas que requerem o cumprimento pelo estudante de uma carga horária pré-determinada e que não são ministradas sob a forma de aulas, tais como estágios caracterizados como atividades de orientação individual, a aprovação no componente curricular depende da integralização de toda a carga horária exigida.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-121",
+  "anterior": 120,
+  "proximo": 122
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 289,
+  "rotulo": "Art. 289",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO IV - DO REGIME DE ACOMPANHAMENTO ACADÊMICO"
+  },
+  "texto": "Art. 289. O Regime de Acompanhamento Acadêmico tem a duração de um período letivo.\nParágrafo único. Caso as condições acadêmicas do estudante permaneçam inalteradas, ele será inserido novamente no regime em períodos letivos posteriores.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 289",
+      "endereco": "Art. 289, caput",
+      "texto": "O Regime de Acompanhamento Acadêmico tem a duração de um período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 289, parágrafo único",
+      "texto": "Caso as condições acadêmicas do estudante permaneçam inalteradas, ele será inserido novamente no regime em períodos letivos posteriores.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-289",
+  "anterior": 288,
+  "proximo": 290
+}

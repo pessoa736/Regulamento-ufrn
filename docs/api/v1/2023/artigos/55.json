@@ -1,0 +1,44 @@
+{
+  "numero": 55,
+  "rotulo": "Art. 55",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 55. Quanto à forma de participação, as Atividades Acadêmicas podem ser:\nI - atividade curricular complementar;\nII - atividade de orientação individual; ou\nIII - atividade coletiva.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 55",
+      "endereco": "Art. 55, caput",
+      "texto": "Quanto à forma de participação, as Atividades Acadêmicas podem ser:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 55, I",
+      "texto": "atividade curricular complementar;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 55, II",
+      "texto": "atividade de orientação individual; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 55, III",
+      "texto": "atividade coletiva.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-55",
+  "anterior": 54,
+  "proximo": 56
+}

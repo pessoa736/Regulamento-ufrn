@@ -1,0 +1,64 @@
+{
+  "numero": 133,
+  "rotulo": "Art. 133",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IX - 9. DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 133. São atribuições do orientador acadêmico:\nI – colaborar com a coordenação e o NDE do curso na apresentação aos estudantes do projeto pedagógico do curso de graduação e da estrutura universitária;\nII – acompanhar o desenvolvimento acadêmico dos estudantes sob sua orientação;\nIII – planejar, junto aos estudantes, considerando a programação acadêmica do curso, um fluxo curricular compatível com seus interesses e possibilidades de desempenho acadêmico;\nIV – orientar a tomada de decisões relativas à matrícula, trancamento e outros atos de interesse acadêmico, resguardado o período de férias do professor; e\nV – aprovar as solicitações de matrícula, de trancamento de matrícula e de suspensão de programa dos estudantes em regime de observação do desempenho acadêmico, além das outras atribuições previstas nesse regime.\nParágrafo único. A orientação acadêmica dos estudantes com necessidades educacionais especiais deve ser feita com o apoio e de acordo com as recomendações da Comissão Permanente de Apoio ao Estudante com Necessidades Educacionais Especiais (CAENE).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 133",
+      "endereco": "Art. 133, caput",
+      "texto": "São atribuições do orientador acadêmico:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 133, I",
+      "texto": "colaborar com a coordenação e o NDE do curso na apresentação aos estudantes do projeto pedagógico do curso de graduação e da estrutura universitária;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 133, II",
+      "texto": "acompanhar o desenvolvimento acadêmico dos estudantes sob sua orientação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 133, III",
+      "texto": "planejar, junto aos estudantes, considerando a programação acadêmica do curso, um fluxo curricular compatível com seus interesses e possibilidades de desempenho acadêmico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 133, IV",
+      "texto": "orientar a tomada de decisões relativas à matrícula, trancamento e outros atos de interesse acadêmico, resguardado o período de férias do professor; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 133, V",
+      "texto": "aprovar as solicitações de matrícula, de trancamento de matrícula e de suspensão de programa dos estudantes em regime de observação do desempenho acadêmico, além das outras atribuições previstas nesse regime.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 133, parágrafo único",
+      "texto": "A orientação acadêmica dos estudantes com necessidades educacionais especiais deve ser feita com o apoio e de acordo com as recomendações da Comissão Permanente de Apoio ao Estudante com Necessidades Educacionais Especiais (CAENE).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-133",
+  "anterior": 132,
+  "proximo": 134
+}

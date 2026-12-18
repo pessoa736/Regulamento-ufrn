@@ -1,0 +1,30 @@
+{
+  "numero": 25,
+  "rotulo": "Art. 25",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO"
+  },
+  "texto": "Art. 25. Os ajustes no Projeto Pedagógico do Curso deverão ser deliberados pelo colegiado do curso, considerando a dinâmica da formação proposta pelo curso, e encaminhados à PROGRAD para análise.\nParágrafo único. Cabe à PROGRAD avaliar a dimensão do ajuste e, se necessário, enviar o processo para o trâmite de atualização definido no art. 24.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 25",
+      "endereco": "Art. 25, caput",
+      "texto": "Os ajustes no Projeto Pedagógico do Curso deverão ser deliberados pelo colegiado do curso, considerando a dinâmica da formação proposta pelo curso, e encaminhados à PROGRAD para análise.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 25, parágrafo único",
+      "texto": "Cabe à PROGRAD avaliar a dimensão do ajuste e, se necessário, enviar o processo para o trâmite de atualização definido no art. 24.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-25",
+  "anterior": 24,
+  "proximo": 26
+}

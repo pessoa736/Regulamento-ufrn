@@ -1,0 +1,23 @@
+{
+  "numero": 143,
+  "rotulo": "Art. 143",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO III - 10.3. DO VESTIBULAR"
+  },
+  "texto": "Art. 143. O vestibular, realizado quando em conformidade com a necessidade institucional, é coordenado pelo Núcleo Permanente de Concursos - COMPERVE, com normas específicas e válidas apenas para o processo seletivo em questão.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 143",
+      "endereco": "Art. 143, caput",
+      "texto": "O vestibular, realizado quando em conformidade com a necessidade institucional, é coordenado pelo Núcleo Permanente de Concursos - COMPERVE, com normas específicas e válidas apenas para o processo seletivo em questão.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-143",
+  "anterior": 142,
+  "proximo": 144
+}

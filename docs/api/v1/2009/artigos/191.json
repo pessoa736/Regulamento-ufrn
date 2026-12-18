@@ -1,0 +1,22 @@
+{
+  "numero": 191,
+  "rotulo": "Art. 191",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DO PROGRAMA"
+  },
+  "texto": "Art. 191. Programa é o vínculo efetivado do aluno ao curso/matriz curricular, mediante cadastramento e matrícula no período letivo correspondente ao ingresso no curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 191",
+      "endereco": "Art. 191, caput",
+      "texto": "Programa é o vínculo efetivado do aluno ao curso/matriz curricular, mediante cadastramento e matrícula no período letivo correspondente ao ingresso no curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-191",
+  "anterior": 190,
+  "proximo": 192
+}

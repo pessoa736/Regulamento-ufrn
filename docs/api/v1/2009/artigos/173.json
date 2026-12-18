@@ -1,0 +1,24 @@
+{
+  "numero": 173,
+  "rotulo": "Art. 173",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO IX - DAS FORMAS REGULARES DE INGRESSO DEFINIDAS POR MEIO DE CONVÊNIOS OU DETERMINADAS POR LEI"
+  },
+  "texto": "Art. 173. As formas regulares de ingresso definidas por legislação federal seguirão os procedimentos por ela definidos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 173",
+      "endereco": "Art. 173, caput",
+      "texto": "As formas regulares de ingresso definidas por legislação federal seguirão os procedimentos por ela definidos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-173",
+  "anterior": 172,
+  "proximo": 174
+}

@@ -1,0 +1,64 @@
+{
+  "numero": 42,
+  "rotulo": "Art. 42",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 42. Para os componentes curriculares nos quais há formação de turmas, cada turma deve ser detalhada por um plano de curso que contenha:\nI - metodologia;\nII - procedimentos de avaliação da aprendizagem;\nIII - referências;\nIV - cronograma das aulas e avaliações.\n§ 1º É obrigatória a implantação pelo professor, antes do início do período letivo, do plano de curso no sistema de registro e controle acadêmico.\n§ 2º É obrigatória a apresentação pelo professor, no primeiro dia de aula do período letivo, do programa do componente curricular e do plano de curso da turma.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 42",
+      "endereco": "Art. 42, caput",
+      "texto": "Para os componentes curriculares nos quais há formação de turmas, cada turma deve ser detalhada por um plano de curso que contenha:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 42, I",
+      "texto": "metodologia;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 42, II",
+      "texto": "procedimentos de avaliação da aprendizagem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 42, III",
+      "texto": "referências;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 42, IV",
+      "texto": "cronograma das aulas e avaliações.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 42, §1º",
+      "texto": "É obrigatória a implantação pelo professor, antes do início do período letivo, do plano de curso no sistema de registro e controle acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 42, §2º",
+      "texto": "É obrigatória a apresentação pelo professor, no primeiro dia de aula do período letivo, do programa do componente curricular e do plano de curso da turma.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-42",
+  "anterior": 41,
+  "proximo": 43
+}

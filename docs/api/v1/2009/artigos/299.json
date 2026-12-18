@@ -1,0 +1,24 @@
+{
+  "numero": 299,
+  "rotulo": "Art. 299",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO I - DA CONCLUSÃO DE CURSO",
+    "secao": "SEÇÃO I - DA COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 299. O aluno que recebeu a outorga do grau em solenidade individual não poderá recebê-la em sessão coletiva.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 299",
+      "endereco": "Art. 299, caput",
+      "texto": "O aluno que recebeu a outorga do grau em solenidade individual não poderá recebê-la em sessão coletiva.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-299",
+  "anterior": 298,
+  "proximo": 300
+}

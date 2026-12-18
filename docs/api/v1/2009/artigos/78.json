@@ -1,0 +1,39 @@
+{
+  "numero": 78,
+  "rotulo": "Art. 78",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO IV - DO ESTÁGIO",
+    "subsecao": "SUBSEÇÃO II - DAS MODALIDADES DE ESTÁGIO"
+  },
+  "texto": "Art. 78. Cabe à pessoa jurídica onde se realiza o estágio providenciar o seguro de acidentes pessoais em favor do aluno.\n§ 1º Para os estágios desenvolvidos na UFRN, a obrigatoriedade do seguro fica ao encargo da própria UFRN.\n§ 2º Nos estágios obrigatórios, a UFRN pode, se julgar conveniente, assumir a contratação do seguro pessoal do estagiário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 78",
+      "endereco": "Art. 78, caput",
+      "texto": "Cabe à pessoa jurídica onde se realiza o estágio providenciar o seguro de acidentes pessoais em favor do aluno.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 78, §1º",
+      "texto": "Para os estágios desenvolvidos na UFRN, a obrigatoriedade do seguro fica ao encargo da própria UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 78, §2º",
+      "texto": "Nos estágios obrigatórios, a UFRN pode, se julgar conveniente, assumir a contratação do seguro pessoal do estagiário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-78",
+  "anterior": 77,
+  "proximo": 79
+}

@@ -1,0 +1,51 @@
+{
+  "numero": 309,
+  "rotulo": "Art. 309",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VI - DOS ESTUDANTES COM NECESSIDADES EDUCACIONAIS ESPECÍFICAS"
+  },
+  "texto": "Art. 309. Compete à Secretaria de Inclusão e Acessibilidade:\nI - realizar avaliação educacional dos estudantes que solicitam apoio, a partir da análise dos casos e das informações oriundas de documentos expedidos por profissionais habilitados;\nII - emitir parecer educacional com orientações acerca das necessidades educacionais dos estudantes;\nIII - participar do acompanhamento ao estudante ao longo da trajetória educacional juntamente com o centro ou unidade acadêmica de seu curso; e\nIV - buscar, em parceria com órgãos da administração da UFRN, centros acadêmicos e unidades acadêmicas especializadas, meios para viabilizar o apoio institucional descrito no art. 307.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 309",
+      "endereco": "Art. 309, caput",
+      "texto": "Compete à Secretaria de Inclusão e Acessibilidade:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 309, I",
+      "texto": "realizar avaliação educacional dos estudantes que solicitam apoio, a partir da análise dos casos e das informações oriundas de documentos expedidos por profissionais habilitados;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 309, II",
+      "texto": "emitir parecer educacional com orientações acerca das necessidades educacionais dos estudantes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 309, III",
+      "texto": "participar do acompanhamento ao estudante ao longo da trajetória educacional juntamente com o centro ou unidade acadêmica de seu curso; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 309, IV",
+      "texto": "buscar, em parceria com órgãos da administração da UFRN, centros acadêmicos e unidades acadêmicas especializadas, meios para viabilizar o apoio institucional descrito no art. 307.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-309",
+  "anterior": 308,
+  "proximo": 310
+}

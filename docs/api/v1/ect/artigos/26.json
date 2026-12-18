@@ -1,0 +1,37 @@
+{
+  "numero": 26,
+  "rotulo": "Art. 26",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO V - DA DIRETORIA DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 26. A Secretaria Administrativa tem os seguintes setores:\nI – Setor de Manutenção Predial;\nII – Setor de Tecnologia da Informação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 26",
+      "endereco": "Art. 26, caput",
+      "texto": "A Secretaria Administrativa tem os seguintes setores:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 26, I",
+      "texto": "Setor de Manutenção Predial;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 26, II",
+      "texto": "Setor de Tecnologia da Informação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-26",
+  "anterior": 25,
+  "proximo": 27
+}

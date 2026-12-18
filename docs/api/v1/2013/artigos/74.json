@@ -1,0 +1,25 @@
+{
+  "numero": 74,
+  "rotulo": "Art. 74",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - 4.4.4. DO ESTÁGIO",
+    "subsecao": "Subseção I - Das Condições de Realização do Estágio"
+  },
+  "texto": "Art. 74. O estágio não cria vínculo empregatício de qualquer natureza.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 74",
+      "endereco": "Art. 74, caput",
+      "texto": "O estágio não cria vínculo empregatício de qualquer natureza.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-74",
+  "anterior": 73,
+  "proximo": 75
+}

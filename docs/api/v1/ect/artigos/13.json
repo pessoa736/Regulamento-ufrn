@@ -1,0 +1,58 @@
+{
+  "numero": 13,
+  "rotulo": "Art. 13",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO IV - DAS CÂMARAS TEMÁTICAS DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 13. Às Câmaras Temáticas compete:\nI – deliberar sobre os planos individuais docentes (PID) conforme orientação do COLECT;\nII – planejar, mediante demanda das coordenações de cursos, a distribuição de carga horária docente, submetendo-a, em seguida, à Diretoria da Unidade;\nIII – estabelecer critérios para a qualificação do seu pessoal docente, a serem incluídos na proposta do Plano Quadrienal da Unidade;\nIV – emitir parecer sobre a redistribuição e a remoção dos docentes associados à Câmara Temática;\nV – apresentar ao Diretor da Unidade, quando necessário e após aprovação pelo plenário da Câmara, relatório de atividades, sugerindo providências cabíveis para a melhoria do ensino, da pesquisa e da extensão.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 13",
+      "endereco": "Art. 13, caput",
+      "texto": "Às Câmaras Temáticas compete:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 13, I",
+      "texto": "deliberar sobre os planos individuais docentes (PID) conforme orientação do COLECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 13, II",
+      "texto": "planejar, mediante demanda das coordenações de cursos, a distribuição de carga horária docente, submetendo-a, em seguida, à Diretoria da Unidade;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 13, III",
+      "texto": "estabelecer critérios para a qualificação do seu pessoal docente, a serem incluídos na proposta do Plano Quadrienal da Unidade;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 13, IV",
+      "texto": "emitir parecer sobre a redistribuição e a remoção dos docentes associados à Câmara Temática;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 13, V",
+      "texto": "apresentar ao Diretor da Unidade, quando necessário e após aprovação pelo plenário da Câmara, relatório de atividades, sugerindo providências cabíveis para a melhoria do ensino, da pesquisa e da extensão.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-13",
+  "anterior": 12,
+  "proximo": 14
+}

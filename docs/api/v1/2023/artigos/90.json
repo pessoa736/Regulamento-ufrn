@@ -1,0 +1,88 @@
+{
+  "numero": 90,
+  "rotulo": "Art. 90",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS RELAÇÕES ENTRE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 90. Um componente curricular é equivalente a outro quando cumpre o mesmo objetivo pedagógico na estrutura curricular.\n§1º A relação de equivalência pode ser definida na forma de uma expressão, combinando componentes curriculares.\n§2º Cabe à plenária do departamento ou da unidade acadêmica especializada ao qual os componentes curriculares são vinculados deliberar sobre a existência da equivalência, com a aprovação dos colegiados dos cursos envolvidos.\n§3º O estudante não pode solicitar matrícula em componente curricular se já tiver integralizado seu equivalente.\n§4º O cumprimento de componentes curriculares equivalentes permite a matrícula em outros componentes que tem um desses equivalentes como pré-requisito ou correquisito, desde que as demais exigências sejam cumpridas.\n§5º As equivalências têm relação direta e unidirecional.\n§6º as equivalências somente serão recíprocas se as unidades envolvidas assim deliberarem.\n§7º as equivalências não são encadeáveis, de modo que se o primeiro componente curricular for equivalente ao segundo e o segundo for equivalente ao terceiro, não implica que o primeiro seja equivalente ao terceiro.\n§ 8º Componentes curriculares de modalidades diferentes não podem ser equivalentes.\n§ 9º Não pode haver dois componentes curriculares obrigatórios equivalentes na mesma estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 90",
+      "endereco": "Art. 90, caput",
+      "texto": "Um componente curricular é equivalente a outro quando cumpre o mesmo objetivo pedagógico na estrutura curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 90, §1º",
+      "texto": "A relação de equivalência pode ser definida na forma de uma expressão, combinando componentes curriculares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 90, §2º",
+      "texto": "Cabe à plenária do departamento ou da unidade acadêmica especializada ao qual os componentes curriculares são vinculados deliberar sobre a existência da equivalência, com a aprovação dos colegiados dos cursos envolvidos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 90, §3º",
+      "texto": "O estudante não pode solicitar matrícula em componente curricular se já tiver integralizado seu equivalente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 90, §4º",
+      "texto": "O cumprimento de componentes curriculares equivalentes permite a matrícula em outros componentes que tem um desses equivalentes como pré-requisito ou correquisito, desde que as demais exigências sejam cumpridas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 90, §5º",
+      "texto": "As equivalências têm relação direta e unidirecional.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§6º",
+      "endereco": "Art. 90, §6º",
+      "texto": "as equivalências somente serão recíprocas se as unidades envolvidas assim deliberarem.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§7º",
+      "endereco": "Art. 90, §7º",
+      "texto": "as equivalências não são encadeáveis, de modo que se o primeiro componente curricular for equivalente ao segundo e o segundo for equivalente ao terceiro, não implica que o primeiro seja equivalente ao terceiro.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§8º",
+      "endereco": "Art. 90, §8º",
+      "texto": "Componentes curriculares de modalidades diferentes não podem ser equivalentes.",
+      "nota": "Inserido pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§9º",
+      "endereco": "Art. 90, §9º",
+      "texto": "Não pode haver dois componentes curriculares obrigatórios equivalentes na mesma estrutura curricular.",
+      "nota": "Inserido pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-90",
+  "anterior": 89,
+  "proximo": 91
+}

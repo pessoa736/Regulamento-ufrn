@@ -1,0 +1,24 @@
+{
+  "numero": 252,
+  "rotulo": "Art. 252",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO VII - DO ENSINO INDIVIDUAL EM COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 252. A análise do pedido de ensino individual será feita pelo Departamento ou Unidade Acadêmica Especializada responsável pelo componente curricular, que levará em conta o parecer da Coordenação do Curso quanto ao atendimento dos requisitos previstos no Artigo 251 e a possibilidade e conveniência do oferecimento de acordo com o planejamento da unidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 252",
+      "endereco": "Art. 252, caput",
+      "texto": "A análise do pedido de ensino individual será feita pelo Departamento ou Unidade Acadêmica Especializada responsável pelo componente curricular, que levará em conta o parecer da Coordenação do Curso quanto ao atendimento dos requisitos previstos no Artigo 251 e a possibilidade e conveniência do oferecimento de acordo com o planejamento da unidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-252",
+  "anterior": 251,
+  "proximo": 253
+}

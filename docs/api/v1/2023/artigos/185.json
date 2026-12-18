@@ -1,0 +1,29 @@
+{
+  "numero": 185,
+  "rotulo": "Art. 185",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XI - DA MOBILIDADE ACADÊMICA PARA ESTUDANTES DA UFRN"
+  },
+  "texto": "Art. 185. É permitido ao estudante de graduação da UFRN cursar componentes curriculares em cursos de graduação de outra Instituição de Ensino Superior - IES, nos termos estabelecidos em acordo.\nParágrafo único. É obrigatória a celebração prévia de acordo com a UFRN, ou que a UFRN tenha aderido a um programa ou a uma rede de universidades que promova a mobilidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 185",
+      "endereco": "Art. 185, caput",
+      "texto": "É permitido ao estudante de graduação da UFRN cursar componentes curriculares em cursos de graduação de outra Instituição de Ensino Superior - IES, nos termos estabelecidos em acordo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 185, parágrafo único",
+      "texto": "É obrigatória a celebração prévia de acordo com a UFRN, ou que a UFRN tenha aderido a um programa ou a uma rede de universidades que promova a mobilidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/11-mobilidade-academica-para-estudantes-da-ufrn.md#art-185",
+  "anterior": 184,
+  "proximo": 186
+}

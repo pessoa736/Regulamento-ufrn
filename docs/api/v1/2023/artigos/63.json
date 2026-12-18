@@ -1,0 +1,59 @@
+{
+  "numero": 63,
+  "rotulo": "Art. 63",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios"
+  },
+  "texto": "Art. 63. O estágio é caracterizado como uma atividade acadêmica, classificado de acordo com seu formato em:\nI - atividade de orientação individual: quando o estudante realiza atividades de preparação ou prática para o exercício profissional, acompanhadas pelo supervisor de campo e orientadas por um docente; e\nII - atividade coletiva: quando um grupo de estudantes realiza atividades de preparação ou prática para o exercício profissional, sob a forma de aula e de orientação, acompanhadas por supervisores de campo e orientadas por docentes.\n§1º Na atividade coletiva, a orientação de estágio será realizada por um docente da turma.\n§2º A carga horária das atividades coletivas do tipo estágio deverá ser cumprida, pelos estudantes, na sua integralidade, inclusive a carga horária de aula.\n§3º Internato é um tipo de estágio obrigatório que se configura como atividade coletiva.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 63",
+      "endereco": "Art. 63, caput",
+      "texto": "O estágio é caracterizado como uma atividade acadêmica, classificado de acordo com seu formato em:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 63, I",
+      "texto": "atividade de orientação individual: quando o estudante realiza atividades de preparação ou prática para o exercício profissional, acompanhadas pelo supervisor de campo e orientadas por um docente; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 63, II",
+      "texto": "atividade coletiva: quando um grupo de estudantes realiza atividades de preparação ou prática para o exercício profissional, sob a forma de aula e de orientação, acompanhadas por supervisores de campo e orientadas por docentes.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 63, §1º",
+      "texto": "Na atividade coletiva, a orientação de estágio será realizada por um docente da turma.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 63, §2º",
+      "texto": "A carga horária das atividades coletivas do tipo estágio deverá ser cumprida, pelos estudantes, na sua integralidade, inclusive a carga horária de aula.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 63, §3º",
+      "texto": "Internato é um tipo de estágio obrigatório que se configura como atividade coletiva.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-63",
+  "anterior": 62,
+  "proximo": 64
+}

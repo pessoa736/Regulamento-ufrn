@@ -1,0 +1,93 @@
+{
+  "numero": 282,
+  "rotulo": "Art. 282",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - 15.5. DA TURMA ESPECÍFICA"
+  },
+  "texto": "Art. 282. A abertura de turma específica só pode ser solicitada quando atendidos todos os seguintes requisitos:\nI – o solicitante é aluno regular de graduação;\nII – o estudante já cumpriu pelo menos 75% (setenta e cinco por cento) da carga horária da sua estrutura curricular;\nIII – a solicitação de abertura de turma específica diz respeito a, no máximo, 2 (dois) componentes curriculares por período letivo;\nIV – o número total de componentes curriculares cursados em turma específica não excede 4 (quatro) ao longo do curso;\nV – o componente curricular é obrigatório na estrutura curricular do estudante;\nVI – o componente curricular, ou qualquer componente equivalente no qual o estudante possa se matricular, não está sendo oferecido no período corrente ou está sendo oferecido em choque de horário com outro componente curricular obrigatório que integra o plano de matrícula do estudante;\nVII – o estudante não tem reprovação por falta no componente curricular ou em algum dos seus equivalentes;\nVIII – o estudante tem, no máximo, duas reprovações por média no componente curricular ou em algum dos seus equivalentes; e\nIX – o componente curricular envolve procedimentos de ensino-aprendizagem compatíveis com a turma específica.\nParágrafo único. O estudante com necessidade educacional especial devidamente registrada no sistema oficial de registro e controle acadêmico é dispensado do cumprimento das exigências constantes dos incisos IV e VIII do caput deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 282",
+      "endereco": "Art. 282, caput",
+      "texto": "A abertura de turma específica só pode ser solicitada quando atendidos todos os seguintes requisitos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 282, I",
+      "texto": "o solicitante é aluno regular de graduação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 282, II",
+      "texto": "o estudante já cumpriu pelo menos 75% (setenta e cinco por cento) da carga horária da sua estrutura curricular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 282, III",
+      "texto": "a solicitação de abertura de turma específica diz respeito a, no máximo, 2 (dois) componentes curriculares por período letivo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 282, IV",
+      "texto": "o número total de componentes curriculares cursados em turma específica não excede 4 (quatro) ao longo do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 282, V",
+      "texto": "o componente curricular é obrigatório na estrutura curricular do estudante;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 282, VI",
+      "texto": "o componente curricular, ou qualquer componente equivalente no qual o estudante possa se matricular, não está sendo oferecido no período corrente ou está sendo oferecido em choque de horário com outro componente curricular obrigatório que integra o plano de matrícula do estudante;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 282, VII",
+      "texto": "o estudante não tem reprovação por falta no componente curricular ou em algum dos seus equivalentes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 282, VIII",
+      "texto": "o estudante tem, no máximo, duas reprovações por média no componente curricular ou em algum dos seus equivalentes; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "endereco": "Art. 282, IX",
+      "texto": "o componente curricular envolve procedimentos de ensino-aprendizagem compatíveis com a turma específica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 282, parágrafo único",
+      "texto": "O estudante com necessidade educacional especial devidamente registrada no sistema oficial de registro e controle acadêmico é dispensado do cumprimento das exigências constantes dos incisos IV e VIII do caput deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-282",
+  "anterior": 281,
+  "proximo": 283
+}

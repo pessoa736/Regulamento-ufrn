@@ -1,0 +1,38 @@
+{
+  "numero": 278,
+  "rotulo": "Art. 278",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XIV - DA RETIFICAÇÃO DE REGISTROS"
+  },
+  "texto": "Art. 278. A retificação de registros acadêmicos, relativos ao desempenho do aluno em componentes curriculares, somente poderá ocorrer quando constatada divergência entre os assentamentos oficiais ou erros do professor responsável.\n§ 1º Cabe ao aluno ou ao professor responsável pela turma requerer a retificação pretendida ao Departamento ou Unidade Acadêmica Especializada, que formalizará processo instruindo-o com os dados retificados, devidamente assinados pelo professor e chefe do Departamento ou diretor da Unidade Acadêmica Especializada, encaminhando-o em seguida ao DAE/PROGRAD para deliberação.\n§ 2º É de competência do DAE/PROGRAD efetivar a retificação solicitada, após deliberação favorável.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 278",
+      "endereco": "Art. 278, caput",
+      "texto": "A retificação de registros acadêmicos, relativos ao desempenho do aluno em componentes curriculares, somente poderá ocorrer quando constatada divergência entre os assentamentos oficiais ou erros do professor responsável.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 278, §1º",
+      "texto": "Cabe ao aluno ou ao professor responsável pela turma requerer a retificação pretendida ao Departamento ou Unidade Acadêmica Especializada, que formalizará processo instruindo-o com os dados retificados, devidamente assinados pelo professor e chefe do Departamento ou diretor da Unidade Acadêmica Especializada, encaminhando-o em seguida ao DAE/PROGRAD para deliberação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 278, §2º",
+      "texto": "É de competência do DAE/PROGRAD efetivar a retificação solicitada, após deliberação favorável.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-278",
+  "anterior": 277,
+  "proximo": 279
+}

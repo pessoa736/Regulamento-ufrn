@@ -1,0 +1,23 @@
+{
+  "numero": 23,
+  "rotulo": "Art. 23",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO V - DA DIRETORIA DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 23. A Diretoria da ECT conta com Assessorias Técnicas, às quais compete auxiliar o Diretor nas suas atribuições.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 23",
+      "endereco": "Art. 23, caput",
+      "texto": "A Diretoria da ECT conta com Assessorias Técnicas, às quais compete auxiliar o Diretor nas suas atribuições.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-23",
+  "anterior": 22,
+  "proximo": 24
+}

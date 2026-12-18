@@ -1,0 +1,65 @@
+{
+  "numero": 263,
+  "rotulo": "Art. 263",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - 15.1. DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 263. O regime de exercícios domiciliares como compensação da ausência às aulas aplica-se:\nI – à aluna gestante, durante 90 (noventas) dias, a partir do 8º (oitavo) mês de gestação, desde que comprovado por atestado médico;\nII – à aluna adotante, durante 90 (noventas) dias, a partir da data da guarda, desde que comprovada por decisão judicial;\nIII – ao estudante portador de afecção que gera incapacidade física relativa, incompatível com a frequência aos trabalhos escolares, desde que se verifique a conservação das condições intelectuais e emocionais necessárias para o prosseguimento da atividade escolar em novos moldes;\nIV – aos participantes de congresso científico, de âmbito regional, nacional e internacional; ou\nV – aos participantes de competições artísticas ou desportivas, de âmbito regional, nacional e internacional, desde que registrados como participantes oficiais.\nParágrafo único. Devidamente comprovadas por laudo emitido pela Junta Médica da UFRN, o período do regime de exercícios domiciliares pode ser prorrogado, nas situações especificadas nos incisos I e III deste artigo, ou solicitado antes do prazo, apenas na situação especificada no inciso I deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 263",
+      "endereco": "Art. 263, caput",
+      "texto": "O regime de exercícios domiciliares como compensação da ausência às aulas aplica-se:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 263, I",
+      "texto": "à aluna gestante, durante 90 (noventas) dias, a partir do 8º (oitavo) mês de gestação, desde que comprovado por atestado médico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 263, II",
+      "texto": "à aluna adotante, durante 90 (noventas) dias, a partir da data da guarda, desde que comprovada por decisão judicial;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 263, III",
+      "texto": "ao estudante portador de afecção que gera incapacidade física relativa, incompatível com a frequência aos trabalhos escolares, desde que se verifique a conservação das condições intelectuais e emocionais necessárias para o prosseguimento da atividade escolar em novos moldes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 263, IV",
+      "texto": "aos participantes de congresso científico, de âmbito regional, nacional e internacional; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 263, V",
+      "texto": "aos participantes de competições artísticas ou desportivas, de âmbito regional, nacional e internacional, desde que registrados como participantes oficiais.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 263, parágrafo único",
+      "texto": "Devidamente comprovadas por laudo emitido pela Junta Médica da UFRN, o período do regime de exercícios domiciliares pode ser prorrogado, nas situações especificadas nos incisos I e III deste artigo, ou solicitado antes do prazo, apenas na situação especificada no inciso I deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-263",
+  "anterior": 262,
+  "proximo": 264
+}

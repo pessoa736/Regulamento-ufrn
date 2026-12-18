@@ -1,0 +1,46 @@
+{
+  "numero": 171,
+  "rotulo": "Art. 171",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO III - DO ALUNO EM MOBILIDADE ACADÊMICA"
+  },
+  "texto": "Art. 171. É permitido o ingresso sob a condição de aluno em mobilidade acadêmica, aos estudantes de outras Instituição de Ensino Superior - IES amparados por acordos ou convênios de mobilidade, nacionais ou estrangeiras, ou aos estudantes da UFRN que pretendam realizar parte da formação em outro campus da instituição ou em outra instituição, nacional ou estrangeira.\n§ 1º O aluno em mobilidade acadêmica presencial será vinculado ao curso equivalente ou ao curso correlato na instituição de origem e estará sujeito aos mesmos direitos e deveres do estudante regular.\n§ 2º Os alunos em mobilidade acadêmica devem solicitar matrícula e rematrícula na Pró-Reitoria de Graduação - PROGRAD nos componentes curriculares integrantes do plano de estudos elaborados pela coordenação do curso de destino nos períodos estabelecidos no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 171",
+      "endereco": "Art. 171, caput",
+      "texto": "É permitido o ingresso sob a condição de aluno em mobilidade acadêmica, aos estudantes de outras Instituição de Ensino Superior - IES amparados por acordos ou convênios de mobilidade, nacionais ou estrangeiras, ou aos estudantes da UFRN que pretendam realizar parte da formação em outro campus da instituição ou em outra instituição, nacional ou estrangeira.",
+      "nota": null
+    },
+    {
+      "tipo": "excluido",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 171, parágrafo único",
+      "texto": null,
+      "nota": "Excluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 171, §1º",
+      "texto": "O aluno em mobilidade acadêmica presencial será vinculado ao curso equivalente ou ao curso correlato na instituição de origem e estará sujeito aos mesmos direitos e deveres do estudante regular.",
+      "nota": "Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 171, §2º",
+      "texto": "Os alunos em mobilidade acadêmica devem solicitar matrícula e rematrícula na Pró-Reitoria de Graduação - PROGRAD nos componentes curriculares integrantes do plano de estudos elaborados pela coordenação do curso de destino nos períodos estabelecidos no Calendário Universitário.",
+      "nota": "Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-171",
+  "anterior": 170,
+  "proximo": 172
+}

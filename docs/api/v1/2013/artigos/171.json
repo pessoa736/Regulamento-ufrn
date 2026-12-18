@@ -1,0 +1,36 @@
+{
+  "numero": 171,
+  "rotulo": "Art. 171",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XI - 11. DA OFERTA DE VAGAS"
+  },
+  "texto": "Art. 171. As vagas residuais, definidas como aquelas oriundas dos cancelamentos de programa dos estudantes, exceto por decurso de prazo máximo, são preenchidas por processo seletivo de reocupação de vagas.\n§ 1º As vagas residuais são apuradas por matriz curricular e não podem ultrapassar 10% (dez por cento) das vagas ofertadas para a forma principal de ingresso, considerando a mesma matriz curricular.\n§ 2º Não geram vagas residuais as exclusões de estudantes no primeiro período do curso para os quais tenha sido possível convocar suplente do processo seletivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 171",
+      "endereco": "Art. 171, caput",
+      "texto": "As vagas residuais, definidas como aquelas oriundas dos cancelamentos de programa dos estudantes, exceto por decurso de prazo máximo, são preenchidas por processo seletivo de reocupação de vagas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 171, §1º",
+      "texto": "As vagas residuais são apuradas por matriz curricular e não podem ultrapassar 10% (dez por cento) das vagas ofertadas para a forma principal de ingresso, considerando a mesma matriz curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 171, §2º",
+      "texto": "Não geram vagas residuais as exclusões de estudantes no primeiro período do curso para os quais tenha sido possível convocar suplente do processo seletivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-171",
+  "anterior": 170,
+  "proximo": 172
+}

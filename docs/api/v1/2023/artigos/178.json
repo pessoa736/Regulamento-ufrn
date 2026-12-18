@@ -1,0 +1,31 @@
+{
+  "numero": 178,
+  "rotulo": "Art. 178",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO III - DO ALUNO EM MOBILIDADE ACADÊMICA",
+    "secao": "Seção I - Da mobilidade interna"
+  },
+  "texto": "Art. 178. Nos casos de mobilidade interna compulsória, adotam-se os procedimentos similares aos definidos para a transferência compulsória, com a exceção de que a mudança de campus é temporária.\nParágrafo único. Aplica-se a possibilidade de mobilidade interna compulsória também aos estudantes legalmente dependentes de servidor público, quando comprovada a mudança temporária de domicílio.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 178",
+      "endereco": "Art. 178, caput",
+      "texto": "Nos casos de mobilidade interna compulsória, adotam-se os procedimentos similares aos definidos para a transferência compulsória, com a exceção de que a mudança de campus é temporária.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 178, parágrafo único",
+      "texto": "Aplica-se a possibilidade de mobilidade interna compulsória também aos estudantes legalmente dependentes de servidor público, quando comprovada a mudança temporária de domicílio.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-178",
+  "anterior": 177,
+  "proximo": 179
+}

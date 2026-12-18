@@ -1,0 +1,66 @@
+{
+  "numero": 245,
+  "rotulo": "Art. 245",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XV - DA COLAÇÃO DE GRAU",
+    "secao": "Seção III - Do certificado de mérito acadêmico"
+  },
+  "texto": "Art. 245. Ao estudante de cada curso que obtiver o maior IEAN, dentre os aptos à colação de grau em um determinado período letivo regular, a UFRN entrega o certificado de mérito acadêmico.\n§ 1º A concessão do certificado de mérito acadêmico só ocorre caso o IEAN do melhor estudante seja igual ou superior a 600 (seiscentos) e caso haja ao menos 2 (dois) estudantes na turma.\n§ 2º Para concorrer ao certificado de mérito acadêmico o estudante deve:\nI - fazer parte da turma concluinte do período letivo regular; e\nII - não ter integralizado percentual igual ou superior a 50% da carga horária do curso por meio de aproveitamento de estudos, incorporação de estudos ou dispensa de componente curricular.\n§ 3º Para ser considerado parte da turma concluinte, nos termos do inciso I, o estudante deve integralizar a carga horária no período letivo regular referido; e\n§ 4º Em caso de estudantes com o mesmo IEAN, considerando-se o valor inteiro arredondado, a UFRN entrega um certificado de mérito acadêmico a cada um.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 245",
+      "endereco": "Art. 245, caput",
+      "texto": "Ao estudante de cada curso que obtiver o maior IEAN, dentre os aptos à colação de grau em um determinado período letivo regular, a UFRN entrega o certificado de mérito acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 245, §1º",
+      "texto": "A concessão do certificado de mérito acadêmico só ocorre caso o IEAN do melhor estudante seja igual ou superior a 600 (seiscentos) e caso haja ao menos 2 (dois) estudantes na turma.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 245, §2º",
+      "texto": "Para concorrer ao certificado de mérito acadêmico o estudante deve:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 245, §2º, I",
+      "texto": "fazer parte da turma concluinte do período letivo regular; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 245, §2º, II",
+      "texto": "não ter integralizado percentual igual ou superior a 50% da carga horária do curso por meio de aproveitamento de estudos, incorporação de estudos ou dispensa de componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 245, §3º",
+      "texto": "Para ser considerado parte da turma concluinte, nos termos do inciso I, o estudante deve integralizar a carga horária no período letivo regular referido; e",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 245, §4º",
+      "texto": "Em caso de estudantes com o mesmo IEAN, considerando-se o valor inteiro arredondado, a UFRN entrega um certificado de mérito acadêmico a cada um.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-245",
+  "anterior": 244,
+  "proximo": 246
+}

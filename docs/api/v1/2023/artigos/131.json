@@ -1,0 +1,36 @@
+{
+  "numero": 131,
+  "rotulo": "Art. 131",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO"
+  },
+  "texto": "Art. 131. O acesso ao curso de graduação da UFRN ocorre por meio das formas regulares e especiais de ingresso.\n§1º Consideram-se formas regulares de ingresso as que estabelecem vínculo com curso de graduação.\n§2º Consideram-se formas especiais de ingresso as que não estabelecem vínculos com cursos de graduação, permitindo unicamente a matrícula em componentes curriculares isolados de graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 131",
+      "endereco": "Art. 131, caput",
+      "texto": "O acesso ao curso de graduação da UFRN ocorre por meio das formas regulares e especiais de ingresso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 131, §1º",
+      "texto": "Consideram-se formas regulares de ingresso as que estabelecem vínculo com curso de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 131, §2º",
+      "texto": "Consideram-se formas especiais de ingresso as que não estabelecem vínculos com cursos de graduação, permitindo unicamente a matrícula em componentes curriculares isolados de graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-131",
+  "anterior": 130,
+  "proximo": 132
+}

@@ -1,0 +1,22 @@
+{
+  "numero": 188,
+  "rotulo": "Art. 188",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XI - DA MOBILIDADE ACADÊMICA PARA ESTUDANTES DA UFRN"
+  },
+  "texto": "Art. 188. Concluídos os estudos, comprovados por meio de documento oficial emitido pela instituição de destino, a PROGRAD deverá efetuar os devidos registros de incorporação de estudos no histórico escolar do estudante.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 188",
+      "endereco": "Art. 188, caput",
+      "texto": "Concluídos os estudos, comprovados por meio de documento oficial emitido pela instituição de destino, a PROGRAD deverá efetuar os devidos registros de incorporação de estudos no histórico escolar do estudante.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/11-mobilidade-academica-para-estudantes-da-ufrn.md#art-188",
+  "anterior": 187,
+  "proximo": 189
+}

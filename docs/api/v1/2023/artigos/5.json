@@ -1,0 +1,50 @@
+{
+  "numero": 5,
+  "rotulo": "Art. 5º",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO"
+  },
+  "texto": "Art. 5º Os cursos de graduação da UFRN podem proporcionar dois tipos de formação em seu campo de conhecimento:\nI - formação generalista; ou\nII - formação associada, contemplando uma parte básica e uma parte especializada.\n§1º Os cursos de formação generalista poderão ter, opcionalmente, ênfases específicas.\n§2º Os cursos de formação associada destinam-se ao ingresso de estudantes egressos do ensino médio ou graduados em cursos de formação generalista, conforme deliberação do Conselho Superior de Ensino, Pesquisa e Extensão - CONSEPE.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 5º",
+      "endereco": "Art. 5º, caput",
+      "texto": "Os cursos de graduação da UFRN podem proporcionar dois tipos de formação em seu campo de conhecimento:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 5º, I",
+      "texto": "formação generalista; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 5º, II",
+      "texto": "formação associada, contemplando uma parte básica e uma parte especializada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 5º, §1º",
+      "texto": "Os cursos de formação generalista poderão ter, opcionalmente, ênfases específicas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 5º, §2º",
+      "texto": "Os cursos de formação associada destinam-se ao ingresso de estudantes egressos do ensino médio ou graduados em cursos de formação generalista, conforme deliberação do Conselho Superior de Ensino, Pesquisa e Extensão - CONSEPE.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-5",
+  "anterior": 4,
+  "proximo": 6
+}

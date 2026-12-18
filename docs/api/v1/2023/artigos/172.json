@@ -1,0 +1,51 @@
+{
+  "numero": 172,
+  "rotulo": "Art. 172",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO III - DO ALUNO EM MOBILIDADE ACADÊMICA"
+  },
+  "texto": "Art. 172. De acordo com a Instituição de Ensino Superior - IES de origem do estudante, a mobilidade é caracterizada como:\nI - interna, para estudantes oriundos da própria UFRN; e\nII - externa:\na) nacional, para estudantes oriundos de outra IES brasileira; ou\nb) internacional, para estudantes oriundos de IES de outro país.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 172",
+      "endereco": "Art. 172, caput",
+      "texto": "De acordo com a Instituição de Ensino Superior - IES de origem do estudante, a mobilidade é caracterizada como:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 172, I",
+      "texto": "interna, para estudantes oriundos da própria UFRN; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 172, II",
+      "texto": "externa:",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "endereco": "Art. 172, II, alínea a",
+      "texto": "nacional, para estudantes oriundos de outra IES brasileira; ou",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "endereco": "Art. 172, II, alínea b",
+      "texto": "internacional, para estudantes oriundos de IES de outro país.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-172",
+  "anterior": 171,
+  "proximo": 173
+}

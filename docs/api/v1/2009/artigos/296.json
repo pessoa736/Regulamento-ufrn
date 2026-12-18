@@ -1,0 +1,23 @@
+{
+  "numero": 296,
+  "rotulo": "Art. 296",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO I - DA CONCLUSÃO DE CURSO"
+  },
+  "texto": "Art. 296. A turma concluinte de um curso, relativa a cada período letivo regular, é composta por todos os alunos cuja integralização curricular ocorra com a aprovação em componentes curriculares nos quais estejam matriculados no referido período regular ou no período letivo especial de férias subsequente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 296",
+      "endereco": "Art. 296, caput",
+      "texto": "A turma concluinte de um curso, relativa a cada período letivo regular, é composta por todos os alunos cuja integralização curricular ocorra com a aprovação em componentes curriculares nos quais estejam matriculados no referido período regular ou no período letivo especial de férias subsequente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-296",
+  "anterior": 295,
+  "proximo": 297
+}

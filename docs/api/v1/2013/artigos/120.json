@@ -1,0 +1,23 @@
+{
+  "numero": 120,
+  "rotulo": "Art. 120",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO IV - 7.4. DA AVALIAÇÃO DA APRENDIZAGEM EM ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 120. As atividades coletivas que não preveem aulas têm rendimento acadêmico expresso sob a forma numérica, sendo 5,0 (cinco) a nota mínima para aprovação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 120",
+      "endereco": "Art. 120, caput",
+      "texto": "As atividades coletivas que não preveem aulas têm rendimento acadêmico expresso sob a forma numérica, sendo 5,0 (cinco) a nota mínima para aprovação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-120",
+  "anterior": 119,
+  "proximo": 121
+}

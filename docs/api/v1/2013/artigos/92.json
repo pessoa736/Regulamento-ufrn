@@ -1,0 +1,29 @@
+{
+  "numero": 92,
+  "rotulo": "Art. 92",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE"
+  },
+  "texto": "Art. 92. Entende-se por rendimento acadêmico o somatório da participação do estudante nos procedimentos e instrumentos avaliativos desenvolvidos em cada componente curricular.\nParágrafo único. Os registros do rendimento acadêmico são realizados individualmente, independentemente dos instrumentos utilizados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 92",
+      "endereco": "Art. 92, caput",
+      "texto": "Entende-se por rendimento acadêmico o somatório da participação do estudante nos procedimentos e instrumentos avaliativos desenvolvidos em cada componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 92, parágrafo único",
+      "texto": "Os registros do rendimento acadêmico são realizados individualmente, independentemente dos instrumentos utilizados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-92",
+  "anterior": 91,
+  "proximo": 93
+}

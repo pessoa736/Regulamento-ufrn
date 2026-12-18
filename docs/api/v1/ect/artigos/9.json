@@ -1,0 +1,100 @@
+{
+  "numero": 9,
+  "rotulo": "Art. 9º",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO III - DO COLEGIADO GESTOR DA ECT"
+  },
+  "texto": "Art. 9º O Colegiado Gestor da ECT (COLECT) é um órgão representativo dos docentes, discentes e do corpo de servidores técnico-administrativos, com funções deliberativas, normativas e consultivas sobre matéria acadêmica, científica, cultural, artística, administrativa, orçamentária, financeira e de gestão de pessoas, tendo a seguinte composição:\nI – o Diretor da ECT, como seu Presidente;\nII – o Vice-Diretor da ECT, como seu Vice-Presidente;\nIII – os Coordenadores de Cursos de Graduação que integram a ECT, como titulares, e os seus respectivos Vice-Coordenadores, como suplentes;\nIV – os Coordenadores de Programas de Pós-Graduação stricto sensu que integram a ECT, como titulares, e os seus respectivos Vice-Coordenadores, como suplentes;\nV – os Presidentes das Câmaras Temáticas, como titulares, e seus respectivos Vice-Presidentes, como suplentes;\nVI – os representantes de Câmaras Temáticas da ECT, eleitos por seus pares;\nVII – os representantes dos servidores técnico-administrativos lotados na ECT;\nVIII – os representantes do corpo discente, matriculados nos cursos vinculados à ECT.\n§ 1º A representação prevista no inciso VI será constituída de 1 (um) titular, com seu respectivo suplente, para cada 6 (seis) docentes integrantes da Câmara Temática, para mandato de dois anos, permitida a reeleição, respeitado o que dispõe o § 4º do artigo 20.\n§ 2º A representação prevista no inciso VII será constituída por 2 (dois) titulares com seus respectivos suplentes, indicados pelo CONECT dentre os seus membros, para mandato de dois anos, permitida a reeleição.\n§ 3º A representação prevista no inciso VIII será constituída por 3 (três) titulares com seus respectivos suplentes, indicados pelo CONECT entre os seus membros, para um mandato de um ano, permitida uma reeleição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 9º",
+      "endereco": "Art. 9º, caput",
+      "texto": "O Colegiado Gestor da ECT (COLECT) é um órgão representativo dos docentes, discentes e do corpo de servidores técnico-administrativos, com funções deliberativas, normativas e consultivas sobre matéria acadêmica, científica, cultural, artística, administrativa, orçamentária, financeira e de gestão de pessoas, tendo a seguinte composição:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 9º, I",
+      "texto": "o Diretor da ECT, como seu Presidente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 9º, II",
+      "texto": "o Vice-Diretor da ECT, como seu Vice-Presidente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 9º, III",
+      "texto": "os Coordenadores de Cursos de Graduação que integram a ECT, como titulares, e os seus respectivos Vice-Coordenadores, como suplentes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 9º, IV",
+      "texto": "os Coordenadores de Programas de Pós-Graduação stricto sensu que integram a ECT, como titulares, e os seus respectivos Vice-Coordenadores, como suplentes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 9º, V",
+      "texto": "os Presidentes das Câmaras Temáticas, como titulares, e seus respectivos Vice-Presidentes, como suplentes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 9º, VI",
+      "texto": "os representantes de Câmaras Temáticas da ECT, eleitos por seus pares;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 9º, VII",
+      "texto": "os representantes dos servidores técnico-administrativos lotados na ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 9º, VIII",
+      "texto": "os representantes do corpo discente, matriculados nos cursos vinculados à ECT.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 9º, §1º",
+      "texto": "A representação prevista no inciso VI será constituída de 1 (um) titular, com seu respectivo suplente, para cada 6 (seis) docentes integrantes da Câmara Temática, para mandato de dois anos, permitida a reeleição, respeitado o que dispõe o § 4º do artigo 20.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 9º, §2º",
+      "texto": "A representação prevista no inciso VII será constituída por 2 (dois) titulares com seus respectivos suplentes, indicados pelo CONECT dentre os seus membros, para mandato de dois anos, permitida a reeleição.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 9º, §3º",
+      "texto": "A representação prevista no inciso VIII será constituída por 3 (três) titulares com seus respectivos suplentes, indicados pelo CONECT entre os seus membros, para um mandato de um ano, permitida uma reeleição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-9",
+  "anterior": 8,
+  "proximo": 10
+}

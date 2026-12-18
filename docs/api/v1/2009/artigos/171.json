@@ -1,0 +1,31 @@
+{
+  "numero": 171,
+  "rotulo": "Art. 171",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO VIII - DA REINTEGRAÇÃO"
+  },
+  "texto": "Art. 171. A Câmara de Graduação do CONSEPE poderá reintegrar o aluno cujo programa foi cancelado nos moldes do presente regulamento quando a UFRN estabelecer programas específicos de retorno de alunos cancelados.\nParágrafo único. A apreciação pela Câmara de Graduação do CONSEPE dependerá de requerimento do interessado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 171",
+      "endereco": "Art. 171, caput",
+      "texto": "A Câmara de Graduação do CONSEPE poderá reintegrar o aluno cujo programa foi cancelado nos moldes do presente regulamento quando a UFRN estabelecer programas específicos de retorno de alunos cancelados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 171, parágrafo único",
+      "texto": "A apreciação pela Câmara de Graduação do CONSEPE dependerá de requerimento do interessado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-171",
+  "anterior": 170,
+  "proximo": 172
+}

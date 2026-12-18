@@ -1,0 +1,23 @@
+{
+  "numero": 252,
+  "rotulo": "Art. 252",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - 14.14. DA COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 252. O estudante que recebeu a outorga do grau em solenidade individual não pode recebê-la novamente em sessão coletiva, embora possa participar da solenidade da turma do seu período letivo como convidado, caso comunique este desejo em tempo hábil.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 252",
+      "endereco": "Art. 252, caput",
+      "texto": "O estudante que recebeu a outorga do grau em solenidade individual não pode recebê-la novamente em sessão coletiva, embora possa participar da solenidade da turma do seu período letivo como convidado, caso comunique este desejo em tempo hábil.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-252",
+  "anterior": 251,
+  "proximo": 253
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 184,
+  "rotulo": "Art. 184",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 12.2. DO ALUNO ESPECIAL EM MOBILIDADE"
+  },
+  "texto": "Art. 184. É permitido o ingresso na UFRN, sob a condição de aluno especial em mobilidade, aos estudantes amparados por acordos ou convênios celebrados para esse fim pela UFRN com outras instituições de ensino superior, nacionais ou estrangeiras, ou aos estudantes vinculados a um campus da UFRN que pretendem realizar parte da formação em outro campus da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 184",
+      "endereco": "Art. 184, caput",
+      "texto": "É permitido o ingresso na UFRN, sob a condição de aluno especial em mobilidade, aos estudantes amparados por acordos ou convênios celebrados para esse fim pela UFRN com outras instituições de ensino superior, nacionais ou estrangeiras, ou aos estudantes vinculados a um campus da UFRN que pretendem realizar parte da formação em outro campus da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-184",
+  "anterior": 183,
+  "proximo": 185
+}

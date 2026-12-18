@@ -1,0 +1,23 @@
+{
+  "numero": 344,
+  "rotulo": "Art. 344",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO I - 16.1. DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 344. O atestado de matrícula é o documento que comprova a matrícula do estudante em um determinado período letivo regular ou especial de férias.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 344",
+      "endereco": "Art. 344, caput",
+      "texto": "O atestado de matrícula é o documento que comprova a matrícula do estudante em um determinado período letivo regular ou especial de férias.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-344",
+  "anterior": 343,
+  "proximo": 345
+}

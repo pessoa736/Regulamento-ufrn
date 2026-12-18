@@ -1,0 +1,74 @@
+{
+  "numero": 146,
+  "rotulo": "Art. 146",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 146. Os documentos necessários para a solicitação de transferência compulsória são:\nI - histórico escolar do curso de origem do interessado;\nII - documento comprobatório do vínculo com a instituição de origem;\nIII - documento comprobatório do reconhecimento ou autorização legal do curso do requerente na instituição de origem;\nIV - documento comprobatório da transferência ou remoção de ofício e em caráter comprovadamente compulsório;\nV – declaração do órgão receptor comprovando que o servidor público federal, o militar das Forças Armadas, o policial militar ou o militar do corpo de bombeiros do Estado assumiu suas atividades;\nVI - comprovante de dependência, quando for o caso; e\nVII - outros documentos que a PROGRAD ou a Câmara de Graduação julgarem pertinentes para a análise da solicitação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 146",
+      "endereco": "Art. 146, caput",
+      "texto": "Os documentos necessários para a solicitação de transferência compulsória são:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 146, I",
+      "texto": "histórico escolar do curso de origem do interessado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 146, II",
+      "texto": "documento comprobatório do vínculo com a instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 146, III",
+      "texto": "documento comprobatório do reconhecimento ou autorização legal do curso do requerente na instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 146, IV",
+      "texto": "documento comprobatório da transferência ou remoção de ofício e em caráter comprovadamente compulsório;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 146, V",
+      "texto": "declaração do órgão receptor comprovando que o servidor público federal, o militar das Forças Armadas, o policial militar ou o militar do corpo de bombeiros do Estado assumiu suas atividades;",
+      "nota": "Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 146, VI",
+      "texto": "comprovante de dependência, quando for o caso; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 146, VII",
+      "texto": "outros documentos que a PROGRAD ou a Câmara de Graduação julgarem pertinentes para a análise da solicitação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-146",
+  "anterior": 145,
+  "proximo": 147
+}

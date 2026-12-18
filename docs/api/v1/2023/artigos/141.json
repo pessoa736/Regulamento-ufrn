@@ -1,0 +1,37 @@
+{
+  "numero": 141,
+  "rotulo": "Art. 141",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO IV - DO PROCESSO SELETIVO DE REOCUPAÇÃO DE VAGAS RESIDUAIS"
+  },
+  "texto": "Art. 141. Em conformidade com norma específica do CONSEPE, o colegiado do curso pode propor:\nI - utilização de processo seletivo diferente do estabelecido no art. 138 para preenchimento de vagas residuais; e\nII - condições diferentes das estabelecidas no art. 139 para os candidatos que participarem de processo seletivo conforme inciso I.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 141",
+      "endereco": "Art. 141, caput",
+      "texto": "Em conformidade com norma específica do CONSEPE, o colegiado do curso pode propor:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 141, I",
+      "texto": "utilização de processo seletivo diferente do estabelecido no art. 138 para preenchimento de vagas residuais; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 141, II",
+      "texto": "condições diferentes das estabelecidas no art. 139 para os candidatos que participarem de processo seletivo conforme inciso I.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-141",
+  "anterior": 140,
+  "proximo": 142
+}

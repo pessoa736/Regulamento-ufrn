@@ -1,0 +1,24 @@
+{
+  "numero": 161,
+  "rotulo": "Art. 161",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO VI - DA REMOÇÃO"
+  },
+  "texto": "Art. 161. A permuta de sede é concedida uma única vez e somente poderá ocorrer caso os interessados tenham integralizado pelo menos 15% (quinze por cento) da carga horária mínima da estrutura curricular a que estejam vinculados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 161",
+      "endereco": "Art. 161, caput",
+      "texto": "A permuta de sede é concedida uma única vez e somente poderá ocorrer caso os interessados tenham integralizado pelo menos 15% (quinze por cento) da carga horária mínima da estrutura curricular a que estejam vinculados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-161",
+  "anterior": 160,
+  "proximo": 162
+}

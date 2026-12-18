@@ -1,0 +1,38 @@
+{
+  "numero": 179,
+  "rotulo": "Art. 179",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO III - DO ALUNO EM MOBILIDADE ACADÊMICA",
+    "secao": "Seção I - Da mobilidade interna"
+  },
+  "texto": "Art. 179. O estudante em mobilidade interna é considerado aluno com vínculo temporário com o curso no campus de destino.\n§1º O estudante permanece vinculado ao curso do campus de origem, não sendo permitida a realização de qualquer procedimento de matrícula neste vínculo.\n§2º A integralização curricular dos componentes curriculares aprovados durante o período de mobilidade é realizada após a solicitação de incorporação de estudos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 179",
+      "endereco": "Art. 179, caput",
+      "texto": "O estudante em mobilidade interna é considerado aluno com vínculo temporário com o curso no campus de destino.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 179, §1º",
+      "texto": "O estudante permanece vinculado ao curso do campus de origem, não sendo permitida a realização de qualquer procedimento de matrícula neste vínculo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 179, §2º",
+      "texto": "A integralização curricular dos componentes curriculares aprovados durante o período de mobilidade é realizada após a solicitação de incorporação de estudos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-179",
+  "anterior": 178,
+  "proximo": 180
+}

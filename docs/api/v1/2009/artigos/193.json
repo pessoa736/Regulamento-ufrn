@@ -1,0 +1,44 @@
+{
+  "numero": 193,
+  "rotulo": "Art. 193",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA"
+  },
+  "texto": "Art. 193. Matrícula é o ato que vincula o aluno, regular ou especial, a turmas de componentes curriculares em um determinado período letivo ou diretamente ao componente curricular, quando este não formar turmas.\n§ 1º Os procedimentos para matrícula de aluno sem vínculo a curso de graduação, bem como para matrícula em período letivo especial de férias, estão definidos nas regulamentações próprias às matérias.\n§ 2º O aluno que não estiver regularmente matriculado não poderá participar de qualquer atividade relativa à respectiva turma.\n§ 3º Os cursos podem estabelecer, no seu projeto pedagógico, limite mínimo e máximo de carga horária de matrícula por período letivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 193",
+      "endereco": "Art. 193, caput",
+      "texto": "Matrícula é o ato que vincula o aluno, regular ou especial, a turmas de componentes curriculares em um determinado período letivo ou diretamente ao componente curricular, quando este não formar turmas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 193, §1º",
+      "texto": "Os procedimentos para matrícula de aluno sem vínculo a curso de graduação, bem como para matrícula em período letivo especial de férias, estão definidos nas regulamentações próprias às matérias.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 193, §2º",
+      "texto": "O aluno que não estiver regularmente matriculado não poderá participar de qualquer atividade relativa à respectiva turma.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 193, §3º",
+      "texto": "Os cursos podem estabelecer, no seu projeto pedagógico, limite mínimo e máximo de carga horária de matrícula por período letivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-193",
+  "anterior": 192,
+  "proximo": 194
+}

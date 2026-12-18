@@ -1,0 +1,64 @@
+{
+  "numero": 123,
+  "rotulo": "Art. 123",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO X - DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 123. São atribuições do orientador acadêmico:\nI - acompanhar o desenvolvimento acadêmico dos alunos sob sua orientação;\nII - planejar, junto aos alunos, considerando a programação acadêmica do curso, um fluxo curricular compatível com seus interesses e possibilidades de desempenho acadêmico;\nIII - orientar a tomada de decisões relativas à matrícula, trancamento e outros atos de interesse acadêmico;\nIV - apresentar aos alunos o projeto político-pedagógico do curso de graduação e a estrutura universitária;\nV - entregar ao colegiado de curso, ao final de cada semestre letivo, relatório das atividades;\nVI - participar das avaliações do projeto político-pedagógico.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 123",
+      "endereco": "Art. 123, caput",
+      "texto": "São atribuições do orientador acadêmico:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 123, I",
+      "texto": "acompanhar o desenvolvimento acadêmico dos alunos sob sua orientação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 123, II",
+      "texto": "planejar, junto aos alunos, considerando a programação acadêmica do curso, um fluxo curricular compatível com seus interesses e possibilidades de desempenho acadêmico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 123, III",
+      "texto": "orientar a tomada de decisões relativas à matrícula, trancamento e outros atos de interesse acadêmico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 123, IV",
+      "texto": "apresentar aos alunos o projeto político-pedagógico do curso de graduação e a estrutura universitária;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 123, V",
+      "texto": "entregar ao colegiado de curso, ao final de cada semestre letivo, relatório das atividades;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 123, VI",
+      "texto": "participar das avaliações do projeto político-pedagógico.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-123",
+  "anterior": 122,
+  "proximo": 124
+}

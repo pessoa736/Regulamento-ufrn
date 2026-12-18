@@ -1,0 +1,38 @@
+{
+  "numero": 63,
+  "rotulo": "Art. 63",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção III - 4.4.3. DAS ATIVIDADES COLETIVAS"
+  },
+  "texto": "Art. 63. As atividades coletivas têm forma da participação dos discentes e docentes intermediária entre os componentes baseados em aulas (disciplinas, módulos e blocos) e os demais tipos de atividade, sendo possível a previsão de aulas em parte do tempo.\n§ 1º Na caracterização da atividade coletiva, a carga horária total do componente, que corresponde à carga horária discente, é explicitamente dividida entre o número de horas que são ministradas sob a forma de aulas, que pode ser igual a zero, e as horas que não são ministradas sob a forma de aulas.\n§ 2º A carga horária docente será igual à carga horária discente na parte que é ministrada sob a forma de aulas e inferior à discente no restante das horas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 63",
+      "endereco": "Art. 63, caput",
+      "texto": "As atividades coletivas têm forma da participação dos discentes e docentes intermediária entre os componentes baseados em aulas (disciplinas, módulos e blocos) e os demais tipos de atividade, sendo possível a previsão de aulas em parte do tempo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 63, §1º",
+      "texto": "Na caracterização da atividade coletiva, a carga horária total do componente, que corresponde à carga horária discente, é explicitamente dividida entre o número de horas que são ministradas sob a forma de aulas, que pode ser igual a zero, e as horas que não são ministradas sob a forma de aulas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 63, §2º",
+      "texto": "A carga horária docente será igual à carga horária discente na parte que é ministrada sob a forma de aulas e inferior à discente no restante das horas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-63",
+  "anterior": 62,
+  "proximo": 64
+}

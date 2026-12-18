@@ -1,0 +1,23 @@
+{
+  "numero": 229,
+  "rotulo": "Art. 229",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO VII - 14.7. DO AJUSTE DE TURMAS"
+  },
+  "texto": "Art. 229. O ajuste de turma é feito pelo departamento ou unidade acadêmica especializada após a matrícula e a rematrícula, em datas definidas no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 229",
+      "endereco": "Art. 229, caput",
+      "texto": "O ajuste de turma é feito pelo departamento ou unidade acadêmica especializada após a matrícula e a rematrícula, em datas definidas no Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-229",
+  "anterior": 228,
+  "proximo": 230
+}

@@ -1,0 +1,78 @@
+{
+  "numero": 161,
+  "rotulo": "Art. 161",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO"
+  },
+  "texto": "Art. 161. É vedado ao aluno especial e ao aluno em complementação de estudos:\nI - solicitar trancamento de matrícula em componente curricular;\nII - solicitar suspensão de curso;\nIII - receber bolsas, auxílios financeiros ou outras formas de assistência estudantil com recursos da UFRN;\nIV - requerer abertura de turma específica;\nV - sugerir oferta de turma no período letivo especial de férias;\nVI - solicitar aproveitamento ou dispensa de componente curricular; e\nVII - solicitar empréstimo de livros ou outros bens da UFRN.\nParágrafo único. Ao aluno em mobilidade acadêmica se aplica somente o disposto nos incisos II e VII.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 161",
+      "endereco": "Art. 161, caput",
+      "texto": "É vedado ao aluno especial e ao aluno em complementação de estudos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 161, I",
+      "texto": "solicitar trancamento de matrícula em componente curricular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 161, II",
+      "texto": "solicitar suspensão de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 161, III",
+      "texto": "receber bolsas, auxílios financeiros ou outras formas de assistência estudantil com recursos da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 161, IV",
+      "texto": "requerer abertura de turma específica;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 161, V",
+      "texto": "sugerir oferta de turma no período letivo especial de férias;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 161, VI",
+      "texto": "solicitar aproveitamento ou dispensa de componente curricular; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 161, VII",
+      "texto": "solicitar empréstimo de livros ou outros bens da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 161, parágrafo único",
+      "texto": "Ao aluno em mobilidade acadêmica se aplica somente o disposto nos incisos II e VII.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-161",
+  "anterior": 160,
+  "proximo": 162
+}

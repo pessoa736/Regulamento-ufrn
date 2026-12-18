@@ -1,0 +1,44 @@
+{
+  "numero": 6,
+  "rotulo": "Art. 6º",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - DAS UNIDADES DE VINCULAÇÃO E DA SEDE"
+  },
+  "texto": "Art. 6º As unidades de vinculação de um curso de graduação podem ser:\nI - um ou mais Centros Acadêmicos;\nII - uma ou mais Unidades Acadêmicas Especializadas;\nIII - um ou mais Centros Acadêmicos em conjunto com uma ou mais Unidades Acadêmicas Especializadas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 6º",
+      "endereco": "Art. 6º, caput",
+      "texto": "As unidades de vinculação de um curso de graduação podem ser:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 6º, I",
+      "texto": "um ou mais Centros Acadêmicos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 6º, II",
+      "texto": "uma ou mais Unidades Acadêmicas Especializadas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 6º, III",
+      "texto": "um ou mais Centros Acadêmicos em conjunto com uma ou mais Unidades Acadêmicas Especializadas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-6",
+  "anterior": 5,
+  "proximo": 7
+}

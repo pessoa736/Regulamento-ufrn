@@ -1,0 +1,45 @@
+{
+  "numero": 226,
+  "rotulo": "Art. 226",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO II - DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 226. Os estudos realizados por alunos em instituições de ensino superior, nacionais ou estrangeiras, em cursos de graduação ou pós-graduação em sentido estrito, poderão ser aproveitados pela UFRN.\n§ 1º O aproveitamento de que trata o presente artigo somente poderá ocorrer para estudos realizados antes do período letivo de ingresso do aluno na UFRN, salvo para aluno com permissão para cursar componentes curriculares em outra instituição.\n§ 2º Não pode haver aproveitamento para atividades acadêmicas específicas, exceto para atividades integradoras de formação.\n§ 3º Os cursos de graduação ou pós-graduação nacionais a que se refere o caput deste artigo deverão ser legalmente reconhecidos ou autorizados para que se proceda ao aproveitamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 226",
+      "endereco": "Art. 226, caput",
+      "texto": "Os estudos realizados por alunos em instituições de ensino superior, nacionais ou estrangeiras, em cursos de graduação ou pós-graduação em sentido estrito, poderão ser aproveitados pela UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 226, §1º",
+      "texto": "O aproveitamento de que trata o presente artigo somente poderá ocorrer para estudos realizados antes do período letivo de ingresso do aluno na UFRN, salvo para aluno com permissão para cursar componentes curriculares em outra instituição.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 226, §2º",
+      "texto": "Não pode haver aproveitamento para atividades acadêmicas específicas, exceto para atividades integradoras de formação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 226, §3º",
+      "texto": "Os cursos de graduação ou pós-graduação nacionais a que se refere o caput deste artigo deverão ser legalmente reconhecidos ou autorizados para que se proceda ao aproveitamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-226",
+  "anterior": 225,
+  "proximo": 227
+}

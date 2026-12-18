@@ -1,0 +1,37 @@
+{
+  "numero": 198,
+  "rotulo": "Art. 198",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - 12.3. DO ALUNO ESPECIAL EM COMPLEMENTAÇÃO DE ESTUDOS"
+  },
+  "texto": "Art. 198. Os alunos especiais em complementação de estudos, além das restrições que se aplicam a todos os alunos especiais, definidas no artigo 173, não podem:\nI – Receber nenhum tipo de bolsa ou auxílio financeiro da UFRN; e\nII – Receber nenhum documento que ateste vínculo como estudante de graduação da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 198",
+      "endereco": "Art. 198, caput",
+      "texto": "Os alunos especiais em complementação de estudos, além das restrições que se aplicam a todos os alunos especiais, definidas no artigo 173, não podem:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 198, I",
+      "texto": "Receber nenhum tipo de bolsa ou auxílio financeiro da UFRN; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 198, II",
+      "texto": "Receber nenhum documento que ateste vínculo como estudante de graduação da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-198",
+  "anterior": 197,
+  "proximo": 199
+}

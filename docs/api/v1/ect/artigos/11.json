@@ -1,0 +1,23 @@
+{
+  "numero": 11,
+  "rotulo": "Art. 11",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO III - DO COLEGIADO GESTOR DA ECT"
+  },
+  "texto": "Art. 11. O COLECT se reunirá ordinariamente uma vez por mês e extraordinariamente quando convocado por seu presidente ou por um terço dos seus membros.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 11",
+      "endereco": "Art. 11, caput",
+      "texto": "O COLECT se reunirá ordinariamente uma vez por mês e extraordinariamente quando convocado por seu presidente ou por um terço dos seus membros.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-11",
+  "anterior": 10,
+  "proximo": 12
+}

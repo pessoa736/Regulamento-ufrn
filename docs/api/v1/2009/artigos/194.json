@@ -1,0 +1,25 @@
+{
+  "numero": 194,
+  "rotulo": "Art. 194",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO I - DA SOLICITAÇÃO DE VAGAS"
+  },
+  "texto": "Art. 194 No prazo estipulado pelo Calendário Universitário, a Coordenação do Curso deve solicitar as turmas, para o período letivo regular subsequente, ao Departamento ou à Unidade Acadêmica especializada responsável pela disciplina, indicando o horário pretendido e o número de vagas desejado para cada turno, modalidade e habilitação ou ênfase.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 194",
+      "endereco": "Art. 194, caput",
+      "texto": "No prazo estipulado pelo Calendário Universitário, a Coordenação do Curso deve solicitar as turmas, para o período letivo regular subsequente, ao Departamento ou à Unidade Acadêmica especializada responsável pela disciplina, indicando o horário pretendido e o número de vagas desejado para cada turno, modalidade e habilitação ou ênfase.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-194",
+  "anterior": 193,
+  "proximo": 195
+}

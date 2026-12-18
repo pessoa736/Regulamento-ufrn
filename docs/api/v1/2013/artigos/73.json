@@ -1,0 +1,39 @@
+{
+  "numero": 73,
+  "rotulo": "Art. 73",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - 4.4.4. DO ESTÁGIO",
+    "subsecao": "Subseção I - Das Condições de Realização do Estágio"
+  },
+  "texto": "Art. 73. O estudante tem a obrigação de entregar um relatório final à unidade onde se realiza o estágio e ao professor orientador.\n§ 1º Caso a duração do estágio seja superior a um semestre, o estudante também tem a obrigação de entregar relatórios parciais a cada 6 (seis) meses.\n§ 2º O professor orientador deve receber também, da unidade onde se realiza o estágio, avaliações e frequência do estagiário, assinadas pelo supervisor de campo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 73",
+      "endereco": "Art. 73, caput",
+      "texto": "O estudante tem a obrigação de entregar um relatório final à unidade onde se realiza o estágio e ao professor orientador.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 73, §1º",
+      "texto": "Caso a duração do estágio seja superior a um semestre, o estudante também tem a obrigação de entregar relatórios parciais a cada 6 (seis) meses.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 73, §2º",
+      "texto": "O professor orientador deve receber também, da unidade onde se realiza o estágio, avaliações e frequência do estagiário, assinadas pelo supervisor de campo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-73",
+  "anterior": 72,
+  "proximo": 74
+}

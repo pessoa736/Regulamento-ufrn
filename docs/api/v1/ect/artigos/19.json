@@ -1,0 +1,23 @@
+{
+  "numero": 19,
+  "rotulo": "Art. 19",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO IV - DAS CÂMARAS TEMÁTICAS DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 19. Das decisões das Câmaras Temáticas cabe recurso ao Colegiado Gestor da ECT (COLECT).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 19",
+      "endereco": "Art. 19, caput",
+      "texto": "Das decisões das Câmaras Temáticas cabe recurso ao Colegiado Gestor da ECT (COLECT).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-19",
+  "anterior": 18,
+  "proximo": 20
+}

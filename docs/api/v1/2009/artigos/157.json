@@ -1,0 +1,24 @@
+{
+  "numero": 157,
+  "rotulo": "Art. 157",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO V - DO REINGRESSO DE GRADUADO"
+  },
+  "texto": "Art. 157. Integralizado o currículo exigido, será expedido diploma correspondente ao novo curso, apostilada a habilitação ou certificada a ênfase concluída.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 157",
+      "endereco": "Art. 157, caput",
+      "texto": "Integralizado o currículo exigido, será expedido diploma correspondente ao novo curso, apostilada a habilitação ou certificada a ênfase concluída.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-157",
+  "anterior": 156,
+  "proximo": 158
+}

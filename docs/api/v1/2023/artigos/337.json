@@ -1,0 +1,22 @@
+{
+  "numero": 337,
+  "rotulo": "Art. 337",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 337. Os procedimentos acadêmicos que se iniciam durante o período letivo 2023.2 e que se estendem até após o início das aulas do período letivo 2024.1, tais como oferta de turmas, matrícula, rematrícula e matrícula extraordinária dos estudantes nas turmas, continuarão sendo regidos pelo Regulamento vigente durante o período letivo 2023.2.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 337",
+      "endereco": "Art. 337, caput",
+      "texto": "Os procedimentos acadêmicos que se iniciam durante o período letivo 2023.2 e que se estendem até após o início das aulas do período letivo 2024.1, tais como oferta de turmas, matrícula, rematrícula e matrícula extraordinária dos estudantes nas turmas, continuarão sendo regidos pelo Regulamento vigente durante o período letivo 2023.2.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/16-disposicoes-finais-e-transitorias.md#art-337",
+  "anterior": 336,
+  "proximo": 338
+}

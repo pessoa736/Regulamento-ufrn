@@ -1,0 +1,24 @@
+{
+  "numero": 85,
+  "rotulo": "Art. 85",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO V - DO TRABALHO DE CONCLUSÃO DE CURSO"
+  },
+  "texto": "Art. 85. É facultada aos cursos, na elaboração dos projetos pedagógicos, a previsão de contabilização de carga horária discente e docente para o trabalho de conclusão de curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 85",
+      "endereco": "Art. 85, caput",
+      "texto": "É facultada aos cursos, na elaboração dos projetos pedagógicos, a previsão de contabilização de carga horária discente e docente para o trabalho de conclusão de curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-85",
+  "anterior": 84,
+  "proximo": 86
+}

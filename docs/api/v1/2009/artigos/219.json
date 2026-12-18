@@ -1,0 +1,66 @@
+{
+  "numero": 219,
+  "rotulo": "Art. 219",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO I - DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 219. O regime de exercícios domiciliares como compensação da ausência às aulas aplica-se:\nI - à aluna gestante, durante 90 (noventas) dias, a partir do 8º (oitavo) mês de gestação, desde que comprovado por atestado médico;\nII - a aluna adotante, durante 90 (noventas) dias, a partir da data da guarda, desde que comprovada por decisão judicial;\nIII - ao aluno portador de afecções definidas em lei;\nIV - aos participantes de congresso científico, de âmbito regional, nacional e internacional;\nV - aos participantes de competições artísticas ou desportivas, de âmbito regional, nacional e internacional, desde que registrados como competidores oficiais, em documento expedido por entidade oficial.\nParágrafo único. Devidamente comprovadas por laudo emitido pela Junta Médica da UFRN, o período do regime de exercícios domiciliares poderá ser prorrogado, nas situações especificadas nos Incisos I e III do caput deste artigo, ou solicitado antes do prazo, apenas na situação especificada no Inciso I deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 219",
+      "endereco": "Art. 219, caput",
+      "texto": "O regime de exercícios domiciliares como compensação da ausência às aulas aplica-se:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 219, I",
+      "texto": "à aluna gestante, durante 90 (noventas) dias, a partir do 8º (oitavo) mês de gestação, desde que comprovado por atestado médico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 219, II",
+      "texto": "a aluna adotante, durante 90 (noventas) dias, a partir da data da guarda, desde que comprovada por decisão judicial;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 219, III",
+      "texto": "ao aluno portador de afecções definidas em lei;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 219, IV",
+      "texto": "aos participantes de congresso científico, de âmbito regional, nacional e internacional;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 219, V",
+      "texto": "aos participantes de competições artísticas ou desportivas, de âmbito regional, nacional e internacional, desde que registrados como competidores oficiais, em documento expedido por entidade oficial.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 219, parágrafo único",
+      "texto": "Devidamente comprovadas por laudo emitido pela Junta Médica da UFRN, o período do regime de exercícios domiciliares poderá ser prorrogado, nas situações especificadas nos Incisos I e III do caput deste artigo, ou solicitado antes do prazo, apenas na situação especificada no Inciso I deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-219",
+  "anterior": 218,
+  "proximo": 220
+}

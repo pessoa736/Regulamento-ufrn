@@ -1,0 +1,37 @@
+{
+  "numero": 46,
+  "rotulo": "Art. 46",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO II - 4.2. DAS DISCIPLINAS"
+  },
+  "texto": "Art. 46. Disciplina é um instrumento de ensino-aprendizagem que envolve um conjunto sistematizado de conhecimentos a serem ministrados por um ou mais docentes, sob a forma de aulas, com uma carga horária semanal e semestral pré-determinada, em um período letivo.\n§ 1º Só podem ser cadastrados como disciplinas presenciais os componentes curriculares em que sejam oferecidas aulas semanais em horário fixo ao longo de todo o período letivo e em local pré-determinado, com presença obrigatória do professor e dos estudantes às aulas, não sendo permitido o cadastramento como disciplinas de componentes tais como estágios, trabalhos de conclusão de curso e outros componentes curriculares que fogem ao modelo tradicional de disciplinas.\n§ 2º As disciplinas a distância seguem a mesma caracterização das disciplinas presenciais, exceto quanto às exigências de horário fixo e de presença obrigatória do professor e dos estudantes às aulas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 46",
+      "endereco": "Art. 46, caput",
+      "texto": "Disciplina é um instrumento de ensino-aprendizagem que envolve um conjunto sistematizado de conhecimentos a serem ministrados por um ou mais docentes, sob a forma de aulas, com uma carga horária semanal e semestral pré-determinada, em um período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 46, §1º",
+      "texto": "Só podem ser cadastrados como disciplinas presenciais os componentes curriculares em que sejam oferecidas aulas semanais em horário fixo ao longo de todo o período letivo e em local pré-determinado, com presença obrigatória do professor e dos estudantes às aulas, não sendo permitido o cadastramento como disciplinas de componentes tais como estágios, trabalhos de conclusão de curso e outros componentes curriculares que fogem ao modelo tradicional de disciplinas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 46, §2º",
+      "texto": "As disciplinas a distância seguem a mesma caracterização das disciplinas presenciais, exceto quanto às exigências de horário fixo e de presença obrigatória do professor e dos estudantes às aulas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-46",
+  "anterior": 45,
+  "proximo": 47
+}

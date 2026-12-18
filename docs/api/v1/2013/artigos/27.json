@@ -1,0 +1,65 @@
+{
+  "numero": 27,
+  "rotulo": "Art. 27",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO V - 3.5. DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 27. Componentes curriculares eletivos podem ser cumpridos pelo estudante até o limite máximo de 240 (duzentas e quarenta) horas.\n§ 1º Os componentes curriculares eletivos podem ser contabilizados como carga horária optativa até o limite máximo fixado no projeto pedagógico do curso, não podendo esse limite ser inferior a 60 (sessenta) horas.\n§ 2º Caso o projeto pedagógico do curso não fixe um limite, podem ser contabilizadas como carga horária optativa todas as 240 (duzentas e quarenta) horas de componentes curriculares eletivos.\n§ 3º Os componentes curriculares eletivos cursados acima do limite estabelecido pelo curso constam do histórico escolar, mas não são contabilizadas para cumprimento da carga horária do curso.\n§ 4º Caso o curso estabeleça grupos de componentes curriculares optativos, deve fixar em qual grupo são contados os componentes curriculares eletivos ou garantir que a soma da carga horária exigida nos grupos seja inferior à carga horária optativa total, permitindo a contabilização dos componentes curriculares eletivos.\n§ 5º O estudante de curso presencial só pode cumprir componentes curriculares eletivos oferecidos no município sede ou nas unidades de vinculação do seu curso, admitindo-se que a PROGRAD defina, por critérios de proximidade, outros locais de oferecimento nos quais exista essa possibilidade.\n§ 6ª O estudante de curso a distância só pode cumprir componentes curriculares eletivos que estejam sendo oferecidos para estudantes do mesmo polo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 27",
+      "endereco": "Art. 27, caput",
+      "texto": "Componentes curriculares eletivos podem ser cumpridos pelo estudante até o limite máximo de 240 (duzentas e quarenta) horas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 27, §1º",
+      "texto": "Os componentes curriculares eletivos podem ser contabilizados como carga horária optativa até o limite máximo fixado no projeto pedagógico do curso, não podendo esse limite ser inferior a 60 (sessenta) horas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 27, §2º",
+      "texto": "Caso o projeto pedagógico do curso não fixe um limite, podem ser contabilizadas como carga horária optativa todas as 240 (duzentas e quarenta) horas de componentes curriculares eletivos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 27, §3º",
+      "texto": "Os componentes curriculares eletivos cursados acima do limite estabelecido pelo curso constam do histórico escolar, mas não são contabilizadas para cumprimento da carga horária do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 27, §4º",
+      "texto": "Caso o curso estabeleça grupos de componentes curriculares optativos, deve fixar em qual grupo são contados os componentes curriculares eletivos ou garantir que a soma da carga horária exigida nos grupos seja inferior à carga horária optativa total, permitindo a contabilização dos componentes curriculares eletivos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 27, §5º",
+      "texto": "O estudante de curso presencial só pode cumprir componentes curriculares eletivos oferecidos no município sede ou nas unidades de vinculação do seu curso, admitindo-se que a PROGRAD defina, por critérios de proximidade, outros locais de oferecimento nos quais exista essa possibilidade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§6ª",
+      "endereco": "Art. 27, §6ª",
+      "texto": "O estudante de curso a distância só pode cumprir componentes curriculares eletivos que estejam sendo oferecidos para estudantes do mesmo polo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-27",
+  "anterior": 26,
+  "proximo": 28
+}

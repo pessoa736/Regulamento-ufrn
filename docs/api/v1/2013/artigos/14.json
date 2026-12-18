@@ -1,0 +1,93 @@
+{
+  "numero": 14,
+  "rotulo": "Art. 14",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 3.2. DO PROJETO PEDAGÓGICO"
+  },
+  "texto": "Art. 14. O projeto pedagógico é o planejamento estrutural e funcional de um curso, dentro do qual são tratados, além de outros aspectos imprescindíveis à sua realização, os seguintes temas:\nI – O contexto, a justificativa, os objetivos e os compromissos éticos e sociais do curso;\nII – O perfil do egresso;\nIII – As competências e as habilidades a serem desenvolvidas;\nIV – A estrutura curricular, destacando os conteúdos curriculares, os componentes curriculares e a descrição, quando couber, do trabalho de conclusão de curso, do estágio e das atividades complementares;\nV – A metodologia a ser adotada para a execução da proposta;\nVI – A infraestrutura e os recursos humanos necessários;\nVII – A sistemática da avaliação do ensino-aprendizagem; e\nVIII – Os mecanismos de avaliação do projeto pedagógico.\n§ 1º Na elaboração do projeto pedagógico, devem ser considerados as Diretrizes Curriculares Nacionais e os parâmetros definidos por este Regulamento e pela PROGRAD.\n§ 2º O projeto pedagógico deve explicitar a inclusão da pesquisa e/ou da extensão no curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 14",
+      "endereco": "Art. 14, caput",
+      "texto": "O projeto pedagógico é o planejamento estrutural e funcional de um curso, dentro do qual são tratados, além de outros aspectos imprescindíveis à sua realização, os seguintes temas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 14, I",
+      "texto": "O contexto, a justificativa, os objetivos e os compromissos éticos e sociais do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 14, II",
+      "texto": "O perfil do egresso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 14, III",
+      "texto": "As competências e as habilidades a serem desenvolvidas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 14, IV",
+      "texto": "A estrutura curricular, destacando os conteúdos curriculares, os componentes curriculares e a descrição, quando couber, do trabalho de conclusão de curso, do estágio e das atividades complementares;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 14, V",
+      "texto": "A metodologia a ser adotada para a execução da proposta;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 14, VI",
+      "texto": "A infraestrutura e os recursos humanos necessários;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 14, VII",
+      "texto": "A sistemática da avaliação do ensino-aprendizagem; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 14, VIII",
+      "texto": "Os mecanismos de avaliação do projeto pedagógico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 14, §1º",
+      "texto": "Na elaboração do projeto pedagógico, devem ser considerados as Diretrizes Curriculares Nacionais e os parâmetros definidos por este Regulamento e pela PROGRAD.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 14, §2º",
+      "texto": "O projeto pedagógico deve explicitar a inclusão da pesquisa e/ou da extensão no curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-14",
+  "anterior": 13,
+  "proximo": 15
+}

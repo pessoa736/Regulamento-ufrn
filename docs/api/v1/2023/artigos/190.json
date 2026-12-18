@@ -1,0 +1,30 @@
+{
+  "numero": 190,
+  "rotulo": "Art. 190",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XI - DA MOBILIDADE ACADÊMICA PARA ESTUDANTES DA UFRN",
+    "capitulo": "CAPÍTULO I - DA INCORPORAÇÃO DE ESTUDOS"
+  },
+  "texto": "Art. 190. Os estudos realizados por estudantes da UFRN em mobilidade acadêmica podem ser incorporados ao seu histórico escolar, conforme art. 188.\nParágrafo único. Os componentes curriculares cursados com aprovação são incorporados ao histórico escolar no período letivo em que foram integralizados na outra instituição, com código e carga horária dos seus correspondentes na UFRN, não sendo atribuídas nota e frequência.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 190",
+      "endereco": "Art. 190, caput",
+      "texto": "Os estudos realizados por estudantes da UFRN em mobilidade acadêmica podem ser incorporados ao seu histórico escolar, conforme art. 188.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 190, parágrafo único",
+      "texto": "Os componentes curriculares cursados com aprovação são incorporados ao histórico escolar no período letivo em que foram integralizados na outra instituição, com código e carga horária dos seus correspondentes na UFRN, não sendo atribuídas nota e frequência.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/11-mobilidade-academica-para-estudantes-da-ufrn.md#art-190",
+  "anterior": 189,
+  "proximo": 191
+}

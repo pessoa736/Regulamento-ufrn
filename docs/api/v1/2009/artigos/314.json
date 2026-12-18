@@ -1,0 +1,23 @@
+{
+  "numero": 314,
+  "rotulo": "Art. 314",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO II - DO CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 314. O aluno que não concluir o curso no prazo máximo estabelecido pelo projeto político-pedagógico terá o programa cancelado, tal como descrito no Artigo 24.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 314",
+      "endereco": "Art. 314, caput",
+      "texto": "O aluno que não concluir o curso no prazo máximo estabelecido pelo projeto político-pedagógico terá o programa cancelado, tal como descrito no Artigo 24.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-314",
+  "anterior": 313,
+  "proximo": 315
+}

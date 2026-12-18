@@ -1,0 +1,31 @@
+{
+  "numero": 246,
+  "rotulo": "Art. 246",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XV - DA COLAÇÃO DE GRAU",
+    "secao": "Seção III - Do certificado de mérito acadêmico"
+  },
+  "texto": "Art. 246. Os centros acadêmicos e as unidades acadêmicas especializadas podem definir normas para a concessão de outros certificados de mérito estudantil, baseados em critérios estabelecidos pela unidade.\nParágrafo único. A emissão do certificado estabelecido no caput é de responsabilidade do centro acadêmico ou da unidade acadêmica especializada e não será entregue na cerimônia de colação de grau.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 246",
+      "endereco": "Art. 246, caput",
+      "texto": "Os centros acadêmicos e as unidades acadêmicas especializadas podem definir normas para a concessão de outros certificados de mérito estudantil, baseados em critérios estabelecidos pela unidade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 246, parágrafo único",
+      "texto": "A emissão do certificado estabelecido no caput é de responsabilidade do centro acadêmico ou da unidade acadêmica especializada e não será entregue na cerimônia de colação de grau.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-246",
+  "anterior": 245,
+  "proximo": 247
+}

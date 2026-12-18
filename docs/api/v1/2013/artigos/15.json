@@ -1,0 +1,44 @@
+{
+  "numero": 15,
+  "rotulo": "Art. 15",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 3.2. DO PROJETO PEDAGÓGICO"
+  },
+  "texto": "Art. 15. O projeto pedagógico é condição indispensável à criação, estruturação e funcionamento do curso de graduação.\n§ 1º A aprovação do projeto pedagógico é feita pelo colegiado do curso, caso já exista, pelo conselho do centro ou unidade acadêmica de vinculação e pela Câmara de Graduação e pelo pleno do Conselho Superior de Ensino, Pesquisa e Extensão (CONSEPE), em conjunto com a aprovação da criação do curso.\n§ 2º O projeto pedagógico é passível de ajustes, sempre que a dinâmica da formação proposta pelo curso assim o exigir, devendo o ajuste ser aprovado pelo colegiado do curso e pela PROGRAD, que decidirá sobre a necessidade de aprovação pela Câmara de Graduação ou pelo pleno do CONSEPE.\n§ 3º As modificações que alteram apenas a estrutura curricular ou os componentes curriculares do curso têm instâncias de deliberação e procedimentos próprios, definidos nos artigos 29 ou 41, respectivamente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 15",
+      "endereco": "Art. 15, caput",
+      "texto": "O projeto pedagógico é condição indispensável à criação, estruturação e funcionamento do curso de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 15, §1º",
+      "texto": "A aprovação do projeto pedagógico é feita pelo colegiado do curso, caso já exista, pelo conselho do centro ou unidade acadêmica de vinculação e pela Câmara de Graduação e pelo pleno do Conselho Superior de Ensino, Pesquisa e Extensão (CONSEPE), em conjunto com a aprovação da criação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 15, §2º",
+      "texto": "O projeto pedagógico é passível de ajustes, sempre que a dinâmica da formação proposta pelo curso assim o exigir, devendo o ajuste ser aprovado pelo colegiado do curso e pela PROGRAD, que decidirá sobre a necessidade de aprovação pela Câmara de Graduação ou pelo pleno do CONSEPE.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 15, §3º",
+      "texto": "As modificações que alteram apenas a estrutura curricular ou os componentes curriculares do curso têm instâncias de deliberação e procedimentos próprios, definidos nos artigos 29 ou 41, respectivamente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-15",
+  "anterior": 14,
+  "proximo": 16
+}

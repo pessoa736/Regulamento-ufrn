@@ -1,0 +1,46 @@
+{
+  "numero": 69,
+  "rotulo": "Art. 69",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO IV - DO ESTÁGIO",
+    "subsecao": "SUBSEÇÃO I - DAS CONDIÇÕES DE REALIZAÇÃO DO ESTÁGIO"
+  },
+  "texto": "Art. 69. O estágio somente pode ocorrer em unidades que tenham condições de:\nI - proporcionar experiências práticas na área de formação do estagiário;\nII - dispor de um profissional dessa área para assumir a supervisão do estagiário.\nParágrafo único. Não é permitido o encaminhamento, para o estágio, de aluno que esteja com programa trancado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 69",
+      "endereco": "Art. 69, caput",
+      "texto": "O estágio somente pode ocorrer em unidades que tenham condições de:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 69, I",
+      "texto": "proporcionar experiências práticas na área de formação do estagiário;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 69, II",
+      "texto": "dispor de um profissional dessa área para assumir a supervisão do estagiário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 69, parágrafo único",
+      "texto": "Não é permitido o encaminhamento, para o estágio, de aluno que esteja com programa trancado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-69",
+  "anterior": 68,
+  "proximo": 70
+}

@@ -1,0 +1,66 @@
+{
+  "numero": 251,
+  "rotulo": "Art. 251",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO VII - DO ENSINO INDIVIDUAL EM COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 251. O ensino individual, restrito apenas aos componentes curriculares obrigatórios, permite que um aluno regular da UFRN, nos dois últimos períodos de integralização do seu programa, curse individualmente, por período letivo, no máximo, dois componente curriculares, quando atendidos aos seguintes requisitos:\nI - o componente curricular pretendido ou equivalente não for oferecido no período corrente ou for oferecida de modo incompatível com o plano de matrícula do aluno;\nII - o aluno não tiver reprovação por falta no componente curricular pretendido;\nIII - o aluno tiver, no máximo, uma reprovação por média no componente curricular pretendido;\nIV - o aluno tiver, no máximo, um trancamento de matrícula no componente curricular pretendido;\nV - o componente curricular pretendido envolver procedimentos de ensino/aprendizagem compatíveis com o ensino individual.\nParágrafo único. Nos cursos cuja proposta curricular define os dois últimos períodos para a realização apenas de estágio obrigatório, serão considerados, para efeito de concessão do ensino individual em componentes curriculares, os períodos letivos imediatamente anteriores àqueles.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 251",
+      "endereco": "Art. 251, caput",
+      "texto": "O ensino individual, restrito apenas aos componentes curriculares obrigatórios, permite que um aluno regular da UFRN, nos dois últimos períodos de integralização do seu programa, curse individualmente, por período letivo, no máximo, dois componente curriculares, quando atendidos aos seguintes requisitos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 251, I",
+      "texto": "o componente curricular pretendido ou equivalente não for oferecido no período corrente ou for oferecida de modo incompatível com o plano de matrícula do aluno;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 251, II",
+      "texto": "o aluno não tiver reprovação por falta no componente curricular pretendido;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 251, III",
+      "texto": "o aluno tiver, no máximo, uma reprovação por média no componente curricular pretendido;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 251, IV",
+      "texto": "o aluno tiver, no máximo, um trancamento de matrícula no componente curricular pretendido;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 251, V",
+      "texto": "o componente curricular pretendido envolver procedimentos de ensino/aprendizagem compatíveis com o ensino individual.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 251, parágrafo único",
+      "texto": "Nos cursos cuja proposta curricular define os dois últimos períodos para a realização apenas de estágio obrigatório, serão considerados, para efeito de concessão do ensino individual em componentes curriculares, os períodos letivos imediatamente anteriores àqueles.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-251",
+  "anterior": 250,
+  "proximo": 252
+}

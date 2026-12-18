@@ -1,0 +1,22 @@
+{
+  "numero": 135,
+  "rotulo": "Art. 135",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IX - 9. DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 135. Preferencialmente, o orientador acadêmico deve acompanhar o mesmo grupo de estudantes do ingresso à conclusão do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 135",
+      "endereco": "Art. 135, caput",
+      "texto": "Preferencialmente, o orientador acadêmico deve acompanhar o mesmo grupo de estudantes do ingresso à conclusão do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-135",
+  "anterior": 134,
+  "proximo": 136
+}

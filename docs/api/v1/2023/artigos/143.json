@@ -1,0 +1,88 @@
+{
+  "numero": 143,
+  "rotulo": "Art. 143",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO V - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 143. A transferência compulsória é concedida quando atendidos todos os seguintes requisitos:\nI - tratar-se de comprovada transferência ou remoção de ofício, de caráter compulsório, de servidor público federal, militar das Forças Armadas ou de policiais militares e militares do corpo de bombeiros do Estado, acarretando mudança do município de trabalho para município localizado na área geográfica de atuação da UFRN, conforme o § 3º deste artigo;\nII - o ingresso inicial no ensino superior tiver ocorrido mediante processo seletivo;\nIII - a transferência ou remoção de ofício de que trata o inciso I tiver ocorrido após o ingresso do estudante na instituição de origem;\nIV - o interessado na transferência não estiver se deslocando para assumir cargo efetivo em razão de concurso público, cargo comissionado ou função de confiança;\nV - o curso do requerente na instituição de origem for legalmente reconhecido ou autorizado; e\nVI - a instituição de ensino na qual o requerente ingressou inicialmente no curso seja pública.\n§ 1º Não tem direito à transferência compulsória servidor público federal, militar das Forças Armadas, policial militar ou militar do corpo de bombeiros do Estado que tenha sido transferido ou removido por sua solicitação ou escolha.\n§2º Entende-se por servidor público federal o ocupante de cargo da administração direta, autarquia ou fundação, criada e mantida pelo poder público federal.\n§3º Para efeito deste Regulamento, a área geográfica de atuação da UFRN inclui as localidades situadas a uma distância de, no máximo, 100 (cem) quilômetros da sede do campus onde é ofertado o curso para o qual a transferência é solicitada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 143",
+      "endereco": "Art. 143, caput",
+      "texto": "A transferência compulsória é concedida quando atendidos todos os seguintes requisitos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 143, I",
+      "texto": "tratar-se de comprovada transferência ou remoção de ofício, de caráter compulsório, de servidor público federal, militar das Forças Armadas ou de policiais militares e militares do corpo de bombeiros do Estado, acarretando mudança do município de trabalho para município localizado na área geográfica de atuação da UFRN, conforme o § 3º deste artigo;",
+      "nota": "Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 143, II",
+      "texto": "o ingresso inicial no ensino superior tiver ocorrido mediante processo seletivo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 143, III",
+      "texto": "a transferência ou remoção de ofício de que trata o inciso I tiver ocorrido após o ingresso do estudante na instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 143, IV",
+      "texto": "o interessado na transferência não estiver se deslocando para assumir cargo efetivo em razão de concurso público, cargo comissionado ou função de confiança;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 143, V",
+      "texto": "o curso do requerente na instituição de origem for legalmente reconhecido ou autorizado; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 143, VI",
+      "texto": "a instituição de ensino na qual o requerente ingressou inicialmente no curso seja pública.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 143, §1º",
+      "texto": "Não tem direito à transferência compulsória servidor público federal, militar das Forças Armadas, policial militar ou militar do corpo de bombeiros do Estado que tenha sido transferido ou removido por sua solicitação ou escolha.",
+      "nota": "Redação dada pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 143, §2º",
+      "texto": "Entende-se por servidor público federal o ocupante de cargo da administração direta, autarquia ou fundação, criada e mantida pelo poder público federal.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 143, §3º",
+      "texto": "Para efeito deste Regulamento, a área geográfica de atuação da UFRN inclui as localidades situadas a uma distância de, no máximo, 100 (cem) quilômetros da sede do campus onde é ofertado o curso para o qual a transferência é solicitada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-143",
+  "anterior": 142,
+  "proximo": 144
+}

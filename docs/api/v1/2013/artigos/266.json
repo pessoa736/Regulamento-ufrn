@@ -1,0 +1,37 @@
+{
+  "numero": 266,
+  "rotulo": "Art. 266",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - 15.1. DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 266. O programa especial de estudos previsto para o exercício domiciliar não pode prever procedimentos que impliquem exposição do estudante a situações incompatíveis com seu estado nem atividades de caráter experimental ou de atuação prática que não possam ser executadas pelo estudante.\n§ 1º O programa especial de estudos deve prever outros formatos para que sejam cumpridos os objetivos de ensino-aprendizagem, compatíveis com a situação do estudante.\n§ 2º Não existindo alternativas, os procedimentos e atividades incompatíveis com o estado do estudante devem ser efetuados após o encerramento dos exercícios domiciliares.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 266",
+      "endereco": "Art. 266, caput",
+      "texto": "O programa especial de estudos previsto para o exercício domiciliar não pode prever procedimentos que impliquem exposição do estudante a situações incompatíveis com seu estado nem atividades de caráter experimental ou de atuação prática que não possam ser executadas pelo estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 266, §1º",
+      "texto": "O programa especial de estudos deve prever outros formatos para que sejam cumpridos os objetivos de ensino-aprendizagem, compatíveis com a situação do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 266, §2º",
+      "texto": "Não existindo alternativas, os procedimentos e atividades incompatíveis com o estado do estudante devem ser efetuados após o encerramento dos exercícios domiciliares.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-266",
+  "anterior": 265,
+  "proximo": 267
+}

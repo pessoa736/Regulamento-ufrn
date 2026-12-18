@@ -1,0 +1,37 @@
+{
+  "numero": 53,
+  "rotulo": "Art. 53",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - 4.4. DOS BLOCOS"
+  },
+  "texto": "Art. 53. O bloco é caracterizado como os demais componentes curriculares, com alguns elementos adicionais que caracterizam as subunidades.\n§ 1º As subunidades se caracterizam por nome, carga horária e ementa, de livre definição, por um código derivado do código do bloco e pelas demais características que serão idênticas às definidas para o bloco.\n§ 2º A carga horária do bloco é a soma das cargas horárias das subunidades e sua descrição engloba as ementas das subunidades.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 53",
+      "endereco": "Art. 53, caput",
+      "texto": "O bloco é caracterizado como os demais componentes curriculares, com alguns elementos adicionais que caracterizam as subunidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 53, §1º",
+      "texto": "As subunidades se caracterizam por nome, carga horária e ementa, de livre definição, por um código derivado do código do bloco e pelas demais características que serão idênticas às definidas para o bloco.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 53, §2º",
+      "texto": "A carga horária do bloco é a soma das cargas horárias das subunidades e sua descrição engloba as ementas das subunidades.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-53",
+  "anterior": 52,
+  "proximo": 54
+}

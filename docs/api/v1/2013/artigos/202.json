@@ -1,0 +1,29 @@
+{
+  "numero": 202,
+  "rotulo": "Art. 202",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIII - 13. DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM MOBILIDADE"
+  },
+  "texto": "Art. 202. Após análise dos aspectos formais do pedido pela SRI, a coordenação do curso emite parecer prévio sobre possível incorporação ao histórico do estudante dos componentes curriculares cujos programas foram anexados ao requerimento.\nParágrafo único. É facultado ao estudante não anexar os programas de alguns dos componentes curriculares que pretende cursar, ou cursar alguns componentes diferentes daqueles para os quais pediu permissão, não havendo, neste caso, garantia de que os componentes serão incorporados no retorno.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 202",
+      "endereco": "Art. 202, caput",
+      "texto": "Após análise dos aspectos formais do pedido pela SRI, a coordenação do curso emite parecer prévio sobre possível incorporação ao histórico do estudante dos componentes curriculares cujos programas foram anexados ao requerimento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 202, parágrafo único",
+      "texto": "É facultado ao estudante não anexar os programas de alguns dos componentes curriculares que pretende cursar, ou cursar alguns componentes diferentes daqueles para os quais pediu permissão, não havendo, neste caso, garantia de que os componentes serão incorporados no retorno.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-202",
+  "anterior": 201,
+  "proximo": 203
+}

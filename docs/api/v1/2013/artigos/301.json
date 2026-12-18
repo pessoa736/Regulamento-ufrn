@@ -1,0 +1,30 @@
+{
+  "numero": 301,
+  "rotulo": "Art. 301",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO X - 15.10. DA PERMUTA DE TURNO"
+  },
+  "texto": "Art. 301. Cabe à PROGRAD apreciar a solicitação e, em caso de deferimento, efetivar os registros da permuta de turno.\nParágrafo único. A mudança de turno entra em vigor a partir do período de recesso escolar imediatamente posterior.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 301",
+      "endereco": "Art. 301, caput",
+      "texto": "Cabe à PROGRAD apreciar a solicitação e, em caso de deferimento, efetivar os registros da permuta de turno.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 301, parágrafo único",
+      "texto": "A mudança de turno entra em vigor a partir do período de recesso escolar imediatamente posterior.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-301",
+  "anterior": 300,
+  "proximo": 302
+}

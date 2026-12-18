@@ -1,0 +1,43 @@
+{
+  "numero": 160,
+  "rotulo": "Art. 160",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO"
+  },
+  "texto": "Art. 160. Os tipos de vínculos temporários na graduação da UFRN são:\nI - aluno especial;\nII - aluno em complementação de estudos; e\nIII - aluno em mobilidade acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 160",
+      "endereco": "Art. 160, caput",
+      "texto": "Os tipos de vínculos temporários na graduação da UFRN são:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 160, I",
+      "texto": "aluno especial;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 160, II",
+      "texto": "aluno em complementação de estudos; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 160, III",
+      "texto": "aluno em mobilidade acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-160",
+  "anterior": 159,
+  "proximo": 161
+}

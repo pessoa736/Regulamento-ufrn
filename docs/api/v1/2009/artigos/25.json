@@ -1,0 +1,58 @@
+{
+  "numero": 25,
+  "rotulo": "Art. 25",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VI - DA INTEGRALIZAÇÃO CURRICULAR"
+  },
+  "texto": "Art. 25. No período letivo regular correspondente ao limite máximo para integralização curricular, a Câmara de Graduação do CONSEPE poderá conceder ao aluno prorrogação deste limite para conclusão do curso, na proporção de:\nI - até 50% (cinquenta por cento) do limite máximo fixado para a conclusão do curso, para os alunos com necessidades especiais, afecção congênita ou adquirida que importem em redução da capacidade de aprendizagem, mediante avaliação da Junta Médica da UFRN;\nII - até dois períodos letivos, nos demais casos, desde que o cronograma, elaborado pelo coordenador do curso, preveja a integralização curricular em, no máximo, dois períodos letivos.\n§ 1º A apreciação do pedido de prorrogação de prazo se fará mediante processo formalizado com requerimento do aluno, justificativa, histórico escolar e cronograma dos componentes curriculares a serem cumpridos.\n§ 2º Após cancelamento do programa por decurso de prazo máximo para conclusão do curso, o eventual retorno à UFRN só poderá ocorrer mediante novo ingresso, sendo admitido o aproveitamento de estudos anteriores, quando for o caso.\n§ 3º Os eventuais períodos letivos adicionais de trancamento de programa, concedidos em caráter excepcional na forma do Artigo 262, serão abatidos do limite máximo previsto no inciso I deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 25",
+      "endereco": "Art. 25, caput",
+      "texto": "No período letivo regular correspondente ao limite máximo para integralização curricular, a Câmara de Graduação do CONSEPE poderá conceder ao aluno prorrogação deste limite para conclusão do curso, na proporção de:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 25, I",
+      "texto": "até 50% (cinquenta por cento) do limite máximo fixado para a conclusão do curso, para os alunos com necessidades especiais, afecção congênita ou adquirida que importem em redução da capacidade de aprendizagem, mediante avaliação da Junta Médica da UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 25, II",
+      "texto": "até dois períodos letivos, nos demais casos, desde que o cronograma, elaborado pelo coordenador do curso, preveja a integralização curricular em, no máximo, dois períodos letivos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 25, §1º",
+      "texto": "A apreciação do pedido de prorrogação de prazo se fará mediante processo formalizado com requerimento do aluno, justificativa, histórico escolar e cronograma dos componentes curriculares a serem cumpridos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 25, §2º",
+      "texto": "Após cancelamento do programa por decurso de prazo máximo para conclusão do curso, o eventual retorno à UFRN só poderá ocorrer mediante novo ingresso, sendo admitido o aproveitamento de estudos anteriores, quando for o caso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 25, §3º",
+      "texto": "Os eventuais períodos letivos adicionais de trancamento de programa, concedidos em caráter excepcional na forma do Artigo 262, serão abatidos do limite máximo previsto no inciso I deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-25",
+  "anterior": 24,
+  "proximo": 26
+}

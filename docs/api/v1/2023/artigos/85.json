@@ -1,0 +1,59 @@
+{
+  "numero": 85,
+  "rotulo": "Art. 85",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção VII - Das atividades de formação profissional"
+  },
+  "texto": "Art. 85. Atividade de formação profissional é aquela em que o estudante, por já exercer atividade profissional na área de sua formação, utiliza a sua atuação no contexto profissional para cumprir a carga horária referente ao componente curricular de estágio obrigatório.\n§1º Para que a atividade de formação profissional seja integralizada como estágio obrigatório, é necessário que, durante o período de sua realização, o estudante seja orientado por docente da UFRN, que realiza a orientação e validação da atividade.\n§2º Para os estudantes da UFRN que estejam em mobilidade, a integralização da atividade de formação profissional como estágio obrigatório somente ocorrerá se o estudante for orientado, durante o período de realização da atividade, por docente da instituição na qual esteja realizando a mobilidade.\n§3º A atividade de formação profissional poderá ser realizada fora do período letivo vigente, desde que se cumpra o prazo para realização da consolidação final estabelecido no Calendário Universitário.\n§4º A atividade de formação profissional tem que ser realizada no período letivo no qual será integralizada como estágio obrigatório.\n§5º Caberá a coordenação do curso formalizar a orientação e registrar a atividade no sistema de gestão acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 85",
+      "endereco": "Art. 85, caput",
+      "texto": "Atividade de formação profissional é aquela em que o estudante, por já exercer atividade profissional na área de sua formação, utiliza a sua atuação no contexto profissional para cumprir a carga horária referente ao componente curricular de estágio obrigatório.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 85, §1º",
+      "texto": "Para que a atividade de formação profissional seja integralizada como estágio obrigatório, é necessário que, durante o período de sua realização, o estudante seja orientado por docente da UFRN, que realiza a orientação e validação da atividade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 85, §2º",
+      "texto": "Para os estudantes da UFRN que estejam em mobilidade, a integralização da atividade de formação profissional como estágio obrigatório somente ocorrerá se o estudante for orientado, durante o período de realização da atividade, por docente da instituição na qual esteja realizando a mobilidade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 85, §3º",
+      "texto": "A atividade de formação profissional poderá ser realizada fora do período letivo vigente, desde que se cumpra o prazo para realização da consolidação final estabelecido no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 85, §4º",
+      "texto": "A atividade de formação profissional tem que ser realizada no período letivo no qual será integralizada como estágio obrigatório.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 85, §5º",
+      "texto": "Caberá a coordenação do curso formalizar a orientação e registrar a atividade no sistema de gestão acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-85",
+  "anterior": 84,
+  "proximo": 86
+}

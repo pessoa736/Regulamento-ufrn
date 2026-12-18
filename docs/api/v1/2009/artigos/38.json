@@ -1,0 +1,57 @@
+{
+  "numero": 38,
+  "rotulo": "Art. 38",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 38. Quanto à abrangência, a equivalência que diz respeito a um componente curricular pode ser:\nI - global, quando é válida para todas as estruturas curriculares que incluem aquele componente, e que se destina a estabelecer uma similaridade funcional entre dois componentes curriculares;\nII - específica, quando se aplica apenas a uma estrutura curricular de um curso, e que se destina principalmente a permitir migrações de alunos entre estruturas curriculares.\n§ 1º As equivalências globais são implantadas mediante proposição da unidade à qual o componente curricular esteja vinculado, devendo levar em conta as implicações em todos os cursos que incluem o componente nas suas estruturas curriculares.\n§ 2º As equivalências específicas são implantadas quando previstas em um projeto pedagógico de curso ou em suas alterações, na forma do Artigo 30, ou mediante proposição do colegiado do curso.\n§ 3º As equivalências específicas poderão ter um prazo de vigência, estabelecido no momento da definição da equivalência ou posteriormente, findo o qual permanecerão válidas as relações de equivalência estabelecidas entre componentes curriculares cuja matrícula se deu até aquela data, mas que não mais serão considerados equivalentes se a matrícula ocorrer após o prazo de vigência.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 38",
+      "endereco": "Art. 38, caput",
+      "texto": "Quanto à abrangência, a equivalência que diz respeito a um componente curricular pode ser:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 38, I",
+      "texto": "global, quando é válida para todas as estruturas curriculares que incluem aquele componente, e que se destina a estabelecer uma similaridade funcional entre dois componentes curriculares;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 38, II",
+      "texto": "específica, quando se aplica apenas a uma estrutura curricular de um curso, e que se destina principalmente a permitir migrações de alunos entre estruturas curriculares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 38, §1º",
+      "texto": "As equivalências globais são implantadas mediante proposição da unidade à qual o componente curricular esteja vinculado, devendo levar em conta as implicações em todos os cursos que incluem o componente nas suas estruturas curriculares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 38, §2º",
+      "texto": "As equivalências específicas são implantadas quando previstas em um projeto pedagógico de curso ou em suas alterações, na forma do Artigo 30, ou mediante proposição do colegiado do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 38, §3º",
+      "texto": "As equivalências específicas poderão ter um prazo de vigência, estabelecido no momento da definição da equivalência ou posteriormente, findo o qual permanecerão válidas as relações de equivalência estabelecidas entre componentes curriculares cuja matrícula se deu até aquela data, mas que não mais serão considerados equivalentes se a matrícula ocorrer após o prazo de vigência.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-38",
+  "anterior": 37,
+  "proximo": 39
+}

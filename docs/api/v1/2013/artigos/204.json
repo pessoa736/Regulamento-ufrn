@@ -1,0 +1,29 @@
+{
+  "numero": 204,
+  "rotulo": "Art. 204",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIII - 13. DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM MOBILIDADE"
+  },
+  "texto": "Art. 204. Concluídos os estudos, comprovados por meio de documento emitido pela instituição de destino, a PROGRAD efetua os devidos registros de incorporação ao histórico do estudante dos componentes curriculares cursados durante a mobilidade, mediante parecer favorável da SRI e da coordenação do curso.\nParágrafo único. Na análise dos componentes curriculares cursados durante a mobilidade, devem ser adotados critérios que facilitem a incorporação e eliminem ou reduzam o aumento no tempo de conclusão de curso dos estudantes, não sendo necessariamente exigidos todos os documentos previstos no artigo 271 e o cumprimento dos percentuais estabelecidos no artigo 272.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 204",
+      "endereco": "Art. 204, caput",
+      "texto": "Concluídos os estudos, comprovados por meio de documento emitido pela instituição de destino, a PROGRAD efetua os devidos registros de incorporação ao histórico do estudante dos componentes curriculares cursados durante a mobilidade, mediante parecer favorável da SRI e da coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 204, parágrafo único",
+      "texto": "Na análise dos componentes curriculares cursados durante a mobilidade, devem ser adotados critérios que facilitem a incorporação e eliminem ou reduzam o aumento no tempo de conclusão de curso dos estudantes, não sendo necessariamente exigidos todos os documentos previstos no artigo 271 e o cumprimento dos percentuais estabelecidos no artigo 272.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-204",
+  "anterior": 203,
+  "proximo": 205
+}

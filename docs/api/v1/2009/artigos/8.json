@@ -1,0 +1,44 @@
+{
+  "numero": 8,
+  "rotulo": "Art. 8º",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - DA CRIAÇÃO"
+  },
+  "texto": "Art. 8º O processo de criação de um curso de graduação tem início nas unidades referidas no Artigo 6º, mediante deliberação favorável dos respectivos órgãos colegiados.\n§ 1º A disponibilização da infraestrutura necessária à implantação e funcionamento do curso de graduação compete às unidades de vinculação.\n§ 2º Quando ainda não existir a unidade de vinculação, órgãos da administração superior podem propor a criação de curso de graduação, sendo dispensada, nesse caso, a deliberação dos órgãos colegiados a que se refere o caput deste artigo.\n§ 3º Nos processos de criação de cursos de segundo ciclo, deverá ser consultada a unidade de vinculação responsável pelo curso de primeiro ciclo do qual o curso proposto receberá os egressos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 8º",
+      "endereco": "Art. 8º, caput",
+      "texto": "O processo de criação de um curso de graduação tem início nas unidades referidas no Artigo 6º, mediante deliberação favorável dos respectivos órgãos colegiados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 8º, §1º",
+      "texto": "A disponibilização da infraestrutura necessária à implantação e funcionamento do curso de graduação compete às unidades de vinculação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 8º, §2º",
+      "texto": "Quando ainda não existir a unidade de vinculação, órgãos da administração superior podem propor a criação de curso de graduação, sendo dispensada, nesse caso, a deliberação dos órgãos colegiados a que se refere o caput deste artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 8º, §3º",
+      "texto": "Nos processos de criação de cursos de segundo ciclo, deverá ser consultada a unidade de vinculação responsável pelo curso de primeiro ciclo do qual o curso proposto receberá os egressos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-8",
+  "anterior": 7,
+  "proximo": 9
+}

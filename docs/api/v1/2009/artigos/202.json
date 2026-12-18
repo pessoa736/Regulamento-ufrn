@@ -1,0 +1,39 @@
+{
+  "numero": 202,
+  "rotulo": "Art. 202",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO V - DA OBRIGATORIEDADE DE MATRÍCULA"
+  },
+  "texto": "Art. 202. Os alunos regularmente cadastrados em cursos de graduação que não efetivarem sua matrícula em um determinado período letivo regular terão o vínculo automaticamente cancelado com a UFRN.\n§ 1º O cancelamento de que trata o caput deste artigo será efetuado imediatamente após o prazo estabelecido no Calendário Universitário para trancamento de programa, no período letivo da não efetivação de matrícula pelo aluno.\n§ 2º Não serão considerados, para efeito do cancelamento de que trata o caput deste artigo, os períodos de trancamento de programa solicitados pelo aluno e deferidos pelo DAE/PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 202",
+      "endereco": "Art. 202, caput",
+      "texto": "Os alunos regularmente cadastrados em cursos de graduação que não efetivarem sua matrícula em um determinado período letivo regular terão o vínculo automaticamente cancelado com a UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 202, §1º",
+      "texto": "O cancelamento de que trata o caput deste artigo será efetuado imediatamente após o prazo estabelecido no Calendário Universitário para trancamento de programa, no período letivo da não efetivação de matrícula pelo aluno.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 202, §2º",
+      "texto": "Não serão considerados, para efeito do cancelamento de que trata o caput deste artigo, os períodos de trancamento de programa solicitados pelo aluno e deferidos pelo DAE/PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-202",
+  "anterior": 201,
+  "proximo": 203
+}

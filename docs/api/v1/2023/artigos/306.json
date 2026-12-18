@@ -1,0 +1,24 @@
+{
+  "numero": 306,
+  "rotulo": "Art. 306",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - DO CANCELAMENTO DE CURSO",
+    "secao": "Seção IV - Das outras formas de cancelamento de curso"
+  },
+  "texto": "Art. 306. O estudante que é excluído como forma de penalidade prevista no Regimento Geral da UFRN tem seu curso cancelado por decisão administrativa.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 306",
+      "endereco": "Art. 306, caput",
+      "texto": "O estudante que é excluído como forma de penalidade prevista no Regimento Geral da UFRN tem seu curso cancelado por decisão administrativa.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-306",
+  "anterior": 305,
+  "proximo": 307
+}

@@ -1,0 +1,51 @@
+{
+  "numero": 355,
+  "rotulo": "Art. 355",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO IV - 16.4. DA GUARDA DE DOCUMENTOS"
+  },
+  "texto": "Art. 355. Na UFRN, a guarda de documentos relativos ao ensino de graduação é responsabilidade das seguintes instâncias acadêmico-administrativas:\nI – PROGRAD;\nII – Departamentos acadêmicos e unidades acadêmicas especializadas; e\nIII – Coordenações de cursos.\nParágrafo único. A guarda de documentos deve ser preferencialmente feita em formato eletrônico.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 355",
+      "endereco": "Art. 355, caput",
+      "texto": "Na UFRN, a guarda de documentos relativos ao ensino de graduação é responsabilidade das seguintes instâncias acadêmico-administrativas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 355, I",
+      "texto": "PROGRAD;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 355, II",
+      "texto": "Departamentos acadêmicos e unidades acadêmicas especializadas; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 355, III",
+      "texto": "Coordenações de cursos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 355, parágrafo único",
+      "texto": "A guarda de documentos deve ser preferencialmente feita em formato eletrônico.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-355",
+  "anterior": 354,
+  "proximo": 356
+}

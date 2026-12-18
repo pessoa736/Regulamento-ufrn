@@ -1,0 +1,31 @@
+{
+  "numero": 223,
+  "rotulo": "Art. 223",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO I - DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 223. Encerrado o regime de exercícios domiciliares, o aluno fica obrigado a realizar as avaliações para verificação do rendimento escolar.\nParágrafo único. A realização das avaliações e o cumprimento das atividades previstas no caput deste artigo obedecerão a cronograma específico, não podendo ultrapassar 30 (trinta) dias contados a partir do término do período do regime de exercícios domiciliares.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 223",
+      "endereco": "Art. 223, caput",
+      "texto": "Encerrado o regime de exercícios domiciliares, o aluno fica obrigado a realizar as avaliações para verificação do rendimento escolar.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 223, parágrafo único",
+      "texto": "A realização das avaliações e o cumprimento das atividades previstas no caput deste artigo obedecerão a cronograma específico, não podendo ultrapassar 30 (trinta) dias contados a partir do término do período do regime de exercícios domiciliares.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-223",
+  "anterior": 222,
+  "proximo": 224
+}

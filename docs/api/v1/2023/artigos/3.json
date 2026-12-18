@@ -1,0 +1,29 @@
+{
+  "numero": 3,
+  "rotulo": "Art. 3º",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO II - DA GESTÃO DAS ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 3º Na UFRN, a gestão das atividades acadêmicas, referentes à graduação, compete às Coordenações de Cursos, aos Departamentos Acadêmicos, às Unidades Acadêmicas Especializadas, aos Centros Acadêmicos, à Pró-Reitoria de Graduação - PROGRAD e seus respectivos órgãos colegiados, e aos docentes, cabendo a PROGRAD a sua coordenação geral.\nParágrafo único. As atividades a que se refere o caput deste artigo são desenvolvidas nos prazos estabelecidos no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 3º",
+      "endereco": "Art. 3º, caput",
+      "texto": "Na UFRN, a gestão das atividades acadêmicas, referentes à graduação, compete às Coordenações de Cursos, aos Departamentos Acadêmicos, às Unidades Acadêmicas Especializadas, aos Centros Acadêmicos, à Pró-Reitoria de Graduação - PROGRAD e seus respectivos órgãos colegiados, e aos docentes, cabendo a PROGRAD a sua coordenação geral.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 3º, parágrafo único",
+      "texto": "As atividades a que se refere o caput deste artigo são desenvolvidas nos prazos estabelecidos no Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/02-gestao-das-atividades-academicas.md#art-3",
+  "anterior": 2,
+  "proximo": 4
+}

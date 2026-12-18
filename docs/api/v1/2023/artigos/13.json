@@ -1,0 +1,30 @@
+{
+  "numero": 13,
+  "rotulo": "Art. 13",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - DA MATRIZ CURRICULAR"
+  },
+  "texto": "Art. 13. Habilitação é uma especificação de conteúdo associada a um determinado curso de graduação, destinada a fornecer ao egresso uma qualificação diferenciada, dentro do campo de atuação do respectivo curso.\nParágrafo único. Somente podem ser criadas habilitações nos cursos cujas Diretrizes Curriculares Nacionais - DCN prevejam essa possibilidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 13",
+      "endereco": "Art. 13, caput",
+      "texto": "Habilitação é uma especificação de conteúdo associada a um determinado curso de graduação, destinada a fornecer ao egresso uma qualificação diferenciada, dentro do campo de atuação do respectivo curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 13, parágrafo único",
+      "texto": "Somente podem ser criadas habilitações nos cursos cujas Diretrizes Curriculares Nacionais - DCN prevejam essa possibilidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-13",
+  "anterior": 12,
+  "proximo": 14
+}

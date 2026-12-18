@@ -1,0 +1,31 @@
+{
+  "numero": 225,
+  "rotulo": "Art. 225",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO I - DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 225. Para o aluno amparado pelo regime de exercícios domiciliares que não tenha se submetido às avaliações necessárias até o término do período letivo, serão atribuídos resultados provisórios – frequência e média final iguais a 0 (zero) – para efeito de consolidação da turma do componente curricular no sistema de registro e controle acadêmico.\nParágrafo único. Os resultados provisórios serão posteriormente retificados de acordo com normas relativas a este fim.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 225",
+      "endereco": "Art. 225, caput",
+      "texto": "Para o aluno amparado pelo regime de exercícios domiciliares que não tenha se submetido às avaliações necessárias até o término do período letivo, serão atribuídos resultados provisórios – frequência e média final iguais a 0 (zero) – para efeito de consolidação da turma do componente curricular no sistema de registro e controle acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 225, parágrafo único",
+      "texto": "Os resultados provisórios serão posteriormente retificados de acordo com normas relativas a este fim.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-225",
+  "anterior": 224,
+  "proximo": 226
+}

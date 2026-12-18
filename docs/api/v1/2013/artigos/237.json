@@ -1,0 +1,37 @@
+{
+  "numero": 237,
+  "rotulo": "Art. 237",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO X - 14.10. DA MATRÍCULA EXTRAORDINÁRIA"
+  },
+  "texto": "Art. 237. O prazo de matrícula extraordinária é definido no Calendário Universitário, iniciando-se no dia seguinte ao processamento da rematrícula e encerrando-se após 4 (quatro) semanas do início das aulas.\n§ 1º Para a turma que se encerra antes do término do período letivo, o fim do período de matrícula extraordinária acontece no prazo definido no caput deste artigo ou na data de cumprimento de 20% (vinte por cento) da carga horária prevista, o que for menor.\n§ 2º Para a turma que começa depois do início do período letivo, o fim do período de matrícula extraordinária acontece no prazo definido no caput deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 237",
+      "endereco": "Art. 237, caput",
+      "texto": "O prazo de matrícula extraordinária é definido no Calendário Universitário, iniciando-se no dia seguinte ao processamento da rematrícula e encerrando-se após 4 (quatro) semanas do início das aulas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 237, §1º",
+      "texto": "Para a turma que se encerra antes do término do período letivo, o fim do período de matrícula extraordinária acontece no prazo definido no caput deste artigo ou na data de cumprimento de 20% (vinte por cento) da carga horária prevista, o que for menor.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 237, §2º",
+      "texto": "Para a turma que começa depois do início do período letivo, o fim do período de matrícula extraordinária acontece no prazo definido no caput deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-237",
+  "anterior": 236,
+  "proximo": 238
+}

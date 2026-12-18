@@ -1,0 +1,38 @@
+{
+  "numero": 217,
+  "rotulo": "Art. 217",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - 14.4. DA CRIAÇÃO DE TURMAS",
+    "secao": "Seção I - 14.4.1. DAS TURMAS DE REPOSIÇÃO"
+  },
+  "texto": "Art. 217. A matrícula em turma de reposição é privativa do estudante que satisfaz todos os seguintes requisitos, além das demais condições normalmente exigidas para matrícula em turmas:\nI – o estudante cursou o mesmo componente curricular em um dos dois últimos períodos letivos regulares, sem obter êxito, mas satisfazendo os critérios de assiduidade e com média final igual ou superior a 3 (três), excetuando-se esta última exigência se o componente curricular não tiver rendimento acadêmico expresso de forma numérica; e\nII – o componente curricular é obrigatório na sua estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 217",
+      "endereco": "Art. 217, caput",
+      "texto": "A matrícula em turma de reposição é privativa do estudante que satisfaz todos os seguintes requisitos, além das demais condições normalmente exigidas para matrícula em turmas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 217, I",
+      "texto": "o estudante cursou o mesmo componente curricular em um dos dois últimos períodos letivos regulares, sem obter êxito, mas satisfazendo os critérios de assiduidade e com média final igual ou superior a 3 (três), excetuando-se esta última exigência se o componente curricular não tiver rendimento acadêmico expresso de forma numérica; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 217, II",
+      "texto": "o componente curricular é obrigatório na sua estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-217",
+  "anterior": 216,
+  "proximo": 218
+}

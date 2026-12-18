@@ -1,0 +1,59 @@
+{
+  "numero": 325,
+  "rotulo": "Art. 325",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção II - 15.16.2. DO DECURSO DE PRAZO MÁXIMO"
+  },
+  "texto": "Art. 325. Para os estudantes aos quais tenha sido concedida a prorrogação máxima, nos termos do artigo 324, a Câmara de Graduação do CONSEPE pode adicionar um único período letivo ao prazo máximo de conclusão, nas situações excepcionais em que todas as seguintes condições são atendidas:\nI – o histórico escolar e a justificativa apresentada no pedido de prorrogação adicional demonstram que o estudante tentou cumprir com afinco o cronograma de estudos proposto para o período de prorrogação;\nII – faltam, no máximo, dois componentes curriculares para conclusão do curso;\nIII – durante o período de prorrogação, o estudante não trancou matrícula nem foi reprovado por falta em nenhum dos componentes curriculares que faltam para integralização curricular;\nIV – a solicitação ocorre durante o último período letivo do prazo máximo de prorrogação.\nParágrafo único. Em nenhuma hipótese, o período letivo adicional de prorrogação previsto no caput deste artigo pode ser incluído na elaboração do cronograma previsto no pedido original de prorrogação de que trata o artigo 324.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 325",
+      "endereco": "Art. 325, caput",
+      "texto": "Para os estudantes aos quais tenha sido concedida a prorrogação máxima, nos termos do artigo 324, a Câmara de Graduação do CONSEPE pode adicionar um único período letivo ao prazo máximo de conclusão, nas situações excepcionais em que todas as seguintes condições são atendidas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 325, I",
+      "texto": "o histórico escolar e a justificativa apresentada no pedido de prorrogação adicional demonstram que o estudante tentou cumprir com afinco o cronograma de estudos proposto para o período de prorrogação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 325, II",
+      "texto": "faltam, no máximo, dois componentes curriculares para conclusão do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 325, III",
+      "texto": "durante o período de prorrogação, o estudante não trancou matrícula nem foi reprovado por falta em nenhum dos componentes curriculares que faltam para integralização curricular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 325, IV",
+      "texto": "a solicitação ocorre durante o último período letivo do prazo máximo de prorrogação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 325, parágrafo único",
+      "texto": "Em nenhuma hipótese, o período letivo adicional de prorrogação previsto no caput deste artigo pode ser incluído na elaboração do cronograma previsto no pedido original de prorrogação de que trata o artigo 324.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-325",
+  "anterior": 324,
+  "proximo": 326
+}

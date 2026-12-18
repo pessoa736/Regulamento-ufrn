@@ -1,0 +1,44 @@
+{
+  "numero": 31,
+  "rotulo": "Art. 31",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VI - 3.6. DA INTEGRALIZAÇÃO CURRICULAR"
+  },
+  "texto": "Art. 31. O projeto pedagógico estabelece, para cada estrutura curricular, a duração padrão e a duração máxima para integralização do curso, fixadas em quantidades de períodos letivos regulares.\n§ 1º A duração máxima não pode exceder em mais de 50% (cinquenta por cento) a duração padrão.\n§ 2º Para os estudantes que ingressam no curso por outras formas que não sejam a forma principal de ingresso ou reingresso de segundo ciclo e para os estudantes que aproveitam componentes curriculares cursados antes do ingresso no curso, o projeto pedagógico do curso, como regra geral, e a Câmara de Graduação do CONSEPE, em casos específicos, podem fixar um limite máximo para integralização curricular menor que a duração máxima geral.\n§ 3º Cabe à PROGRAD acompanhar, semestralmente, o cumprimento dos limites fixados para a integralização curricular, dando ciência aos estudantes que se encontram prestes a alcançar a duração máxima.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 31",
+      "endereco": "Art. 31, caput",
+      "texto": "O projeto pedagógico estabelece, para cada estrutura curricular, a duração padrão e a duração máxima para integralização do curso, fixadas em quantidades de períodos letivos regulares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 31, §1º",
+      "texto": "A duração máxima não pode exceder em mais de 50% (cinquenta por cento) a duração padrão.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 31, §2º",
+      "texto": "Para os estudantes que ingressam no curso por outras formas que não sejam a forma principal de ingresso ou reingresso de segundo ciclo e para os estudantes que aproveitam componentes curriculares cursados antes do ingresso no curso, o projeto pedagógico do curso, como regra geral, e a Câmara de Graduação do CONSEPE, em casos específicos, podem fixar um limite máximo para integralização curricular menor que a duração máxima geral.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 31, §3º",
+      "texto": "Cabe à PROGRAD acompanhar, semestralmente, o cumprimento dos limites fixados para a integralização curricular, dando ciência aos estudantes que se encontram prestes a alcançar a duração máxima.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-31",
+  "anterior": 30,
+  "proximo": 32
+}

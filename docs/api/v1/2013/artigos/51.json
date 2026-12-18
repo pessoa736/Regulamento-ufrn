@@ -1,0 +1,65 @@
+{
+  "numero": 51,
+  "rotulo": "Art. 51",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - 4.3. DOS MÓDULOS"
+  },
+  "texto": "Art. 51. Módulo é o componente curricular que possui caracterização análoga à de disciplina, com as seguintes ressalvas:\nI – pode ter carga horária que não seja um múltiplo de 15 horas;\nII – não requer carga horária semanal determinada;\nIII – pode formar turmas cuja duração não coincida integralmente com a do período letivo vigente, desde que não ultrapasse a data de término do período prevista no Calendário Universitário.\n§ 1º Só podem ser cadastrados como módulos presenciais os componentes curriculares em que sejam oferecidas aulas com presença obrigatória do professor e dos estudantes, não sendo permitido o cadastramento como módulos de componentes curriculares onde a carga horária integralizada pelo estudante e a quantidade de horas de aula ministradas pelo professor ou professores seja distinta.\n§ 2º Os módulos a distância seguem a mesma caracterização dos módulos presenciais, exceto quanto à exigência de presença obrigatória do professor e dos estudantes às aulas.\n§ 3º Aplicam-se aos módulos, no que couber, todas as disposições relativas a disciplinas, inclusive o disposto no artigo 47.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 51",
+      "endereco": "Art. 51, caput",
+      "texto": "Módulo é o componente curricular que possui caracterização análoga à de disciplina, com as seguintes ressalvas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 51, I",
+      "texto": "pode ter carga horária que não seja um múltiplo de 15 horas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 51, II",
+      "texto": "não requer carga horária semanal determinada;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 51, III",
+      "texto": "pode formar turmas cuja duração não coincida integralmente com a do período letivo vigente, desde que não ultrapasse a data de término do período prevista no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 51, §1º",
+      "texto": "Só podem ser cadastrados como módulos presenciais os componentes curriculares em que sejam oferecidas aulas com presença obrigatória do professor e dos estudantes, não sendo permitido o cadastramento como módulos de componentes curriculares onde a carga horária integralizada pelo estudante e a quantidade de horas de aula ministradas pelo professor ou professores seja distinta.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 51, §2º",
+      "texto": "Os módulos a distância seguem a mesma caracterização dos módulos presenciais, exceto quanto à exigência de presença obrigatória do professor e dos estudantes às aulas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 51, §3º",
+      "texto": "Aplicam-se aos módulos, no que couber, todas as disposições relativas a disciplinas, inclusive o disposto no artigo 47.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-51",
+  "anterior": 50,
+  "proximo": 52
+}

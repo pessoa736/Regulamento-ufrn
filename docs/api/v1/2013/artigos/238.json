@@ -1,0 +1,44 @@
+{
+  "numero": 238,
+  "rotulo": "Art. 238",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XI - 14.11. DA CONSOLIDAÇÃO DE TURMAS"
+  },
+  "texto": "Art. 238. Consolidação de turmas é o ato de inserir, no sistema oficial de registro e controle acadêmico, as notas e frequências obtidas pelos estudantes.\n§ 1º Para cada turma devem ser feitas duas consolidações, a consolidação parcial e a consolidação final, obedecendo aos prazos estabelecidos para cada uma delas no Calendário Universitário.\n§ 2º Na consolidação parcial são inseridos os dados de frequência e os resultados das unidades.\n§ 3º Na consolidação final, que não se aplica caso na turma não haja estudantes na situação prevista no artigo 106, são inseridos os dados da avaliação de reposição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 238",
+      "endereco": "Art. 238, caput",
+      "texto": "Consolidação de turmas é o ato de inserir, no sistema oficial de registro e controle acadêmico, as notas e frequências obtidas pelos estudantes.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 238, §1º",
+      "texto": "Para cada turma devem ser feitas duas consolidações, a consolidação parcial e a consolidação final, obedecendo aos prazos estabelecidos para cada uma delas no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 238, §2º",
+      "texto": "Na consolidação parcial são inseridos os dados de frequência e os resultados das unidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 238, §3º",
+      "texto": "Na consolidação final, que não se aplica caso na turma não haja estudantes na situação prevista no artigo 106, são inseridos os dados da avaliação de reposição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-238",
+  "anterior": 237,
+  "proximo": 239
+}

@@ -1,0 +1,58 @@
+{
+  "numero": 10,
+  "rotulo": "Art. 10",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - 3.3. DA CRIAÇÃO, DA SUSPENSÃO E DA EXTINÇÃO"
+  },
+  "texto": "Art. 10. O processo de criação de um curso de graduação tem início nas unidades referidas no artigo 6º, mediante deliberação favorável dos respectivos órgãos colegiados.\n§ 1º A disponibilização da infraestrutura necessária à implantação e funcionamento do curso de graduação compete às unidades de vinculação.\n§ 2º Quando ainda não existir a unidade de vinculação, órgãos da administração superior podem propor a criação de curso de graduação, sendo dispensada, nesse caso, a deliberação dos órgãos colegiados a que se refere o caput deste artigo.\n§ 3º Nos processos de criação de cursos de segundo ciclo, deve ser consultada a unidade de vinculação responsável pelo curso de primeiro ciclo do qual o curso proposto receberá os egressos.\n§ 4º A Secretaria de Educação a Distância da UFRN deve ser consultada quando se tratar da criação de curso da modalidade a distância.\n§ 5º O Centro de Educação da UFRN deve ser consultado quando se tratar da criação de curso de licenciatura que utilize recursos materiais ou humanos do Centro de Educação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 10",
+      "endereco": "Art. 10, caput",
+      "texto": "O processo de criação de um curso de graduação tem início nas unidades referidas no artigo 6º, mediante deliberação favorável dos respectivos órgãos colegiados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 10, §1º",
+      "texto": "A disponibilização da infraestrutura necessária à implantação e funcionamento do curso de graduação compete às unidades de vinculação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 10, §2º",
+      "texto": "Quando ainda não existir a unidade de vinculação, órgãos da administração superior podem propor a criação de curso de graduação, sendo dispensada, nesse caso, a deliberação dos órgãos colegiados a que se refere o caput deste artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 10, §3º",
+      "texto": "Nos processos de criação de cursos de segundo ciclo, deve ser consultada a unidade de vinculação responsável pelo curso de primeiro ciclo do qual o curso proposto receberá os egressos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 10, §4º",
+      "texto": "A Secretaria de Educação a Distância da UFRN deve ser consultada quando se tratar da criação de curso da modalidade a distância.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 10, §5º",
+      "texto": "O Centro de Educação da UFRN deve ser consultado quando se tratar da criação de curso de licenciatura que utilize recursos materiais ou humanos do Centro de Educação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-10",
+  "anterior": 9,
+  "proximo": 11
+}

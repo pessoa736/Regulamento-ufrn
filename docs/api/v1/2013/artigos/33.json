@@ -1,0 +1,29 @@
+{
+  "numero": 33,
+  "rotulo": "Art. 33",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 33. Os componentes curriculares são as unidades de estruturação didático-pedagógica que compõem as estruturas curriculares.\nParágrafo único. Os componentes curriculares são vinculados a uma unidade acadêmica, que é a responsável pelo seu oferecimento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 33",
+      "endereco": "Art. 33, caput",
+      "texto": "Os componentes curriculares são as unidades de estruturação didático-pedagógica que compõem as estruturas curriculares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 33, parágrafo único",
+      "texto": "Os componentes curriculares são vinculados a uma unidade acadêmica, que é a responsável pelo seu oferecimento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-33",
+  "anterior": 32,
+  "proximo": 34
+}

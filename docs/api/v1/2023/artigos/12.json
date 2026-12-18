@@ -1,0 +1,30 @@
+{
+  "numero": 12,
+  "rotulo": "Art. 12",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - DA MATRIZ CURRICULAR"
+  },
+  "texto": "Art. 12. Os cursos de graduação presenciais funcionam nos turnos matutino, vespertino ou noturno, podendo cada curso funcionar em mais de um turno ou em turnos combinados.\nParágrafo único. Não se aplica a noção de turnos aos cursos oferecidos na modalidade a distância.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 12",
+      "endereco": "Art. 12, caput",
+      "texto": "Os cursos de graduação presenciais funcionam nos turnos matutino, vespertino ou noturno, podendo cada curso funcionar em mais de um turno ou em turnos combinados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 12, parágrafo único",
+      "texto": "Não se aplica a noção de turnos aos cursos oferecidos na modalidade a distância.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-12",
+  "anterior": 11,
+  "proximo": 13
+}

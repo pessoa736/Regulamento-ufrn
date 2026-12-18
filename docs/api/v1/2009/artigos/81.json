@@ -1,0 +1,46 @@
+{
+  "numero": 81,
+  "rotulo": "Art. 81",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO IV - DO ESTÁGIO",
+    "subsecao": "SUBSEÇÃO II - DAS MODALIDADES DE ESTÁGIO"
+  },
+  "texto": "Art. 81. A realização do estágio curricular não obrigatório deve obedecer, ainda, às seguintes determinações:\nI - o estágio deve ter duração mínima de 100 (cem) horas;\nII - as atividades cumpridas pelo aluno em estágio devem compatibilizar-se com o horário de aulas;\nIII - o estágio deve ser desenvolvido na área de formação do aluno.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 81",
+      "endereco": "Art. 81, caput",
+      "texto": "A realização do estágio curricular não obrigatório deve obedecer, ainda, às seguintes determinações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 81, I",
+      "texto": "o estágio deve ter duração mínima de 100 (cem) horas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 81, II",
+      "texto": "as atividades cumpridas pelo aluno em estágio devem compatibilizar-se com o horário de aulas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 81, III",
+      "texto": "o estágio deve ser desenvolvido na área de formação do aluno.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-81",
+  "anterior": 80,
+  "proximo": 82
+}

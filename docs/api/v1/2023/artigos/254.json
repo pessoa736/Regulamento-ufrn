@@ -1,0 +1,23 @@
+{
+  "numero": 254,
+  "rotulo": "Art. 254",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO II - DA DISPENSA DE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 254. A dispensa de componente curricular consiste na isenção do seu cumprimento, concedida ao estudante que demonstrar conhecimento dos conteúdos requeridos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 254",
+      "endereco": "Art. 254, caput",
+      "texto": "A dispensa de componente curricular consiste na isenção do seu cumprimento, concedida ao estudante que demonstrar conhecimento dos conteúdos requeridos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-254",
+  "anterior": 253,
+  "proximo": 255
+}

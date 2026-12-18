@@ -1,0 +1,24 @@
+{
+  "numero": 267,
+  "rotulo": "Art. 267",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XI - DA PERMUTA DE TURNO"
+  },
+  "texto": "Art. 267. Cabe ao DAE/PROGRAD apreciar a solicitação e, em caso de deferimento, a mudança de turno entrará em vigor a partir do período de recesso escolar imediatamente posterior.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 267",
+      "endereco": "Art. 267, caput",
+      "texto": "Cabe ao DAE/PROGRAD apreciar a solicitação e, em caso de deferimento, a mudança de turno entrará em vigor a partir do período de recesso escolar imediatamente posterior.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-267",
+  "anterior": 266,
+  "proximo": 268
+}

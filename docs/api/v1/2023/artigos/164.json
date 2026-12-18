@@ -1,0 +1,65 @@
+{
+  "numero": 164,
+  "rotulo": "Art. 164",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO I - DO ALUNO ESPECIAL"
+  },
+  "texto": "Art. 164. O ingresso como aluno especial deve ser solicitado à PROGRAD, no prazo estabelecido no Calendário Universitário, mediante apresentação dos seguintes documentos:\nI - diploma ou certificado de conclusão de curso superior legalmente reconhecido;\nII - plano de estudos pretendido; e\nIII - carta de motivação do interessado para a realização dos estudos.\n§1º O processo é remetido ao departamento ou à unidade acadêmica especializada responsável pelo componente curricular que o requerente pretende cursar.\n§2º O departamento ou unidade acadêmica especializada deve justificar o motivo em caso de indeferimento.\n§3º O aluno especial pode cursar componentes curriculares por até 4 (quatro) períodos letivos consecutivos, limitados a 2 (dois) componentes por período.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 164",
+      "endereco": "Art. 164, caput",
+      "texto": "O ingresso como aluno especial deve ser solicitado à PROGRAD, no prazo estabelecido no Calendário Universitário, mediante apresentação dos seguintes documentos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 164, I",
+      "texto": "diploma ou certificado de conclusão de curso superior legalmente reconhecido;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 164, II",
+      "texto": "plano de estudos pretendido; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 164, III",
+      "texto": "carta de motivação do interessado para a realização dos estudos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 164, §1º",
+      "texto": "O processo é remetido ao departamento ou à unidade acadêmica especializada responsável pelo componente curricular que o requerente pretende cursar.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 164, §2º",
+      "texto": "O departamento ou unidade acadêmica especializada deve justificar o motivo em caso de indeferimento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 164, §3º",
+      "texto": "O aluno especial pode cursar componentes curriculares por até 4 (quatro) períodos letivos consecutivos, limitados a 2 (dois) componentes por período.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-164",
+  "anterior": 163,
+  "proximo": 165
+}

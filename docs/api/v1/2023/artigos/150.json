@@ -1,0 +1,44 @@
+{
+  "numero": 150,
+  "rotulo": "Art. 150",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO VI - DA PERMUTA DE SEDE"
+  },
+  "texto": "Art. 150. A Permuta de Sede é a forma de ingresso na qual 2 (dois) estudantes vinculados a matrizes curriculares da UFRN que conferem o mesmo título e funcionam em sedes diferentes transferem entre si seus vínculos, com as seguintes características:\nI - somente pode ser concedida uma única vez; e\nII - não se aplica a estudantes de cursos na modalidade a distância.\nParágrafo único. A Permuta de Sede somente será concedida se os interessados tiverem integralizado pelo menos 15% (quinze por cento) da carga horária mínima da estrutura curricular a que estejam vinculados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 150",
+      "endereco": "Art. 150, caput",
+      "texto": "A Permuta de Sede é a forma de ingresso na qual 2 (dois) estudantes vinculados a matrizes curriculares da UFRN que conferem o mesmo título e funcionam em sedes diferentes transferem entre si seus vínculos, com as seguintes características:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 150, I",
+      "texto": "somente pode ser concedida uma única vez; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 150, II",
+      "texto": "não se aplica a estudantes de cursos na modalidade a distância.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 150, parágrafo único",
+      "texto": "A Permuta de Sede somente será concedida se os interessados tiverem integralizado pelo menos 15% (quinze por cento) da carga horária mínima da estrutura curricular a que estejam vinculados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-150",
+  "anterior": 149,
+  "proximo": 151
+}

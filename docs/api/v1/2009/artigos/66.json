@@ -1,0 +1,38 @@
+{
+  "numero": 66,
+  "rotulo": "Art. 66",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO IV - DO ESTÁGIO"
+  },
+  "texto": "Art. 66. O estágio será caracterizado como uma atividade acadêmica específica de um dos seguintes tipos, de acordo com sua natureza:\nI - atividade de orientação individual, quando cada aluno dispõe do seu próprio orientador e executa o estágio de forma autônoma.\nII - atividade especial coletiva, quando o professor orienta coletivamente um grupo de alunos em atividades de preparação ou prática para o exercício profissional.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 66",
+      "endereco": "Art. 66, caput",
+      "texto": "O estágio será caracterizado como uma atividade acadêmica específica de um dos seguintes tipos, de acordo com sua natureza:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 66, I",
+      "texto": "atividade de orientação individual, quando cada aluno dispõe do seu próprio orientador e executa o estágio de forma autônoma.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 66, II",
+      "texto": "atividade especial coletiva, quando o professor orienta coletivamente um grupo de alunos em atividades de preparação ou prática para o exercício profissional.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-66",
+  "anterior": 65,
+  "proximo": 67
+}

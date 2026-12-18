@@ -1,0 +1,100 @@
+{
+  "numero": 320,
+  "rotulo": "Art. 320",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 320. O cancelamento de programa ocorre nas seguintes situações:\nI – abandono de curso;\nII – decurso de prazo máximo para conclusão do curso;\nIII – insuficiência de desempenho acadêmico;\nIV – solicitação espontânea;\nV – transferência para outra IES;\nVI – não regularização de transferência de outra IES para a UFRN;\nVII – efetivação de novo cadastro;\nVIII – decisão administrativa; ou\nIX – falecimento do estudante.\n§ 1º No ato do cadastramento, o estudante é notificado de todas as obrigações cujo não cumprimento acarreta cancelamento de programa, com a entrega de documento em que constam os limites aplicáveis, mediante comprovação de recebimento.\n§ 2º Nos casos dos Incisos IV e V, o cancelamento de programa não é efetivado se o estudante estiver respondendo a processo disciplinar.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 320",
+      "endereco": "Art. 320, caput",
+      "texto": "O cancelamento de programa ocorre nas seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 320, I",
+      "texto": "abandono de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 320, II",
+      "texto": "decurso de prazo máximo para conclusão do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 320, III",
+      "texto": "insuficiência de desempenho acadêmico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 320, IV",
+      "texto": "solicitação espontânea;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 320, V",
+      "texto": "transferência para outra IES;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 320, VI",
+      "texto": "não regularização de transferência de outra IES para a UFRN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 320, VII",
+      "texto": "efetivação de novo cadastro;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 320, VIII",
+      "texto": "decisão administrativa; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "endereco": "Art. 320, IX",
+      "texto": "falecimento do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 320, §1º",
+      "texto": "No ato do cadastramento, o estudante é notificado de todas as obrigações cujo não cumprimento acarreta cancelamento de programa, com a entrega de documento em que constam os limites aplicáveis, mediante comprovação de recebimento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 320, §2º",
+      "texto": "Nos casos dos Incisos IV e V, o cancelamento de programa não é efetivado se o estudante estiver respondendo a processo disciplinar.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-320",
+  "anterior": 319,
+  "proximo": 321
+}

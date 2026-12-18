@@ -1,0 +1,58 @@
+{
+  "numero": 24,
+  "rotulo": "Art. 24",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO V - 3.5. DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 24. Os componentes curriculares, relativos a cada estrutura curricular, podem ser:\nI – obrigatórios, quando o seu cumprimento é indispensável à integralização curricular;\nII – optativos, quando integram a respectiva estrutura curricular, devendo ser cumpridos pelo estudante mediante escolha, a partir de um conjunto de opções, e totalizando uma carga horária mínima para integralização curricular estabelecida no projeto pedagógico do curso;\nIII – complementares, quando buscam o enriquecimento do processo de ensino-aprendizagem, promovendo o relacionamento do estudante com a ética, a realidade social, econômica, cultural e profissional e a iniciação ao ensino, à pesquisa e à extensão; ou\nIV – eletivos, quando não integram a estrutura curricular.\nParágrafo único. A presença de um componente curricular como obrigatório em uma estrutura curricular deve ser aprovada pela respectiva unidade de vinculação do componente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 24",
+      "endereco": "Art. 24, caput",
+      "texto": "Os componentes curriculares, relativos a cada estrutura curricular, podem ser:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 24, I",
+      "texto": "obrigatórios, quando o seu cumprimento é indispensável à integralização curricular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 24, II",
+      "texto": "optativos, quando integram a respectiva estrutura curricular, devendo ser cumpridos pelo estudante mediante escolha, a partir de um conjunto de opções, e totalizando uma carga horária mínima para integralização curricular estabelecida no projeto pedagógico do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 24, III",
+      "texto": "complementares, quando buscam o enriquecimento do processo de ensino-aprendizagem, promovendo o relacionamento do estudante com a ética, a realidade social, econômica, cultural e profissional e a iniciação ao ensino, à pesquisa e à extensão; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 24, IV",
+      "texto": "eletivos, quando não integram a estrutura curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 24, parágrafo único",
+      "texto": "A presença de um componente curricular como obrigatório em uma estrutura curricular deve ser aprovada pela respectiva unidade de vinculação do componente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-24",
+  "anterior": 23,
+  "proximo": 25
+}

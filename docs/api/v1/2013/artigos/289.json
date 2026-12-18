@@ -1,0 +1,23 @@
+{
+  "numero": 289,
+  "rotulo": "Art. 289",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VII - 15.7. DO TRANCAMENTO DE MATRÍCULA"
+  },
+  "texto": "Art. 289. O trancamento de matrícula em um componente curricular só é efetivado 7 (sete) dias após a solicitação, mesmo que a data de efetivação ocorra após o encerramento do prazo previsto no artigo 287, sendo facultado ao estudante desistir do trancamento durante este período.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 289",
+      "endereco": "Art. 289, caput",
+      "texto": "O trancamento de matrícula em um componente curricular só é efetivado 7 (sete) dias após a solicitação, mesmo que a data de efetivação ocorra após o encerramento do prazo previsto no artigo 287, sendo facultado ao estudante desistir do trancamento durante este período.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-289",
+  "anterior": 288,
+  "proximo": 290
+}

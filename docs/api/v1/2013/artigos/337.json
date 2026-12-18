@@ -1,0 +1,100 @@
+{
+  "numero": 337,
+  "rotulo": "Art. 337",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO I - 16.1. DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 337. Os documentos oficiais expedidos pela UFRN concernentes ao ensino de graduação são:\nI – diploma de conclusão de curso;\nII – diploma de mérito acadêmico;\nIII – certificado de conclusão de curso;\nIV – certificado de conclusão de ênfase;\nV – histórico escolar;\nVI – declarações e certidões; e\nVII – atestado de matrícula.\n§ 1º A forma e o conteúdo dos documentos referidos nos incisos do caput deste artigo, com exceção dos relativos ao inciso VI, têm padronização definida pela PROGRAD, de acordo com as prescrições legais.\n§ 2º A expedição dos documentos listados nos incisos I, II,III e IV do caput deste artigo é de competência exclusiva da PROGRAD.\n§ 3º A expedição dos documentos listados nos incisos V e VII é de responsabilidade do próprio interessado, utilizando os recursos de emissão e autenticação de documentos do sistema oficial de registro e controle acadêmico da UFRN.\n§ 4º A expedição dos documentos listados no inciso VI compete às coordenações de curso, aos departamentos acadêmicos, aos centros acadêmicos, às unidades acadêmicas especializadas, aos docentes e à PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 337",
+      "endereco": "Art. 337, caput",
+      "texto": "Os documentos oficiais expedidos pela UFRN concernentes ao ensino de graduação são:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 337, I",
+      "texto": "diploma de conclusão de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 337, II",
+      "texto": "diploma de mérito acadêmico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 337, III",
+      "texto": "certificado de conclusão de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 337, IV",
+      "texto": "certificado de conclusão de ênfase;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 337, V",
+      "texto": "histórico escolar;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 337, VI",
+      "texto": "declarações e certidões; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 337, VII",
+      "texto": "atestado de matrícula.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 337, §1º",
+      "texto": "A forma e o conteúdo dos documentos referidos nos incisos do caput deste artigo, com exceção dos relativos ao inciso VI, têm padronização definida pela PROGRAD, de acordo com as prescrições legais.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 337, §2º",
+      "texto": "A expedição dos documentos listados nos incisos I, II,III e IV do caput deste artigo é de competência exclusiva da PROGRAD.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 337, §3º",
+      "texto": "A expedição dos documentos listados nos incisos V e VII é de responsabilidade do próprio interessado, utilizando os recursos de emissão e autenticação de documentos do sistema oficial de registro e controle acadêmico da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 337, §4º",
+      "texto": "A expedição dos documentos listados no inciso VI compete às coordenações de curso, aos departamentos acadêmicos, aos centros acadêmicos, às unidades acadêmicas especializadas, aos docentes e à PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-337",
+  "anterior": 336,
+  "proximo": 338
+}

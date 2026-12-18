@@ -1,0 +1,23 @@
+{
+  "numero": 109,
+  "rotulo": "Art. 109",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 109. A média final mínima para aprovação, depois de realizado o cálculo definido no Artigo 108, é 5,0 (cinco).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 109",
+      "endereco": "Art. 109, caput",
+      "texto": "A média final mínima para aprovação, depois de realizado o cálculo definido no Artigo 108, é 5,0 (cinco).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-109",
+  "anterior": 108,
+  "proximo": 110
+}

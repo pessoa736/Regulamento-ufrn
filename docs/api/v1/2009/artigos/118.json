@@ -1,0 +1,22 @@
+{
+  "numero": 118,
+  "rotulo": "Art. 118",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO IX - DAS FORMAS DE MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 118. O Índice de Eficiência Acadêmica - IEA é o produto da MC pelo IECH e pelo IEPL, conforme fórmula matemática definida no Anexo III do presente regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 118",
+      "endereco": "Art. 118, caput",
+      "texto": "O Índice de Eficiência Acadêmica - IEA é o produto da MC pelo IECH e pelo IEPL, conforme fórmula matemática definida no Anexo III do presente regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-118",
+  "anterior": 117,
+  "proximo": 119
+}

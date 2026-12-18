@@ -39,6 +39,30 @@ procedimentos que já estavam em andamento podiam continuar pela regra anterior.
 | Cancelamento e prazo máximo | [arts. 293 a 306](regulamento/14-situacoes-especiais.md#art-293) |
 | Cálculo de MC, MCN, IEA e IEAN | [Anexo II](regulamento/17-anexos.md#anexo-ii) |
 
+## API e página de consulta
+
+Os mesmos textos estão em JSON, publicados pelo GitHub Pages a partir da pasta `docs/`:
+
+- **Página de consulta:** <https://pessoa736.github.io/Regulamento-ufrn/>
+- **Início da API:** <https://pessoa736.github.io/Regulamento-ufrn/api/v1/index.json>
+
+| Endereço, depois de `/api/v1/` | O que devolve |
+| --- | --- |
+| `index.json` | documentos, vigência e qual é o atual |
+| `{doc}/index.json` | títulos, capítulos e seções, com os artigos de cada um |
+| `{doc}/artigos/{numero}.json` | um artigo, separado em caput, parágrafos, incisos e alíneas |
+| `{doc}/artigos.json` | todos os artigos |
+| `{doc}/anexos.json` | anexos em Markdown (menos `ect`) |
+| `alteracoes.json` | antes e depois de cada mudança do regulamento atual |
+
+`{doc}` pode ser `2023` (atual), `2013`, `2009` ou `ect`. Exemplo:
+
+```sh
+curl https://pessoa736.github.io/Regulamento-ufrn/api/v1/2023/artigos/114.json
+```
+
+São arquivos estáticos: só leitura, sem chave. Um artigo que não existe devolve 404.
+
 ## Estrutura
 
 ```
@@ -47,7 +71,8 @@ ect/regimento-interno.md    regimento da ECT (anexo da Resolução nº 029/2015-
 historico/                  os dois regulamentos anteriores, já revogados
 INDICE.md                   gerado
 ALTERACOES.md               gerado
-scripts/                    conversão e conferência
+docs/                       API em JSON e página de consulta
+scripts/                    conversão, conferência e geração da API
 ```
 
 Para citar um artigo, use a âncora `#art-N`, por exemplo `regulamento/12-procedimentos-academicos.md#art-215`.
@@ -131,6 +156,12 @@ Para os regulamentos antigos:
 
 ```sh
 python3 scripts/converter_historico.py --r2009 r2009.pdf --r2013 r2013.pdf --conferir
+```
+
+Depois de mudar qualquer texto, refaça a API (não precisa dos PDFs):
+
+```sh
+python3 scripts/gerar_api.py
 ```
 
 `verificar.py` confere se os 340 artigos do regulamento e os 41 do regimento estão presentes e em ordem,

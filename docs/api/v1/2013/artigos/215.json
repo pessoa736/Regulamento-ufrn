@@ -1,0 +1,23 @@
+{
+  "numero": 215,
+  "rotulo": "Art. 215",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - 14.4. DA CRIAÇÃO DE TURMAS"
+  },
+  "texto": "Art. 215. É competência da unidade acadêmica de vinculação determinar o docente, o espaço físico e a quantidade de vagas concedidas, bem como garantir a reserva das vagas para o curso/matriz curricular que as solicitou.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 215",
+      "endereco": "Art. 215, caput",
+      "texto": "É competência da unidade acadêmica de vinculação determinar o docente, o espaço físico e a quantidade de vagas concedidas, bem como garantir a reserva das vagas para o curso/matriz curricular que as solicitou.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-215",
+  "anterior": 214,
+  "proximo": 216
+}

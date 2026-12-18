@@ -1,0 +1,99 @@
+{
+  "numero": 42,
+  "rotulo": "Art. 42",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 42. A caracterização de um componente curricular compreende, obrigatoriamente, código, nome, unidade de vinculação, carga horária total, ementa, tipo, modalidade e número de unidades avaliativas.\n§1º O código, o nome, a carga horária total e a modalidade do componente curricular são inalteráveis.\n§2º Pode ser alterado, mediante deliberação do colegiado de curso e da unidade acadêmica à qual o componente está vinculado:\nI - a distribuição da carga horária de aula;\nII - a carga horária de orientação ao discente e extensionista de orientação ao discente;\nIII - a carga horária de orientação docente, aplicável para as atividades coletivas e individuais;\nIV - eventuais pré-requisitos, correquisitos e equivalências;\nV - o número de unidades avaliativas;\nVI - a modalidade de oferta da turma, presencial ou à distância, para componentes de cursos presenciais; e\nVII - a ementa.\n§3º As alterações nos itens elencados no §2º deste artigo são deliberadas pela plenária da unidade acadêmica à qual o componente curricular é vinculado, mediante consulta aos colegiados dos cursos e realizadas pela PROGRAD.\n§4º A ativação dos componentes curriculares, no sistema de gestão acadêmica, são de competência da PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 42",
+      "endereco": "Art. 42, caput",
+      "texto": "A caracterização de um componente curricular compreende, obrigatoriamente, código, nome, unidade de vinculação, carga horária total, ementa, tipo, modalidade e número de unidades avaliativas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 42, §1º",
+      "texto": "O código, o nome, a carga horária total e a modalidade do componente curricular são inalteráveis.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 42, §2º",
+      "texto": "Pode ser alterado, mediante deliberação do colegiado de curso e da unidade acadêmica à qual o componente está vinculado:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 42, §2º, I",
+      "texto": "a distribuição da carga horária de aula;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 42, §2º, II",
+      "texto": "a carga horária de orientação ao discente e extensionista de orientação ao discente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 42, §2º, III",
+      "texto": "a carga horária de orientação docente, aplicável para as atividades coletivas e individuais;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 42, §2º, IV",
+      "texto": "eventuais pré-requisitos, correquisitos e equivalências;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 42, §2º, V",
+      "texto": "o número de unidades avaliativas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 42, §2º, VI",
+      "texto": "a modalidade de oferta da turma, presencial ou à distância, para componentes de cursos presenciais; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 42, §2º, VII",
+      "texto": "a ementa.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 42, §3º",
+      "texto": "As alterações nos itens elencados no §2º deste artigo são deliberadas pela plenária da unidade acadêmica à qual o componente curricular é vinculado, mediante consulta aos colegiados dos cursos e realizadas pela PROGRAD.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 42, §4º",
+      "texto": "A ativação dos componentes curriculares, no sistema de gestão acadêmica, são de competência da PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-42",
+  "anterior": 41,
+  "proximo": 43
+}

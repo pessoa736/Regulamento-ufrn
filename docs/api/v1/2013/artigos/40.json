@@ -1,0 +1,72 @@
+{
+  "numero": 40,
+  "rotulo": "Art. 40",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - 4.1. DAS RELAÇÕES ENTRE COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 40. Admite-se a matrícula em um componente curricular sem a aprovação prévia em um pré-requisito quando satisfeitas todas as seguintes condições:\nI – O estudante está matriculado no pré-requisito faltante no mesmo período letivo, sendo vedado o seu trancamento ou exclusão;\nII – Em algum dos 2 (dois) períodos letivos regulares imediatamente anteriores, o estudante cursou o pré-requisito sem obter êxito, mas satisfazendo os critérios de assiduidade e obtendo nota final igual ou superior a 3,0 (três), excetuando-se essa última exigência se o componente curricular não tiver rendimento acadêmico expresso de forma numérica;\nIII – As demais condições de matrícula são satisfeitas, inclusive eventuais outros pré-requisitos e correquisitos;\nIV – A matrícula com flexibilização do pré-requisito, prevista neste artigo, está sendo utilizada para um único componente curricular no mesmo período letivo; e\nV – O componente curricular é obrigatório na estrutura curricular.\n§ 1º A exigência do inciso II do caput deste artigo é dispensada se o componente curricular para o qual se pleiteia a matrícula for o único que falta ser acrescentando ao plano de matrícula para a conclusão do curso no período letivo.\n§ 2º A matrícula com flexibilização do pré-requisito, prevista neste artigo, só pode ser utilizada uma única vez ao longo do curso em um mesmo componente curricular ou em um componente curricular equivalente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 40",
+      "endereco": "Art. 40, caput",
+      "texto": "Admite-se a matrícula em um componente curricular sem a aprovação prévia em um pré-requisito quando satisfeitas todas as seguintes condições:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 40, I",
+      "texto": "O estudante está matriculado no pré-requisito faltante no mesmo período letivo, sendo vedado o seu trancamento ou exclusão;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 40, II",
+      "texto": "Em algum dos 2 (dois) períodos letivos regulares imediatamente anteriores, o estudante cursou o pré-requisito sem obter êxito, mas satisfazendo os critérios de assiduidade e obtendo nota final igual ou superior a 3,0 (três), excetuando-se essa última exigência se o componente curricular não tiver rendimento acadêmico expresso de forma numérica;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 40, III",
+      "texto": "As demais condições de matrícula são satisfeitas, inclusive eventuais outros pré-requisitos e correquisitos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 40, IV",
+      "texto": "A matrícula com flexibilização do pré-requisito, prevista neste artigo, está sendo utilizada para um único componente curricular no mesmo período letivo; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 40, V",
+      "texto": "O componente curricular é obrigatório na estrutura curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 40, §1º",
+      "texto": "A exigência do inciso II do caput deste artigo é dispensada se o componente curricular para o qual se pleiteia a matrícula for o único que falta ser acrescentando ao plano de matrícula para a conclusão do curso no período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 40, §2º",
+      "texto": "A matrícula com flexibilização do pré-requisito, prevista neste artigo, só pode ser utilizada uma única vez ao longo do curso em um mesmo componente curricular ou em um componente curricular equivalente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-40",
+  "anterior": 39,
+  "proximo": 41
+}

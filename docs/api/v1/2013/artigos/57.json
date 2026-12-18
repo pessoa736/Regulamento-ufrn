@@ -1,0 +1,37 @@
+{
+  "numero": 57,
+  "rotulo": "Art. 57",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 57. A atividade acadêmica é caracterizada como os demais componentes curriculares, observando as suas especificidades.\n§ 1º A descrição compreende as ações previstas a serem desenvolvidas pelo estudante, podendo ser dimensionadas de modo a oferecer várias formas de agir para o seu cumprimento, conforme normatização do órgão que a criou.\n§ 2º A carga horária é detalhada em carga horária discente, que é o número de horas que são adicionados ao processo de integralização curricular do estudante após o cumprimento da atividade, e docente, que representa o total de horas de trabalho do professor.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 57",
+      "endereco": "Art. 57, caput",
+      "texto": "A atividade acadêmica é caracterizada como os demais componentes curriculares, observando as suas especificidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 57, §1º",
+      "texto": "A descrição compreende as ações previstas a serem desenvolvidas pelo estudante, podendo ser dimensionadas de modo a oferecer várias formas de agir para o seu cumprimento, conforme normatização do órgão que a criou.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 57, §2º",
+      "texto": "A carga horária é detalhada em carga horária discente, que é o número de horas que são adicionados ao processo de integralização curricular do estudante após o cumprimento da atividade, e docente, que representa o total de horas de trabalho do professor.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-57",
+  "anterior": 56,
+  "proximo": 58
+}

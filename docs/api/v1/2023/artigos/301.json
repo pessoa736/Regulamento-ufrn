@@ -1,0 +1,45 @@
+{
+  "numero": 301,
+  "rotulo": "Art. 301",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - DO CANCELAMENTO DE CURSO",
+    "secao": "Seção II - Do decurso de prazo para conclusão de curso"
+  },
+  "texto": "Art. 301. Para os estudantes aos quais tenha sido concedida a prorrogação máxima, nos termos do art. 300, a Câmara de Graduação poderá conceder períodos letivos adicionais ao prazo máximo de conclusão, desde que atendidas as seguintes condições:\nI - o histórico escolar e a justificativa apresentada no pedido de prorrogação adicional demonstram que o estudante tentou cumprir o cronograma de estudos proposto para o período de prorrogação; e\nII - a solicitação ocorre durante o último período letivo do prazo máximo de prorrogação.\nParágrafo único. Em nenhuma hipótese, o período letivo adicional de prorrogação previsto no caput deste artigo pode ser incluído na elaboração do cronograma previsto no pedido original de prorrogação de que trata o art. 299.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 301",
+      "endereco": "Art. 301, caput",
+      "texto": "Para os estudantes aos quais tenha sido concedida a prorrogação máxima, nos termos do art. 300, a Câmara de Graduação poderá conceder períodos letivos adicionais ao prazo máximo de conclusão, desde que atendidas as seguintes condições:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 301, I",
+      "texto": "o histórico escolar e a justificativa apresentada no pedido de prorrogação adicional demonstram que o estudante tentou cumprir o cronograma de estudos proposto para o período de prorrogação; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 301, II",
+      "texto": "a solicitação ocorre durante o último período letivo do prazo máximo de prorrogação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 301, parágrafo único",
+      "texto": "Em nenhuma hipótese, o período letivo adicional de prorrogação previsto no caput deste artigo pode ser incluído na elaboração do cronograma previsto no pedido original de prorrogação de que trata o art. 299.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-301",
+  "anterior": 300,
+  "proximo": 302
+}

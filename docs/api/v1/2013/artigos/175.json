@@ -1,0 +1,43 @@
+{
+  "numero": 175,
+  "rotulo": "Art. 175",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO"
+  },
+  "texto": "Art. 175. A solicitação de matrícula em componentes curriculares isolados de graduação pelos alunos especiais é feita no sistema oficial de registro e controle acadêmico, a cada período letivo e nos prazos estabelecidos pelo Calendário Universitário.\n§ 1º O sistema oficial de registro e controle acadêmico não verifica o cumprimento de pré-requisitos ou correquisitos na solicitação de matrícula dos alunos especiais, sendo a análise sobre a capacidade do estudante em acompanhar a turma feita no deferimento da solicitação de matrícula, obedecendo aos prazos estabelecidos pelo Calendário Universitário.\n§ 2º Não é necessário o deferimento da solicitação de matrícula nas turmas dos componentes curriculares que fazem parte do plano de estudos apresentado previamente pelo estudante e que tenham sido registrados no sistema oficial de registro e controle acadêmico como deferidos.\n§ 3º O deferimento da solicitação de matrícula pela unidade acadêmica não garante obtenção de vaga na turma.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 175",
+      "endereco": "Art. 175, caput",
+      "texto": "A solicitação de matrícula em componentes curriculares isolados de graduação pelos alunos especiais é feita no sistema oficial de registro e controle acadêmico, a cada período letivo e nos prazos estabelecidos pelo Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 175, §1º",
+      "texto": "O sistema oficial de registro e controle acadêmico não verifica o cumprimento de pré-requisitos ou correquisitos na solicitação de matrícula dos alunos especiais, sendo a análise sobre a capacidade do estudante em acompanhar a turma feita no deferimento da solicitação de matrícula, obedecendo aos prazos estabelecidos pelo Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 175, §2º",
+      "texto": "Não é necessário o deferimento da solicitação de matrícula nas turmas dos componentes curriculares que fazem parte do plano de estudos apresentado previamente pelo estudante e que tenham sido registrados no sistema oficial de registro e controle acadêmico como deferidos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 175, §3º",
+      "texto": "O deferimento da solicitação de matrícula pela unidade acadêmica não garante obtenção de vaga na turma.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-175",
+  "anterior": 174,
+  "proximo": 176
+}

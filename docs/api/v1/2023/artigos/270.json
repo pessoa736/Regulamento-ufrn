@@ -1,0 +1,44 @@
+{
+  "numero": 270,
+  "rotulo": "Art. 270",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO VI - DA TRANSFERÊNCIA DE POLO"
+  },
+  "texto": "Art. 270. A transferência de polo é concedida mediante parecer favorável da coordenação do curso, sendo condicionada à:\nI - existência do mesmo curso no polo de destino; e\nII - possibilidade de oferta de turmas dos componentes curriculares necessários à integralização curricular do estudante.\nParágrafo único. A transferência de polo entra em vigor no período letivo posterior ao da solicitação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 270",
+      "endereco": "Art. 270, caput",
+      "texto": "A transferência de polo é concedida mediante parecer favorável da coordenação do curso, sendo condicionada à:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 270, I",
+      "texto": "existência do mesmo curso no polo de destino; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 270, II",
+      "texto": "possibilidade de oferta de turmas dos componentes curriculares necessários à integralização curricular do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 270, parágrafo único",
+      "texto": "A transferência de polo entra em vigor no período letivo posterior ao da solicitação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-270",
+  "anterior": 269,
+  "proximo": 271
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 341,
+  "rotulo": "Art. 341",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO I - 16.1. DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 341. O certificado de conclusão de ênfase é o documento final expedido ao estudante como comprovação da integralização curricular correspondente a uma determinada ênfase de um curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 341",
+      "endereco": "Art. 341, caput",
+      "texto": "O certificado de conclusão de ênfase é o documento final expedido ao estudante como comprovação da integralização curricular correspondente a uma determinada ênfase de um curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-341",
+  "anterior": 340,
+  "proximo": 342
+}

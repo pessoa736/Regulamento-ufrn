@@ -1,0 +1,30 @@
+{
+  "numero": 56,
+  "rotulo": "Art. 56",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS"
+  },
+  "texto": "Art. 56. A competência para a criação de uma atividade acadêmica específica é da coordenação do curso ou do departamento ou da unidade acadêmica especializada.\nParágrafo único. A atividade acadêmica específica fica vinculada ao órgão que a criou.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 56",
+      "endereco": "Art. 56, caput",
+      "texto": "A competência para a criação de uma atividade acadêmica específica é da coordenação do curso ou do departamento ou da unidade acadêmica especializada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 56, parágrafo único",
+      "texto": "A atividade acadêmica específica fica vinculada ao órgão que a criou.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-56",
+  "anterior": 55,
+  "proximo": 57
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 96,
+  "rotulo": "Art. 96",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 96. O tipo de instrumento utilizado pelo professor para avaliação da aprendizagem deve considerar a sistemática de avaliação definida no projeto pedagógico do curso, de acordo com a natureza do componente curricular e especificidades da turma.\nParágrafo único. Pelo menos em uma das unidades é obrigatória a realização de uma avaliação escrita realizada individualmente e de forma presencial.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 96",
+      "endereco": "Art. 96, caput",
+      "texto": "O tipo de instrumento utilizado pelo professor para avaliação da aprendizagem deve considerar a sistemática de avaliação definida no projeto pedagógico do curso, de acordo com a natureza do componente curricular e especificidades da turma.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 96, parágrafo único",
+      "texto": "Pelo menos em uma das unidades é obrigatória a realização de uma avaliação escrita realizada individualmente e de forma presencial.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-96",
+  "anterior": 95,
+  "proximo": 97
+}

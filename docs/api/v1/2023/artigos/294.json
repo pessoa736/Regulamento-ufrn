@@ -1,0 +1,86 @@
+{
+  "numero": 294,
+  "rotulo": "Art. 294",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - DO CANCELAMENTO DE CURSO"
+  },
+  "texto": "Art. 294. O cancelamento de curso ocorre nas seguintes situações:\nI - abandono de curso;\nII - decurso de prazo para conclusão de curso;\nIII - insuficiência de desempenho acadêmico;\nIV - solicitação por interesse pessoal;\nV - transferência para outra Instituição de Ensino Superior - IES;\nVI - efetivação de novo cadastro;\nVII - decisão administrativa; ou\nVIII - falecimento do estudante.\nParágrafo único. Nos casos dos incisos IV e V, o cancelamento de curso não é efetivado se o estudante estiver respondendo a Processo Administrativo Disciplinar Discente - PADD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 294",
+      "endereco": "Art. 294, caput",
+      "texto": "O cancelamento de curso ocorre nas seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 294, I",
+      "texto": "abandono de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 294, II",
+      "texto": "decurso de prazo para conclusão de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 294, III",
+      "texto": "insuficiência de desempenho acadêmico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 294, IV",
+      "texto": "solicitação por interesse pessoal;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 294, V",
+      "texto": "transferência para outra Instituição de Ensino Superior - IES;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 294, VI",
+      "texto": "efetivação de novo cadastro;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 294, VII",
+      "texto": "decisão administrativa; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 294, VIII",
+      "texto": "falecimento do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 294, parágrafo único",
+      "texto": "Nos casos dos incisos IV e V, o cancelamento de curso não é efetivado se o estudante estiver respondendo a Processo Administrativo Disciplinar Discente - PADD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-294",
+  "anterior": 293,
+  "proximo": 295
+}

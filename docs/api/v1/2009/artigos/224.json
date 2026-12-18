@@ -1,0 +1,24 @@
+{
+  "numero": 224,
+  "rotulo": "Art. 224",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO I - DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 224. Decorrido o prazo do regime de exercícios domiciliares, ainda dentro do período letivo, o aluno se reintegrará ao regime normal, submetendo-se à frequência e avaliação regulares dos componentes curriculares.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 224",
+      "endereco": "Art. 224, caput",
+      "texto": "Decorrido o prazo do regime de exercícios domiciliares, ainda dentro do período letivo, o aluno se reintegrará ao regime normal, submetendo-se à frequência e avaliação regulares dos componentes curriculares.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-224",
+  "anterior": 223,
+  "proximo": 225
+}

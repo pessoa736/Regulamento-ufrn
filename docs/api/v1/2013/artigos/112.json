@@ -1,0 +1,23 @@
+{
+  "numero": 112,
+  "rotulo": "Art. 112",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO II - 7.2. DA AVALIAÇÃO DA ASSIDUIDADE EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 112. Não existe abono de faltas, ressalvados os casos previstos em lei.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 112",
+      "endereco": "Art. 112, caput",
+      "texto": "Não existe abono de faltas, ressalvados os casos previstos em lei.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-112",
+  "anterior": 111,
+  "proximo": 113
+}

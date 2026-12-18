@@ -1,0 +1,46 @@
+{
+  "numero": 76,
+  "rotulo": "Art. 76",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - 4.4.4. DO ESTÁGIO",
+    "subsecao": "Subseção I - Das Condições de Realização do Estágio"
+  },
+  "texto": "Art. 76. Cabe à pessoa jurídica onde se realiza o estágio providenciar o seguro de acidentes pessoais em favor do estudante.\n§ 1º Para os estágios desenvolvidos na UFRN, a obrigatoriedade do seguro é da própria UFRN.\n§ 2º Nos estágios obrigatórios, a UFRN pode, se julgar conveniente, assumir a contratação do seguro pessoal do estagiário.\n§ 3º No estágio curricular não obrigatório, o seguro é responsabilidade da pessoa jurídica onde se realiza o estágio.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 76",
+      "endereco": "Art. 76, caput",
+      "texto": "Cabe à pessoa jurídica onde se realiza o estágio providenciar o seguro de acidentes pessoais em favor do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 76, §1º",
+      "texto": "Para os estágios desenvolvidos na UFRN, a obrigatoriedade do seguro é da própria UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 76, §2º",
+      "texto": "Nos estágios obrigatórios, a UFRN pode, se julgar conveniente, assumir a contratação do seguro pessoal do estagiário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 76, §3º",
+      "texto": "No estágio curricular não obrigatório, o seguro é responsabilidade da pessoa jurídica onde se realiza o estágio.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-76",
+  "anterior": 75,
+  "proximo": 77
+}

@@ -1,0 +1,36 @@
+{
+  "numero": 116,
+  "rotulo": "Art. 116",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO IX - DAS FORMAS DE MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 116. O Índice de Eficiência em Carga Horária - IECH é divisão da carga horária com aprovação pela carga horária utilizada, conforme fórmula matemática definida no Anexo III do presente regulamento.\n§ 1º A carga horária com aprovação é a soma da carga horária discente dos componentes curriculares em que o aluno obteve aprovação durante o curso de graduação, excetuando-se os componentes curriculares aproveitados e dispensados, as atividades complementares, as atividades individuais e as atividades de orientação individual.\n§ 2º A carga horária utilizada é a soma da carga horária discente dos componentes curriculares em que o aluno se matriculou durante o curso de graduação, incluindo os trancamentos, reprovações e cancelamentos de matrícula e excetuando-se os componentes curriculares aproveitados e dispensados, as atividades complementares, as atividades individuais e as atividades de orientação individual.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 116",
+      "endereco": "Art. 116, caput",
+      "texto": "O Índice de Eficiência em Carga Horária - IECH é divisão da carga horária com aprovação pela carga horária utilizada, conforme fórmula matemática definida no Anexo III do presente regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 116, §1º",
+      "texto": "A carga horária com aprovação é a soma da carga horária discente dos componentes curriculares em que o aluno obteve aprovação durante o curso de graduação, excetuando-se os componentes curriculares aproveitados e dispensados, as atividades complementares, as atividades individuais e as atividades de orientação individual.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 116, §2º",
+      "texto": "A carga horária utilizada é a soma da carga horária discente dos componentes curriculares em que o aluno se matriculou durante o curso de graduação, incluindo os trancamentos, reprovações e cancelamentos de matrícula e excetuando-se os componentes curriculares aproveitados e dispensados, as atividades complementares, as atividades individuais e as atividades de orientação individual.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-116",
+  "anterior": 115,
+  "proximo": 117
+}

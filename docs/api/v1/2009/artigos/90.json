@@ -1,0 +1,57 @@
+{
+  "numero": 90,
+  "rotulo": "Art. 90",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VII - DO HORÁRIO DE AULAS"
+  },
+  "texto": "Art. 90. As aulas semanais da UFRN são ministradas:\nI - em dias úteis, de segunda-feira a sábado;\nII - em turnos diários no total de três: matutino, vespertino e noturno;\nIII - com duração de 50 (cinquenta) minutos;\nIV - em horários de acordo com a programação apresentada no Anexo I deste regulamento.\nParágrafo único. Mediante justificativa encaminhada à PROGRAD, as unidades de ensino do interior do estado poderão estabelecer horários noturnos distintos dos definidos no Anexo I deste regulamento, sem prejuízo de atendimento aos incisos I, II e III deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 90",
+      "endereco": "Art. 90, caput",
+      "texto": "As aulas semanais da UFRN são ministradas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 90, I",
+      "texto": "em dias úteis, de segunda-feira a sábado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 90, II",
+      "texto": "em turnos diários no total de três: matutino, vespertino e noturno;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 90, III",
+      "texto": "com duração de 50 (cinquenta) minutos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 90, IV",
+      "texto": "em horários de acordo com a programação apresentada no Anexo I deste regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 90, parágrafo único",
+      "texto": "Mediante justificativa encaminhada à PROGRAD, as unidades de ensino do interior do estado poderão estabelecer horários noturnos distintos dos definidos no Anexo I deste regulamento, sem prejuízo de atendimento aos incisos I, II e III deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-90",
+  "anterior": 89,
+  "proximo": 91
+}

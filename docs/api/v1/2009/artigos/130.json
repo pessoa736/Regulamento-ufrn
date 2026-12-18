@@ -1,0 +1,24 @@
+{
+  "numero": 130,
+  "rotulo": "Art. 130",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO I - DO VESTIBULAR"
+  },
+  "texto": "Art. 130. O vestibular é realizado com periodicidade anual, sendo coordenado pela Comissão Permanente de Vestibular - COMPERVE, com normas especificamente definidas pelo CONSEPE e válidas apenas para o processo seletivo do ano em referência.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 130",
+      "endereco": "Art. 130, caput",
+      "texto": "O vestibular é realizado com periodicidade anual, sendo coordenado pela Comissão Permanente de Vestibular - COMPERVE, com normas especificamente definidas pelo CONSEPE e válidas apenas para o processo seletivo do ano em referência.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-130",
+  "anterior": 129,
+  "proximo": 131
+}

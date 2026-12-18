@@ -1,0 +1,29 @@
+{
+  "numero": 32,
+  "rotulo": "Art. 32",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS PERÍODOS LETIVOS"
+  },
+  "texto": "Art. 32. O Calendário Universitário será aprovado anualmente pelo Conselho de Administração - CONSAD, ouvido o CONSEPE, com a definição de todas as datas e prazos que regem o funcionamento acadêmico dos cursos de graduação nos dois períodos letivos do ano seguinte.\nParágrafo único. A proposição ao CONSEPE dos eventos e prazos relativos à graduação para inserção no Calendário Universitário será feita pelo DAE/PROGRAD, com antecedência mínima de 06 (seis) meses em relação ao início do primeiro período letivo regular do ano por ele regulado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 32",
+      "endereco": "Art. 32, caput",
+      "texto": "O Calendário Universitário será aprovado anualmente pelo Conselho de Administração - CONSAD, ouvido o CONSEPE, com a definição de todas as datas e prazos que regem o funcionamento acadêmico dos cursos de graduação nos dois períodos letivos do ano seguinte.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 32, parágrafo único",
+      "texto": "A proposição ao CONSEPE dos eventos e prazos relativos à graduação para inserção no Calendário Universitário será feita pelo DAE/PROGRAD, com antecedência mínima de 06 (seis) meses em relação ao início do primeiro período letivo regular do ano por ele regulado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-32",
+  "anterior": 31,
+  "proximo": 33
+}

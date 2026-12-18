@@ -1,0 +1,24 @@
+{
+  "numero": 277,
+  "rotulo": "Art. 277",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XIII - DA MUDANÇA DE ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 277. Os registros provenientes da mudança de estrutura curricular são de competência do DAE/PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 277",
+      "endereco": "Art. 277, caput",
+      "texto": "Os registros provenientes da mudança de estrutura curricular são de competência do DAE/PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-277",
+  "anterior": 276,
+  "proximo": 278
+}

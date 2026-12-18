@@ -1,0 +1,65 @@
+{
+  "numero": 22,
+  "rotulo": "Art. 22",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO"
+  },
+  "texto": "Art. 22. O Projeto Pedagógico de Curso é o planejamento estrutural e funcional de um curso, sendo condição indispensável à sua criação, estruturação e funcionamento, devendo-se observar em sua elaboração:\nI - as legislações pertinentes ao ensino superior;\nII - as Diretrizes Curriculares Nacionais, de cada área;\nIII - o Plano de Desenvolvimento Institucional - PDI e demais políticas institucionais da UFRN; e\nIV - os parâmetros definidos neste Regulamento, em instrução normativa e em outros documentos expedidos pela PROGRAD.\n§1º Nos casos de atualização do Projeto Pedagógico de Curso deve ser observado o Plano de Ação Trienal dos Cursos de Graduação - PATCG.\n§2º O Projeto Pedagógico de Curso deve ser disponibilizado para acesso público na página do curso no sistema de gestão acadêmica, incluindo suas eventuais atualizações.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 22",
+      "endereco": "Art. 22, caput",
+      "texto": "O Projeto Pedagógico de Curso é o planejamento estrutural e funcional de um curso, sendo condição indispensável à sua criação, estruturação e funcionamento, devendo-se observar em sua elaboração:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 22, I",
+      "texto": "as legislações pertinentes ao ensino superior;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 22, II",
+      "texto": "as Diretrizes Curriculares Nacionais, de cada área;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 22, III",
+      "texto": "o Plano de Desenvolvimento Institucional - PDI e demais políticas institucionais da UFRN; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 22, IV",
+      "texto": "os parâmetros definidos neste Regulamento, em instrução normativa e em outros documentos expedidos pela PROGRAD.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 22, §1º",
+      "texto": "Nos casos de atualização do Projeto Pedagógico de Curso deve ser observado o Plano de Ação Trienal dos Cursos de Graduação - PATCG.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 22, §2º",
+      "texto": "O Projeto Pedagógico de Curso deve ser disponibilizado para acesso público na página do curso no sistema de gestão acadêmica, incluindo suas eventuais atualizações.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-22",
+  "anterior": 21,
+  "proximo": 23
+}

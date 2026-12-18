@@ -1,0 +1,45 @@
+{
+  "numero": 61,
+  "rotulo": "Art. 61",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção II - 4.4.2. DAS ATIVIDADES DE ORIENTAÇÃO INDIVIDUAL"
+  },
+  "texto": "Art. 61. As atividades de orientação individual são as atividades acadêmicas que o estudante desempenha individualmente sob a orientação de um professor da UFRN e que, no entendimento do projeto pedagógico do curso, são obrigatórias ou contribuem para sua formação e devem ser registradas no histórico escolar.\n§ 1º São caracterizadas como atividades de orientação individual o estágio supervisionado orientado de forma individual e o trabalho de conclusão de curso, além de outras atividades acadêmicas que se enquadrem nas condições previstas no caput deste artigo.\n§ 2º As atividades de orientação individual têm cargas horárias discente e docente definidas, sendo a primeira superior à segunda.\n§ 3º Não podem ser previstas aulas nem formadas turmas nas atividades de orientação individual.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 61",
+      "endereco": "Art. 61, caput",
+      "texto": "As atividades de orientação individual são as atividades acadêmicas que o estudante desempenha individualmente sob a orientação de um professor da UFRN e que, no entendimento do projeto pedagógico do curso, são obrigatórias ou contribuem para sua formação e devem ser registradas no histórico escolar.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 61, §1º",
+      "texto": "São caracterizadas como atividades de orientação individual o estágio supervisionado orientado de forma individual e o trabalho de conclusão de curso, além de outras atividades acadêmicas que se enquadrem nas condições previstas no caput deste artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 61, §2º",
+      "texto": "As atividades de orientação individual têm cargas horárias discente e docente definidas, sendo a primeira superior à segunda.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 61, §3º",
+      "texto": "Não podem ser previstas aulas nem formadas turmas nas atividades de orientação individual.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-61",
+  "anterior": 60,
+  "proximo": 62
+}

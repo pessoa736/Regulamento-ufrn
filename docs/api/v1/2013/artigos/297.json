@@ -1,0 +1,58 @@
+{
+  "numero": 297,
+  "rotulo": "Art. 297",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO IX - 15.9. DA RENOVAÇÃO DE PROGRAMA"
+  },
+  "texto": "Art. 297. O estudante classificado em processo seletivo para ocupar uma vaga no mesmo curso permanece vinculado ao programa anterior ao processo seletivo, modificado nas seguintes características:\nI – O número de matrícula, o ano/período e a forma de ingresso, o perfil inicial, o registro dos períodos letivos trancados, eventuais observações inseridas no histórico escolar e a lista de componentes curriculares cursados, incluindo os insucessos, permanecem inalterados.\nII – A estrutura curricular é modificada para a mais recente, com a consequente redefinição das exigências que faltam para conclusão do curso.\nIII – O prazo limite para a conclusão do curso é fixado como sendo o mais vantajoso para o estudante dentre as duas opções a seguir: manutenção do prazo limite anterior à renovação do programa ou estabelecimento de novo prazo equivalente à duração padrão do curso, após a renovação do programa.\n§ 1º É inserido no histórico escolar do estudante a observação de que o vínculo foi renovado.\n§ 2º A vaga não ocupada no processo seletivo é destinada à convocação de suplente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 297",
+      "endereco": "Art. 297, caput",
+      "texto": "O estudante classificado em processo seletivo para ocupar uma vaga no mesmo curso permanece vinculado ao programa anterior ao processo seletivo, modificado nas seguintes características:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 297, I",
+      "texto": "O número de matrícula, o ano/período e a forma de ingresso, o perfil inicial, o registro dos períodos letivos trancados, eventuais observações inseridas no histórico escolar e a lista de componentes curriculares cursados, incluindo os insucessos, permanecem inalterados.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 297, II",
+      "texto": "A estrutura curricular é modificada para a mais recente, com a consequente redefinição das exigências que faltam para conclusão do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 297, III",
+      "texto": "O prazo limite para a conclusão do curso é fixado como sendo o mais vantajoso para o estudante dentre as duas opções a seguir: manutenção do prazo limite anterior à renovação do programa ou estabelecimento de novo prazo equivalente à duração padrão do curso, após a renovação do programa.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 297, §1º",
+      "texto": "É inserido no histórico escolar do estudante a observação de que o vínculo foi renovado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 297, §2º",
+      "texto": "A vaga não ocupada no processo seletivo é destinada à convocação de suplente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-297",
+  "anterior": 296,
+  "proximo": 298
+}

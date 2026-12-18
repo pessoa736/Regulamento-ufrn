@@ -1,0 +1,23 @@
+{
+  "numero": 47,
+  "rotulo": "Art. 47",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - DAS DISCIPLINAS"
+  },
+  "texto": "Art. 47. A incorporação de uma disciplina a uma estrutura curricular de um curso é feita mediante aprovação no colegiado do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 47",
+      "endereco": "Art. 47, caput",
+      "texto": "A incorporação de uma disciplina a uma estrutura curricular de um curso é feita mediante aprovação no colegiado do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-47",
+  "anterior": 46,
+  "proximo": 48
+}

@@ -1,0 +1,44 @@
+{
+  "numero": 311,
+  "rotulo": "Art. 311",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XIII - 15.13. DA MUDANÇA DE POLO"
+  },
+  "texto": "Art. 311. A mudança de polo só é concedida uma única vez, em caráter irrevogável, mediante parecer favorável da coordenação do curso e caso sejam atendidos os seguintes requisitos:\nI – o interessado tenha integralizado pelo menos 15% (quinze por cento) da carga horária mínima da estrutura curricular a que está vinculado;\nII – exista o curso no polo de destino, oferecendo turmas dos mesmos componentes curriculares nos mesmos períodos letivos que o polo de origem; e\nIII – haja vaga no polo de destino, de acordo com a oferta inicial estabelecida no edital de ingresso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 311",
+      "endereco": "Art. 311, caput",
+      "texto": "A mudança de polo só é concedida uma única vez, em caráter irrevogável, mediante parecer favorável da coordenação do curso e caso sejam atendidos os seguintes requisitos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 311, I",
+      "texto": "o interessado tenha integralizado pelo menos 15% (quinze por cento) da carga horária mínima da estrutura curricular a que está vinculado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 311, II",
+      "texto": "exista o curso no polo de destino, oferecendo turmas dos mesmos componentes curriculares nos mesmos períodos letivos que o polo de origem; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 311, III",
+      "texto": "haja vaga no polo de destino, de acordo com a oferta inicial estabelecida no edital de ingresso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-311",
+  "anterior": 310,
+  "proximo": 312
+}

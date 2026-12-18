@@ -1,0 +1,30 @@
+{
+  "numero": 30,
+  "rotulo": "Art. 30",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VIII - DO PROJETO PEDAGÓGICO"
+  },
+  "texto": "Art. 30. Todas as mudanças no projeto pedagógico do curso devem ser deliberadas pelo colegiado do curso e homologadas pela Coordenação Didático-Pedagógica - CDP da PROGRAD, não podendo ter como consequência aumento de carga horária mínima para integralização.\nParágrafo único. A CDP/PROGRAD será a instância final de aprovação de mudanças no projeto pedagógico do curso, exceto nos casos previstos no parágrafo único do Artigo 10, nos quais a aprovação final cabe ao CONSEPE.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 30",
+      "endereco": "Art. 30, caput",
+      "texto": "Todas as mudanças no projeto pedagógico do curso devem ser deliberadas pelo colegiado do curso e homologadas pela Coordenação Didático-Pedagógica - CDP da PROGRAD, não podendo ter como consequência aumento de carga horária mínima para integralização.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 30, parágrafo único",
+      "texto": "A CDP/PROGRAD será a instância final de aprovação de mudanças no projeto pedagógico do curso, exceto nos casos previstos no parágrafo único do Artigo 10, nos quais a aprovação final cabe ao CONSEPE.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-30",
+  "anterior": 29,
+  "proximo": 31
+}

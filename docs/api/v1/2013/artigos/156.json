@@ -1,0 +1,30 @@
+{
+  "numero": 156,
+  "rotulo": "Art. 156",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO VI - 10.6. DA TRANSFERÊNCIA VOLUNTÁRIA"
+  },
+  "texto": "Art. 156. As normas do processo seletivo para transferência voluntária, válidas apenas para o ano e/ou período letivo a que se referem, são definidas por edital específico para este fim.\nParágrafo único. O edital fixa, para cada curso que oferece vaga e com base no que for estabelecido pelo colegiado do curso, a exigência quanto ao curso de origem do candidato, podendo essa exigência ser restrita ao mesmo curso ou incluir outras áreas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 156",
+      "endereco": "Art. 156, caput",
+      "texto": "As normas do processo seletivo para transferência voluntária, válidas apenas para o ano e/ou período letivo a que se referem, são definidas por edital específico para este fim.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 156, parágrafo único",
+      "texto": "O edital fixa, para cada curso que oferece vaga e com base no que for estabelecido pelo colegiado do curso, a exigência quanto ao curso de origem do candidato, podendo essa exigência ser restrita ao mesmo curso ou incluir outras áreas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-156",
+  "anterior": 155,
+  "proximo": 157
+}

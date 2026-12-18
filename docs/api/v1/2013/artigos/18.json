@@ -1,0 +1,38 @@
+{
+  "numero": 18,
+  "rotulo": "Art. 18",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - 3.4. DA MATRIZ CURRICULAR",
+    "secao": "Seção II - 3.4.2. DA HABILITAÇÃO E DA ÊNFASE"
+  },
+  "texto": "Art. 18. Habilitação é uma especificação de conteúdo associada a um determinado curso de graduação, destinada a fornecer ao egresso uma qualificação diferenciada, dentro do campo de atuação do respectivo curso.\n§ 1º Uma habilitação é composta de um conjunto de componentes curriculares obrigatórios e optativos, sendo obrigatório seu registro no histórico escolar e diploma do estudante.\n§ 2º Só podem ser criadas habilitações nos cursos cujas diretrizes curriculares prevejam a possibilidade de existência dessas habilitações.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 18",
+      "endereco": "Art. 18, caput",
+      "texto": "Habilitação é uma especificação de conteúdo associada a um determinado curso de graduação, destinada a fornecer ao egresso uma qualificação diferenciada, dentro do campo de atuação do respectivo curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 18, §1º",
+      "texto": "Uma habilitação é composta de um conjunto de componentes curriculares obrigatórios e optativos, sendo obrigatório seu registro no histórico escolar e diploma do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 18, §2º",
+      "texto": "Só podem ser criadas habilitações nos cursos cujas diretrizes curriculares prevejam a possibilidade de existência dessas habilitações.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-18",
+  "anterior": 17,
+  "proximo": 19
+}

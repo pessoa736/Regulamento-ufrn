@@ -1,0 +1,23 @@
+{
+  "numero": 168,
+  "rotulo": "Art. 168",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO XI - 10.11. DAS OUTRAS FORMAS DE INGRESSO"
+  },
+  "texto": "Art. 168. A UFRN pode estabelecer formas de ingresso mediante a celebração de acordos ou convênios com instituições nacionais ou estrangeiras.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 168",
+      "endereco": "Art. 168, caput",
+      "texto": "A UFRN pode estabelecer formas de ingresso mediante a celebração de acordos ou convênios com instituições nacionais ou estrangeiras.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-168",
+  "anterior": 167,
+  "proximo": 169
+}

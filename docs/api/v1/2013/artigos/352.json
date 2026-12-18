@@ -1,0 +1,23 @@
+{
+  "numero": 352,
+  "rotulo": "Art. 352",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO III - 16.3. DO NOME SOCIAL"
+  },
+  "texto": "Art. 352. O nome social pode diferir do nome oficial apenas no prenome (nome próprio), mantendo inalterados os sobrenomes, exceto quando a razão que motivou a concessão do direito de uso do nome social, nos termos do artigo 351 deste Regulamento, for relacionada com os sobrenomes.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 352",
+      "endereco": "Art. 352, caput",
+      "texto": "O nome social pode diferir do nome oficial apenas no prenome (nome próprio), mantendo inalterados os sobrenomes, exceto quando a razão que motivou a concessão do direito de uso do nome social, nos termos do artigo 351 deste Regulamento, for relacionada com os sobrenomes.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-352",
+  "anterior": 351,
+  "proximo": 353
+}

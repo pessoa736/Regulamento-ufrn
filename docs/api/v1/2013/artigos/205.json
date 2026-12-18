@@ -1,0 +1,36 @@
+{
+  "numero": 205,
+  "rotulo": "Art. 205",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIII - 13. DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM MOBILIDADE"
+  },
+  "texto": "Art. 205. Os períodos letivos durante os quais o estudante esteve em mobilidade em outra instituição não são contados no cálculo do número de períodos letivos a que se refere o artigo 227 para classificar o estudante como nivelado, em recuperação ou adiantando com relação a sua estrutura curricular.\n§ 1º Caso julgue que essa alternativa lhe é mais favorável, o estudante pode solicitar, de forma irreversível e apenas durante o período letivo regular imediatamente seguinte ao seu retorno da mobilidade, que uma parte ou a totalidade dos períodos letivos durante os quais esteve em mobilidade seja contada no cálculo do seu número de períodos letivos a que se refere o artigo 227.\n§ 2º No período letivo regular imediatamente seguinte ao seu retorno da mobilidade em outra instituição, o estudante é considerado como nivelado em todas as turmas nas quais solicitar matrícula, integrando o grupo de prioridade I definido no artigo 227.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 205",
+      "endereco": "Art. 205, caput",
+      "texto": "Os períodos letivos durante os quais o estudante esteve em mobilidade em outra instituição não são contados no cálculo do número de períodos letivos a que se refere o artigo 227 para classificar o estudante como nivelado, em recuperação ou adiantando com relação a sua estrutura curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 205, §1º",
+      "texto": "Caso julgue que essa alternativa lhe é mais favorável, o estudante pode solicitar, de forma irreversível e apenas durante o período letivo regular imediatamente seguinte ao seu retorno da mobilidade, que uma parte ou a totalidade dos períodos letivos durante os quais esteve em mobilidade seja contada no cálculo do seu número de períodos letivos a que se refere o artigo 227.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 205, §2º",
+      "texto": "No período letivo regular imediatamente seguinte ao seu retorno da mobilidade em outra instituição, o estudante é considerado como nivelado em todas as turmas nas quais solicitar matrícula, integrando o grupo de prioridade I definido no artigo 227.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-205",
+  "anterior": 204,
+  "proximo": 206
+}

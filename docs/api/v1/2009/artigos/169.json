@@ -1,0 +1,24 @@
+{
+  "numero": 169,
+  "rotulo": "Art. 169",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO VII - DA REOPÇÃO"
+  },
+  "texto": "Art. 169. As vagas propostas para a reopção não podem ultrapassar a quantidade de 02 (duas) por matriz curricular de oferta do curso em cada processo seletivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 169",
+      "endereco": "Art. 169, caput",
+      "texto": "As vagas propostas para a reopção não podem ultrapassar a quantidade de 02 (duas) por matriz curricular de oferta do curso em cada processo seletivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-169",
+  "anterior": 168,
+  "proximo": 170
+}

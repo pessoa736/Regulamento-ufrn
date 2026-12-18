@@ -1,0 +1,24 @@
+{
+  "numero": 303,
+  "rotulo": "Art. 303",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - DO CANCELAMENTO DE CURSO",
+    "secao": "Seção IV - Das outras formas de cancelamento de curso"
+  },
+  "texto": "Art. 303. O estudante pode solicitar por interesse pessoal o cancelamento do seu curso, em caráter irrevogável, desde que comprove quitação com o sistema de bibliotecas e demais serviços da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 303",
+      "endereco": "Art. 303, caput",
+      "texto": "O estudante pode solicitar por interesse pessoal o cancelamento do seu curso, em caráter irrevogável, desde que comprove quitação com o sistema de bibliotecas e demais serviços da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-303",
+  "anterior": 302,
+  "proximo": 304
+}

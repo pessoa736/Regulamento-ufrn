@@ -1,0 +1,30 @@
+{
+  "numero": 20,
+  "rotulo": "Art. 20",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO V - DA HABILITAÇÃO E DA ÊNFASE"
+  },
+  "texto": "Art. 20. Ênfase é uma especificação de conteúdo associada a uma determinada modalidade de um curso de graduação, destinada a aprofundar a formação do egresso em uma sub-área específica do conhecimento ou a permitir uma transição curricular adequada de um curso de primeiro ciclo para um curso de segundo ciclo.\nParágrafo único. Uma ênfase é composta de um conjunto de componentes curriculares obrigatórios ou optativos, sendo vedado seu registro no diploma do aluno.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 20",
+      "endereco": "Art. 20, caput",
+      "texto": "Ênfase é uma especificação de conteúdo associada a uma determinada modalidade de um curso de graduação, destinada a aprofundar a formação do egresso em uma sub-área específica do conhecimento ou a permitir uma transição curricular adequada de um curso de primeiro ciclo para um curso de segundo ciclo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 20, parágrafo único",
+      "texto": "Uma ênfase é composta de um conjunto de componentes curriculares obrigatórios ou optativos, sendo vedado seu registro no diploma do aluno.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-20",
+  "anterior": 19,
+  "proximo": 21
+}

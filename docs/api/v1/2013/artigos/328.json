@@ -1,0 +1,24 @@
+{
+  "numero": 328,
+  "rotulo": "Art. 328",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XVI - 15.16. DO CANCELAMENTO DE PROGRAMA",
+    "secao": "Seção IV - 15.16.4. DAS OUTRAS FORMAS DE CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 328. O estudante pode solicitar, espontaneamente, o cancelamento do seu programa, em caráter irrevogável, mediante requerimento formulado à PROGRAD e comprovação de quitação com o sistema de bibliotecas e demais serviços da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 328",
+      "endereco": "Art. 328, caput",
+      "texto": "O estudante pode solicitar, espontaneamente, o cancelamento do seu programa, em caráter irrevogável, mediante requerimento formulado à PROGRAD e comprovação de quitação com o sistema de bibliotecas e demais serviços da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-328",
+  "anterior": 327,
+  "proximo": 329
+}

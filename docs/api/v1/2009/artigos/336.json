@@ -1,0 +1,43 @@
+{
+  "numero": 336,
+  "rotulo": "Art. 336",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVIII - DA GUARDA DE DOCUMENTOS"
+  },
+  "texto": "Art. 336. Compete aos Departamentos Acadêmicos e Unidades Acadêmicas Especializadas manter sob sua guarda:\nI - autos de processos e requerimentos com referência aos quais eles sejam a última instância de tramitação;\nII - avaliações de aprendizagem de componentes curriculares.\nParágrafo único. Os documentos referidos no Inciso II do caput deste artigo podem ser devolvidos ao aluno, caso o departamento delibere esta decisão em reunião plenária.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 336",
+      "endereco": "Art. 336, caput",
+      "texto": "Compete aos Departamentos Acadêmicos e Unidades Acadêmicas Especializadas manter sob sua guarda:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 336, I",
+      "texto": "autos de processos e requerimentos com referência aos quais eles sejam a última instância de tramitação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 336, II",
+      "texto": "avaliações de aprendizagem de componentes curriculares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 336, parágrafo único",
+      "texto": "Os documentos referidos no Inciso II do caput deste artigo podem ser devolvidos ao aluno, caso o departamento delibere esta decisão em reunião plenária.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-336",
+  "anterior": 335,
+  "proximo": 337
+}

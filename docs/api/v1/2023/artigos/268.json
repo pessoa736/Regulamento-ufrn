@@ -1,0 +1,37 @@
+{
+  "numero": 268,
+  "rotulo": "Art. 268",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - DO REGISTRO DE ÊNFASE"
+  },
+  "texto": "Art. 268. A exclusão de ênfase consiste na desvinculação do estudante da estrutura curricular da ênfase à qual estiver vinculado, com retorno à estrutura curricular de ingresso no curso.\n§1º A exclusão de ênfase somente é concedida por meio de parecer favorável do colegiado do curso, mediante requerimento do estudante à coordenação do curso.\n§2º O prazo de solicitação da exclusão de ênfase é definido pela coordenação do curso, devendo o pedido de exclusão deferido pelo colegiado de curso ser encaminhado à PROGRAD até a data para o término do período letivo, estabelecida no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 268",
+      "endereco": "Art. 268, caput",
+      "texto": "A exclusão de ênfase consiste na desvinculação do estudante da estrutura curricular da ênfase à qual estiver vinculado, com retorno à estrutura curricular de ingresso no curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 268, §1º",
+      "texto": "A exclusão de ênfase somente é concedida por meio de parecer favorável do colegiado do curso, mediante requerimento do estudante à coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 268, §2º",
+      "texto": "O prazo de solicitação da exclusão de ênfase é definido pela coordenação do curso, devendo o pedido de exclusão deferido pelo colegiado de curso ser encaminhado à PROGRAD até a data para o término do período letivo, estabelecida no Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-268",
+  "anterior": 267,
+  "proximo": 269
+}

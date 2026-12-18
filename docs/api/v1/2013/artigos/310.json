@@ -1,0 +1,30 @@
+{
+  "numero": 310,
+  "rotulo": "Art. 310",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XIII - 15.13. DA MUDANÇA DE POLO"
+  },
+  "texto": "Art. 310. A mudança de polo, restrita aos estudantes dos cursos na modalidade a distância, consiste na desvinculação do estudante de seu polo de origem e sua vinculação a outro polo para realização das atividades presenciais do mesmo curso.\nParágrafo único. Entende-se por polo o espaço geográfico definido por um município no qual os estudantes contam com uma infraestrutura que viabiliza as atividades propostas no decorrer do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 310",
+      "endereco": "Art. 310, caput",
+      "texto": "A mudança de polo, restrita aos estudantes dos cursos na modalidade a distância, consiste na desvinculação do estudante de seu polo de origem e sua vinculação a outro polo para realização das atividades presenciais do mesmo curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 310, parágrafo único",
+      "texto": "Entende-se por polo o espaço geográfico definido por um município no qual os estudantes contam com uma infraestrutura que viabiliza as atividades propostas no decorrer do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-310",
+  "anterior": 309,
+  "proximo": 311
+}

@@ -1,0 +1,86 @@
+{
+  "numero": 6,
+  "rotulo": "Art. 6º",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO II - DO CONSELHO DA UNIDADE ACADÊMICA"
+  },
+  "texto": "Art. 6º O Conselho da ECT (CONECT) é o órgão máximo da estrutura organizacional da Unidade, tendo a seguinte composição:\nI – o Diretor da ECT, como seu Presidente;\nII – o Vice-Diretor da ECT, como seu Vice-Presidente;\nIII – os Coordenadores de Cursos de Graduação que integram a ECT;\nIV – os Coordenadores de Programas de Pós-Graduação stricto sensu que integram a ECT;\nV – os docentes lotados na ECT;\nVI – os representantes dos servidores técnico-administrativos lotados na ECT;\nVII – os representantes do corpo discente, matriculados nos cursos vinculados à ECT.\n§ 1º A representação prevista no inciso VI será constituída por 4 (quatro) titulares com seus respectivos suplentes, escolhidos por seus pares, por eleição direta e escrutínio secreto, para mandato de dois anos.\n§ 2º A representação prevista no inciso VII será constituída por 4 (quatro) titulares com seus respectivos suplentes, escolhidos por seus pares, por eleição direta e escrutínio secreto, entre os alunos de Graduação e de Pós-Graduação, para um mandato de um ano, permitida uma reeleição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 6º",
+      "endereco": "Art. 6º, caput",
+      "texto": "O Conselho da ECT (CONECT) é o órgão máximo da estrutura organizacional da Unidade, tendo a seguinte composição:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 6º, I",
+      "texto": "o Diretor da ECT, como seu Presidente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 6º, II",
+      "texto": "o Vice-Diretor da ECT, como seu Vice-Presidente;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 6º, III",
+      "texto": "os Coordenadores de Cursos de Graduação que integram a ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 6º, IV",
+      "texto": "os Coordenadores de Programas de Pós-Graduação stricto sensu que integram a ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 6º, V",
+      "texto": "os docentes lotados na ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 6º, VI",
+      "texto": "os representantes dos servidores técnico-administrativos lotados na ECT;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 6º, VII",
+      "texto": "os representantes do corpo discente, matriculados nos cursos vinculados à ECT.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 6º, §1º",
+      "texto": "A representação prevista no inciso VI será constituída por 4 (quatro) titulares com seus respectivos suplentes, escolhidos por seus pares, por eleição direta e escrutínio secreto, para mandato de dois anos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 6º, §2º",
+      "texto": "A representação prevista no inciso VII será constituída por 4 (quatro) titulares com seus respectivos suplentes, escolhidos por seus pares, por eleição direta e escrutínio secreto, entre os alunos de Graduação e de Pós-Graduação, para um mandato de um ano, permitida uma reeleição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-6",
+  "anterior": 5,
+  "proximo": 7
+}

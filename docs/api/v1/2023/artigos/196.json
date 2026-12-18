@@ -1,0 +1,44 @@
+{
+  "numero": 196,
+  "rotulo": "Art. 196",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO III - DA CRIAÇÃO DE TURMAS"
+  },
+  "texto": "Art. 196. A criação de turmas é de responsabilidade da unidade acadêmica de vinculação do componente curricular, que deve implantá-las no sistema de gestão acadêmica no prazo estabelecido no Calendário Universitário.\n§1º É de responsabilidade da unidade acadêmica indicar o docente, o espaço físico, a quantidade de vagas concedidas e a reserva das vagas em acordo com a solicitação descrita no art. 195.\n§2º O indeferimento da solicitação de abertura da turma deve ser realizado mediante decisão fundamentada e deve ser dada ciência da decisão à coordenação do curso que solicitou a turma, por meio do sistema de gestão acadêmica.\n§3º A unidade acadêmica poderá sugerir às coordenações de curso a criação de turmas não solicitadas no prazo estabelecido no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 196",
+      "endereco": "Art. 196, caput",
+      "texto": "A criação de turmas é de responsabilidade da unidade acadêmica de vinculação do componente curricular, que deve implantá-las no sistema de gestão acadêmica no prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 196, §1º",
+      "texto": "É de responsabilidade da unidade acadêmica indicar o docente, o espaço físico, a quantidade de vagas concedidas e a reserva das vagas em acordo com a solicitação descrita no art. 195.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 196, §2º",
+      "texto": "O indeferimento da solicitação de abertura da turma deve ser realizado mediante decisão fundamentada e deve ser dada ciência da decisão à coordenação do curso que solicitou a turma, por meio do sistema de gestão acadêmica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 196, §3º",
+      "texto": "A unidade acadêmica poderá sugerir às coordenações de curso a criação de turmas não solicitadas no prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-196",
+  "anterior": 195,
+  "proximo": 197
+}

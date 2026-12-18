@@ -1,0 +1,23 @@
+{
+  "numero": 205,
+  "rotulo": "Art. 205",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - DA TURMA ESPECÍFICA"
+  },
+  "texto": "Art. 205. No caso de indeferimento da solicitação de abertura da turma específica, mediante decisão fundamentada, deverá ser dada ciência aos estudantes das razões do indeferimento, por meio do sistema de gestão acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 205",
+      "endereco": "Art. 205, caput",
+      "texto": "No caso de indeferimento da solicitação de abertura da turma específica, mediante decisão fundamentada, deverá ser dada ciência aos estudantes das razões do indeferimento, por meio do sistema de gestão acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-205",
+  "anterior": 204,
+  "proximo": 206
+}

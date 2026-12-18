@@ -1,0 +1,23 @@
+{
+  "numero": 315,
+  "rotulo": "Art. 315",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO II - DO CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 315. O aluno poderá solicitar, espontaneamente, o cancelamento do seu programa, em caráter irrevogável, mediante requerimento formulado ao DAE/PROGRAD e comprovação de quitação com o sistema de bibliotecas e demais serviços da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 315",
+      "endereco": "Art. 315, caput",
+      "texto": "O aluno poderá solicitar, espontaneamente, o cancelamento do seu programa, em caráter irrevogável, mediante requerimento formulado ao DAE/PROGRAD e comprovação de quitação com o sistema de bibliotecas e demais serviços da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-315",
+  "anterior": 314,
+  "proximo": 316
+}

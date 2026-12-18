@@ -1,0 +1,30 @@
+{
+  "numero": 269,
+  "rotulo": "Art. 269",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO VI - DA TRANSFERÊNCIA DE POLO"
+  },
+  "texto": "Art. 269. A transferência de polo, exclusiva para estudantes de curso na modalidade a distância, consiste na desvinculação do estudante de seu polo atual e sua vinculação a outro polo para realização das atividades presenciais do mesmo curso.\nParágrafo único. Polo é o espaço geográfico associado a um município, definido para o desenvolvimento de atividades pedagógicas e administrativas, relativas aos cursos ofertados a distância.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 269",
+      "endereco": "Art. 269, caput",
+      "texto": "A transferência de polo, exclusiva para estudantes de curso na modalidade a distância, consiste na desvinculação do estudante de seu polo atual e sua vinculação a outro polo para realização das atividades presenciais do mesmo curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 269, parágrafo único",
+      "texto": "Polo é o espaço geográfico associado a um município, definido para o desenvolvimento de atividades pedagógicas e administrativas, relativas aos cursos ofertados a distância.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-269",
+  "anterior": 268,
+  "proximo": 270
+}

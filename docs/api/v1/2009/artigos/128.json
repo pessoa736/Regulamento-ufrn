@@ -1,0 +1,23 @@
+{
+  "numero": 128,
+  "rotulo": "Art. 128",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO"
+  },
+  "texto": "Art. 128. São consideradas formas regulares de ingresso as que estabelecem vínculo a curso de graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 128",
+      "endereco": "Art. 128, caput",
+      "texto": "São consideradas formas regulares de ingresso as que estabelecem vínculo a curso de graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-128",
+  "anterior": 127,
+  "proximo": 129
+}

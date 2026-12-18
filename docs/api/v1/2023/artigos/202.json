@@ -1,0 +1,30 @@
+{
+  "numero": 202,
+  "rotulo": "Art. 202",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IV - DA TURMA ESPECÍFICA"
+  },
+  "texto": "Art. 202. O estudante, cujos preceitos religiosos vedam o exercício de atividades em determinados horários e dias letivos, será dispensado do cumprimento dos requisitos constantes nos incisos I e IV do art. 200 na solicitação da criação de turma específica.\nParágrafo único. O estudante que em virtude de escusa de consciência solicitar a criação de turma específica, deverá comprovar, no momento da solicitação, que pertence a instituição religiosa conforme estabelecido no caput deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 202",
+      "endereco": "Art. 202, caput",
+      "texto": "O estudante, cujos preceitos religiosos vedam o exercício de atividades em determinados horários e dias letivos, será dispensado do cumprimento dos requisitos constantes nos incisos I e IV do art. 200 na solicitação da criação de turma específica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 202, parágrafo único",
+      "texto": "O estudante que em virtude de escusa de consciência solicitar a criação de turma específica, deverá comprovar, no momento da solicitação, que pertence a instituição religiosa conforme estabelecido no caput deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-202",
+  "anterior": 201,
+  "proximo": 203
+}

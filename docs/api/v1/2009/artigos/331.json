@@ -1,0 +1,30 @@
+{
+  "numero": 331,
+  "rotulo": "Art. 331",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVII - DOS DOCUMENTOS OFICIAIS",
+    "capitulo": "CAPÍTULO II - DOS DOCUMENTOS DE REGISTRO"
+  },
+  "texto": "Art. 331. O preenchimento dos diários de turma no sistema de registro e controle acadêmico é de responsabilidade dos professores cadastrados na turma.\nParágrafo único. As informações referentes a conteúdo e frequência de uma aula deverão ser registradas pelo professor antes da divulgação do resultado da unidade da qual a aula faz parte.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 331",
+      "endereco": "Art. 331, caput",
+      "texto": "O preenchimento dos diários de turma no sistema de registro e controle acadêmico é de responsabilidade dos professores cadastrados na turma.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 331, parágrafo único",
+      "texto": "As informações referentes a conteúdo e frequência de uma aula deverão ser registradas pelo professor antes da divulgação do resultado da unidade da qual a aula faz parte.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-331",
+  "anterior": 330,
+  "proximo": 332
+}

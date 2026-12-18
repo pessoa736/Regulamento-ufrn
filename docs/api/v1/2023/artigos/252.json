@@ -1,0 +1,23 @@
+{
+  "numero": 252,
+  "rotulo": "Art. 252",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO I - DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 252. Os componentes curriculares são registrados com código e carga horária dos seus correspondentes na UFRN, com a menção de que foram aproveitados, não sendo atribuídas nota, frequência e período letivo de integralização.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 252",
+      "endereco": "Art. 252, caput",
+      "texto": "Os componentes curriculares são registrados com código e carga horária dos seus correspondentes na UFRN, com a menção de que foram aproveitados, não sendo atribuídas nota, frequência e período letivo de integralização.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-252",
+  "anterior": 251,
+  "proximo": 253
+}

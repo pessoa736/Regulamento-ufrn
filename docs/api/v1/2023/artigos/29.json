@@ -1,0 +1,59 @@
+{
+  "numero": 29,
+  "rotulo": "Art. 29",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO",
+    "secao": "Seção I - Da estrutura curricular"
+  },
+  "texto": "Art. 29. A carga horária dos componentes curriculares que compõem a estrutura curricular pode ser de natureza:\nI - obrigatória: quando o seu cumprimento é indispensável à integralização curricular;\nII - optativa: quando fazem parte de um rol de opções disponibilizado na estrutura curricular e do qual o estudante deve, mediante escolha, cursar uma carga horária mínima para integralização curricular estabelecida no Projeto Pedagógico de Curso;\nIII - complementar: quando buscam o enriquecimento do processo de ensino-aprendizagem, promovendo o relacionamento do estudante com a ética, a política, a realidade social, econômica, cultural e profissional e a iniciação ao ensino, à pesquisa e à extensão, devendo o estudante, mediante escolha, cursar uma carga horária mínima para integralização curricular estabelecida no Projeto Pedagógico de Curso; e\nIV - eletiva: quando não integram a estrutura curricular do curso.\nParágrafo único. Os componentes curriculares optativos e complementares não se vinculam a um nível específico da estrutura curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 29",
+      "endereco": "Art. 29, caput",
+      "texto": "A carga horária dos componentes curriculares que compõem a estrutura curricular pode ser de natureza:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 29, I",
+      "texto": "obrigatória: quando o seu cumprimento é indispensável à integralização curricular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 29, II",
+      "texto": "optativa: quando fazem parte de um rol de opções disponibilizado na estrutura curricular e do qual o estudante deve, mediante escolha, cursar uma carga horária mínima para integralização curricular estabelecida no Projeto Pedagógico de Curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 29, III",
+      "texto": "complementar: quando buscam o enriquecimento do processo de ensino-aprendizagem, promovendo o relacionamento do estudante com a ética, a política, a realidade social, econômica, cultural e profissional e a iniciação ao ensino, à pesquisa e à extensão, devendo o estudante, mediante escolha, cursar uma carga horária mínima para integralização curricular estabelecida no Projeto Pedagógico de Curso; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 29, IV",
+      "texto": "eletiva: quando não integram a estrutura curricular do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 29, parágrafo único",
+      "texto": "Os componentes curriculares optativos e complementares não se vinculam a um nível específico da estrutura curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-29",
+  "anterior": 28,
+  "proximo": 30
+}

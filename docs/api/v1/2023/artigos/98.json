@@ -1,0 +1,29 @@
+{
+  "numero": 98,
+  "rotulo": "Art. 98",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM"
+  },
+  "texto": "Art. 98. Os instrumentos para avaliação da aprendizagem devem considerar as concepções formativas definidas no Projeto Pedagógico do Curso.\nParágrafo único. Os Estudantes com Necessidades Educacionais Específicas - NEE poderão ter mecanismos de avaliação diferenciados de acordo com as suas necessidades, mediante parecer da Secretaria de Inclusão e Acessibilidade - SIA.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 98",
+      "endereco": "Art. 98, caput",
+      "texto": "Os instrumentos para avaliação da aprendizagem devem considerar as concepções formativas definidas no Projeto Pedagógico do Curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 98, parágrafo único",
+      "texto": "Os Estudantes com Necessidades Educacionais Específicas - NEE poderão ter mecanismos de avaliação diferenciados de acordo com as suas necessidades, mediante parecer da Secretaria de Inclusão e Acessibilidade - SIA.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-98",
+  "anterior": 97,
+  "proximo": 99
+}

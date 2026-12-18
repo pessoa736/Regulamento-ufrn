@@ -1,0 +1,23 @@
+{
+  "numero": 134,
+  "rotulo": "Art. 134",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DO SISTEMA DE SELEÇÃO UNIFICADA"
+  },
+  "texto": "Art. 134. A UFRN adota como forma principal de ingresso nos cursos de graduação o sistema de seleção estabelecido pelo Ministério da Educação para este fim, atualmente, correspondente ao Sistema de Seleção Unificada - SiSU.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 134",
+      "endereco": "Art. 134, caput",
+      "texto": "A UFRN adota como forma principal de ingresso nos cursos de graduação o sistema de seleção estabelecido pelo Ministério da Educação para este fim, atualmente, correspondente ao Sistema de Seleção Unificada - SiSU.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-134",
+  "anterior": 133,
+  "proximo": 135
+}

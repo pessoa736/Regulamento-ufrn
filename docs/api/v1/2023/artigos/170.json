@@ -1,0 +1,32 @@
+{
+  "numero": 170,
+  "rotulo": "Art. 170",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO II - DO ALUNO EM COMPLEMENTAÇÃO DE ESTUDOS"
+  },
+  "texto": "Art. 170. Os alunos em complementação de estudos devem solicitar matrícula nos componentes curriculares integrantes do plano de estudos, na PROGRAD, nos períodos de matrícula estabelecidos no Calendário Universitário.\nParágrafo único. O processamento das solicitações de matrícula dos alunos em complementação de estudos especiais é realizado durante o período de processamento da rematrícula dos estudantes regulares, conforme prazo estabelecido no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 170",
+      "endereco": "Art. 170, caput",
+      "texto": "Os alunos em complementação de estudos devem solicitar matrícula nos componentes curriculares integrantes do plano de estudos, na PROGRAD, nos períodos de matrícula estabelecidos no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 170, parágrafo único",
+      "texto": "O processamento das solicitações de matrícula dos alunos em complementação de estudos especiais é realizado durante o período de processamento da rematrícula dos estudantes regulares, conforme prazo estabelecido no Calendário Universitário.",
+      "nota": "Inserido pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-170",
+  "anterior": 169,
+  "proximo": 171
+}

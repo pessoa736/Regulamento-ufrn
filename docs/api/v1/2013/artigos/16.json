@@ -1,0 +1,23 @@
+{
+  "numero": 16,
+  "rotulo": "Art. 16",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - 3.4. DA MATRIZ CURRICULAR"
+  },
+  "texto": "Art. 16. Cada curso pode ser oferecido em mais de um turno e/ou mais de uma habilitação ou ênfase, sendo que cada combinação de turno e habilitação ou ênfase constitui uma matriz curricular distinta.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 16",
+      "endereco": "Art. 16, caput",
+      "texto": "Cada curso pode ser oferecido em mais de um turno e/ou mais de uma habilitação ou ênfase, sendo que cada combinação de turno e habilitação ou ênfase constitui uma matriz curricular distinta.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-16",
+  "anterior": 15,
+  "proximo": 17
+}

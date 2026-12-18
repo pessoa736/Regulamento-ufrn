@@ -1,0 +1,45 @@
+{
+  "numero": 297,
+  "rotulo": "Art. 297",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO I - DA CONCLUSÃO DE CURSO",
+    "secao": "SEÇÃO I - DA COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 297. Colação de grau é o ato pelo qual é outorgado o grau correspondente ao curso/modalidade concluído pelo aluno e pode ocorrer nas seguintes formas:\nI - sessão coletiva;\nII - sessão individual.\nParágrafo único. É assegurada a outorga do grau, em sessão coletiva ou sessão individual, ao aluno que integralizou os conteúdos e a carga horária mínima obrigatórios do curso ao qual esteja vinculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 297",
+      "endereco": "Art. 297, caput",
+      "texto": "Colação de grau é o ato pelo qual é outorgado o grau correspondente ao curso/modalidade concluído pelo aluno e pode ocorrer nas seguintes formas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 297, I",
+      "texto": "sessão coletiva;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 297, II",
+      "texto": "sessão individual.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 297, parágrafo único",
+      "texto": "É assegurada a outorga do grau, em sessão coletiva ou sessão individual, ao aluno que integralizou os conteúdos e a carga horária mínima obrigatórios do curso ao qual esteja vinculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-297",
+  "anterior": 296,
+  "proximo": 298
+}

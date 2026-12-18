@@ -1,0 +1,37 @@
+{
+  "numero": 39,
+  "rotulo": "Art. 39",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO V - DA INTEGRALIZAÇÃO CURRICULAR"
+  },
+  "texto": "Art. 39. A integralização curricular é o cumprimento, pelo estudante, da carga horária mínima do curso e dos componentes curriculares exigidos no Projeto Pedagógico do Curso.\n§1º Para cumprimento do estabelecido no caput deste artigo pode ser exigido que os estudantes realizem exames nacionais previstos pela legislação vigente como obrigatórios para integralização curricular.\n§2º O estudante que se enquadre na situação prevista no caput deste artigo passará ao status de formado, estando apto a colar grau.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 39",
+      "endereco": "Art. 39, caput",
+      "texto": "A integralização curricular é o cumprimento, pelo estudante, da carga horária mínima do curso e dos componentes curriculares exigidos no Projeto Pedagógico do Curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 39, §1º",
+      "texto": "Para cumprimento do estabelecido no caput deste artigo pode ser exigido que os estudantes realizem exames nacionais previstos pela legislação vigente como obrigatórios para integralização curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 39, §2º",
+      "texto": "O estudante que se enquadre na situação prevista no caput deste artigo passará ao status de formado, estando apto a colar grau.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-39",
+  "anterior": 38,
+  "proximo": 40
+}

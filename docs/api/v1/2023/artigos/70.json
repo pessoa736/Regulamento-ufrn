@@ -1,0 +1,60 @@
+{
+  "numero": 70,
+  "rotulo": "Art. 70",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios",
+    "subsecao": "Subseção II - Da realização do estágio"
+  },
+  "texto": "Art. 70. O estágio deve ser realizado sob a coordenação da UFRN, com a mediação da coordenação de curso e em corresponsabilidade com a parte concedente.\n§1º Os estágios devem ser formalizados por meio de convênio a ser firmado diretamente com a UFRN ou com agentes de integração conveniados.\n§2º A realização do estágio se dará mediante termo de compromisso e plano de atividades do estagiário.\n§3º O termo de compromisso de estágio será celebrado entre o estudante, a parte concedente e a UFRN, representada pela coordenação do curso.\n§4º Cabe ao orientador de estágio representar a UFRN na definição do plano de atividades do estagiário.\n§5º Em se tratando de alunos especiais em complementação de estudos, a UFRN, na formalização do termo de compromisso, é representada pela coordenação do curso para o qual está sendo solicitada a Revalidação de Diploma Estrangeiro.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 70",
+      "endereco": "Art. 70, caput",
+      "texto": "O estágio deve ser realizado sob a coordenação da UFRN, com a mediação da coordenação de curso e em corresponsabilidade com a parte concedente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 70, §1º",
+      "texto": "Os estágios devem ser formalizados por meio de convênio a ser firmado diretamente com a UFRN ou com agentes de integração conveniados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 70, §2º",
+      "texto": "A realização do estágio se dará mediante termo de compromisso e plano de atividades do estagiário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 70, §3º",
+      "texto": "O termo de compromisso de estágio será celebrado entre o estudante, a parte concedente e a UFRN, representada pela coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 70, §4º",
+      "texto": "Cabe ao orientador de estágio representar a UFRN na definição do plano de atividades do estagiário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 70, §5º",
+      "texto": "Em se tratando de alunos especiais em complementação de estudos, a UFRN, na formalização do termo de compromisso, é representada pela coordenação do curso para o qual está sendo solicitada a Revalidação de Diploma Estrangeiro.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-70",
+  "anterior": 69,
+  "proximo": 71
+}

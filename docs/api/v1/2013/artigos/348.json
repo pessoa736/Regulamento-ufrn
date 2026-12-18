@@ -1,0 +1,23 @@
+{
+  "numero": 348,
+  "rotulo": "Art. 348",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO II - 16.2. DOS DOCUMENTOS DE REGISTRO"
+  },
+  "texto": "Art. 348. Os relatórios emitidos pelo sistema oficial de registro e controle acadêmico são os únicos documentos válidos de registro e comprovação, relativos ao ensino de graduação, nos assuntos de domínio do referido sistema.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 348",
+      "endereco": "Art. 348, caput",
+      "texto": "Os relatórios emitidos pelo sistema oficial de registro e controle acadêmico são os únicos documentos válidos de registro e comprovação, relativos ao ensino de graduação, nos assuntos de domínio do referido sistema.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-348",
+  "anterior": 347,
+  "proximo": 349
+}

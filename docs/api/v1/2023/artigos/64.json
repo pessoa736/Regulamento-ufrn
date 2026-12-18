@@ -1,0 +1,45 @@
+{
+  "numero": 64,
+  "rotulo": "Art. 64",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios"
+  },
+  "texto": "Art. 64. O estágio pode ser do tipo:\nI - estágio curricular obrigatório: previsto no Projeto Pedagógico de Curso como componente indispensável para integralização curricular; e\nII - estágio curricular não obrigatório: previsto no Projeto Pedagógico de Curso no âmbito dos componentes que integralizam a carga horária optativa ou complementar.\nParágrafo único. Para integralização do estágio curricular obrigatório, o estudante deve cumprir 100% (cem por cento) da carga horária do componente curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 64",
+      "endereco": "Art. 64, caput",
+      "texto": "O estágio pode ser do tipo:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 64, I",
+      "texto": "estágio curricular obrigatório: previsto no Projeto Pedagógico de Curso como componente indispensável para integralização curricular; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 64, II",
+      "texto": "estágio curricular não obrigatório: previsto no Projeto Pedagógico de Curso no âmbito dos componentes que integralizam a carga horária optativa ou complementar.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 64, parágrafo único",
+      "texto": "Para integralização do estágio curricular obrigatório, o estudante deve cumprir 100% (cem por cento) da carga horária do componente curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-64",
+  "anterior": 63,
+  "proximo": 65
+}

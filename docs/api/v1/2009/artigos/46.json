@@ -1,0 +1,51 @@
+{
+  "numero": 46,
+  "rotulo": "Art. 46",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - DAS DISCIPLINAS"
+  },
+  "texto": "Art. 46. A caracterização de uma disciplina contém obrigatoriamente código, nome, co-requisitos, pré-requisitos, quantidade de créditos, carga horária e ementa.\n§ 1º Crédito é uma unidade de mensuração da disciplina e corresponde à quantidade semanal de aulas a serem ministradas durante o período letivo regular, podendo ser de natureza teórica ou prática.\n§ 2º Carga horária é a quantidade total de horas da disciplina e corresponde ao produto da quantidade de créditos por 15 (quinze).\n§ 3º Ementa é a descrição sumária do conteúdo a ser desenvolvido na disciplina.\n§ 4º O código, o nome, a quantidade de créditos e a carga horária de uma disciplina são inalteráveis; os correquisitos, os pré-requisitos e a ementa poderão sê-lo mediante aprovação no departamento ou unidade acadêmica especializada, levando em conta as implicações em todos os cursos aos quais a mesma esteja vinculada como componente de sua estrutura curricular e com posterior comunicação à CDP/PROGRAD para registro.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 46",
+      "endereco": "Art. 46, caput",
+      "texto": "A caracterização de uma disciplina contém obrigatoriamente código, nome, co-requisitos, pré-requisitos, quantidade de créditos, carga horária e ementa.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 46, §1º",
+      "texto": "Crédito é uma unidade de mensuração da disciplina e corresponde à quantidade semanal de aulas a serem ministradas durante o período letivo regular, podendo ser de natureza teórica ou prática.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 46, §2º",
+      "texto": "Carga horária é a quantidade total de horas da disciplina e corresponde ao produto da quantidade de créditos por 15 (quinze).",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 46, §3º",
+      "texto": "Ementa é a descrição sumária do conteúdo a ser desenvolvido na disciplina.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 46, §4º",
+      "texto": "O código, o nome, a quantidade de créditos e a carga horária de uma disciplina são inalteráveis; os correquisitos, os pré-requisitos e a ementa poderão sê-lo mediante aprovação no departamento ou unidade acadêmica especializada, levando em conta as implicações em todos os cursos aos quais a mesma esteja vinculada como componente de sua estrutura curricular e com posterior comunicação à CDP/PROGRAD para registro.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-46",
+  "anterior": 45,
+  "proximo": 47
+}

@@ -1,0 +1,968 @@
+{
+  "id": "2009",
+  "nome": "Regulamento dos Cursos Regulares de Graduação da UFRN",
+  "resolucao": "227/2009-CONSEPE",
+  "data": "2009-12-03",
+  "situacao": "Revogada",
+  "vigencia": "de 2010.1 até 2013.2",
+  "revogada_por": "Resolução nº 171/2013-CONSEPE",
+  "total_artigos": 346,
+  "pdf": "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao_2013.pdf",
+  "sha256_pdf": "5db2054e8ed30443f4a0a310f9190d7517c913601c4327a5aa67c5f4daa5f9bd",
+  "links": {
+    "indice": "2009/index.json",
+    "artigos": "2009/artigos.json",
+    "artigo": "2009/artigos/{numero}.json",
+    "anexos": "2009/anexos.json"
+  },
+  "estrutura": [
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO I - DAS DISPOSIÇÕES PRELIMINARES",
+      "artigos": [
+        1
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO II - DA EXECUÇÃO, REGISTRO E CONTROLE ACADÊMICOS",
+      "artigos": [
+        2,
+        3
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+      "artigos": [
+        4,
+        5
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO I - DAS UNIDADES DE VINCULAÇÃO E DA SEDE",
+      "artigos": [
+        6,
+        7
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO II - DA CRIAÇÃO",
+      "artigos": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO III - DA ESTRUTURA CURRICULAR",
+      "artigos": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO IV - DA MODALIDADE",
+      "artigos": [
+        18
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO V - DA HABILITAÇÃO E DA ÊNFASE",
+      "artigos": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO VI - DA INTEGRALIZAÇÃO CURRICULAR",
+      "artigos": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO VII - DO TURNO DE FUNCIONAMENTO",
+      "artigos": [
+        27
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO VIII - DO PROJETO PEDAGÓGICO",
+      "artigos": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO IV - DOS PERÍODOS LETIVOS",
+      "artigos": [
+        31,
+        32
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO V - DA OFERTA DE VAGAS",
+      "artigos": [
+        33,
+        34
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+      "artigos": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO I - DAS DISCIPLINAS",
+      "artigos": [
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO II - DOS MÓDULOS",
+      "artigos": [
+        48
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO III - DOS BLOCOS",
+      "artigos": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+      "artigos": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO I - DAS ATIVIDADES ACADÊMICAS INDIVIDUAIS",
+      "artigos": [
+        61
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO II - DAS ATIVIDADES DE ORIENTAÇÃO INDIVIDUAL",
+      "artigos": [
+        62
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO III - DAS ATIVIDADES ESPECIAIS COLETIVAS",
+      "artigos": [
+        63,
+        64
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO IV - DO ESTÁGIO",
+      "artigos": [
+        65,
+        66
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO I - DAS CONDIÇÕES DE REALIZAÇÃO DO ESTÁGIO",
+      "artigos": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO II - DAS MODALIDADES DE ESTÁGIO",
+      "artigos": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO V - DO TRABALHO DE CONCLUSÃO DE CURSO",
+      "artigos": [
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO VI - DAS ATIVIDADES COMPLEMENTARES",
+      "artigos": [
+        86,
+        87,
+        88
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO VII - DAS ATIVIDADES INTEGRADORAS DE FORMAÇÃO",
+      "artigos": [
+        89
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO VII - DO HORÁRIO DE AULAS",
+      "artigos": [
+        90
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+      "artigos": []
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS",
+      "artigos": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO II - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM OUTROS COMPONENTES CURRICULARES",
+      "artigos": [
+        110,
+        111
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO IX - DAS FORMAS DE MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO",
+      "artigos": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO X - DA ORIENTAÇÃO ACADÊMICA",
+      "artigos": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO XI - DO FUNCIONAMENTO, PARALISAÇÃO E EXTINÇÃO DE CURSO DE GRADUAÇÃO",
+      "artigos": [
+        126
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+      "artigos": [
+        127
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+      "artigos": [
+        128,
+        129
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO I - DO VESTIBULAR",
+      "artigos": [
+        130
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO II - DA TRANSFERÊNCIA COMPULSÓRIA",
+      "artigos": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO III - DA TRANSFERÊNCIA VOLUNTÁRIA",
+      "artigos": [
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO IV - DO REINGRESSO DE SEGUNDO CICLO",
+      "artigos": [
+        145,
+        146,
+        147,
+        148,
+        149
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO V - DO REINGRESSO DE GRADUADO",
+      "artigos": [
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO VI - DA REMOÇÃO",
+      "artigos": [
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO VII - DA REOPÇÃO",
+      "artigos": [
+        166,
+        167,
+        168,
+        169,
+        170
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO VIII - DA REINTEGRAÇÃO",
+      "artigos": [
+        171
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO IX - DAS FORMAS REGULARES DE INGRESSO DEFINIDAS POR MEIO DE CONVÊNIOS OU DETERMINADAS POR LEI",
+      "artigos": [
+        172,
+        173
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO II - DAS FORMAS ESPECIAIS DE INGRESSO",
+      "artigos": [
+        174,
+        175
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO I - DO ALUNO ESPECIAL",
+      "artigos": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO II - DO ALUNO EM MOBILIDADE NACIONAL OU INTERNACIONAL",
+      "artigos": [
+        185
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO III - DAS FORMAS ESPECIAIS DE INGRESSO DETERMINADAS POR NORMAS FEDERAIS",
+      "artigos": [
+        186
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO XIII - DO CADASTRAMENTO DE ALUNO",
+      "artigos": [
+        187,
+        188,
+        189,
+        190
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO XIV - DO PROGRAMA",
+      "artigos": [
+        191,
+        192
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+      "artigos": []
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO I - DA MATRÍCULA",
+      "artigos": [
+        193
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+      "artigos": []
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO I - DA SOLICITAÇÃO DE VAGAS",
+      "artigos": [
+        194
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO II - DA CONCESSÃO DAS VAGAS",
+      "artigos": [
+        195,
+        196
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO III - DO CADASTRAMENTO DE TURMAS",
+      "artigos": [
+        197,
+        198,
+        199
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO IV - DOS PROCEDIMENTOS DE MATRÍCULA",
+      "artigos": [
+        200
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO V - DA OBRIGATORIEDADE DE MATRÍCULA",
+      "artigos": [
+        201,
+        202
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO VI - DO PREENCHIMENTO DE VAGAS NAS TURMAS",
+      "artigos": [
+        203
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO VII - DO AJUSTE DE TURMAS",
+      "artigos": [
+        204,
+        205,
+        206
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO VIII - DO PROCESSAMENTO",
+      "artigos": [
+        207,
+        208
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO IX - DA REMATRÍCULA",
+      "artigos": [
+        209,
+        210
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO X - DA EXCLUSÃO DE TURMAS APÓS O PROCESSAMENTO DA MATRÍCULA E REMATRÍCULA",
+      "artigos": [
+        211
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO XI - DA CONSOLIDAÇÃO DE TURMAS",
+      "artigos": [
+        212,
+        213
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO II - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM MÓDULOS E BLOCOS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+      "artigos": [
+        214
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO III - DA MATRÍCULA E DA CONSOLIDAÇÃO DOS RESULTADOS NAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+      "artigos": [
+        215,
+        216,
+        217,
+        218
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+      "artigos": []
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO I - DO REGIME DE EXERCÍCIOS DOMICILIARES",
+      "artigos": [
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO II - DO APROVEITAMENTO DE ESTUDOS",
+      "artigos": [
+        226,
+        227,
+        228,
+        229,
+        230
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO I - DO PERFIL INICIAL",
+      "artigos": [
+        231
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO III - DA DISPENSA DE COMPONENTES CURRICULARES",
+      "artigos": [
+        232,
+        233,
+        234,
+        235
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO IV - DA VALIDAÇÃO DE ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+      "artigos": [
+        236,
+        237,
+        238
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO V - DA OFERTA DE COMPONENTES CURRICULARES EM PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS",
+      "artigos": [
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO VI - DA REALIZAÇÃO DE ATIVIDADES ACADÊMICAS ESPECÍFICAS EM PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS",
+      "artigos": [
+        250
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO VII - DO ENSINO INDIVIDUAL EM COMPONENTES CURRICULARES",
+      "artigos": [
+        251,
+        252,
+        253,
+        254,
+        255
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO VIII - DO CANCELAMENTO DE MATRÍCULA",
+      "artigos": [
+        256
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO IX - DO TRANCAMENTO DE MATRÍCULA",
+      "artigos": [
+        257,
+        258,
+        259,
+        260
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO X - DO TRANCAMENTO DE PROGRAMA",
+      "artigos": [
+        261,
+        262,
+        263,
+        264
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO XI - DA PERMUTA DE TURNO",
+      "artigos": [
+        265,
+        266,
+        267,
+        268
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO XII - DA MUDANÇA DE HABILITAÇÃO, MODALIDADE OU ÊNFASE",
+      "artigos": [
+        269,
+        270,
+        271,
+        272,
+        273,
+        274
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO XIII - DA MUDANÇA DE ESTRUTURA CURRICULAR",
+      "artigos": [
+        275,
+        276,
+        277
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO XIV - DA RETIFICAÇÃO DE REGISTROS",
+      "artigos": [
+        278
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO XV - DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM OUTRA INSTITUIÇÃO DE ENSINO SUPERIOR",
+      "artigos": [
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO XVI - DA MOBILIDADE INTERNA",
+      "artigos": [
+        286
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO I - DA MOBILIDADE INTERNA COMPULSÓRIA",
+      "artigos": [
+        287,
+        288,
+        289
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO II - DA MOBILIDADE INTERNA VOLUNTÁRIA",
+      "artigos": [
+        290,
+        291,
+        292,
+        293
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO XVI - DA DESVINCULAÇÃO",
+      "artigos": [
+        294
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO I - DA CONCLUSÃO DE CURSO",
+      "artigos": [
+        295,
+        296
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO I - DA COLAÇÃO DE GRAU",
+      "artigos": [
+        297,
+        298,
+        299,
+        300,
+        301
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO I - DAS SESSÕES COLETIVAS DE COLAÇÃO DE GRAU",
+      "artigos": [
+        302,
+        303,
+        304
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO II - DAS SESSÕES INDIVIDUAIS DE COLAÇÃO DE GRAU",
+      "artigos": [
+        305,
+        306
+      ]
+    },
+    {
+      "nivel": "subsecao",
+      "nome": "SUBSEÇÃO III - DA MEDALHA DE MÉRITO ESTUDANTIL",
+      "artigos": [
+        307
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO II - DA APOSTILA DE HABILITAÇÃO",
+      "artigos": [
+        308
+      ]
+    },
+    {
+      "nivel": "secao",
+      "nome": "SEÇÃO III - DA CERTIFICAÇÃO DE ÊNFASE",
+      "artigos": [
+        309
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO II - DO CANCELAMENTO DE PROGRAMA",
+      "artigos": [
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO XVII - DOS DOCUMENTOS OFICIAIS",
+      "artigos": [
+        320
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO I - DOS DOCUMENTOS EXPEDIDOS",
+      "artigos": [
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328
+      ]
+    },
+    {
+      "nivel": "capitulo",
+      "nome": "CAPÍTULO II - DOS DOCUMENTOS DE REGISTRO",
+      "artigos": [
+        329,
+        330,
+        331,
+        332,
+        333
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO XVIII - DA GUARDA DE DOCUMENTOS",
+      "artigos": [
+        334,
+        335,
+        336,
+        337,
+        338
+      ]
+    },
+    {
+      "nivel": "titulo",
+      "nome": "TÍTULO XIX - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS",
+      "artigos": [
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346
+      ]
+    }
+  ]
+}

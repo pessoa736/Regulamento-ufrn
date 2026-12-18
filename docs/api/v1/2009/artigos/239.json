@@ -1,0 +1,31 @@
+{
+  "numero": 239,
+  "rotulo": "Art. 239",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO V - DA OFERTA DE COMPONENTES CURRICULARES EM PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS"
+  },
+  "texto": "Art. 239. A oferta de componentes curriculares durante o período letivo especial de férias, restrita a alunos de cursos regulares da UFRN, obedecerá a procedimentos de solicitação e concessão de vagas, cadastramento de turmas, processamento das matrículas e preenchimento de vagas similares no que couber aos adotados nos períodos letivos regulares, respeitando-se os prazos específicos fixados no Calendário Universitário.\nParágafo único. Não haverá rematrícula em turmas de férias.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 239",
+      "endereco": "Art. 239, caput",
+      "texto": "A oferta de componentes curriculares durante o período letivo especial de férias, restrita a alunos de cursos regulares da UFRN, obedecerá a procedimentos de solicitação e concessão de vagas, cadastramento de turmas, processamento das matrículas e preenchimento de vagas similares no que couber aos adotados nos períodos letivos regulares, respeitando-se os prazos específicos fixados no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágafo único",
+      "endereco": "Art. 239, parágafo único",
+      "texto": "Não haverá rematrícula em turmas de férias.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-239",
+  "anterior": 238,
+  "proximo": 240
+}

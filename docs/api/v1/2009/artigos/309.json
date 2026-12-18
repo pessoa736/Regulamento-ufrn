@@ -1,0 +1,31 @@
+{
+  "numero": 309,
+  "rotulo": "Art. 309",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO I - DA CONCLUSÃO DE CURSO",
+    "secao": "SEÇÃO III - DA CERTIFICAÇÃO DE ÊNFASE"
+  },
+  "texto": "Art. 309. Certificação de ênfase é o ato de registro de conclusão de ênfase pelo aluno que, após colação de grau em uma modalidade de um curso, tenha se vinculado, por um novo programa, a outra ênfase associada à mesma modalidade e tenha integralizado essa ênfase.\nParágrafo único. A comprovação da integralização da ênfase se dará pela emissão de certificado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 309",
+      "endereco": "Art. 309, caput",
+      "texto": "Certificação de ênfase é o ato de registro de conclusão de ênfase pelo aluno que, após colação de grau em uma modalidade de um curso, tenha se vinculado, por um novo programa, a outra ênfase associada à mesma modalidade e tenha integralizado essa ênfase.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 309, parágrafo único",
+      "texto": "A comprovação da integralização da ênfase se dará pela emissão de certificado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-309",
+  "anterior": 308,
+  "proximo": 310
+}

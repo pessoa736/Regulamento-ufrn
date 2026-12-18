@@ -1,0 +1,37 @@
+{
+  "numero": 141,
+  "rotulo": "Art. 141",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - 10.2. DO REINGRESSO DE SEGUNDO CICLO"
+  },
+  "texto": "Art. 141. Somente pode concorrer à seleção de que trata o artigo 140 o candidato que, no período determinado, apresentar requerimento instruído com:\nI – diploma ou certificado de conclusão do curso e da ênfase, quando for o caso, ou histórico escolar que comprove que é provável concluinte do curso e da ênfase no período; e\nII – comprovante de pagamento da taxa de inscrição, quando for o caso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 141",
+      "endereco": "Art. 141, caput",
+      "texto": "Somente pode concorrer à seleção de que trata o artigo 140 o candidato que, no período determinado, apresentar requerimento instruído com:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 141, I",
+      "texto": "diploma ou certificado de conclusão do curso e da ênfase, quando for o caso, ou histórico escolar que comprove que é provável concluinte do curso e da ênfase no período; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 141, II",
+      "texto": "comprovante de pagamento da taxa de inscrição, quando for o caso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-141",
+  "anterior": 140,
+  "proximo": 142
+}

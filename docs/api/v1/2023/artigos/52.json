@@ -1,0 +1,37 @@
+{
+  "numero": 52,
+  "rotulo": "Art. 52",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO I - DAS DISCIPLINAS"
+  },
+  "texto": "Art. 52. A criação de uma disciplina deverá ser solicitada pelo colegiado de curso a um departamento ou unidade acadêmica especializada.\n§ 1º É facultada ao departamento ou unidade acadêmica especializada a proposição de criação de disciplina, independentemente de solicitação de um colegiado de curso.\n§ 2º Na situação descrita no § 1º deste artigo, a sua incorporação à estrutura curricular de um curso é condicionada à aprovação pelo respectivo colegiado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 52",
+      "endereco": "Art. 52, caput",
+      "texto": "A criação de uma disciplina deverá ser solicitada pelo colegiado de curso a um departamento ou unidade acadêmica especializada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 52, §1º",
+      "texto": "É facultada ao departamento ou unidade acadêmica especializada a proposição de criação de disciplina, independentemente de solicitação de um colegiado de curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 52, §2º",
+      "texto": "Na situação descrita no § 1º deste artigo, a sua incorporação à estrutura curricular de um curso é condicionada à aprovação pelo respectivo colegiado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-52",
+  "anterior": 51,
+  "proximo": 53
+}

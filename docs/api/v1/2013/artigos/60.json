@@ -1,0 +1,45 @@
+{
+  "numero": 60,
+  "rotulo": "Art. 60",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção I - 4.4.1. DAS ATIVIDADES AUTÔNOMAS"
+  },
+  "texto": "Art. 60. As atividades autônomas são as atividades acadêmicas que o estudante desempenha a partir de seu interesse individual e que o projeto pedagógico ou o colegiado do curso avaliem que contribuem para a formação e que podem ser incluídas no processo de integralização curricular.\n§ 1º As atividades autônomas incluem cursos, participações em eventos e produção científica ou artística, além de outras atividades que se enquadrem nas condições previstas no caput deste artigo.\n§ 2º Também podem ser cadastradas como atividades autônomas aquelas nas quais, apesar de haver a participação ou orientação de professores, o esforço docente já é computado por outros meios no sistema de registro e controle.\n§ 3º As atividades autônomas não possuem carga horária docente associada e não permitem a previsão de aulas nem a formação de turmas na sua execução.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 60",
+      "endereco": "Art. 60, caput",
+      "texto": "As atividades autônomas são as atividades acadêmicas que o estudante desempenha a partir de seu interesse individual e que o projeto pedagógico ou o colegiado do curso avaliem que contribuem para a formação e que podem ser incluídas no processo de integralização curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 60, §1º",
+      "texto": "As atividades autônomas incluem cursos, participações em eventos e produção científica ou artística, além de outras atividades que se enquadrem nas condições previstas no caput deste artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 60, §2º",
+      "texto": "Também podem ser cadastradas como atividades autônomas aquelas nas quais, apesar de haver a participação ou orientação de professores, o esforço docente já é computado por outros meios no sistema de registro e controle.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 60, §3º",
+      "texto": "As atividades autônomas não possuem carga horária docente associada e não permitem a previsão de aulas nem a formação de turmas na sua execução.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-60",
+  "anterior": 59,
+  "proximo": 61
+}

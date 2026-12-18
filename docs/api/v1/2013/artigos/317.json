@@ -1,0 +1,37 @@
+{
+  "numero": 317,
+  "rotulo": "Art. 317",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XV - 15.15. DO REGIME DE OBSERVAÇÃO DO DESEMPENHO ACADÊMICO"
+  },
+  "texto": "Art. 317. No que diz respeito à preferência no preenchimento das vagas a que se refere o § 3º do artigo 227 deste Regulamento, o IEA dos estudantes em regime de observação do desempenho acadêmico é levado em conta acrescido de um bônus de 20% (vinte por cento) nos componentes curriculares obrigatórios nos quais o estudante esteja em recuperação (incluído no grupo de prioridade III) e que tenham sido indicados como prioritários para serem cursados no período letivo em questão.\n§ 1º A indicação dos eventuais componentes curriculares prioritários é feita no momento do deferimento das solicitações de matrícula pelo orientador acadêmico ou, na falta dele, pelo coordenador do curso.\n§ 2º O número de componentes curriculares prioritários tem limite máximo de 4 (quatro).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 317",
+      "endereco": "Art. 317, caput",
+      "texto": "No que diz respeito à preferência no preenchimento das vagas a que se refere o § 3º do artigo 227 deste Regulamento, o IEA dos estudantes em regime de observação do desempenho acadêmico é levado em conta acrescido de um bônus de 20% (vinte por cento) nos componentes curriculares obrigatórios nos quais o estudante esteja em recuperação (incluído no grupo de prioridade III) e que tenham sido indicados como prioritários para serem cursados no período letivo em questão.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 317, §1º",
+      "texto": "A indicação dos eventuais componentes curriculares prioritários é feita no momento do deferimento das solicitações de matrícula pelo orientador acadêmico ou, na falta dele, pelo coordenador do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 317, §2º",
+      "texto": "O número de componentes curriculares prioritários tem limite máximo de 4 (quatro).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-317",
+  "anterior": 316,
+  "proximo": 318
+}

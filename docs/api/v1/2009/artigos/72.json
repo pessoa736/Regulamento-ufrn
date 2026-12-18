@@ -1,0 +1,25 @@
+{
+  "numero": 72,
+  "rotulo": "Art. 72",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO IV - DO ESTÁGIO",
+    "subsecao": "SUBSEÇÃO I - DAS CONDIÇÕES DE REALIZAÇÃO DO ESTÁGIO"
+  },
+  "texto": "Art. 72. Em nenhuma hipótese pode ser cobrada ao estagiário qualquer taxa adicional referente às providências administrativas para a obtenção e realização do estágio curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 72",
+      "endereco": "Art. 72, caput",
+      "texto": "Em nenhuma hipótese pode ser cobrada ao estagiário qualquer taxa adicional referente às providências administrativas para a obtenção e realização do estágio curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-72",
+  "anterior": 71,
+  "proximo": 73
+}

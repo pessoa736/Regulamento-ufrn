@@ -1,0 +1,24 @@
+{
+  "numero": 180,
+  "rotulo": "Art. 180",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO II - DAS FORMAS ESPECIAIS DE INGRESSO",
+    "secao": "SEÇÃO I - DO ALUNO ESPECIAL"
+  },
+  "texto": "Art. 180. Após o deferimento da solicitação encaminhada ao DAE/PROGRAD, a matrícula em componentes curriculares será efetivada, obedecendo aos prazos estabelecidos pelo Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 180",
+      "endereco": "Art. 180, caput",
+      "texto": "Após o deferimento da solicitação encaminhada ao DAE/PROGRAD, a matrícula em componentes curriculares será efetivada, obedecendo aos prazos estabelecidos pelo Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-180",
+  "anterior": 179,
+  "proximo": 181
+}

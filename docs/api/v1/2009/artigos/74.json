@@ -1,0 +1,25 @@
+{
+  "numero": 74,
+  "rotulo": "Art. 74",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO IV - DO ESTÁGIO",
+    "subsecao": "SUBSEÇÃO II - DAS MODALIDADES DE ESTÁGIO"
+  },
+  "texto": "Art. 74. O estágio curricular obrigatório é aquele definido com tal no projeto pedagógico do curso, constituindo-se componente curricular indispensável para integralização curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 74",
+      "endereco": "Art. 74, caput",
+      "texto": "O estágio curricular obrigatório é aquele definido com tal no projeto pedagógico do curso, constituindo-se componente curricular indispensável para integralização curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-74",
+  "anterior": 73,
+  "proximo": 75
+}

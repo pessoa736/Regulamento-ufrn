@@ -1,0 +1,22 @@
+{
+  "numero": 341,
+  "rotulo": "Art. 341",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XIX - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 341. Este regulamento deverá ser revisado, após dois anos de vigência, por comissão designada pelo Magnífico Reitor, e as possíveis modificações encaminhadas ao CONSEPE, para apreciação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 341",
+      "endereco": "Art. 341, caput",
+      "texto": "Este regulamento deverá ser revisado, após dois anos de vigência, por comissão designada pelo Magnífico Reitor, e as possíveis modificações encaminhadas ao CONSEPE, para apreciação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-341",
+  "anterior": 340,
+  "proximo": 342
+}

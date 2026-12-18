@@ -1,0 +1,30 @@
+{
+  "numero": 293,
+  "rotulo": "Art. 293",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - DO CANCELAMENTO DE CURSO"
+  },
+  "texto": "Art. 293. Cancelamento de curso é a desvinculação do estudante do seu curso de graduação sem que tenha cumprido as exigências para integralização curricular, conforme art. 39.\nParágrafo único. O cancelamento de curso acarreta o cancelamento da matrícula em todos os componentes curriculares nos quais o estudante esteja matriculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 293",
+      "endereco": "Art. 293, caput",
+      "texto": "Cancelamento de curso é a desvinculação do estudante do seu curso de graduação sem que tenha cumprido as exigências para integralização curricular, conforme art. 39.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 293, parágrafo único",
+      "texto": "O cancelamento de curso acarreta o cancelamento da matrícula em todos os componentes curriculares nos quais o estudante esteja matriculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-293",
+  "anterior": 292,
+  "proximo": 294
+}

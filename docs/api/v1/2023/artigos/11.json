@@ -1,0 +1,51 @@
+{
+  "numero": 11,
+  "rotulo": "Art. 11",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - DA MATRIZ CURRICULAR"
+  },
+  "texto": "Art. 11. Matriz curricular é o registro do conjunto de elementos que compõem um curso de graduação.\n§1º As matrizes curriculares deverão conter nome, campus de oferta, turno de funcionamento, e opcionalmente ênfase ou habilitação.\n§2º Cada matriz curricular pode conter mais de uma habilitação ou ênfase.\n§3º É vedada a criação de ênfases em cursos que possuam habilitações ativas e a criação de habilitações em cursos que possuem ênfases ativas.\n§4º A matriz curricular do curso é constituída por uma ou mais estruturas curriculares, de acordo com os art. 27 a 34.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 11",
+      "endereco": "Art. 11, caput",
+      "texto": "Matriz curricular é o registro do conjunto de elementos que compõem um curso de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 11, §1º",
+      "texto": "As matrizes curriculares deverão conter nome, campus de oferta, turno de funcionamento, e opcionalmente ênfase ou habilitação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 11, §2º",
+      "texto": "Cada matriz curricular pode conter mais de uma habilitação ou ênfase.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 11, §3º",
+      "texto": "É vedada a criação de ênfases em cursos que possuam habilitações ativas e a criação de habilitações em cursos que possuem ênfases ativas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 11, §4º",
+      "texto": "A matriz curricular do curso é constituída por uma ou mais estruturas curriculares, de acordo com os art. 27 a 34.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-11",
+  "anterior": 10,
+  "proximo": 12
+}

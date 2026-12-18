@@ -1,0 +1,39 @@
+{
+  "numero": 303,
+  "rotulo": "Art. 303",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO I - DA CONCLUSÃO DE CURSO",
+    "secao": "SEÇÃO I - DA COLAÇÃO DE GRAU",
+    "subsecao": "SUBSEÇÃO I - DAS SESSÕES COLETIVAS DE COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 303. As sessões coletivas de colação de grau serão organizadas pela Direção do Centro ou da Unidade Acadêmica Especializada, em articulação com os Coordenadores de Curso e formandos, observadas as normas estabelecidas sobre a matéria.\n§ 1º As datas das sessões coletivas de colação de grau devem ser encaminhadas pelo diretor de Centro ou da Unidade Acadêmica Especializada à PROGRAD/DAE, em data prevista no Calendário Universitário.\n§ 2º Cada curso terá uma única sessão coletiva de colação de grau por período letivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 303",
+      "endereco": "Art. 303, caput",
+      "texto": "As sessões coletivas de colação de grau serão organizadas pela Direção do Centro ou da Unidade Acadêmica Especializada, em articulação com os Coordenadores de Curso e formandos, observadas as normas estabelecidas sobre a matéria.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 303, §1º",
+      "texto": "As datas das sessões coletivas de colação de grau devem ser encaminhadas pelo diretor de Centro ou da Unidade Acadêmica Especializada à PROGRAD/DAE, em data prevista no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 303, §2º",
+      "texto": "Cada curso terá uma única sessão coletiva de colação de grau por período letivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-303",
+  "anterior": 302,
+  "proximo": 304
+}

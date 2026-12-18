@@ -1,0 +1,38 @@
+{
+  "numero": 84,
+  "rotulo": "Art. 84",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção VI - Das atividades integradoras de formação"
+  },
+  "texto": "Art. 84. A atividade integradora de formação é um tipo de atividade acadêmica que pode assumir o formato de componentes curriculares obrigatórios, optativos ou complementares.\n§1º A atividade integradora de formação pode ser de natureza extensionista.\n§2º A atividade integradora de formação não pode ter a natureza de estágio ou trabalho de conclusão de curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 84",
+      "endereco": "Art. 84, caput",
+      "texto": "A atividade integradora de formação é um tipo de atividade acadêmica que pode assumir o formato de componentes curriculares obrigatórios, optativos ou complementares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 84, §1º",
+      "texto": "A atividade integradora de formação pode ser de natureza extensionista.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 84, §2º",
+      "texto": "A atividade integradora de formação não pode ter a natureza de estágio ou trabalho de conclusão de curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-84",
+  "anterior": 83,
+  "proximo": 85
+}

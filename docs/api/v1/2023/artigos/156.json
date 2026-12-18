@@ -1,0 +1,29 @@
+{
+  "numero": 156,
+  "rotulo": "Art. 156",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IX - DA OFERTA DE VAGAS"
+  },
+  "texto": "Art. 156. As vagas ofertadas por meio de convênio devem ser aprovadas pelos colegiados de curso e a proposta encaminhada à PROGRAD para análise e encaminhamento ao CONSEPE.\nParágrafo único. A proposta de oferta de vagas será submetida ao CONSEPE de acordo com a demanda estabelecida no convênio para o respectivo processo seletivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 156",
+      "endereco": "Art. 156, caput",
+      "texto": "As vagas ofertadas por meio de convênio devem ser aprovadas pelos colegiados de curso e a proposta encaminhada à PROGRAD para análise e encaminhamento ao CONSEPE.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 156, parágrafo único",
+      "texto": "A proposta de oferta de vagas será submetida ao CONSEPE de acordo com a demanda estabelecida no convênio para o respectivo processo seletivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/09-oferta-de-vagas.md#art-156",
+  "anterior": 155,
+  "proximo": 157
+}

@@ -1,0 +1,38 @@
+{
+  "numero": 257,
+  "rotulo": "Art. 257",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO IX - DO TRANCAMENTO DE MATRÍCULA"
+  },
+  "texto": "Art. 257. Trancamento de matrícula em disciplina significa a desvinculação voluntária do aluno da turma referente à disciplina em que se encontra matriculado.\n§ 1º O trancamento de matrícula em disciplina não será concedido se solicitado depois de decorrido 1/3 (um terço) do período letivo, de acordo com data estabelecida no Calendário Universitário.\n§ 2º Não será permitido trancamento de matrícula em uma mesma disciplina por mais de 01 (uma) vez, em períodos letivos consecutivos ou não.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 257",
+      "endereco": "Art. 257, caput",
+      "texto": "Trancamento de matrícula em disciplina significa a desvinculação voluntária do aluno da turma referente à disciplina em que se encontra matriculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 257, §1º",
+      "texto": "O trancamento de matrícula em disciplina não será concedido se solicitado depois de decorrido 1/3 (um terço) do período letivo, de acordo com data estabelecida no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 257, §2º",
+      "texto": "Não será permitido trancamento de matrícula em uma mesma disciplina por mais de 01 (uma) vez, em períodos letivos consecutivos ou não.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-257",
+  "anterior": 256,
+  "proximo": 258
+}

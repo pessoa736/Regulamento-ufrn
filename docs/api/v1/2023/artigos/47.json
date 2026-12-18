@@ -1,0 +1,71 @@
+{
+  "numero": 47,
+  "rotulo": "Art. 47",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 47. Para os componentes curriculares em que há formação de turmas, cada turma deve ser detalhada por um plano de ensino que contenha:\nI - os itens definidos nos art. 42 e 46;\nII - metodologia;\nIII - recursos didático-pedagógicos;\nIV - procedimentos de avaliação da aprendizagem;\nV - referências; e\nVI - cronograma das aulas e avaliações.\nParágrafo único. O plano de ensino da turma deve prever acessibilidade metodológica no processo de ensino-aprendizagem, inclusive, de avaliação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 47",
+      "endereco": "Art. 47, caput",
+      "texto": "Para os componentes curriculares em que há formação de turmas, cada turma deve ser detalhada por um plano de ensino que contenha:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 47, I",
+      "texto": "os itens definidos nos art. 42 e 46;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 47, II",
+      "texto": "metodologia;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 47, III",
+      "texto": "recursos didático-pedagógicos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 47, IV",
+      "texto": "procedimentos de avaliação da aprendizagem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 47, V",
+      "texto": "referências; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 47, VI",
+      "texto": "cronograma das aulas e avaliações.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 47, parágrafo único",
+      "texto": "O plano de ensino da turma deve prever acessibilidade metodológica no processo de ensino-aprendizagem, inclusive, de avaliação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-47",
+  "anterior": 46,
+  "proximo": 48
+}

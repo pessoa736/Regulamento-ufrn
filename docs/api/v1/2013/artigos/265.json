@@ -1,0 +1,44 @@
+{
+  "numero": 265,
+  "rotulo": "Art. 265",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - 15.1. DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 265. Para atender às especificidades do regime de exercícios domiciliares, os professores elaboram um programa especial de estudos a ser cumprido pelo estudante, compatível com sua situação.\n§ 1º O programa especial de estudos de que trata o caput deste artigo abrange a programação do componente curricular durante o período do regime de exercícios domiciliares.\n§ 2º O prazo máximo para elaboração do programa especial de estudos é de 5 (cinco) dias úteis após a notificação.\n§ 3º Em nenhuma hipótese, o programa especial de estudos elimina as avaliações para verificação do rendimento acadêmico.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 265",
+      "endereco": "Art. 265, caput",
+      "texto": "Para atender às especificidades do regime de exercícios domiciliares, os professores elaboram um programa especial de estudos a ser cumprido pelo estudante, compatível com sua situação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 265, §1º",
+      "texto": "O programa especial de estudos de que trata o caput deste artigo abrange a programação do componente curricular durante o período do regime de exercícios domiciliares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 265, §2º",
+      "texto": "O prazo máximo para elaboração do programa especial de estudos é de 5 (cinco) dias úteis após a notificação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 265, §3º",
+      "texto": "Em nenhuma hipótese, o programa especial de estudos elimina as avaliações para verificação do rendimento acadêmico.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-265",
+  "anterior": 264,
+  "proximo": 266
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 253,
+  "rotulo": "Art. 253",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - 14.14. DA COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 253. O estudante de turma de período letivo anterior pode participar da sessão coletiva de período posterior, desde que ainda não tenha recebido a outorga do grau e comunique este desejo em tempo hábil.\nParágrafo único. O estudante de turma de período letivo seguinte que recebeu a outorga do grau em solenidade individual antes da realização da sessão coletiva da turma do período letivo anterior pode participar da solenidade como convidado, caso comunique este desejo em tempo hábil.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 253",
+      "endereco": "Art. 253, caput",
+      "texto": "O estudante de turma de período letivo anterior pode participar da sessão coletiva de período posterior, desde que ainda não tenha recebido a outorga do grau e comunique este desejo em tempo hábil.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 253, parágrafo único",
+      "texto": "O estudante de turma de período letivo seguinte que recebeu a outorga do grau em solenidade individual antes da realização da sessão coletiva da turma do período letivo anterior pode participar da solenidade como convidado, caso comunique este desejo em tempo hábil.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-253",
+  "anterior": 252,
+  "proximo": 254
+}

@@ -1,0 +1,93 @@
+{
+  "numero": 273,
+  "rotulo": "Art. 273",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - DO REGIME DE EXERCÍCIOS ESPECÍFICOS"
+  },
+  "texto": "Art. 273. O regime de exercícios específicos como compensação da ausência às aulas presenciais aplica-se:\nI - à estudante gestante, durante 120 (cento e vinte) dias, podendo ser solicitado a partir do 8º (oitavo) mês de gestação ou a partir do nascimento da criança, comprovada a condição por meio de atestado médico ou certidão de nascimento da criança;\nII - ao estudante mãe ou pai, na condição de adotante, durante 120 (cento e vinte) dias, a partir da data da guarda do adotado, comprovada por decisão judicial;\nIII - ao estudante pai, durante 5 (cinco) dias corridos, a partir do nascimento da criança;\nIV - ao estudante com afecção que gera incapacidade física ou psíquica temporária, comprovada por meio de atestado médico, que seja incompatível com a frequência às atividades acadêmicas, porém compatível com o regime de exercícios específicos;\nV - aos participantes de congresso científico, de âmbito regional, nacional e internacional, mediante comprovação; ou\nVI - aos participantes de competições artísticas ou desportivas, de âmbito regional, nacional e internacional, mediante comprovação de registro como participantes oficiais do evento.\n§1º Nas situações especificadas nos incisos I e II pode haver prorrogação do período de regime de exercícios específicos, comprovada a condição que justifique a prorrogação do período.\n§2º Na situação especificada no inciso I, a solicitação pode ser realizada antes do prazo previsto, comprovada a condição por meio de atestado médico.\n§3º Nas situações especificadas nos incisos I e II, o estudante pode retornar às atividades acadêmicas em período inferior, por decisão pessoal e mediante comunicação à coordenação de curso.\n§4º A situação especificada no inciso IV aplica-se ao afastamento superior a 5 (cinco) dias, conforme atestado médico.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 273",
+      "endereco": "Art. 273, caput",
+      "texto": "O regime de exercícios específicos como compensação da ausência às aulas presenciais aplica-se:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 273, I",
+      "texto": "à estudante gestante, durante 120 (cento e vinte) dias, podendo ser solicitado a partir do 8º (oitavo) mês de gestação ou a partir do nascimento da criança, comprovada a condição por meio de atestado médico ou certidão de nascimento da criança;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 273, II",
+      "texto": "ao estudante mãe ou pai, na condição de adotante, durante 120 (cento e vinte) dias, a partir da data da guarda do adotado, comprovada por decisão judicial;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 273, III",
+      "texto": "ao estudante pai, durante 5 (cinco) dias corridos, a partir do nascimento da criança;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 273, IV",
+      "texto": "ao estudante com afecção que gera incapacidade física ou psíquica temporária, comprovada por meio de atestado médico, que seja incompatível com a frequência às atividades acadêmicas, porém compatível com o regime de exercícios específicos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 273, V",
+      "texto": "aos participantes de congresso científico, de âmbito regional, nacional e internacional, mediante comprovação; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 273, VI",
+      "texto": "aos participantes de competições artísticas ou desportivas, de âmbito regional, nacional e internacional, mediante comprovação de registro como participantes oficiais do evento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 273, §1º",
+      "texto": "Nas situações especificadas nos incisos I e II pode haver prorrogação do período de regime de exercícios específicos, comprovada a condição que justifique a prorrogação do período.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 273, §2º",
+      "texto": "Na situação especificada no inciso I, a solicitação pode ser realizada antes do prazo previsto, comprovada a condição por meio de atestado médico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 273, §3º",
+      "texto": "Nas situações especificadas nos incisos I e II, o estudante pode retornar às atividades acadêmicas em período inferior, por decisão pessoal e mediante comunicação à coordenação de curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 273, §4º",
+      "texto": "A situação especificada no inciso IV aplica-se ao afastamento superior a 5 (cinco) dias, conforme atestado médico.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-273",
+  "anterior": 272,
+  "proximo": 274
+}

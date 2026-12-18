@@ -1,0 +1,24 @@
+{
+  "numero": 62,
+  "rotulo": "Art. 62",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios"
+  },
+  "texto": "Art. 62. Estágio é um ato educativo escolar supervisionado, que visa à preparação do estudante para o trabalho profissional, podendo ser realizado exclusivamente no ambiente de trabalho ou conjuntamente sob a forma de aula e de orientação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 62",
+      "endereco": "Art. 62, caput",
+      "texto": "Estágio é um ato educativo escolar supervisionado, que visa à preparação do estudante para o trabalho profissional, podendo ser realizado exclusivamente no ambiente de trabalho ou conjuntamente sob a forma de aula e de orientação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-62",
+  "anterior": 61,
+  "proximo": 63
+}

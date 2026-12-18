@@ -1,0 +1,30 @@
+{
+  "numero": 216,
+  "rotulo": "Art. 216",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO VII - DO PREENCHIMENTO DE VAGAS NAS TURMAS"
+  },
+  "texto": "Art. 216. O período letivo atual do estudante corresponde à soma do perfil inicial com o número de períodos letivos regulares cursados na UFRN no seu vínculo atual.\nParágrafo único. São excluídos do cálculo os períodos letivos em que o curso foi suspenso e aqueles durante os quais o estudante esteve em mobilidade em outra instituição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 216",
+      "endereco": "Art. 216, caput",
+      "texto": "O período letivo atual do estudante corresponde à soma do perfil inicial com o número de períodos letivos regulares cursados na UFRN no seu vínculo atual.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 216, parágrafo único",
+      "texto": "São excluídos do cálculo os períodos letivos em que o curso foi suspenso e aqueles durante os quais o estudante esteve em mobilidade em outra instituição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-216",
+  "anterior": 215,
+  "proximo": 217
+}

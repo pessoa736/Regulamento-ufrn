@@ -1,0 +1,44 @@
+{
+  "numero": 224,
+  "rotulo": "Art. 224",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XII - DO TRANCAMENTO DE MATRÍCULA"
+  },
+  "texto": "Art. 224. Trancamento de matrícula é a desvinculação voluntária do estudante do componente curricular em que se encontra matriculado.\n§1º O prazo para solicitação de trancamento de matrícula em disciplina ou bloco é, no máximo, a data de cumprimento de 1/3 (um terço) de sua carga horária.\n§2º Para as atividades que formam turma, aplica-se o prazo previsto para o trancamento de matrícula de acordo com o §1º, tomando-se como base apenas a carga horária ministrada sob a forma de aulas.\n§3º As atividades que não formam turma não podem ser trancadas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 224",
+      "endereco": "Art. 224, caput",
+      "texto": "Trancamento de matrícula é a desvinculação voluntária do estudante do componente curricular em que se encontra matriculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 224, §1º",
+      "texto": "O prazo para solicitação de trancamento de matrícula em disciplina ou bloco é, no máximo, a data de cumprimento de 1/3 (um terço) de sua carga horária.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 224, §2º",
+      "texto": "Para as atividades que formam turma, aplica-se o prazo previsto para o trancamento de matrícula de acordo com o §1º, tomando-se como base apenas a carga horária ministrada sob a forma de aulas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 224, §3º",
+      "texto": "As atividades que não formam turma não podem ser trancadas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-224",
+  "anterior": 223,
+  "proximo": 225
+}

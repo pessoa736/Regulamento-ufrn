@@ -1,0 +1,31 @@
+{
+  "numero": 229,
+  "rotulo": "Art. 229",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO II - DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 229. Quando se tratar de estudos de graduação realizados na própria UFRN, o aluno requer ao DAE/PROGRAD o aproveitamento automático dos componentes curriculares equivalentes, de acordo com as informações constantes no sistema de registro e controle acadêmico utilizado pela UFRN.\nParágrafo único. Para estudos cujo aproveitamento automático não for efetivado, o aluno pode requerer aproveitamento, instruído com histórico escolar, segundo as normas estabelecidas neste Regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 229",
+      "endereco": "Art. 229, caput",
+      "texto": "Quando se tratar de estudos de graduação realizados na própria UFRN, o aluno requer ao DAE/PROGRAD o aproveitamento automático dos componentes curriculares equivalentes, de acordo com as informações constantes no sistema de registro e controle acadêmico utilizado pela UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 229, parágrafo único",
+      "texto": "Para estudos cujo aproveitamento automático não for efetivado, o aluno pode requerer aproveitamento, instruído com histórico escolar, segundo as normas estabelecidas neste Regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-229",
+  "anterior": 228,
+  "proximo": 230
+}

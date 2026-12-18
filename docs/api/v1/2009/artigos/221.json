@@ -1,0 +1,59 @@
+{
+  "numero": 221,
+  "rotulo": "Art. 221",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO I - DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 221. O regime de exercícios domiciliares será requerido pelo interessado à Coordenação do Curso.\n§ 1º Para os portadores de afecções, o requerimento de que trata o caput deste artigo deverá ser providenciado tão logo seja atestada a afecção, tendo como prazo máximo de apresentação até a metade do período previsto no atestado médico para o afastamento.\n§ 2º Para os participantes de congresso científico e de competições artísticas ou desportivas, de âmbito regional, nacional ou internacional, é necessário formalizar pedido antes do início do evento e, posteriormente, entregar comprovação oficial de participação no mesmo.\n§ 3º A Junta Médica da UFRN deverá ser ouvida nos casos de portadores de afecções.\n§ 4º Compete à Coordenação do Curso apreciar a solicitação do requerente.\n§ 5º Em caso de deferimento, a Coordenação do Curso encaminhará o processo aos Departamentos ou Unidades Acadêmicas Especializadas para que sejam notificados os professores responsáveis pelos componentes curriculares nos quais o aluno encontra-se matriculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 221",
+      "endereco": "Art. 221, caput",
+      "texto": "O regime de exercícios domiciliares será requerido pelo interessado à Coordenação do Curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 221, §1º",
+      "texto": "Para os portadores de afecções, o requerimento de que trata o caput deste artigo deverá ser providenciado tão logo seja atestada a afecção, tendo como prazo máximo de apresentação até a metade do período previsto no atestado médico para o afastamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 221, §2º",
+      "texto": "Para os participantes de congresso científico e de competições artísticas ou desportivas, de âmbito regional, nacional ou internacional, é necessário formalizar pedido antes do início do evento e, posteriormente, entregar comprovação oficial de participação no mesmo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 221, §3º",
+      "texto": "A Junta Médica da UFRN deverá ser ouvida nos casos de portadores de afecções.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 221, §4º",
+      "texto": "Compete à Coordenação do Curso apreciar a solicitação do requerente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 221, §5º",
+      "texto": "Em caso de deferimento, a Coordenação do Curso encaminhará o processo aos Departamentos ou Unidades Acadêmicas Especializadas para que sejam notificados os professores responsáveis pelos componentes curriculares nos quais o aluno encontra-se matriculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-221",
+  "anterior": 220,
+  "proximo": 222
+}

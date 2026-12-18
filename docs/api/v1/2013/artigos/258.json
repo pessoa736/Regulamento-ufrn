@@ -1,0 +1,45 @@
+{
+  "numero": 258,
+  "rotulo": "Art. 258",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - 14.14. DA COLAÇÃO DE GRAU",
+    "secao": "Seção II - 14.14.2. DAS SESSÕES INDIVIDUAIS DE COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 258. As sessões individuais de colação de grau podem ser realizadas fora do período especificado no artigo 255 deste Regulamento, quando devidamente justificadas pelo requerente e deferidas pela PROGRAD, respeitado o prazo mínimo de 3 (três) dias úteis antes ou após a sessão coletiva do curso ao qual o estudante está vinculado.\n§ 1º A PROGRAD define os documentos e procedimentos exigidos para deferimento dos pedidos de colação de grau antecipada sob a forma de sessão individual.\n§ 2º Não há necessidade de justificativa para o pedido de colação de grau individual em data pelo menos 90 (noventa) dias anterior ou em data posterior à data da sessão coletiva do curso ao qual o estudante está vinculado, respeitado o prazo do caput desse artigo.\n§ 3º Quando o número de concluintes é inferior a 5 (cinco), a colação de grau deve ser realizada sob a forma de sessão individual, exceto caso a solenidade seja agrupada com outro curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 258",
+      "endereco": "Art. 258, caput",
+      "texto": "As sessões individuais de colação de grau podem ser realizadas fora do período especificado no artigo 255 deste Regulamento, quando devidamente justificadas pelo requerente e deferidas pela PROGRAD, respeitado o prazo mínimo de 3 (três) dias úteis antes ou após a sessão coletiva do curso ao qual o estudante está vinculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 258, §1º",
+      "texto": "A PROGRAD define os documentos e procedimentos exigidos para deferimento dos pedidos de colação de grau antecipada sob a forma de sessão individual.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 258, §2º",
+      "texto": "Não há necessidade de justificativa para o pedido de colação de grau individual em data pelo menos 90 (noventa) dias anterior ou em data posterior à data da sessão coletiva do curso ao qual o estudante está vinculado, respeitado o prazo do caput desse artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 258, §3º",
+      "texto": "Quando o número de concluintes é inferior a 5 (cinco), a colação de grau deve ser realizada sob a forma de sessão individual, exceto caso a solenidade seja agrupada com outro curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-258",
+  "anterior": 257,
+  "proximo": 259
+}

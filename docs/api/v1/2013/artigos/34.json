@@ -1,0 +1,57 @@
+{
+  "numero": 34,
+  "rotulo": "Art. 34",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 34. A caracterização de um componente curricular contém obrigatoriamente código, nome, unidade de vinculação, carga horária, ementa ou descrição, modalidade de oferta e eventuais pré-requisitos, correquisitos e equivalências.\n§ 1º O código, o nome, a carga horária e a modalidade de oferta são inalteráveis, exceto por necessidade operacional do sistema oficial de registro e controle acadêmico ou para alteração apenas da carga horária docente.\n§ 2º Carga horária é a quantidade total de horas a serem cumpridas pelo estudante para integralização do componente curricular.\n§ 3º Ementa ou descrição é a descrição sumária do conteúdo a ser desenvolvido ou das atividades a serem executadas no componente curricular.\n§ 4ª A modalidade indica se o componente é oferecido de forma presencial ou a distância.\n§ 5º A definição do modelo de codificação e o registro dos componentes curriculares são de competência da PROGRAD.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 34",
+      "endereco": "Art. 34, caput",
+      "texto": "A caracterização de um componente curricular contém obrigatoriamente código, nome, unidade de vinculação, carga horária, ementa ou descrição, modalidade de oferta e eventuais pré-requisitos, correquisitos e equivalências.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 34, §1º",
+      "texto": "O código, o nome, a carga horária e a modalidade de oferta são inalteráveis, exceto por necessidade operacional do sistema oficial de registro e controle acadêmico ou para alteração apenas da carga horária docente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 34, §2º",
+      "texto": "Carga horária é a quantidade total de horas a serem cumpridas pelo estudante para integralização do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 34, §3º",
+      "texto": "Ementa ou descrição é a descrição sumária do conteúdo a ser desenvolvido ou das atividades a serem executadas no componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4ª",
+      "endereco": "Art. 34, §4ª",
+      "texto": "A modalidade indica se o componente é oferecido de forma presencial ou a distância.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 34, §5º",
+      "texto": "A definição do modelo de codificação e o registro dos componentes curriculares são de competência da PROGRAD.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-34",
+  "anterior": 33,
+  "proximo": 35
+}

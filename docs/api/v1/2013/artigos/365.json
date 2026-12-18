@@ -1,0 +1,22 @@
+{
+  "numero": 365,
+  "rotulo": "Art. 365",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVII - 17. DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 365. As situações excepcionais e os casos omissos, não explicitamente previstos neste Regulamento, podem ser tratados pela Câmara de Graduação do CONSEPE.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 365",
+      "endereco": "Art. 365, caput",
+      "texto": "As situações excepcionais e os casos omissos, não explicitamente previstos neste Regulamento, podem ser tratados pela Câmara de Graduação do CONSEPE.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-365",
+  "anterior": 364,
+  "proximo": null
+}

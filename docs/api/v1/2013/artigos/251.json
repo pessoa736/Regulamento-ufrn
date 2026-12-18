@@ -1,0 +1,23 @@
+{
+  "numero": 251,
+  "rotulo": "Art. 251",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - 14.14. DA COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 251. O estudante que já colou grau em um curso não pode fazê-lo pela segunda vez no mesmo curso, ainda que conclua habilitação ou ênfase diversa.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 251",
+      "endereco": "Art. 251, caput",
+      "texto": "O estudante que já colou grau em um curso não pode fazê-lo pela segunda vez no mesmo curso, ainda que conclua habilitação ou ênfase diversa.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-251",
+  "anterior": 250,
+  "proximo": 252
+}

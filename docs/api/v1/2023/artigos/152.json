@@ -1,0 +1,23 @@
+{
+  "numero": 152,
+  "rotulo": "Art. 152",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO VII - DAS OUTRAS FORMAS DE INGRESSO"
+  },
+  "texto": "Art. 152. A UFRN pode estabelecer formas de ingresso mediante a celebração de acordos ou convênios com instituições nacionais ou estrangeiras.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 152",
+      "endereco": "Art. 152, caput",
+      "texto": "A UFRN pode estabelecer formas de ingresso mediante a celebração de acordos ou convênios com instituições nacionais ou estrangeiras.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-152",
+  "anterior": 151,
+  "proximo": 153
+}

@@ -1,0 +1,36 @@
+{
+  "numero": 199,
+  "rotulo": "Art. 199",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIII - 13. DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM MOBILIDADE"
+  },
+  "texto": "Art. 199. É permitido ao estudante de graduação da UFRN cursar componentes curriculares isolados de graduação em outra instituição de ensino superior, nos termos das normas específicas.\n§ 1º Para instituições nacionais, é necessário que a instituição e o curso para o qual os componentes curriculares são oferecidos sejam legalmente reconhecidos.\n§ 2º Para instituições estrangeiras, é obrigatória a celebração prévia de acordo com a UFRN ou que a UFRN tenha aderido a um programa ou a uma rede de universidades que promova a mobilidade e que inclua a instituição estrangeira.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 199",
+      "endereco": "Art. 199, caput",
+      "texto": "É permitido ao estudante de graduação da UFRN cursar componentes curriculares isolados de graduação em outra instituição de ensino superior, nos termos das normas específicas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 199, §1º",
+      "texto": "Para instituições nacionais, é necessário que a instituição e o curso para o qual os componentes curriculares são oferecidos sejam legalmente reconhecidos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 199, §2º",
+      "texto": "Para instituições estrangeiras, é obrigatória a celebração prévia de acordo com a UFRN ou que a UFRN tenha aderido a um programa ou a uma rede de universidades que promova a mobilidade e que inclua a instituição estrangeira.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-199",
+  "anterior": 198,
+  "proximo": 200
+}

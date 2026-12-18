@@ -1,0 +1,37 @@
+{
+  "numero": 138,
+  "rotulo": "Art. 138",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO IV - DO PROCESSO SELETIVO DE REOCUPAÇÃO DE VAGAS RESIDUAIS"
+  },
+  "texto": "Art. 138. O Processo Seletivo de Reocupação de Vagas Residuais é uma forma de ingresso para preenchimento de vagas oriundas de cancelamentos de programas dos estudantes ou de vagas não ocupadas pela forma principal de ingresso no curso, conforme definidas no art. 158.\n§1º Para os cursos com ingresso semestral, o número de vagas residuais será apurado de acordo com os cancelamentos ocorridos e o número de vagas não preenchidas no período letivo anterior ao processo seletivo.\n§2º Para os cursos com ingresso anual, o número de vagas será apurado de acordo com os cancelamentos ocorridos nos dois períodos letivos anteriores ao processo seletivo e o número de vagas não preenchidas no período letivo anterior ao processo seletivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 138",
+      "endereco": "Art. 138, caput",
+      "texto": "O Processo Seletivo de Reocupação de Vagas Residuais é uma forma de ingresso para preenchimento de vagas oriundas de cancelamentos de programas dos estudantes ou de vagas não ocupadas pela forma principal de ingresso no curso, conforme definidas no art. 158.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 138, §1º",
+      "texto": "Para os cursos com ingresso semestral, o número de vagas residuais será apurado de acordo com os cancelamentos ocorridos e o número de vagas não preenchidas no período letivo anterior ao processo seletivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 138, §2º",
+      "texto": "Para os cursos com ingresso anual, o número de vagas será apurado de acordo com os cancelamentos ocorridos nos dois períodos letivos anteriores ao processo seletivo e o número de vagas não preenchidas no período letivo anterior ao processo seletivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/08-formas-de-ingresso.md#art-138",
+  "anterior": 137,
+  "proximo": 139
+}

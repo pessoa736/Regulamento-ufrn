@@ -1,0 +1,23 @@
+{
+  "numero": 18,
+  "rotulo": "Art. 18",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - DA CRIAÇÃO, DA SUSPENSÃO E DA EXTINÇÃO"
+  },
+  "texto": "Art. 18. Compete ao CONSEPE a decisão final sobre a criação do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 18",
+      "endereco": "Art. 18, caput",
+      "texto": "Compete ao CONSEPE a decisão final sobre a criação do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-18",
+  "anterior": 17,
+  "proximo": 19
+}

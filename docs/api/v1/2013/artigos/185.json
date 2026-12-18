@@ -1,0 +1,23 @@
+{
+  "numero": 185,
+  "rotulo": "Art. 185",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 12.2. DO ALUNO ESPECIAL EM MOBILIDADE"
+  },
+  "texto": "Art. 185. O acompanhamento acadêmico e o deferimento das solicitações de matrícula dos alunos especiais em mobilidade são feitos pela coordenação do curso equivalente ou mais aproximado ao seu curso na instituição de origem.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 185",
+      "endereco": "Art. 185, caput",
+      "texto": "O acompanhamento acadêmico e o deferimento das solicitações de matrícula dos alunos especiais em mobilidade são feitos pela coordenação do curso equivalente ou mais aproximado ao seu curso na instituição de origem.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-185",
+  "anterior": 184,
+  "proximo": 186
+}

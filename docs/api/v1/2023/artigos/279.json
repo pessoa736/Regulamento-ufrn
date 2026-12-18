@@ -1,0 +1,23 @@
+{
+  "numero": 279,
+  "rotulo": "Art. 279",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - DO REGIME DE EXERCÍCIOS ESPECÍFICOS"
+  },
+  "texto": "Art. 279. Decorrido o prazo do regime de exercícios específicos, o estudante retorna às suas atividades regulares de aula, caso não tenha se encerrado o período letivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 279",
+      "endereco": "Art. 279, caput",
+      "texto": "Decorrido o prazo do regime de exercícios específicos, o estudante retorna às suas atividades regulares de aula, caso não tenha se encerrado o período letivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-279",
+  "anterior": 278,
+  "proximo": 280
+}

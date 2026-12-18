@@ -1,0 +1,44 @@
+{
+  "numero": 110,
+  "rotulo": "Art. 110",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 110. Ao estudante que não participa de qualquer avaliação é atribuída a nota 0 (zero).\n§ 1º O estudante pode utilizar a avaliação de reposição para substituir a nota correspondente a uma unidade na qual não compareceu a algum instrumento de avaliação.\n§ 2º Em caso de não comparecimento a mais de uma avaliação, a avaliação de reposição substituirá a nota de apenas uma das unidades, permanecendo a nota 0 (zero) atribuída às demais avaliações em outras unidades.\n§ 3º Não há mecanismo de reposição ou de substituição da nota para o estudante que não comparece à avaliação de reposição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 110",
+      "endereco": "Art. 110, caput",
+      "texto": "Ao estudante que não participa de qualquer avaliação é atribuída a nota 0 (zero).",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 110, §1º",
+      "texto": "O estudante pode utilizar a avaliação de reposição para substituir a nota correspondente a uma unidade na qual não compareceu a algum instrumento de avaliação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 110, §2º",
+      "texto": "Em caso de não comparecimento a mais de uma avaliação, a avaliação de reposição substituirá a nota de apenas uma das unidades, permanecendo a nota 0 (zero) atribuída às demais avaliações em outras unidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 110, §3º",
+      "texto": "Não há mecanismo de reposição ou de substituição da nota para o estudante que não comparece à avaliação de reposição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-110",
+  "anterior": 109,
+  "proximo": 111
+}

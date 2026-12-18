@@ -1,0 +1,31 @@
+{
+  "numero": 245,
+  "rotulo": "Art. 245",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO V - DA OFERTA DE COMPONENTES CURRICULARES EM PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS"
+  },
+  "texto": "Art. 245. A quantidade mínima de alunos por turma em um componente curricular oferecido no período letivo especial de férias não deve ser inferior a cinco.\nParágrafo único. A Câmara de Graduação, mediante parecer favorável do Departamento ou Unidade Acadêmica Especializada, poderá permitir a abertura de turmas com número de alunos inferior a cinco.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 245",
+      "endereco": "Art. 245, caput",
+      "texto": "A quantidade mínima de alunos por turma em um componente curricular oferecido no período letivo especial de férias não deve ser inferior a cinco.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 245, parágrafo único",
+      "texto": "A Câmara de Graduação, mediante parecer favorável do Departamento ou Unidade Acadêmica Especializada, poderá permitir a abertura de turmas com número de alunos inferior a cinco.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-245",
+  "anterior": 244,
+  "proximo": 246
+}

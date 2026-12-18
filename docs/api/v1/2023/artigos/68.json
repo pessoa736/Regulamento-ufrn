@@ -1,0 +1,25 @@
+{
+  "numero": 68,
+  "rotulo": "Art. 68",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - Dos estágios",
+    "subsecao": "Subseção I - Do registro do estágio"
+  },
+  "texto": "Art. 68. O estágio obrigatório poderá iniciar antes do início do período letivo, dentro da vigência do semestre no sistema de gestão acadêmica, para permitir o cumprimento da sua carga horária, devendo a consolidação final ser realizada dentro do prazo estabelecido no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 68",
+      "endereco": "Art. 68, caput",
+      "texto": "O estágio obrigatório poderá iniciar antes do início do período letivo, dentro da vigência do semestre no sistema de gestão acadêmica, para permitir o cumprimento da sua carga horária, devendo a consolidação final ser realizada dentro do prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-68",
+  "anterior": 67,
+  "proximo": 69
+}

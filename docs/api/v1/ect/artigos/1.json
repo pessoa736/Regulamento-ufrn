@@ -1,0 +1,36 @@
+{
+  "numero": 1,
+  "rotulo": "Art. 1º",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO I - DA NATUREZA, DAS FINALIDADES E DOS OBJETIVOS"
+  },
+  "texto": "Art. 1º A Escola de Ciências e Tecnologia (ECT), Unidade Acadêmica Especializada, integra a estrutura acadêmica e administrativa da Universidade Federal do Rio Grande do Norte (UFRN), estando definida, nos termos do Art. 9º do Estatuto da UFRN, como unidade de desenvolvimento de ensino, pesquisa e extensão, congregando os Cursos e Programas conexos, nos níveis de Graduação e de Pós-Graduação, sendo disciplinada pelos princípios e normas deste Regimento.\n§ 1º A ECT organiza-se por meio do Conselho da Unidade (CONECT), da Diretoria, dos Colegiados e das Coordenações de Cursos de Graduação e de Programas de Pós-Graduação voltados para as suas áreas específicas de conhecimento.\n§ 2º A manutenção financeira da ECT é de responsabilidade e competência da UFRN, podendo esta Unidade Acadêmica Especializada fazer captação de recursos, de acordo com a legislação em vigor, preservando a dotação orçamentária da Unidade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 1º",
+      "endereco": "Art. 1º, caput",
+      "texto": "A Escola de Ciências e Tecnologia (ECT), Unidade Acadêmica Especializada, integra a estrutura acadêmica e administrativa da Universidade Federal do Rio Grande do Norte (UFRN), estando definida, nos termos do Art. 9º do Estatuto da UFRN, como unidade de desenvolvimento de ensino, pesquisa e extensão, congregando os Cursos e Programas conexos, nos níveis de Graduação e de Pós-Graduação, sendo disciplinada pelos princípios e normas deste Regimento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 1º, §1º",
+      "texto": "A ECT organiza-se por meio do Conselho da Unidade (CONECT), da Diretoria, dos Colegiados e das Coordenações de Cursos de Graduação e de Programas de Pós-Graduação voltados para as suas áreas específicas de conhecimento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 1º, §2º",
+      "texto": "A manutenção financeira da ECT é de responsabilidade e competência da UFRN, podendo esta Unidade Acadêmica Especializada fazer captação de recursos, de acordo com a legislação em vigor, preservando a dotação orçamentária da Unidade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-1",
+  "anterior": null,
+  "proximo": 2
+}

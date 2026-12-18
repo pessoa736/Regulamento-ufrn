@@ -1,0 +1,30 @@
+{
+  "numero": 161,
+  "rotulo": "Art. 161",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO X - 10. DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO VIII - 10.8. DA PERMUTA DE SEDE"
+  },
+  "texto": "Art. 161. A permuta de sede é a forma de ingresso em que dois estudantes vinculados a matrizes curriculares da UFRN que conferem o mesmo título ou apostila e funcionam em sedes diferentes, transferem entre si, em caráter irreversível, seus vínculos para o outro município-sede.\nParágrafo único. A permuta de sede não se aplica a estudantes de cursos na modalidade a distância.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 161",
+      "endereco": "Art. 161, caput",
+      "texto": "A permuta de sede é a forma de ingresso em que dois estudantes vinculados a matrizes curriculares da UFRN que conferem o mesmo título ou apostila e funcionam em sedes diferentes, transferem entre si, em caráter irreversível, seus vínculos para o outro município-sede.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 161, parágrafo único",
+      "texto": "A permuta de sede não se aplica a estudantes de cursos na modalidade a distância.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-161",
+  "anterior": 160,
+  "proximo": 162
+}

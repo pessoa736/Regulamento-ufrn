@@ -1,0 +1,44 @@
+{
+  "numero": 357,
+  "rotulo": "Art. 357",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO IV - 16.4. DA GUARDA DE DOCUMENTOS"
+  },
+  "texto": "Art. 357. Compete aos departamentos acadêmicos e unidades acadêmicas especializadas manter sob sua guarda:\nI – autos de processos e requerimentos com referência aos quais eles sejam a última instância de tramitação;\nII – diários de turma emitidos em forma não eletrônica e que não estejam incorporados ao sistema oficial de registro e controle acadêmico.\nParágrafo único. Os instrumentos escritos de avaliação de aprendizagem devem, preferencialmente, ser devolvidos aos estudantes logo após o encerramento do prazo para revisão fixado no artigo 103 deste Regulamento; caso não o sejam, devem ser mantidos sob a guarda dos professores durante o prazo mínimo de 30 dias após a consolidação final das notas daquele período letivo, após o que podem ser descartados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 357",
+      "endereco": "Art. 357, caput",
+      "texto": "Compete aos departamentos acadêmicos e unidades acadêmicas especializadas manter sob sua guarda:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 357, I",
+      "texto": "autos de processos e requerimentos com referência aos quais eles sejam a última instância de tramitação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 357, II",
+      "texto": "diários de turma emitidos em forma não eletrônica e que não estejam incorporados ao sistema oficial de registro e controle acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 357, parágrafo único",
+      "texto": "Os instrumentos escritos de avaliação de aprendizagem devem, preferencialmente, ser devolvidos aos estudantes logo após o encerramento do prazo para revisão fixado no artigo 103 deste Regulamento; caso não o sejam, devem ser mantidos sob a guarda dos professores durante o prazo mínimo de 30 dias após a consolidação final das notas daquele período letivo, após o que podem ser descartados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-357",
+  "anterior": 356,
+  "proximo": 358
+}

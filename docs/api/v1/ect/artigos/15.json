@@ -1,0 +1,30 @@
+{
+  "numero": 15,
+  "rotulo": "Art. 15",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO IV - DAS CÂMARAS TEMÁTICAS DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 15. Cada componente curricular de Graduação vinculado à ECT deverá ser associado a somente uma Câmara Temática, sendo essa associação deliberada pelo CONECT em resolução específica.\nParágrafo único. A Câmara Temática é responsável pela distribuição de turmas de componentes curriculares entre os docentes da respectiva Câmara.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 15",
+      "endereco": "Art. 15, caput",
+      "texto": "Cada componente curricular de Graduação vinculado à ECT deverá ser associado a somente uma Câmara Temática, sendo essa associação deliberada pelo CONECT em resolução específica.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 15, parágrafo único",
+      "texto": "A Câmara Temática é responsável pela distribuição de turmas de componentes curriculares entre os docentes da respectiva Câmara.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-15",
+  "anterior": 14,
+  "proximo": 16
+}

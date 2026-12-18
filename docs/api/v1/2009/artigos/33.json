@@ -1,0 +1,43 @@
+{
+  "numero": 33,
+  "rotulo": "Art. 33",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO V - DA OFERTA DE VAGAS"
+  },
+  "texto": "Art. 33. A oferta de vagas iniciais de curso de graduação, cujo acesso se dê por processo seletivo ou convênios, deve ser aprovada pelo CONSEPE, mediante proposta anual encaminhada pelo colegiado do curso ao DAE/PROGRAD, em data definida pelo Calendário Universitário.\n§ 1º Para os cursos de ciclo único e de primeiro ciclo, a oferta de vagas tratada no caput deste artigo é obrigatória para o processo seletivo vestibular, proibida para o reingresso de segundo ciclo e facultativa para as demais formas de ingresso.\n§ 2º Para os cursos de segundo ciclo, a oferta de vagas tratada no caput deste artigo é obrigatória para o processo seletivo de reingresso de segundo ciclo, proibida para o vestibular e facultativa para as demais formas de ingresso.\n§ 3º A proposta de oferta de vagas encaminhada pelo colegiado do curso deve estar discriminada por matriz curricular e período letivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 33",
+      "endereco": "Art. 33, caput",
+      "texto": "A oferta de vagas iniciais de curso de graduação, cujo acesso se dê por processo seletivo ou convênios, deve ser aprovada pelo CONSEPE, mediante proposta anual encaminhada pelo colegiado do curso ao DAE/PROGRAD, em data definida pelo Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 33, §1º",
+      "texto": "Para os cursos de ciclo único e de primeiro ciclo, a oferta de vagas tratada no caput deste artigo é obrigatória para o processo seletivo vestibular, proibida para o reingresso de segundo ciclo e facultativa para as demais formas de ingresso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 33, §2º",
+      "texto": "Para os cursos de segundo ciclo, a oferta de vagas tratada no caput deste artigo é obrigatória para o processo seletivo de reingresso de segundo ciclo, proibida para o vestibular e facultativa para as demais formas de ingresso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 33, §3º",
+      "texto": "A proposta de oferta de vagas encaminhada pelo colegiado do curso deve estar discriminada por matriz curricular e período letivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-33",
+  "anterior": 32,
+  "proximo": 34
+}

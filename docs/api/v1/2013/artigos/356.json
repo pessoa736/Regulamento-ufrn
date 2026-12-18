@@ -1,0 +1,86 @@
+{
+  "numero": 356,
+  "rotulo": "Art. 356",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO IV - 16.4. DA GUARDA DE DOCUMENTOS"
+  },
+  "texto": "Art. 356. Compete à PROGRAD manter sob sua guarda:\nI – documentos referentes ao cadastramento de estudantes;\nII – históricos escolares de ingressantes a partir de 1970, cujos dados não estejam inseridos no sistema oficial de registro e controle acadêmico;\nIII – livros de registro de diplomas;\nIV – livros de apostila de habilitações;\nV – projetos pedagógicos dos cursos de graduação e suas alterações;\nVI – registro de currículos extintos dos cursos de graduação;\nVII – documentos relativos a programas por ela coordenados;\nVIII – autos de processos e requerimentos nos quais seja ela a última instância de tramitação; e\nIX – documentos referentes à execução de convênios que digam respeito à graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 356",
+      "endereco": "Art. 356, caput",
+      "texto": "Compete à PROGRAD manter sob sua guarda:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 356, I",
+      "texto": "documentos referentes ao cadastramento de estudantes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 356, II",
+      "texto": "históricos escolares de ingressantes a partir de 1970, cujos dados não estejam inseridos no sistema oficial de registro e controle acadêmico;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 356, III",
+      "texto": "livros de registro de diplomas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 356, IV",
+      "texto": "livros de apostila de habilitações;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 356, V",
+      "texto": "projetos pedagógicos dos cursos de graduação e suas alterações;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 356, VI",
+      "texto": "registro de currículos extintos dos cursos de graduação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 356, VII",
+      "texto": "documentos relativos a programas por ela coordenados;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 356, VIII",
+      "texto": "autos de processos e requerimentos nos quais seja ela a última instância de tramitação; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "endereco": "Art. 356, IX",
+      "texto": "documentos referentes à execução de convênios que digam respeito à graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-356",
+  "anterior": 355,
+  "proximo": 357
+}

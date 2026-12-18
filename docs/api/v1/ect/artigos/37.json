@@ -1,0 +1,24 @@
+{
+  "numero": 37,
+  "rotulo": "Art. 37",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO VI - DOS CURSOS DE GRADUAÇÃO E DOS PROGRAMAS DE PÓS-GRADUAÇÃO",
+    "secao": "SEÇÃO II - DA COORDENAÇÃO DE CURSO DE GRADUAÇÃO E DE PROGRAMA DE PÓS-GRADUAÇÃO"
+  },
+  "texto": "Art. 37. As competências da Coordenação de cursos de Graduação e de Programas de Pós-Graduação serão objeto de Regimentos Internos próprios, seguindo o disposto pelo Regimento Geral, nos artigos 62 e 72 e respectivos incisos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 37",
+      "endereco": "Art. 37, caput",
+      "texto": "As competências da Coordenação de cursos de Graduação e de Programas de Pós-Graduação serão objeto de Regimentos Internos próprios, seguindo o disposto pelo Regimento Geral, nos artigos 62 e 72 e respectivos incisos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-37",
+  "anterior": 36,
+  "proximo": 38
+}

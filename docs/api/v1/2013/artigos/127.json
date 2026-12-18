@@ -1,0 +1,29 @@
+{
+  "numero": 127,
+  "rotulo": "Art. 127",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VIII - 8. DA MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 127. O Índice de Eficiência em Períodos Letivos (IEPL) é a divisão da carga horária acumulada pela carga horária esperada, conforme procedimento de cálculo definido no Anexo II do presente Regulamento.\nParágrafo único. O IEPL tem valores mínimo e máximo limitados a 0,3 (três décimos) e 1,1 (um inteiro e um décimo), respectivamente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 127",
+      "endereco": "Art. 127, caput",
+      "texto": "O Índice de Eficiência em Períodos Letivos (IEPL) é a divisão da carga horária acumulada pela carga horária esperada, conforme procedimento de cálculo definido no Anexo II do presente Regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 127, parágrafo único",
+      "texto": "O IEPL tem valores mínimo e máximo limitados a 0,3 (três décimos) e 1,1 (um inteiro e um décimo), respectivamente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-127",
+  "anterior": 126,
+  "proximo": 128
+}

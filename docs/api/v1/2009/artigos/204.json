@@ -1,0 +1,25 @@
+{
+  "numero": 204,
+  "rotulo": "Art. 204",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO VII - DO AJUSTE DE TURMAS"
+  },
+  "texto": "Art. 204. O ajuste de turmas consiste em aumentar ou diminuir o número de vagas em uma mesma turma, dividir, fundir ou excluir turmas antes do processamento da matrícula.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 204",
+      "endereco": "Art. 204, caput",
+      "texto": "O ajuste de turmas consiste em aumentar ou diminuir o número de vagas em uma mesma turma, dividir, fundir ou excluir turmas antes do processamento da matrícula.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-204",
+  "anterior": 203,
+  "proximo": 205
+}

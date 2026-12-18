@@ -1,0 +1,37 @@
+{
+  "numero": 295,
+  "rotulo": "Art. 295",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VIII - 15.8. DA SUSPENSÃO DE PROGRAMA"
+  },
+  "texto": "Art. 295. O período para suspensão de programa a posteriori é fixado no Calendário Universitário, iniciando-se após o final do prazo para consolidação das turmas e terminando antes do processamento da matrícula para o período letivo seguinte.\n§ 1º A suspensão de programa a posteriori é solicitada pelo estudante no sistema oficial de registro e controle acadêmico, e somente é realizada se comprovada a quitação do estudante com todas as obrigações relativas ao sistema de bibliotecas e demais serviços da UFRN.\n§ 2º A suspensão de programa a posteriori é efetivada imediatamente, no momento da solicitação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 295",
+      "endereco": "Art. 295, caput",
+      "texto": "O período para suspensão de programa a posteriori é fixado no Calendário Universitário, iniciando-se após o final do prazo para consolidação das turmas e terminando antes do processamento da matrícula para o período letivo seguinte.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 295, §1º",
+      "texto": "A suspensão de programa a posteriori é solicitada pelo estudante no sistema oficial de registro e controle acadêmico, e somente é realizada se comprovada a quitação do estudante com todas as obrigações relativas ao sistema de bibliotecas e demais serviços da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 295, §2º",
+      "texto": "A suspensão de programa a posteriori é efetivada imediatamente, no momento da solicitação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-295",
+  "anterior": 294,
+  "proximo": 296
+}

@@ -1,0 +1,59 @@
+{
+  "numero": 34,
+  "rotulo": "Art. 34",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO",
+    "secao": "Seção I - Da estrutura curricular"
+  },
+  "texto": "Art. 34. A estrutura curricular de um curso presencial reconhecido pode prever a integralização de até 20% (vinte por cento) da sua carga horária total por meio do ensino a distância, incluindo-se nesse percentual tanto os componentes curriculares integralmente a distância quanto a fração da carga horária ministrada a distância nos componentes presenciais.\n§1º Os cursos presenciais ainda não reconhecidos não podem prever a inclusão, na estrutura curricular, de componentes curriculares oferecidos em modalidade distinta do curso.\n§2º Os cursos a distância não podem prever a inclusão, na estrutura curricular, de componentes oferecidos em modalidade presencial, exceto nas atividades práticas obrigatórias previstas no Projeto Pedagógico de Curso.\n§3º Cabe aos colegiados de cursos presenciais deliberar sobre a conversão da modalidade de oferta das turmas de um componente curricular, conforme art. 49, mediante aprovação da unidade de vinculação do componente curricular e consequente ajuste do Projeto Pedagógico de Curso.\n§4º Todas as turmas de um componente curricular devem ser ofertadas na mesma modalidade.\n§5º O Ambiente Virtual de Aprendizagem adotado para a oferta de componentes curriculares de que trata o caput deste artigo poderá ser a turma virtual do sistema de gestão acadêmica ou o Moodle Mandacaru Acadêmico, mantendo-se o registro das atividades acadêmicas no sistema de gestão acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 34",
+      "endereco": "Art. 34, caput",
+      "texto": "A estrutura curricular de um curso presencial reconhecido pode prever a integralização de até 20% (vinte por cento) da sua carga horária total por meio do ensino a distância, incluindo-se nesse percentual tanto os componentes curriculares integralmente a distância quanto a fração da carga horária ministrada a distância nos componentes presenciais.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 34, §1º",
+      "texto": "Os cursos presenciais ainda não reconhecidos não podem prever a inclusão, na estrutura curricular, de componentes curriculares oferecidos em modalidade distinta do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 34, §2º",
+      "texto": "Os cursos a distância não podem prever a inclusão, na estrutura curricular, de componentes oferecidos em modalidade presencial, exceto nas atividades práticas obrigatórias previstas no Projeto Pedagógico de Curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 34, §3º",
+      "texto": "Cabe aos colegiados de cursos presenciais deliberar sobre a conversão da modalidade de oferta das turmas de um componente curricular, conforme art. 49, mediante aprovação da unidade de vinculação do componente curricular e consequente ajuste do Projeto Pedagógico de Curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 34, §4º",
+      "texto": "Todas as turmas de um componente curricular devem ser ofertadas na mesma modalidade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 34, §5º",
+      "texto": "O Ambiente Virtual de Aprendizagem adotado para a oferta de componentes curriculares de que trata o caput deste artigo poderá ser a turma virtual do sistema de gestão acadêmica ou o Moodle Mandacaru Acadêmico, mantendo-se o registro das atividades acadêmicas no sistema de gestão acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-34",
+  "anterior": 33,
+  "proximo": 35
+}

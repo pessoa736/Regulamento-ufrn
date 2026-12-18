@@ -1,0 +1,23 @@
+{
+  "numero": 224,
+  "rotulo": "Art. 224",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - 14.5. DA MATRÍCULA"
+  },
+  "texto": "Art. 224. A matrícula é efetuada, em cada período letivo, exclusivamente nos prazos definidos no Calendário Universitário, não sendo realizadas novas matrículas após o encerramento dos prazos de matrícula, rematrícula e matrícula extraordinária.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 224",
+      "endereco": "Art. 224, caput",
+      "texto": "A matrícula é efetuada, em cada período letivo, exclusivamente nos prazos definidos no Calendário Universitário, não sendo realizadas novas matrículas após o encerramento dos prazos de matrícula, rematrícula e matrícula extraordinária.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-224",
+  "anterior": 223,
+  "proximo": 225
+}

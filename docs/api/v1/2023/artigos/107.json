@@ -1,0 +1,85 @@
+{
+  "numero": 107,
+  "rotulo": "Art. 107",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM"
+  },
+  "texto": "Art. 107. É permitido ao estudante, mediante requerimento fundamentado, solicitar revisão de rendimento acadêmico obtido em qualquer instrumento de avaliação da aprendizagem.\n§1º O requerimento de que trata o caput deste artigo deve ser realizado na coordenação de curso do estudante, no prazo máximo de até 3 (três) dias úteis contados a partir da data em que o docente disponibiliza a vista do instrumento avaliativo corrigido.\n§2º A coordenação do curso deve encaminhar o requerimento à unidade acadêmica de vinculação do componente curricular, por meio de processo eletrônico, no prazo máximo de até 2 (dois) dias úteis.\n§3º A revisão de rendimento acadêmico é realizada por uma comissão formada por 3 (três) docentes da área indicados pela chefia da unidade acadêmica a qual o componente curricular é vinculado, sendo vedada a participação dos docentes vinculados à turma do componente curricular em questão.\n§4º A chefia da unidade deve informar, às partes interessadas, o horário e o local de realização da revisão com antecedência mínima de 2 (dois) dias úteis, a fim de que possam expor seus argumentos perante a comissão de docentes, caso desejem.\n§5º A comissão deve encaminhar, por meio de parecer conclusivo, o resultado da revisão de rendimento acadêmico à chefia da unidade acadêmica de vinculação do componente curricular, no prazo máximo de até 2 (dois) dias úteis contados da realização da revisão.\n§6º A chefia da unidade acadêmica deve comunicar o resultado da revisão de rendimento acadêmico às partes interessadas, no prazo máximo de 1(um) dia útil após recebimento do parecer conclusivo.\n§7º Não cabe recurso da decisão da comissão de revisão do rendimento acadêmico.\n§8º Os instrumentos escritos de avaliação de aprendizagem podem ser devolvidos aos estudantes após o encerramento do prazo para revisão de rendimento acadêmico.\n§9º Os instrumentos escritos não devolvidos aos estudantes devem ser mantidos sob a guarda dos docentes durante o prazo mínimo de 1 (um) ano após a consolidação final das turmas daquele período letivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 107",
+      "endereco": "Art. 107, caput",
+      "texto": "É permitido ao estudante, mediante requerimento fundamentado, solicitar revisão de rendimento acadêmico obtido em qualquer instrumento de avaliação da aprendizagem.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 107, §1º",
+      "texto": "O requerimento de que trata o caput deste artigo deve ser realizado na coordenação de curso do estudante, no prazo máximo de até 3 (três) dias úteis contados a partir da data em que o docente disponibiliza a vista do instrumento avaliativo corrigido.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 107, §2º",
+      "texto": "A coordenação do curso deve encaminhar o requerimento à unidade acadêmica de vinculação do componente curricular, por meio de processo eletrônico, no prazo máximo de até 2 (dois) dias úteis.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 107, §3º",
+      "texto": "A revisão de rendimento acadêmico é realizada por uma comissão formada por 3 (três) docentes da área indicados pela chefia da unidade acadêmica a qual o componente curricular é vinculado, sendo vedada a participação dos docentes vinculados à turma do componente curricular em questão.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 107, §4º",
+      "texto": "A chefia da unidade deve informar, às partes interessadas, o horário e o local de realização da revisão com antecedência mínima de 2 (dois) dias úteis, a fim de que possam expor seus argumentos perante a comissão de docentes, caso desejem.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 107, §5º",
+      "texto": "A comissão deve encaminhar, por meio de parecer conclusivo, o resultado da revisão de rendimento acadêmico à chefia da unidade acadêmica de vinculação do componente curricular, no prazo máximo de até 2 (dois) dias úteis contados da realização da revisão.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§6º",
+      "endereco": "Art. 107, §6º",
+      "texto": "A chefia da unidade acadêmica deve comunicar o resultado da revisão de rendimento acadêmico às partes interessadas, no prazo máximo de 1(um) dia útil após recebimento do parecer conclusivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§7º",
+      "endereco": "Art. 107, §7º",
+      "texto": "Não cabe recurso da decisão da comissão de revisão do rendimento acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§8º",
+      "endereco": "Art. 107, §8º",
+      "texto": "Os instrumentos escritos de avaliação de aprendizagem podem ser devolvidos aos estudantes após o encerramento do prazo para revisão de rendimento acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§9º",
+      "endereco": "Art. 107, §9º",
+      "texto": "Os instrumentos escritos não devolvidos aos estudantes devem ser mantidos sob a guarda dos docentes durante o prazo mínimo de 1 (um) ano após a consolidação final das turmas daquele período letivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-107",
+  "anterior": 106,
+  "proximo": 108
+}

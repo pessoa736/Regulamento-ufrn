@@ -1,0 +1,24 @@
+{
+  "numero": 257,
+  "rotulo": "Art. 257",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - 14.14. DA COLAÇÃO DE GRAU",
+    "secao": "Seção I - 14.14.1. DAS SESSÕES COLETIVAS DE COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 257. Os centros podem agrupar cursos em uma única solenidade coletiva de colação de grau.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 257",
+      "endereco": "Art. 257, caput",
+      "texto": "Os centros podem agrupar cursos em uma única solenidade coletiva de colação de grau.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-257",
+  "anterior": 256,
+  "proximo": 258
+}

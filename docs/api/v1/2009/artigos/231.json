@@ -1,0 +1,32 @@
+{
+  "numero": 231,
+  "rotulo": "Art. 231",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO II - DO APROVEITAMENTO DE ESTUDOS",
+    "subsecao": "SUBSEÇÃO I - DO PERFIL INICIAL"
+  },
+  "texto": "Art. 231. O perfil inicial de um aluno corresponde ao maior nível da estrutura curricular em que pelo menos 75% (setenta e cinco por cento) da carga horária discente correspondente a todos os componentes curriculares obrigatórios deste nível e dos seus precedentes tenham sido aproveitados.\nParágrafo único. Para alunos a quem seja atribuído um perfil inicial diferente de 0 (zero), o número de níveis adicionais será descontado do número de períodos máximo para conclusão do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 231",
+      "endereco": "Art. 231, caput",
+      "texto": "O perfil inicial de um aluno corresponde ao maior nível da estrutura curricular em que pelo menos 75% (setenta e cinco por cento) da carga horária discente correspondente a todos os componentes curriculares obrigatórios deste nível e dos seus precedentes tenham sido aproveitados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 231, parágrafo único",
+      "texto": "Para alunos a quem seja atribuído um perfil inicial diferente de 0 (zero), o número de níveis adicionais será descontado do número de períodos máximo para conclusão do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-231",
+  "anterior": 230,
+  "proximo": 232
+}

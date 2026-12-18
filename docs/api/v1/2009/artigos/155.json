@@ -1,0 +1,24 @@
+{
+  "numero": 155,
+  "rotulo": "Art. 155",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO V - DO REINGRESSO DE GRADUADO"
+  },
+  "texto": "Art. 155. Observadas as disposições do presente regulamento, o DAE/PROGRAD publicará os resultados das seleções em função do número de vagas disponíveis.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 155",
+      "endereco": "Art. 155, caput",
+      "texto": "Observadas as disposições do presente regulamento, o DAE/PROGRAD publicará os resultados das seleções em função do número de vagas disponíveis.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-155",
+  "anterior": 154,
+  "proximo": 156
+}

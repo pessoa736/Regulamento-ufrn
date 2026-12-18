@@ -1,0 +1,30 @@
+{
+  "numero": 269,
+  "rotulo": "Art. 269",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - 15.1. DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 269. Para o estudante amparado pelo regime de exercícios domiciliares que não tenha se submetido às avaliações necessárias até o término do período letivo, são atribuídos resultados provisórios – frequência e média final iguais a 0 (zero) – para efeito de consolidação da turma do componente curricular no sistema oficial de registro e controle acadêmico.\nParágrafo único. Os resultados provisórios são posteriormente retificados, de acordo com normas relativas a este fim.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 269",
+      "endereco": "Art. 269, caput",
+      "texto": "Para o estudante amparado pelo regime de exercícios domiciliares que não tenha se submetido às avaliações necessárias até o término do período letivo, são atribuídos resultados provisórios – frequência e média final iguais a 0 (zero) – para efeito de consolidação da turma do componente curricular no sistema oficial de registro e controle acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 269, parágrafo único",
+      "texto": "Os resultados provisórios são posteriormente retificados, de acordo com normas relativas a este fim.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-269",
+  "anterior": 268,
+  "proximo": 270
+}

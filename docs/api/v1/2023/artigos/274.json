@@ -1,0 +1,79 @@
+{
+  "numero": 274,
+  "rotulo": "Art. 274",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - DO REGIME DE EXERCÍCIOS ESPECÍFICOS"
+  },
+  "texto": "Art. 274. O regime de exercícios específicos é requerido pelo interessado à coordenação do curso.\n§1º Compete à coordenação do curso apreciar a solicitação do requerente.\n§2º No caso previsto no inciso IV do art. 273, a solicitação de que trata o caput deste artigo deve ser providenciada tão logo seja atestada a condição, tendo como prazo máximo de apresentação a metade do período previsto para o afastamento.\n§3º Nos casos previstos nos incisos V e VI do art. 273, é necessário formalizar a solicitação pelo menos 5 (cinco) dias antes do início do evento e, posteriormente, entregar comprovação oficial de participação no evento.\n§4º Nos casos dos incisos I e IV do art. 273, pode ser solicitado parecer da Junta Médica da UFRN se a coordenação do curso julgar necessário.\n§5º Em caso de deferimento, a coordenação do curso notifica os docentes responsáveis pelos componentes curriculares nos quais o estudante encontra-se matriculado.\n§6º Nos casos em que um componente curricular é incompatível com o regime de exercícios específicos, a coordenação do curso pode negar a solicitação do estudante para o componente específico.\n§7º O colegiado de curso poderá deliberar acerca de componentes curriculares incompatíveis com o regime de exercícios específicos em resolução própria.\n§8º No caso especificado no §6º deste artigo, o estudante pode solicitar à PROGRAD o trancamento de matrícula do componente curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 274",
+      "endereco": "Art. 274, caput",
+      "texto": "O regime de exercícios específicos é requerido pelo interessado à coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 274, §1º",
+      "texto": "Compete à coordenação do curso apreciar a solicitação do requerente.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 274, §2º",
+      "texto": "No caso previsto no inciso IV do art. 273, a solicitação de que trata o caput deste artigo deve ser providenciada tão logo seja atestada a condição, tendo como prazo máximo de apresentação a metade do período previsto para o afastamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 274, §3º",
+      "texto": "Nos casos previstos nos incisos V e VI do art. 273, é necessário formalizar a solicitação pelo menos 5 (cinco) dias antes do início do evento e, posteriormente, entregar comprovação oficial de participação no evento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 274, §4º",
+      "texto": "Nos casos dos incisos I e IV do art. 273, pode ser solicitado parecer da Junta Médica da UFRN se a coordenação do curso julgar necessário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 274, §5º",
+      "texto": "Em caso de deferimento, a coordenação do curso notifica os docentes responsáveis pelos componentes curriculares nos quais o estudante encontra-se matriculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§6º",
+      "endereco": "Art. 274, §6º",
+      "texto": "Nos casos em que um componente curricular é incompatível com o regime de exercícios específicos, a coordenação do curso pode negar a solicitação do estudante para o componente específico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§7º",
+      "endereco": "Art. 274, §7º",
+      "texto": "O colegiado de curso poderá deliberar acerca de componentes curriculares incompatíveis com o regime de exercícios específicos em resolução própria.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§8º",
+      "endereco": "Art. 274, §8º",
+      "texto": "No caso especificado no §6º deste artigo, o estudante pode solicitar à PROGRAD o trancamento de matrícula do componente curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-274",
+  "anterior": 273,
+  "proximo": 275
+}

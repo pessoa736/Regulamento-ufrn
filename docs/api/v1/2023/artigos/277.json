@@ -1,0 +1,30 @@
+{
+  "numero": 277,
+  "rotulo": "Art. 277",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - DO REGIME DE EXERCÍCIOS ESPECÍFICOS"
+  },
+  "texto": "Art. 277. Encerrado o regime de exercícios específicos, o estudante fica obrigado a realizar as avaliações não realizadas.\nParágrafo único. A realização das avaliações não pode ultrapassar 30 (trinta) dias contados do término do período do regime de exercícios específicos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 277",
+      "endereco": "Art. 277, caput",
+      "texto": "Encerrado o regime de exercícios específicos, o estudante fica obrigado a realizar as avaliações não realizadas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 277, parágrafo único",
+      "texto": "A realização das avaliações não pode ultrapassar 30 (trinta) dias contados do término do período do regime de exercícios específicos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-277",
+  "anterior": 276,
+  "proximo": 278
+}

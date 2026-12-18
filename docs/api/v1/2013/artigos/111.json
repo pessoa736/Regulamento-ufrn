@@ -1,0 +1,23 @@
+{
+  "numero": 111,
+  "rotulo": "Art. 111",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO II - 7.2. DA AVALIAÇÃO DA ASSIDUIDADE EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 111. Nas disciplinas ou módulos presenciais, a presença do estudante é registrada por sua frequência em cada hora-aula.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 111",
+      "endereco": "Art. 111, caput",
+      "texto": "Nas disciplinas ou módulos presenciais, a presença do estudante é registrada por sua frequência em cada hora-aula.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-111",
+  "anterior": 110,
+  "proximo": 112
+}

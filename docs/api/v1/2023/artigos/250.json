@@ -1,0 +1,65 @@
+{
+  "numero": 250,
+  "rotulo": "Art. 250",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO I - DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 250. A solicitação de aproveitamento de estudos é apreciada pelo coordenador do curso e homologada pelo respectivo colegiado.\n§1º O aproveitamento somente é permitido quando o programa do componente curricular cursado na instituição de origem corresponde a 75% (setenta e cinco por cento) ou mais do conteúdo do componente curricular da UFRN.\n§2º O cumprimento do percentual previsto no §1º deste artigo não garante o aproveitamento do componente curricular.\n§3º É permitida a combinação de mais de um componente curricular cursado na instituição de origem, ou de partes deles, para atender as condições de aproveitamento.\n§4º Não é permitido realizar aproveitamento de sub-blocos e trabalho de conclusão de curso.\n§5º O coordenador do curso deve solicitar parecer do departamento ou unidade acadêmica especializada responsável pelo componente curricular, caso julgue necessário.\n§6º Em caso de indeferimento da solicitação, o coordenador de curso deverá emitir parecer fundamentado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 250",
+      "endereco": "Art. 250, caput",
+      "texto": "A solicitação de aproveitamento de estudos é apreciada pelo coordenador do curso e homologada pelo respectivo colegiado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 250, §1º",
+      "texto": "O aproveitamento somente é permitido quando o programa do componente curricular cursado na instituição de origem corresponde a 75% (setenta e cinco por cento) ou mais do conteúdo do componente curricular da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 250, §2º",
+      "texto": "O cumprimento do percentual previsto no §1º deste artigo não garante o aproveitamento do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 250, §3º",
+      "texto": "É permitida a combinação de mais de um componente curricular cursado na instituição de origem, ou de partes deles, para atender as condições de aproveitamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 250, §4º",
+      "texto": "Não é permitido realizar aproveitamento de sub-blocos e trabalho de conclusão de curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 250, §5º",
+      "texto": "O coordenador do curso deve solicitar parecer do departamento ou unidade acadêmica especializada responsável pelo componente curricular, caso julgue necessário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§6º",
+      "endereco": "Art. 250, §6º",
+      "texto": "Em caso de indeferimento da solicitação, o coordenador de curso deverá emitir parecer fundamentado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-250",
+  "anterior": 249,
+  "proximo": 251
+}

@@ -1,0 +1,23 @@
+{
+  "numero": 104,
+  "rotulo": "Art. 104",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 104. É reprovado na disciplina o aluno cuja média parcial for menor que 3,0 (três).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 104",
+      "endereco": "Art. 104, caput",
+      "texto": "É reprovado na disciplina o aluno cuja média parcial for menor que 3,0 (três).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-104",
+  "anterior": 103,
+  "proximo": 105
+}

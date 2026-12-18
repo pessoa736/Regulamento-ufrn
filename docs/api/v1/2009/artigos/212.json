@@ -1,0 +1,46 @@
+{
+  "numero": 212,
+  "rotulo": "Art. 212",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO XI - DA CONSOLIDAÇÃO DE TURMAS"
+  },
+  "texto": "Art. 212. Consolidação de turmas é o ato de inserir, no sistema de registro e controle acadêmico, as notas e frequências obtidas pelos alunos nas turmas de disciplinas.\n§ 1º Para cada turma devem ser feitas duas consolidações, a consolidação parcial e a consolidação final, obedecendo aos prazos estabelecidos para cada uma delas no Calendário Universitário.\n§ 2º Na consolidação parcial devem ser inseridos os dados de frequência e os resultados das três unidades.\n§ 3º Na consolidação final, que não se aplica caso na turma não haja alunos na situação prevista no Artigo 107, devem ser inseridos os dados da avaliação final.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 212",
+      "endereco": "Art. 212, caput",
+      "texto": "Consolidação de turmas é o ato de inserir, no sistema de registro e controle acadêmico, as notas e frequências obtidas pelos alunos nas turmas de disciplinas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 212, §1º",
+      "texto": "Para cada turma devem ser feitas duas consolidações, a consolidação parcial e a consolidação final, obedecendo aos prazos estabelecidos para cada uma delas no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 212, §2º",
+      "texto": "Na consolidação parcial devem ser inseridos os dados de frequência e os resultados das três unidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 212, §3º",
+      "texto": "Na consolidação final, que não se aplica caso na turma não haja alunos na situação prevista no Artigo 107, devem ser inseridos os dados da avaliação final.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-212",
+  "anterior": 211,
+  "proximo": 213
+}

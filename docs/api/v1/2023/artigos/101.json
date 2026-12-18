@@ -1,0 +1,29 @@
+{
+  "numero": 101,
+  "rotulo": "Art. 101",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM"
+  },
+  "texto": "Art. 101. O rendimento acadêmico de cada unidade avaliativa é calculado a partir dos resultados obtidos nos instrumentos avaliativos utilizados na unidade.\nParágrafo único. A quantidade de instrumentos avaliativos por unidade é definida previamente pelo docente e divulgada no plano de ensino da turma.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 101",
+      "endereco": "Art. 101, caput",
+      "texto": "O rendimento acadêmico de cada unidade avaliativa é calculado a partir dos resultados obtidos nos instrumentos avaliativos utilizados na unidade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 101, parágrafo único",
+      "texto": "A quantidade de instrumentos avaliativos por unidade é definida previamente pelo docente e divulgada no plano de ensino da turma.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-101",
+  "anterior": 100,
+  "proximo": 102
+}

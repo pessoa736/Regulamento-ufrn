@@ -1,0 +1,100 @@
+{
+  "numero": 179,
+  "rotulo": "Art. 179",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - 12.1. DO ALUNO ESPECIAL ORDINÁRIO"
+  },
+  "texto": "Art. 179. O ingresso como aluno especial ordinário deve ser solicitado à PROGRAD, no prazo definido no Calendário Universitário, mediante apresentação dos seguintes documentos e informações:\na) diploma ou certificado de conclusão;\nb) histórico escolar;\nc) comprovação legal de reconhecimento do curso;\nd) plano de estudos pretendido, limitado a no máximo 8 (oito) componentes curriculares;\ne) duração pretendida para os estudos, limitada ao máximo de 4 (quatro) períodos letivos consecutivos; e\nf) carta de motivação para a realização dos estudos.\n§ 1º A seleção para admissão de novos alunos especiais ordinários é feita pelos departamentos acadêmicos aos quais são vinculados os componentes curriculares que o interessado pretende cursar, levando em conta o interesse e a disponibilidade da unidade acadêmica e a análise dos documentos apresentados.\n§ 2º O indeferimento da admissão deve ser justificado pelo departamento.\n§ 3º O interessado pode listar componentes curriculares de no máximo dois departamentos ou unidades acadêmicas, sendo possível que o ingresso seja aceito por apenas um deles.\n§ 4º O ingresso de novos alunos especiais ordinários pode ser suspenso por tempo determinado ou indeterminado, mediante aprovação pela plenária do departamento ou unidade acadêmica especializada.\n§ 5º Na aceitação do novo aluno especial ordinário, o departamento estabelece o prazo máximo de autorização para cursar disciplinas isoladas, fixado em número de períodos letivos regulares consecutivos e menor ou igual à solicitação inicial do candidato, sempre limitado ao máximo de 4 (quatro) períodos letivos consecutivos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 179",
+      "endereco": "Art. 179, caput",
+      "texto": "O ingresso como aluno especial ordinário deve ser solicitado à PROGRAD, no prazo definido no Calendário Universitário, mediante apresentação dos seguintes documentos e informações:",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "endereco": "Art. 179, alínea a",
+      "texto": "diploma ou certificado de conclusão;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "endereco": "Art. 179, alínea b",
+      "texto": "histórico escolar;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "endereco": "Art. 179, alínea c",
+      "texto": "comprovação legal de reconhecimento do curso;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "d)",
+      "endereco": "Art. 179, alínea d",
+      "texto": "plano de estudos pretendido, limitado a no máximo 8 (oito) componentes curriculares;",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "e)",
+      "endereco": "Art. 179, alínea e",
+      "texto": "duração pretendida para os estudos, limitada ao máximo de 4 (quatro) períodos letivos consecutivos; e",
+      "nota": null
+    },
+    {
+      "tipo": "alinea",
+      "rotulo": "f)",
+      "endereco": "Art. 179, alínea f",
+      "texto": "carta de motivação para a realização dos estudos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 179, §1º",
+      "texto": "A seleção para admissão de novos alunos especiais ordinários é feita pelos departamentos acadêmicos aos quais são vinculados os componentes curriculares que o interessado pretende cursar, levando em conta o interesse e a disponibilidade da unidade acadêmica e a análise dos documentos apresentados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 179, §2º",
+      "texto": "O indeferimento da admissão deve ser justificado pelo departamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 179, §3º",
+      "texto": "O interessado pode listar componentes curriculares de no máximo dois departamentos ou unidades acadêmicas, sendo possível que o ingresso seja aceito por apenas um deles.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 179, §4º",
+      "texto": "O ingresso de novos alunos especiais ordinários pode ser suspenso por tempo determinado ou indeterminado, mediante aprovação pela plenária do departamento ou unidade acadêmica especializada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 179, §5º",
+      "texto": "Na aceitação do novo aluno especial ordinário, o departamento estabelece o prazo máximo de autorização para cursar disciplinas isoladas, fixado em número de períodos letivos regulares consecutivos e menor ou igual à solicitação inicial do candidato, sempre limitado ao máximo de 4 (quatro) períodos letivos consecutivos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-179",
+  "anterior": 178,
+  "proximo": 180
+}

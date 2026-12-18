@@ -1,0 +1,23 @@
+{
+  "numero": 92,
+  "rotulo": "Art. 92",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 92. Entende-se por avaliação da aprendizagem o processo formativo de diagnóstico, realizado pelo professor, sobre as competências e habilidades desenvolvidas pelos alunos, assim como sobre os conhecimentos por estes adquiridos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 92",
+      "endereco": "Art. 92, caput",
+      "texto": "Entende-se por avaliação da aprendizagem o processo formativo de diagnóstico, realizado pelo professor, sobre as competências e habilidades desenvolvidas pelos alunos, assim como sobre os conhecimentos por estes adquiridos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-92",
+  "anterior": 91,
+  "proximo": 93
+}

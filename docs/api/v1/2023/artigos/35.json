@@ -1,0 +1,52 @@
+{
+  "numero": 35,
+  "rotulo": "Art. 35",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO",
+    "secao": "Seção II - Da inserção da carga horária extensionista curricular"
+  },
+  "texto": "Art. 35. As ações de extensão devem, obrigatoriamente, integrar os projetos pedagógicos de todos os cursos de graduação, perfazendo um percentual mínimo de 10% (dez por cento) da carga horária total do curso.\n§1º Fica assegurada, a todos os estudantes dos cursos de graduação da UFRN, a possibilidade de integralizar ao menos 10% (dez por cento) da carga horária do seu curso por meio de realização de ações de extensão, qualquer que seja o percurso formativo escolhido para a integralização curricular.\n§2º O descumprimento do percentual mínimo de 10% (dez por cento) em ações de extensão pelo estudante não é impeditivo para a conclusão do curso de graduação.\n§3º O caráter não impeditivo mencionado no §2º deste artigo não se aplica quando a carga horária de extensão estiver prevista em componente curricular obrigatório.\n§4º Nos cursos de formação associada, a carga horária extensionista realizada pelo estudante deve ser contabilizada de forma cumulativa considerando a carga horária integralizada na parte básica, de acordo com norma a ser definida pelo curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 35",
+      "endereco": "Art. 35, caput",
+      "texto": "As ações de extensão devem, obrigatoriamente, integrar os projetos pedagógicos de todos os cursos de graduação, perfazendo um percentual mínimo de 10% (dez por cento) da carga horária total do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 35, §1º",
+      "texto": "Fica assegurada, a todos os estudantes dos cursos de graduação da UFRN, a possibilidade de integralizar ao menos 10% (dez por cento) da carga horária do seu curso por meio de realização de ações de extensão, qualquer que seja o percurso formativo escolhido para a integralização curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 35, §2º",
+      "texto": "O descumprimento do percentual mínimo de 10% (dez por cento) em ações de extensão pelo estudante não é impeditivo para a conclusão do curso de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 35, §3º",
+      "texto": "O caráter não impeditivo mencionado no §2º deste artigo não se aplica quando a carga horária de extensão estiver prevista em componente curricular obrigatório.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 35, §4º",
+      "texto": "Nos cursos de formação associada, a carga horária extensionista realizada pelo estudante deve ser contabilizada de forma cumulativa considerando a carga horária integralizada na parte básica, de acordo com norma a ser definida pelo curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-35",
+  "anterior": 34,
+  "proximo": 36
+}

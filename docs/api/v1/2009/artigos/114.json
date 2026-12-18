@@ -1,0 +1,29 @@
+{
+  "numero": 114,
+  "rotulo": "Art. 114",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO IX - DAS FORMAS DE MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 114. O cálculo da Média de Conclusão Normalizada - MCN corresponde à padronização da MC do aluno, considerando-se a média e o desvio-padrão das MCs de todos os alunos que concluíram o mesmo curso/modalidade na UFRN nos últimos 05 (cinco) anos, conforme fórmula matemática definida no Anexo III deste regulamento.\nParágrafo único. A padronização de que trata o subitem anterior será calculada pelo número de desvios-padrão em relação ao qual o valor da MC do aluno se encontra afastado da média, multiplicado por 100 (cem) e somado a 500 (quinhentos).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 114",
+      "endereco": "Art. 114, caput",
+      "texto": "O cálculo da Média de Conclusão Normalizada - MCN corresponde à padronização da MC do aluno, considerando-se a média e o desvio-padrão das MCs de todos os alunos que concluíram o mesmo curso/modalidade na UFRN nos últimos 05 (cinco) anos, conforme fórmula matemática definida no Anexo III deste regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 114, parágrafo único",
+      "texto": "A padronização de que trata o subitem anterior será calculada pelo número de desvios-padrão em relação ao qual o valor da MC do aluno se encontra afastado da média, multiplicado por 100 (cem) e somado a 500 (quinhentos).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-114",
+  "anterior": 113,
+  "proximo": 115
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 317,
+  "rotulo": "Art. 317",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO I - DOS DOCUMENTOS EXPEDIDOS"
+  },
+  "texto": "Art. 317. O certificado de conclusão de curso é o documento expedido provisoriamente, em substituição ao diploma de conclusão de curso.\nParágrafo único. O certificado de conclusão de curso tem validade de 120 (cento e vinte) dias, contados a partir da data de sua expedição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 317",
+      "endereco": "Art. 317, caput",
+      "texto": "O certificado de conclusão de curso é o documento expedido provisoriamente, em substituição ao diploma de conclusão de curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 317, parágrafo único",
+      "texto": "O certificado de conclusão de curso tem validade de 120 (cento e vinte) dias, contados a partir da data de sua expedição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-317",
+  "anterior": 316,
+  "proximo": 318
+}

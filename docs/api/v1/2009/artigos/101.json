@@ -1,0 +1,44 @@
+{
+  "numero": 101,
+  "rotulo": "Art. 101",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 101. Impedido de participar de qualquer avaliação, por motivo de caso fortuito ou força maior devidamente comprovado e justificado, o aluno tem direito de realizar avaliação de reposição. O requerimento deve ser protocolado na chefia do Departamento ou direção da Unidade Acadêmica Especializada a qual a disciplina esteja vinculada no prazo de 03 (três) dias úteis, contado este prazo a partir da data da avaliação não realizada.\n§ 1º O chefe de Departamento ou diretor da Unidade Acadêmica Especializada, ouvido o professor da disciplina, tem o prazo de 03 (três) dias úteis para apresentar decisão fundamentada sobre a solicitação do aluno, contando este prazo da entrada do requerimento no Departamento ou Unidade Acadêmica Especializada.\n§ 2º Em caso de deferimento do pedido, a avaliação de reposição deve ser realizada em data, hora e local informados ao aluno até 02 (dois) dias úteis antes da sua realização.\n§ 3º Ao aluno que não participar de qualquer avaliação, não tendo obtido a permissão para fazer outra, é atribuída a nota 0 (zero).",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 101",
+      "endereco": "Art. 101, caput",
+      "texto": "Impedido de participar de qualquer avaliação, por motivo de caso fortuito ou força maior devidamente comprovado e justificado, o aluno tem direito de realizar avaliação de reposição. O requerimento deve ser protocolado na chefia do Departamento ou direção da Unidade Acadêmica Especializada a qual a disciplina esteja vinculada no prazo de 03 (três) dias úteis, contado este prazo a partir da data da avaliação não realizada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 101, §1º",
+      "texto": "O chefe de Departamento ou diretor da Unidade Acadêmica Especializada, ouvido o professor da disciplina, tem o prazo de 03 (três) dias úteis para apresentar decisão fundamentada sobre a solicitação do aluno, contando este prazo da entrada do requerimento no Departamento ou Unidade Acadêmica Especializada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 101, §2º",
+      "texto": "Em caso de deferimento do pedido, a avaliação de reposição deve ser realizada em data, hora e local informados ao aluno até 02 (dois) dias úteis antes da sua realização.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 101, §3º",
+      "texto": "Ao aluno que não participar de qualquer avaliação, não tendo obtido a permissão para fazer outra, é atribuída a nota 0 (zero).",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-101",
+  "anterior": 100,
+  "proximo": 102
+}

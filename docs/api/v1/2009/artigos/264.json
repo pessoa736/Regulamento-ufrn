@@ -1,0 +1,59 @@
+{
+  "numero": 264,
+  "rotulo": "Art. 264",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO X - DO TRANCAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 264. O trancamento de programa referente a um período letivo regular também poderá ser solicitado a posteriori, desde que as seguintes condições sejam todas satisfeitas:\nI - o aluno não tenha conseguido adicionar qualquer carga horária ao seu processo de integralização curricular no período, em razão de trancamentos de matrícula ou reprovações em todos os componentes curriculares nos quais se matriculou;\nII - o aluno tenha comparecido às aulas em percentual suficiente para evitar a reprovação por faltas e tenha obtido média final maior que 0 (zero) em ao menos um componente curricular no qual estava matriculado, ou esteja matriculado apenas em atividades acadêmicas específicas;\nIII - o limite máximo para trancamentos previsto no § 1º do Artigo 261 seja observado;\nIV - o pedido de trancamento de programa a posteriori seja feito no período determinado no Calendário Universitário.\nParágrafo único. O período para trancamento de programa a posteriori será fixado entre o final do prazo para consolidação das turmas e início da matrícula para o período letivo seguinte.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 264",
+      "endereco": "Art. 264, caput",
+      "texto": "O trancamento de programa referente a um período letivo regular também poderá ser solicitado a posteriori, desde que as seguintes condições sejam todas satisfeitas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 264, I",
+      "texto": "o aluno não tenha conseguido adicionar qualquer carga horária ao seu processo de integralização curricular no período, em razão de trancamentos de matrícula ou reprovações em todos os componentes curriculares nos quais se matriculou;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 264, II",
+      "texto": "o aluno tenha comparecido às aulas em percentual suficiente para evitar a reprovação por faltas e tenha obtido média final maior que 0 (zero) em ao menos um componente curricular no qual estava matriculado, ou esteja matriculado apenas em atividades acadêmicas específicas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 264, III",
+      "texto": "o limite máximo para trancamentos previsto no § 1º do Artigo 261 seja observado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 264, IV",
+      "texto": "o pedido de trancamento de programa a posteriori seja feito no período determinado no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 264, parágrafo único",
+      "texto": "O período para trancamento de programa a posteriori será fixado entre o final do prazo para consolidação das turmas e início da matrícula para o período letivo seguinte.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-264",
+  "anterior": 263,
+  "proximo": 265
+}

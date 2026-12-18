@@ -1,0 +1,31 @@
+{
+  "numero": 276,
+  "rotulo": "Art. 276",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XIII - DA MUDANÇA DE ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 276. A mudança de estrutura curricular só será concedida mediante parecer favorável do colegiado do curso, após solicitação formal do interessado.\nParágrafo único. Situações de compulsoriedade da mudança de estrutura curricular poderão ser previstas nos projetos pedagógicos dos cursos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 276",
+      "endereco": "Art. 276, caput",
+      "texto": "A mudança de estrutura curricular só será concedida mediante parecer favorável do colegiado do curso, após solicitação formal do interessado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 276, parágrafo único",
+      "texto": "Situações de compulsoriedade da mudança de estrutura curricular poderão ser previstas nos projetos pedagógicos dos cursos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-276",
+  "anterior": 275,
+  "proximo": 277
+}

@@ -1,0 +1,44 @@
+{
+  "numero": 312,
+  "rotulo": "Art. 312",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VI - DOS ESTUDANTES COM NECESSIDADES EDUCACIONAIS ESPECÍFICAS"
+  },
+  "texto": "Art. 312. Os centros acadêmicos ou unidades acadêmicas especializadas devem buscar viabilizar, com apoio da SIA, ao estudante com Necessidades Educacionais Específicas, a partir da identificação de barreiras e facilitadores da acessibilidade:\nI - apoios pedagógicos que atendam às suas Necessidades Educacionais Específicas;\nII - comunicação acessível; e\nIII - espaços acessíveis, respeitando-se a disponibilidade orçamentária e limites legais.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 312",
+      "endereco": "Art. 312, caput",
+      "texto": "Os centros acadêmicos ou unidades acadêmicas especializadas devem buscar viabilizar, com apoio da SIA, ao estudante com Necessidades Educacionais Específicas, a partir da identificação de barreiras e facilitadores da acessibilidade:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 312, I",
+      "texto": "apoios pedagógicos que atendam às suas Necessidades Educacionais Específicas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 312, II",
+      "texto": "comunicação acessível; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 312, III",
+      "texto": "espaços acessíveis, respeitando-se a disponibilidade orçamentária e limites legais.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-312",
+  "anterior": 311,
+  "proximo": 313
+}

@@ -1,0 +1,31 @@
+{
+  "numero": 131,
+  "rotulo": "Art. 131",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO II - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 131. Transferência compulsória é o ato decorrente da transferência, para a UFRN, do vínculo que o aluno de curso de graduação mantém com a instituição de origem, nacional ou estrangeira, independente da existência de vaga e de prazo para solicitação.\nParágrafo único. Define-se por instituição de origem aquela à qual o aluno encontra-se vinculado por ocasião da solicitação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 131",
+      "endereco": "Art. 131, caput",
+      "texto": "Transferência compulsória é o ato decorrente da transferência, para a UFRN, do vínculo que o aluno de curso de graduação mantém com a instituição de origem, nacional ou estrangeira, independente da existência de vaga e de prazo para solicitação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 131, parágrafo único",
+      "texto": "Define-se por instituição de origem aquela à qual o aluno encontra-se vinculado por ocasião da solicitação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-131",
+  "anterior": 130,
+  "proximo": 132
+}

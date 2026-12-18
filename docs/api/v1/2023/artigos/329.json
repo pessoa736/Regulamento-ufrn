@@ -1,0 +1,58 @@
+{
+  "numero": 329,
+  "rotulo": "Art. 329",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO III - DA GESTÃO DE DOCUMENTOS ACADÊMICOS"
+  },
+  "texto": "Art. 329. Compete às coordenações de curso a gestão dos seguintes documentos:\nI - autos de processos e requerimentos dos quais sejam a última instância de tramitação;\nII - Projeto Pedagógico do Curso de graduação e suas alterações;\nIII - documentos referentes ao Colegiado de Curso;\nIV - documentos referentes ao Núcleo Docente Estruturante - NDE do curso; e\nV - documentos referentes às regulamentações de funcionamento do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 329",
+      "endereco": "Art. 329, caput",
+      "texto": "Compete às coordenações de curso a gestão dos seguintes documentos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 329, I",
+      "texto": "autos de processos e requerimentos dos quais sejam a última instância de tramitação;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 329, II",
+      "texto": "Projeto Pedagógico do Curso de graduação e suas alterações;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 329, III",
+      "texto": "documentos referentes ao Colegiado de Curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 329, IV",
+      "texto": "documentos referentes ao Núcleo Docente Estruturante - NDE do curso; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 329, V",
+      "texto": "documentos referentes às regulamentações de funcionamento do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-329",
+  "anterior": 328,
+  "proximo": 330
+}

@@ -1,0 +1,31 @@
+{
+  "numero": 275,
+  "rotulo": "Art. 275",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XIII - DA MUDANÇA DE ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 275. A mudança de estrutura curricular consiste na desvinculação do aluno de uma estrutura curricular de origem e sua vinculação a outra que corresponda à proposta curricular mais recente do seu programa.\nParágrafo único. A Câmara de Graduação poderá permitir a mudança para estrutura curricular mais antiga.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 275",
+      "endereco": "Art. 275, caput",
+      "texto": "A mudança de estrutura curricular consiste na desvinculação do aluno de uma estrutura curricular de origem e sua vinculação a outra que corresponda à proposta curricular mais recente do seu programa.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 275, parágrafo único",
+      "texto": "A Câmara de Graduação poderá permitir a mudança para estrutura curricular mais antiga.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-275",
+  "anterior": 274,
+  "proximo": 276
+}

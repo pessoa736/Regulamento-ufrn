@@ -1,0 +1,58 @@
+{
+  "numero": 311,
+  "rotulo": "Art. 311",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VI - DOS ESTUDANTES COM NECESSIDADES EDUCACIONAIS ESPECÍFICAS"
+  },
+  "texto": "Art. 311. Compete ao estudante com Necessidades Educacionais Específicas:\nI - assinar termo de ciência diante da oferta de apoio institucional;\nII - solicitar apoio à SIA, no prazo de até 60 (sessenta) dias após o início do período letivo, conforme disposto no Calendário Universitário;\nIII - assinar termo de responsabilidade ao longo do acompanhamento institucional realizado pela SIA;\nIV - aderir às orientações realizadas pela SIA e participar das atividades propostas no âmbito de seu acompanhamento; e\nV - manter a SIA atualizada acerca de quaisquer situações que repercutam sobre seus processos educacionais.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 311",
+      "endereco": "Art. 311, caput",
+      "texto": "Compete ao estudante com Necessidades Educacionais Específicas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 311, I",
+      "texto": "assinar termo de ciência diante da oferta de apoio institucional;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 311, II",
+      "texto": "solicitar apoio à SIA, no prazo de até 60 (sessenta) dias após o início do período letivo, conforme disposto no Calendário Universitário;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 311, III",
+      "texto": "assinar termo de responsabilidade ao longo do acompanhamento institucional realizado pela SIA;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 311, IV",
+      "texto": "aderir às orientações realizadas pela SIA e participar das atividades propostas no âmbito de seu acompanhamento; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 311, V",
+      "texto": "manter a SIA atualizada acerca de quaisquer situações que repercutam sobre seus processos educacionais.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-311",
+  "anterior": 310,
+  "proximo": 312
+}

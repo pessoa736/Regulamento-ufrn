@@ -1,0 +1,23 @@
+{
+  "numero": 245,
+  "rotulo": "Art. 245",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIII - 14.13. DOS PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS"
+  },
+  "texto": "Art. 245. A oferta de componentes curriculares durante o período letivo especial de férias não deve prejudicar as atividades programadas para o docente pelo departamento ou unidade acadêmica especializada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 245",
+      "endereco": "Art. 245, caput",
+      "texto": "A oferta de componentes curriculares durante o período letivo especial de férias não deve prejudicar as atividades programadas para o docente pelo departamento ou unidade acadêmica especializada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-245",
+  "anterior": 244,
+  "proximo": 246
+}

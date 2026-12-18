@@ -1,0 +1,58 @@
+{
+  "numero": 126,
+  "rotulo": "Art. 126",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO IV - DA MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 126. Os índices numéricos adotados para avaliação do rendimento acadêmico acumulado obtido pelo estudante são:\nI - Média de Conclusão - MC;\nII - Média de Conclusão Normalizada - MCN;\nIII - Índice de Eficiência Acadêmica - IEA; e\nIV - Índice de Eficiência Acadêmica Normalizado - IEAN.\nParágrafo único. A definição do cálculo dos indicadores é apresentada no Anexo II desta Resolução.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 126",
+      "endereco": "Art. 126, caput",
+      "texto": "Os índices numéricos adotados para avaliação do rendimento acadêmico acumulado obtido pelo estudante são:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 126, I",
+      "texto": "Média de Conclusão - MC;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 126, II",
+      "texto": "Média de Conclusão Normalizada - MCN;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 126, III",
+      "texto": "Índice de Eficiência Acadêmica - IEA; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 126, IV",
+      "texto": "Índice de Eficiência Acadêmica Normalizado - IEAN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 126, parágrafo único",
+      "texto": "A definição do cálculo dos indicadores é apresentada no Anexo II desta Resolução.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-126",
+  "anterior": 125,
+  "proximo": 127
+}

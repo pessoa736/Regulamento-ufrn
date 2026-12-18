@@ -1,0 +1,30 @@
+{
+  "numero": 232,
+  "rotulo": "Art. 232",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IX - 14.9. DA REMATRÍCULA"
+  },
+  "texto": "Art. 232. A rematrícula é efetuada no período estabelecido no Calendário Universitário e corresponde à possibilidade de o estudante efetuar ajustes na sua matrícula, ou efetivá-la, caso não a tenha feito no período de matrícula.\nParágrafo único. Cabe ao estudante decidir sobre a conveniência da rematrícula, levando em conta que são registradas faltas nas aulas ocorridas até o dia da efetivação da matrícula e que não se prevê a reposição do conteúdo e das avaliações já ministradas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 232",
+      "endereco": "Art. 232, caput",
+      "texto": "A rematrícula é efetuada no período estabelecido no Calendário Universitário e corresponde à possibilidade de o estudante efetuar ajustes na sua matrícula, ou efetivá-la, caso não a tenha feito no período de matrícula.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 232, parágrafo único",
+      "texto": "Cabe ao estudante decidir sobre a conveniência da rematrícula, levando em conta que são registradas faltas nas aulas ocorridas até o dia da efetivação da matrícula e que não se prevê a reposição do conteúdo e das avaliações já ministradas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-232",
+  "anterior": 231,
+  "proximo": 233
+}

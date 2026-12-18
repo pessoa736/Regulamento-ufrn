@@ -1,0 +1,29 @@
+{
+  "numero": 362,
+  "rotulo": "Art. 362",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVII - 17. DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 362. O cancelamento por insuficiência de desempenho só será aplicado aos estudantes que incorrerem nas situações de cancelamento a partir do período letivo 2015.2.\nParágrafo único. Ocorrendo insucesso nos períodos letivos 2015.2 ou posteriores, para efeito de contagem do número de insucessos previsto no inciso I do artigo 327 só serão considerados os períodos letivos cursados após a entrada em vigor deste Regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 362",
+      "endereco": "Art. 362, caput",
+      "texto": "O cancelamento por insuficiência de desempenho só será aplicado aos estudantes que incorrerem nas situações de cancelamento a partir do período letivo 2015.2.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 362, parágrafo único",
+      "texto": "Ocorrendo insucesso nos períodos letivos 2015.2 ou posteriores, para efeito de contagem do número de insucessos previsto no inciso I do artigo 327 só serão considerados os períodos letivos cursados após a entrada em vigor deste Regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-362",
+  "anterior": 361,
+  "proximo": 363
+}

@@ -1,0 +1,46 @@
+{
+  "numero": 69,
+  "rotulo": "Art. 69",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - 4.4.4. DO ESTÁGIO",
+    "subsecao": "Subseção I - Das Condições de Realização do Estágio"
+  },
+  "texto": "Art. 69. O estágio somente pode ocorrer em unidades que tenham condições de:\nI – proporcionar experiências práticas na área de formação do estagiário; e\nII – dispor de um profissional dessa área para assumir a supervisão do estagiário.\nParágrafo único. Não é permitido o encaminhamento para o estágio, nem a permanência em estágio já iniciado, de estudante que esteja com programa suspenso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 69",
+      "endereco": "Art. 69, caput",
+      "texto": "O estágio somente pode ocorrer em unidades que tenham condições de:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 69, I",
+      "texto": "proporcionar experiências práticas na área de formação do estagiário; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 69, II",
+      "texto": "dispor de um profissional dessa área para assumir a supervisão do estagiário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 69, parágrafo único",
+      "texto": "Não é permitido o encaminhamento para o estágio, nem a permanência em estágio já iniciado, de estudante que esteja com programa suspenso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-69",
+  "anterior": 68,
+  "proximo": 70
+}

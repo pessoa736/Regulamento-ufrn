@@ -1,0 +1,51 @@
+{
+  "numero": 220,
+  "rotulo": "Art. 220",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - 14.5. DA MATRÍCULA"
+  },
+  "texto": "Art. 220. Matrícula é o ato que vincula o estudante, regular ou especial, a turmas de componentes curriculares em um determinado período letivo ou diretamente ao componente curricular, quando este não forma turmas.\n§ 1º Cabe à PROGRAD a definição dos procedimentos de matrícula, a coordenação do processo e o apoio administrativo durante sua efetivação.\n§ 2º Os aspectos específicos relativos à matrícula de alunos especiais e à matrícula em período letivo especial de férias estão definidos nas regulamentações próprias às matérias.\n§ 3º O estudante de curso presencial só pode solicitar matrícula em turma oferecida na modalidade a distância se o componente curricular faz parte da sua estrutura curricular e se existem vagas reservadas na turma para sua matriz curricular.\n§ 4º O estudante de curso a distância não pode solicitar matrícula em turma oferecida na modalidade presencial.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 220",
+      "endereco": "Art. 220, caput",
+      "texto": "Matrícula é o ato que vincula o estudante, regular ou especial, a turmas de componentes curriculares em um determinado período letivo ou diretamente ao componente curricular, quando este não forma turmas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 220, §1º",
+      "texto": "Cabe à PROGRAD a definição dos procedimentos de matrícula, a coordenação do processo e o apoio administrativo durante sua efetivação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 220, §2º",
+      "texto": "Os aspectos específicos relativos à matrícula de alunos especiais e à matrícula em período letivo especial de férias estão definidos nas regulamentações próprias às matérias.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 220, §3º",
+      "texto": "O estudante de curso presencial só pode solicitar matrícula em turma oferecida na modalidade a distância se o componente curricular faz parte da sua estrutura curricular e se existem vagas reservadas na turma para sua matriz curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 220, §4º",
+      "texto": "O estudante de curso a distância não pode solicitar matrícula em turma oferecida na modalidade presencial.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-220",
+  "anterior": 219,
+  "proximo": 221
+}

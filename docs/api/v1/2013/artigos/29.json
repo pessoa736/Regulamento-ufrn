@@ -1,0 +1,51 @@
+{
+  "numero": 29,
+  "rotulo": "Art. 29",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO V - 3.5. DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 29. As alterações da estrutura curricular devem ser aprovadas por diferentes unidades acadêmicas, de acordo com o tipo de alteração:\nI – O aumento na carga horária total mínima ou na carga horária total de componentes curriculares obrigatórios, condicionado a parecer favorável da PROGRAD e restrito a casos excepcionais, é deliberado pelo colegiado de curso, pelo conselho de centro e pelo CONSEPE.\nII – A criação ou extinção de ênfase, condicionadas a parecer favorável da PROGRAD, são deliberadas pelo colegiado de curso e pela Câmara de Graduação do CONSEPE.\nIII – A redução na carga horária do curso, a mudança de nível em que o componente curricular é ofertado, a transformação de componente curricular obrigatório em optativo, complementar ou eletivo e a incorporação de um componente curricular optativo ou complementar são deliberadas pelo colegiado de curso e aprovadas em caráter terminativo pela PROGRAD.\nParágrafo único. Todas as alterações curriculares são registradas no sistema oficial de registro e controle acadêmico.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 29",
+      "endereco": "Art. 29, caput",
+      "texto": "As alterações da estrutura curricular devem ser aprovadas por diferentes unidades acadêmicas, de acordo com o tipo de alteração:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 29, I",
+      "texto": "O aumento na carga horária total mínima ou na carga horária total de componentes curriculares obrigatórios, condicionado a parecer favorável da PROGRAD e restrito a casos excepcionais, é deliberado pelo colegiado de curso, pelo conselho de centro e pelo CONSEPE.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 29, II",
+      "texto": "A criação ou extinção de ênfase, condicionadas a parecer favorável da PROGRAD, são deliberadas pelo colegiado de curso e pela Câmara de Graduação do CONSEPE.",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 29, III",
+      "texto": "A redução na carga horária do curso, a mudança de nível em que o componente curricular é ofertado, a transformação de componente curricular obrigatório em optativo, complementar ou eletivo e a incorporação de um componente curricular optativo ou complementar são deliberadas pelo colegiado de curso e aprovadas em caráter terminativo pela PROGRAD.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 29, parágrafo único",
+      "texto": "Todas as alterações curriculares são registradas no sistema oficial de registro e controle acadêmico.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-29",
+  "anterior": 28,
+  "proximo": 30
+}

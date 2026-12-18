@@ -1,0 +1,32 @@
+{
+  "numero": 201,
+  "rotulo": "Art. 201",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO V - DA OBRIGATORIEDADE DE MATRÍCULA"
+  },
+  "texto": "Art. 201. Os alunos recém-cadastrados, em consequência de sua aprovação em qualquer das modalidades oficiais de ingresso regulares, devem se matricular obrigatoriamente em, pelo menos, um componente curricular no período letivo correspondente à sua admissão, pois, caso contrário, não terão o vínculo efetivado com a UFRN.\nParágrafo único. O cancelamento do cadastramento deverá ser realizado pelo DAE/PROGRAD antes do período determinado no Calendário Universitário para rematrícula.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 201",
+      "endereco": "Art. 201, caput",
+      "texto": "Os alunos recém-cadastrados, em consequência de sua aprovação em qualquer das modalidades oficiais de ingresso regulares, devem se matricular obrigatoriamente em, pelo menos, um componente curricular no período letivo correspondente à sua admissão, pois, caso contrário, não terão o vínculo efetivado com a UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 201, parágrafo único",
+      "texto": "O cancelamento do cadastramento deverá ser realizado pelo DAE/PROGRAD antes do período determinado no Calendário Universitário para rematrícula.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-201",
+  "anterior": 200,
+  "proximo": 202
+}

@@ -1,0 +1,32 @@
+{
+  "numero": 211,
+  "rotulo": "Art. 211",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO I - DOS PROCEDIMENTOS DE FORMAÇÃO, CONSOLIDAÇÃO E EXCLUSÃO DE TURMAS E DE MATRÍCULA EM DISCIPLINAS DOS ALUNOS REGULARES EM PERÍODOS LETIVOS REGULARES",
+    "subsecao": "SUBSEÇÃO X - DA EXCLUSÃO DE TURMAS APÓS O PROCESSAMENTO DA MATRÍCULA E REMATRÍCULA"
+  },
+  "texto": "Art. 211. A exclusão de turmas com alunos matriculados poderá ser realizada mediante solicitação, ao DAE/PROGRAD, do Departamento ou Unidade Acadêmica Especializada responsável pelo componente curricular, com a anuência de todos os alunos matriculados.\nParágrafo único. Compete ao DAE/PROGRAD efetuar a exclusão de turmas referida no caput deste artigo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 211",
+      "endereco": "Art. 211, caput",
+      "texto": "A exclusão de turmas com alunos matriculados poderá ser realizada mediante solicitação, ao DAE/PROGRAD, do Departamento ou Unidade Acadêmica Especializada responsável pelo componente curricular, com a anuência de todos os alunos matriculados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 211, parágrafo único",
+      "texto": "Compete ao DAE/PROGRAD efetuar a exclusão de turmas referida no caput deste artigo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-211",
+  "anterior": 210,
+  "proximo": 212
+}

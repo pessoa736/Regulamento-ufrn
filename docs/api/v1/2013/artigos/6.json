@@ -1,0 +1,44 @@
+{
+  "numero": 6,
+  "rotulo": "Art. 6º",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO I - 3.1. DA CARACTERIZAÇÃO DOS CURSOS"
+  },
+  "texto": "Art. 6º As unidades de vinculação de um curso de graduação podem ser:\nI - um ou mais Centros Acadêmicos;\nII - uma ou mais unidades acadêmicas especializadas; ou\nIII - um ou mais Centros Acadêmicos em conjunto com uma ou mais unidades acadêmicas especializadas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 6º",
+      "endereco": "Art. 6º, caput",
+      "texto": "As unidades de vinculação de um curso de graduação podem ser:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 6º, I",
+      "texto": "um ou mais Centros Acadêmicos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 6º, II",
+      "texto": "uma ou mais unidades acadêmicas especializadas; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 6º, III",
+      "texto": "um ou mais Centros Acadêmicos em conjunto com uma ou mais unidades acadêmicas especializadas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-6",
+  "anterior": 5,
+  "proximo": 7
+}

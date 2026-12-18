@@ -1,0 +1,24 @@
+{
+  "numero": 301,
+  "rotulo": "Art. 301",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO I - DA CONCLUSÃO DE CURSO",
+    "secao": "SEÇÃO I - DA COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 301. As sessões de colação de grau deverão ser realizadas em dias de expediente normal na UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 301",
+      "endereco": "Art. 301, caput",
+      "texto": "As sessões de colação de grau deverão ser realizadas em dias de expediente normal na UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-301",
+  "anterior": 300,
+  "proximo": 302
+}

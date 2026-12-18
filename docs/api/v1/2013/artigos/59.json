@@ -1,0 +1,44 @@
+{
+  "numero": 59,
+  "rotulo": "Art. 59",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 59. Quanto à função que desempenham na estrutura curricular, as atividades acadêmicas podem ter as seguintes naturezas:\nI – estágio supervisionado;\nII – trabalho de conclusão de curso; ou\nIII – atividade integradora de formação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 59",
+      "endereco": "Art. 59, caput",
+      "texto": "Quanto à função que desempenham na estrutura curricular, as atividades acadêmicas podem ter as seguintes naturezas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 59, I",
+      "texto": "estágio supervisionado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 59, II",
+      "texto": "trabalho de conclusão de curso; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 59, III",
+      "texto": "atividade integradora de formação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-59",
+  "anterior": 58,
+  "proximo": 60
+}

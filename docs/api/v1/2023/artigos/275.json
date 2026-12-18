@@ -1,0 +1,58 @@
+{
+  "numero": 275,
+  "rotulo": "Art. 275",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO I - DO REGIME DE EXERCÍCIOS ESPECÍFICOS"
+  },
+  "texto": "Art. 275. Para atender às especificidades do regime de exercícios específicos, os docentes devem elaborar um plano de estudos compatível com a situação apresentada, a ser cumprido pelo estudante.\n§1º O prazo máximo para elaboração do plano de estudos é de 5 (cinco) dias úteis após o recebimento da notificação emitida pelo coordenador.\n§2º O plano de estudos de que trata o caput deste artigo deve abranger o conteúdo do componente curricular relativo ao período do afastamento.\n§3º O plano de estudos não pode prever procedimentos que impliquem exposição do estudante a situações incompatíveis com sua condição.\n§4º Em nenhuma hipótese, o cumprimento do plano de estudos elimina a realização das avaliações para verificação do rendimento acadêmico pelo estudante.\n§5º A compensação de frequência está condicionada ao cumprimento do plano de estudos por parte do estudante.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 275",
+      "endereco": "Art. 275, caput",
+      "texto": "Para atender às especificidades do regime de exercícios específicos, os docentes devem elaborar um plano de estudos compatível com a situação apresentada, a ser cumprido pelo estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 275, §1º",
+      "texto": "O prazo máximo para elaboração do plano de estudos é de 5 (cinco) dias úteis após o recebimento da notificação emitida pelo coordenador.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 275, §2º",
+      "texto": "O plano de estudos de que trata o caput deste artigo deve abranger o conteúdo do componente curricular relativo ao período do afastamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 275, §3º",
+      "texto": "O plano de estudos não pode prever procedimentos que impliquem exposição do estudante a situações incompatíveis com sua condição.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 275, §4º",
+      "texto": "Em nenhuma hipótese, o cumprimento do plano de estudos elimina a realização das avaliações para verificação do rendimento acadêmico pelo estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 275, §5º",
+      "texto": "A compensação de frequência está condicionada ao cumprimento do plano de estudos por parte do estudante.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-275",
+  "anterior": 274,
+  "proximo": 276
+}

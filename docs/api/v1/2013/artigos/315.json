@@ -1,0 +1,44 @@
+{
+  "numero": 315,
+  "rotulo": "Art. 315",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XV - 15.15. DO REGIME DE OBSERVAÇÃO DO DESEMPENHO ACADÊMICO"
+  },
+  "texto": "Art. 315. É colocado em regime de observação do desempenho acadêmico o estudante que, no período letivo regular anterior, houver incorrido em uma ou mais das seguintes situações:\nI – Insucesso (trancamento e/ou reprovação) pela segunda vez ou mais, consecutiva ou não, em um mesmo componente curricular obrigatório ou seus equivalentes;\nII – Insucesso em metade ou mais da carga horária matriculada, caracterizado pelo IECH (Índice de Eficiência em Carga Horária) igual ou inferior a 0,5 (cinco décimos) no período letivo; ou\nIII – Integralização de metade ou menos da carga horária esperada em função do número de períodos letivos cursados, caracterizada pelo IEPL (Índice de Eficiência em Períodos Letivos) acumulado igual ou inferior a 0,5 (cinco décimos), não sendo aplicado este critério até a metade da duração padrão do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 315",
+      "endereco": "Art. 315, caput",
+      "texto": "É colocado em regime de observação do desempenho acadêmico o estudante que, no período letivo regular anterior, houver incorrido em uma ou mais das seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 315, I",
+      "texto": "Insucesso (trancamento e/ou reprovação) pela segunda vez ou mais, consecutiva ou não, em um mesmo componente curricular obrigatório ou seus equivalentes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 315, II",
+      "texto": "Insucesso em metade ou mais da carga horária matriculada, caracterizado pelo IECH (Índice de Eficiência em Carga Horária) igual ou inferior a 0,5 (cinco décimos) no período letivo; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 315, III",
+      "texto": "Integralização de metade ou menos da carga horária esperada em função do número de períodos letivos cursados, caracterizada pelo IEPL (Índice de Eficiência em Períodos Letivos) acumulado igual ou inferior a 0,5 (cinco décimos), não sendo aplicado este critério até a metade da duração padrão do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-315",
+  "anterior": 314,
+  "proximo": 316
+}

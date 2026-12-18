@@ -1,0 +1,31 @@
+{
+  "numero": 274,
+  "rotulo": "Art. 274",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XII - DA MUDANÇA DE HABILITAÇÃO, MODALIDADE OU ÊNFASE"
+  },
+  "texto": "Art. 274. Em caso de deferimento pela Coordenação do Curso, os registros relativos à mudança de ênfase são de competência do DAE/PROGRAD.\nParágrafo único. Para os cursos de primeiro ciclo, a competência relativa à operacionalização das mudanças de ênfase poderá ser delegada pelo DAE/PROGRAD à Coordenação do Curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 274",
+      "endereco": "Art. 274, caput",
+      "texto": "Em caso de deferimento pela Coordenação do Curso, os registros relativos à mudança de ênfase são de competência do DAE/PROGRAD.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 274, parágrafo único",
+      "texto": "Para os cursos de primeiro ciclo, a competência relativa à operacionalização das mudanças de ênfase poderá ser delegada pelo DAE/PROGRAD à Coordenação do Curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-274",
+  "anterior": 273,
+  "proximo": 275
+}

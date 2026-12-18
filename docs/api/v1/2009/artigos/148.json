@@ -1,0 +1,24 @@
+{
+  "numero": 148,
+  "rotulo": "Art. 148",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO IV - DO REINGRESSO DE SEGUNDO CICLO"
+  },
+  "texto": "Art. 148. O processo seletivo para reingresso de segundo ciclo será disciplinado por Edital publicado pelo DAE/PROGRAD e realizado pela COMPERVE.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 148",
+      "endereco": "Art. 148, caput",
+      "texto": "O processo seletivo para reingresso de segundo ciclo será disciplinado por Edital publicado pelo DAE/PROGRAD e realizado pela COMPERVE.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-148",
+  "anterior": 147,
+  "proximo": 149
+}

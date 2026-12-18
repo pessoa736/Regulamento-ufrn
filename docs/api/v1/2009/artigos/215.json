@@ -1,0 +1,24 @@
+{
+  "numero": 215,
+  "rotulo": "Art. 215",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO I - DA MATRÍCULA",
+    "secao": "SEÇÃO III - DA MATRÍCULA E DA CONSOLIDAÇÃO DOS RESULTADOS NAS ATIVIDADES ACADÊMICAS ESPECÍFICAS"
+  },
+  "texto": "Art. 215. A matrícula em atividade acadêmica individual ou atividade de orientação individual é de competência da Coordenação do Curso e feita de forma individual para cada aluno.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 215",
+      "endereco": "Art. 215, caput",
+      "texto": "A matrícula em atividade acadêmica individual ou atividade de orientação individual é de competência da Coordenação do Curso e feita de forma individual para cada aluno.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-215",
+  "anterior": 214,
+  "proximo": 216
+}

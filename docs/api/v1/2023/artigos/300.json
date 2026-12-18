@@ -1,0 +1,31 @@
+{
+  "numero": 300,
+  "rotulo": "Art. 300",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - DO CANCELAMENTO DE CURSO",
+    "secao": "Seção II - Do decurso de prazo para conclusão de curso"
+  },
+  "texto": "Art. 300. O prazo máximo de prorrogação para conclusão de curso será de até 2 (dois) períodos letivos.\nParágrafo único. No caso dos estudantes com Necessidades Educacionais Específicas - NEE, a Câmara de Graduação poderá conceder um prazo maior do que o descrito no caput deste artigo, mediante parecer da SIA.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 300",
+      "endereco": "Art. 300, caput",
+      "texto": "O prazo máximo de prorrogação para conclusão de curso será de até 2 (dois) períodos letivos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 300, parágrafo único",
+      "texto": "No caso dos estudantes com Necessidades Educacionais Específicas - NEE, a Câmara de Graduação poderá conceder um prazo maior do que o descrito no caput deste artigo, mediante parecer da SIA.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-300",
+  "anterior": 299,
+  "proximo": 301
+}

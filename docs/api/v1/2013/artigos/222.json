@@ -1,0 +1,37 @@
+{
+  "numero": 222,
+  "rotulo": "Art. 222",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - 14.5. DA MATRÍCULA"
+  },
+  "texto": "Art. 222. O máximo de componentes curriculares nos quais o estudante pode efetivamente se matricular em um período letivo regular é dado pelo produto da quantidade máxima de aulas semanais do seu curso, definido no artigo 221, pelo Índice de Eficiência em Carga Horária (IECH) do estudante nos componentes curriculares matriculados no período letivo regular anterior.\n§ 1º O máximo de componentes curriculares nos quais o estudante pode se matricular em um período letivo nunca é inferior a 50% (cinquenta por cento) da quantidade máxima de aulas semanais do seu curso, mesmo quando o IECH do estudante no período letivo regular anterior for inferior a 50% (cinquenta por cento).\n§ 2º No primeiro período letivo após o ingresso, o estudante pode se matricular na quantidade máxima de aulas semanais do seu curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 222",
+      "endereco": "Art. 222, caput",
+      "texto": "O máximo de componentes curriculares nos quais o estudante pode efetivamente se matricular em um período letivo regular é dado pelo produto da quantidade máxima de aulas semanais do seu curso, definido no artigo 221, pelo Índice de Eficiência em Carga Horária (IECH) do estudante nos componentes curriculares matriculados no período letivo regular anterior.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 222, §1º",
+      "texto": "O máximo de componentes curriculares nos quais o estudante pode se matricular em um período letivo nunca é inferior a 50% (cinquenta por cento) da quantidade máxima de aulas semanais do seu curso, mesmo quando o IECH do estudante no período letivo regular anterior for inferior a 50% (cinquenta por cento).",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 222, §2º",
+      "texto": "No primeiro período letivo após o ingresso, o estudante pode se matricular na quantidade máxima de aulas semanais do seu curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-222",
+  "anterior": 221,
+  "proximo": 223
+}

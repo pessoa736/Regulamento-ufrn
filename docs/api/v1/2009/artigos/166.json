@@ -1,0 +1,59 @@
+{
+  "numero": 166,
+  "rotulo": "Art. 166",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO VII - DA REOPÇÃO"
+  },
+  "texto": "Art. 166. Reopção é a forma de ingresso que permite ao aluno regular da UFRN, uma única vez, por meio de processo seletivo específico, a mudança do curso de graduação a que está vinculado, para outro curso de graduação oferecido pela UFRN, atendidas às seguintes condições:\nI - ter ingressado, por vestibular da UFRN, no curso a que está vinculado;\nII - ter integralizado, na estrutura curricular a que esteja vinculado, pelo menos 15% (quinze por cento) da carga horária mínima;\nIII - possuir vínculo atual ativo há mais de dois períodos letivos regulares.\n§ 1º O aluno poderá fazer reopção para outra matriz curricular do mesmo curso a que está vinculado.\n§ 2º As condições estabelecidas nos incisos acima devem estar satisfeitas no ato da inscrição ao processo seletivo de reopção.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 166",
+      "endereco": "Art. 166, caput",
+      "texto": "Reopção é a forma de ingresso que permite ao aluno regular da UFRN, uma única vez, por meio de processo seletivo específico, a mudança do curso de graduação a que está vinculado, para outro curso de graduação oferecido pela UFRN, atendidas às seguintes condições:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 166, I",
+      "texto": "ter ingressado, por vestibular da UFRN, no curso a que está vinculado;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 166, II",
+      "texto": "ter integralizado, na estrutura curricular a que esteja vinculado, pelo menos 15% (quinze por cento) da carga horária mínima;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 166, III",
+      "texto": "possuir vínculo atual ativo há mais de dois períodos letivos regulares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 166, §1º",
+      "texto": "O aluno poderá fazer reopção para outra matriz curricular do mesmo curso a que está vinculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 166, §2º",
+      "texto": "As condições estabelecidas nos incisos acima devem estar satisfeitas no ato da inscrição ao processo seletivo de reopção.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-166",
+  "anterior": 165,
+  "proximo": 167
+}

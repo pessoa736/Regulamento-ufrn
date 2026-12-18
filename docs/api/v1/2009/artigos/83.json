@@ -1,0 +1,31 @@
+{
+  "numero": 83,
+  "rotulo": "Art. 83",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO V - DO TRABALHO DE CONCLUSÃO DE CURSO"
+  },
+  "texto": "Art. 83. O trabalho de conclusão de curso corresponde a uma produção acadêmica que expresse as competências e habilidades desenvolvidas pelos alunos, assim como os conhecimentos por estes adquiridos durante o curso de graduação, e tem sua regulamentação em cada colegiado de curso, podendo ser realizado nas formas de monografia, memorial, artigo científico para publicação ou outra forma definida pelo colegiado de curso.\nParágrafo único. O trabalho de conclusão de curso será necessariamente caracterizado como atividade de orientação individual.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 83",
+      "endereco": "Art. 83, caput",
+      "texto": "O trabalho de conclusão de curso corresponde a uma produção acadêmica que expresse as competências e habilidades desenvolvidas pelos alunos, assim como os conhecimentos por estes adquiridos durante o curso de graduação, e tem sua regulamentação em cada colegiado de curso, podendo ser realizado nas formas de monografia, memorial, artigo científico para publicação ou outra forma definida pelo colegiado de curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 83, parágrafo único",
+      "texto": "O trabalho de conclusão de curso será necessariamente caracterizado como atividade de orientação individual.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-83",
+  "anterior": 82,
+  "proximo": 84
+}

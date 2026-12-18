@@ -1,0 +1,71 @@
+{
+  "numero": 95,
+  "rotulo": "Art. 95",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO V - DO CALENDÁRIO UNIVERSITÁRIO"
+  },
+  "texto": "Art. 95. As aulas presenciais semanais da UFRN são ministradas:\nI - de segunda-feira a sábado, conforme o Calendário Universitário;\nII - em três turnos diários: matutino, vespertino e noturno;\nIII - com duração de 50 (cinquenta) minutos de atividades; e\nIV - conforme distribuição semanal dos horários de aulas apresentada no Anexo I deste Regulamento.\n§1º Deve ser ministrada a quantidade de aulas necessária para o cumprimento total da carga horária dos componentes curriculares no período letivo.\n§2º Quando necessário o docente deverá ministrar aula de reposição para cumprir o que estabelece o §1º deste artigo.\n§3º As unidades de ensino do interior do estado podem estabelecer horários noturnos distintos dos definidos no Anexo I deste Regulamento, sem prejuízo de atendimento aos incisos I, II e III deste artigo, mediante aprovação da Câmara de Graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 95",
+      "endereco": "Art. 95, caput",
+      "texto": "As aulas presenciais semanais da UFRN são ministradas:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 95, I",
+      "texto": "de segunda-feira a sábado, conforme o Calendário Universitário;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 95, II",
+      "texto": "em três turnos diários: matutino, vespertino e noturno;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 95, III",
+      "texto": "com duração de 50 (cinquenta) minutos de atividades; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 95, IV",
+      "texto": "conforme distribuição semanal dos horários de aulas apresentada no Anexo I deste Regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 95, §1º",
+      "texto": "Deve ser ministrada a quantidade de aulas necessária para o cumprimento total da carga horária dos componentes curriculares no período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 95, §2º",
+      "texto": "Quando necessário o docente deverá ministrar aula de reposição para cumprir o que estabelece o §1º deste artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 95, §3º",
+      "texto": "As unidades de ensino do interior do estado podem estabelecer horários noturnos distintos dos definidos no Anexo I deste Regulamento, sem prejuízo de atendimento aos incisos I, II e III deste artigo, mediante aprovação da Câmara de Graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/05-calendario-universitario.md#art-95",
+  "anterior": 94,
+  "proximo": 96
+}

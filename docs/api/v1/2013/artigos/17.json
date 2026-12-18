@@ -1,0 +1,31 @@
+{
+  "numero": 17,
+  "rotulo": "Art. 17",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - 3.4. DA MATRIZ CURRICULAR",
+    "secao": "Seção I - 3.4.1. DO TURNO DE FUNCIONAMENTO"
+  },
+  "texto": "Art. 17. Os cursos de graduação presenciais funcionam nos turnos matutino, vespertino ou noturno, podendo cada curso funcionar em mais de um turno, conforme previsto no seu projeto pedagógico.\nParágrafo único. Não se aplica a noção de turnos aos cursos oferecidos na modalidade a distância",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 17",
+      "endereco": "Art. 17, caput",
+      "texto": "Os cursos de graduação presenciais funcionam nos turnos matutino, vespertino ou noturno, podendo cada curso funcionar em mais de um turno, conforme previsto no seu projeto pedagógico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 17, parágrafo único",
+      "texto": "Não se aplica a noção de turnos aos cursos oferecidos na modalidade a distância",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-17",
+  "anterior": 16,
+  "proximo": 18
+}

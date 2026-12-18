@@ -1,0 +1,58 @@
+{
+  "numero": 287,
+  "rotulo": "Art. 287",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VII - 15.7. DO TRANCAMENTO DE MATRÍCULA"
+  },
+  "texto": "Art. 287. Trancamento de matrícula em um componente curricular significa a desvinculação voluntária do estudante da turma referente ao componente curricular em que se encontra matriculado.\n§ 1º O trancamento de matrícula em disciplina não será concedido se solicitado depois de decorridas 6 (seis) semanas do período letivo, de acordo com data estabelecida no Calendário Universitário.\n§ 2º O trancamento de matrícula em módulo deve ser solicitado até, no máximo, a data de cumprimento de 1/3 (um terço) da carga horária prevista.\n§ 3º É permitido o trancamento de matrícula do bloco como um todo, não se admitindo o trancamento de subunidade isolada, aplicando-se ao bloco o prazo referente à sua subunidade que tiver o menor prazo de trancamento.\n§ 4º Aplica-se ao trancamento de matrícula em atividades coletivas que preveem aulas o mesmo prazo previsto para o trancamento de matrícula em módulo, tomando-se como base apenas a carga horária ministrada sob a forma de aulas para determinação do prazo para trancamento da atividade.\n§ 5º As atividades coletivas que não preveem aulas, as atividades de orientação individual e as atividades autônomas não podem ser trancadas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 287",
+      "endereco": "Art. 287, caput",
+      "texto": "Trancamento de matrícula em um componente curricular significa a desvinculação voluntária do estudante da turma referente ao componente curricular em que se encontra matriculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 287, §1º",
+      "texto": "O trancamento de matrícula em disciplina não será concedido se solicitado depois de decorridas 6 (seis) semanas do período letivo, de acordo com data estabelecida no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 287, §2º",
+      "texto": "O trancamento de matrícula em módulo deve ser solicitado até, no máximo, a data de cumprimento de 1/3 (um terço) da carga horária prevista.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 287, §3º",
+      "texto": "É permitido o trancamento de matrícula do bloco como um todo, não se admitindo o trancamento de subunidade isolada, aplicando-se ao bloco o prazo referente à sua subunidade que tiver o menor prazo de trancamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 287, §4º",
+      "texto": "Aplica-se ao trancamento de matrícula em atividades coletivas que preveem aulas o mesmo prazo previsto para o trancamento de matrícula em módulo, tomando-se como base apenas a carga horária ministrada sob a forma de aulas para determinação do prazo para trancamento da atividade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 287, §5º",
+      "texto": "As atividades coletivas que não preveem aulas, as atividades de orientação individual e as atividades autônomas não podem ser trancadas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-287",
+  "anterior": 286,
+  "proximo": 288
+}

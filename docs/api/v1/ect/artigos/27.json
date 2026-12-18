@@ -1,0 +1,23 @@
+{
+  "numero": 27,
+  "rotulo": "Art. 27",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO V - DA DIRETORIA DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 27. O Setor de Manutenção Predial é responsável por gerenciar as atividades de manutenção preventiva e corretiva das instalações físicas da ECT, atuando como intermediário entre a Unidade e a Superintendência de Infraestrutura da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 27",
+      "endereco": "Art. 27, caput",
+      "texto": "O Setor de Manutenção Predial é responsável por gerenciar as atividades de manutenção preventiva e corretiva das instalações físicas da ECT, atuando como intermediário entre a Unidade e a Superintendência de Infraestrutura da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-27",
+  "anterior": 26,
+  "proximo": 28
+}

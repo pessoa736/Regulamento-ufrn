@@ -1,0 +1,52 @@
+{
+  "numero": 136,
+  "rotulo": "Art. 136",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO II - DA TRANSFERÊNCIA COMPULSÓRIA"
+  },
+  "texto": "Art. 136. O benefício do Artigo 135 é extensivo a dependente de servidor público federal ou militar das Forças Armadas, comprovadamente transferido ou removido ex-officio, nos termos do inciso I do referido artigo.\nParágrafo único. Entende-se por dependente do servidor:\nI - o cônjuge ou companheiro em união estável;\nII - os filhos, com idade até 24 (vinte e quatro) anos;\nIII - os tutelados e curatelados, até 24 (vinte e quatro) anos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 136",
+      "endereco": "Art. 136, caput",
+      "texto": "O benefício do Artigo 135 é extensivo a dependente de servidor público federal ou militar das Forças Armadas, comprovadamente transferido ou removido ex-officio, nos termos do inciso I do referido artigo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 136, parágrafo único",
+      "texto": "Entende-se por dependente do servidor:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 136, parágrafo único, I",
+      "texto": "o cônjuge ou companheiro em união estável;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 136, parágrafo único, II",
+      "texto": "os filhos, com idade até 24 (vinte e quatro) anos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 136, parágrafo único, III",
+      "texto": "os tutelados e curatelados, até 24 (vinte e quatro) anos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-136",
+  "anterior": 135,
+  "proximo": 137
+}

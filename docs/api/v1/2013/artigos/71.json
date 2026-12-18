@@ -1,0 +1,25 @@
+{
+  "numero": 71,
+  "rotulo": "Art. 71",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO V - 4.5. DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção IV - 4.4.4. DO ESTÁGIO",
+    "subsecao": "Subseção I - Das Condições de Realização do Estágio"
+  },
+  "texto": "Art. 71. Quando a unidade acadêmica entender necessária a existência de um coordenador para o conjunto das atividades de estágio, pode nomear um professor do quadro efetivo como responsável pela administração desta atividade.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 71",
+      "endereco": "Art. 71, caput",
+      "texto": "Quando a unidade acadêmica entender necessária a existência de um coordenador para o conjunto das atividades de estágio, pode nomear um professor do quadro efetivo como responsável pela administração desta atividade.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-71",
+  "anterior": 70,
+  "proximo": 72
+}

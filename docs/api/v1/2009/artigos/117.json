@@ -1,0 +1,36 @@
+{
+  "numero": 117,
+  "rotulo": "Art. 117",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO IX - DAS FORMAS DE MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 117. O Índice de Eficiência em Períodos Letivos - IEPL é divisão da carga horária acumulada pela carga horária esperada, conforme fórmula matemática definida no Anexo III do presente regulamento.\n§ 1º A carga horária acumulada é a soma da carga horária discente de todos os componentes curriculares em que o aluno logrou êxito depois que ingressou no curso de graduação, excetuando-se os componentes curriculares aproveitados.\n§ 2º A carga horária esperada é o produto do número de períodos letivos cursados pelo aluno pela carga horária média prevista para um período do curso, sendo a carga horária média a divisão da carga horária mínima para integralização do curso pelo prazo médio de conclusão do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 117",
+      "endereco": "Art. 117, caput",
+      "texto": "O Índice de Eficiência em Períodos Letivos - IEPL é divisão da carga horária acumulada pela carga horária esperada, conforme fórmula matemática definida no Anexo III do presente regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 117, §1º",
+      "texto": "A carga horária acumulada é a soma da carga horária discente de todos os componentes curriculares em que o aluno logrou êxito depois que ingressou no curso de graduação, excetuando-se os componentes curriculares aproveitados.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 117, §2º",
+      "texto": "A carga horária esperada é o produto do número de períodos letivos cursados pelo aluno pela carga horária média prevista para um período do curso, sendo a carga horária média a divisão da carga horária mínima para integralização do curso pelo prazo médio de conclusão do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-117",
+  "anterior": 116,
+  "proximo": 118
+}

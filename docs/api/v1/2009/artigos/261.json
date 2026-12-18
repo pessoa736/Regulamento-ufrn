@@ -1,0 +1,45 @@
+{
+  "numero": 261,
+  "rotulo": "Art. 261",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO X - DO TRANCAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 261. O trancamento de programa é a suspensão oficial das atividades acadêmicas do aluno, garantindo a manutenção do vínculo ao curso de graduação.\n§ 1º O limite máximo para trancamentos de programa é de 04 (quatro) períodos letivos regulares, consecutivos ou não.\n§ 2º O trancamento de programa deverá ser solicitado a cada período letivo, dentro do prazo fixado no Calendário Universitário, correspondente a 1/3 (um terço) do período letivo.\n§ 3º O trancamento de programa acarreta o cancelamento da matrícula do aluno em todos os componentes curriculares nos quais esteja matriculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 261",
+      "endereco": "Art. 261, caput",
+      "texto": "O trancamento de programa é a suspensão oficial das atividades acadêmicas do aluno, garantindo a manutenção do vínculo ao curso de graduação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 261, §1º",
+      "texto": "O limite máximo para trancamentos de programa é de 04 (quatro) períodos letivos regulares, consecutivos ou não.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 261, §2º",
+      "texto": "O trancamento de programa deverá ser solicitado a cada período letivo, dentro do prazo fixado no Calendário Universitário, correspondente a 1/3 (um terço) do período letivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 261, §3º",
+      "texto": "O trancamento de programa acarreta o cancelamento da matrícula do aluno em todos os componentes curriculares nos quais esteja matriculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-261",
+  "anterior": 260,
+  "proximo": 262
+}

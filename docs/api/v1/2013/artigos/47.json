@@ -1,0 +1,30 @@
+{
+  "numero": 47,
+  "rotulo": "Art. 47",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO II - 4.2. DAS DISCIPLINAS"
+  },
+  "texto": "Art. 47. Quando a oferta de uma disciplina presencial se utilizar das modalidades presencial e a distância, até o máximo de 20% (vinte por cento) da carga horária pode ser ministrada e contabilizada através de atividades a distância ou outras formas não presenciais de ensino, desde que esta possibilidade tenha sido aprovada pela unidade acadêmica de vinculação e registrada no sistema oficial de registro e controle acadêmico e que o componente curricular só integre estruturas curriculares de cursos presenciais já reconhecidos.\nParágrafo único. O oferecimento de parte da carga horária a distância, de que trata o caput deste artigo, acontece para todas as turmas do componente curricular abertas após o registro desta modalidade de oferta no sistema oficial de registro e controle acadêmico, respeitado em todas as turmas o percentual de ensino a distância definido para o componente curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 47",
+      "endereco": "Art. 47, caput",
+      "texto": "Quando a oferta de uma disciplina presencial se utilizar das modalidades presencial e a distância, até o máximo de 20% (vinte por cento) da carga horária pode ser ministrada e contabilizada através de atividades a distância ou outras formas não presenciais de ensino, desde que esta possibilidade tenha sido aprovada pela unidade acadêmica de vinculação e registrada no sistema oficial de registro e controle acadêmico e que o componente curricular só integre estruturas curriculares de cursos presenciais já reconhecidos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 47, parágrafo único",
+      "texto": "O oferecimento de parte da carga horária a distância, de que trata o caput deste artigo, acontece para todas as turmas do componente curricular abertas após o registro desta modalidade de oferta no sistema oficial de registro e controle acadêmico, respeitado em todas as turmas o percentual de ensino a distância definido para o componente curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-47",
+  "anterior": 46,
+  "proximo": 48
+}

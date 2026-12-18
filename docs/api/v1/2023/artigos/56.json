@@ -1,0 +1,51 @@
+{
+  "numero": 56,
+  "rotulo": "Art. 56",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 56. Quanto ao tipo, as Atividades Acadêmicas podem ser:\nI - estágio;\nII - trabalho de conclusão de curso;\nIII - atividade profissional; ou\nIV - atividade integradora de formação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 56",
+      "endereco": "Art. 56, caput",
+      "texto": "Quanto ao tipo, as Atividades Acadêmicas podem ser:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 56, I",
+      "texto": "estágio;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 56, II",
+      "texto": "trabalho de conclusão de curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 56, III",
+      "texto": "atividade profissional; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 56, IV",
+      "texto": "atividade integradora de formação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-56",
+  "anterior": 55,
+  "proximo": 57
+}

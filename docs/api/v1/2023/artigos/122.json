@@ -1,0 +1,44 @@
+{
+  "numero": 122,
+  "rotulo": "Art. 122",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO II - DA AVALIAÇÃO DE APRENDIZAGEM EM BLOCOS"
+  },
+  "texto": "Art. 122. Para aprovação em um bloco, o estudante deve ser aprovado em cada um de seus sub-blocos, satisfazendo os critérios de aprovação tanto na avaliação do rendimento acadêmico quanto na assiduidade, nos termos dos art. 114 e 120.\n§1º A média final do bloco será a média ponderada dos resultados obtidos nos sub-blocos, considerando como pesos suas respectivas cargas horárias.\n§2º O estudante que não atinge os critérios de aprovação em determinado sub-bloco tem direito a realizar avaliação de reposição naquele sub-bloco.\n§3º A reprovação em qualquer um dos sub-blocos implica na reprovação de todo o bloco.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 122",
+      "endereco": "Art. 122, caput",
+      "texto": "Para aprovação em um bloco, o estudante deve ser aprovado em cada um de seus sub-blocos, satisfazendo os critérios de aprovação tanto na avaliação do rendimento acadêmico quanto na assiduidade, nos termos dos art. 114 e 120.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 122, §1º",
+      "texto": "A média final do bloco será a média ponderada dos resultados obtidos nos sub-blocos, considerando como pesos suas respectivas cargas horárias.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 122, §2º",
+      "texto": "O estudante que não atinge os critérios de aprovação em determinado sub-bloco tem direito a realizar avaliação de reposição naquele sub-bloco.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 122, §3º",
+      "texto": "A reprovação em qualquer um dos sub-blocos implica na reprovação de todo o bloco.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-122",
+  "anterior": 121,
+  "proximo": 123
+}

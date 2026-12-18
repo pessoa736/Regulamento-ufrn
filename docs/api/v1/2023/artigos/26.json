@@ -1,0 +1,23 @@
+{
+  "numero": 26,
+  "rotulo": "Art. 26",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO"
+  },
+  "texto": "Art. 26. Nos processos de alteração de projetos pedagógicos dos cursos de formação associada vinculados a curso de formação generalista, serão ouvidas as unidades de vinculação responsáveis pelos dois cursos, devendo estas unidades deliberar e emitir parecer por meio dos seus órgãos colegiados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 26",
+      "endereco": "Art. 26, caput",
+      "texto": "Nos processos de alteração de projetos pedagógicos dos cursos de formação associada vinculados a curso de formação generalista, serão ouvidas as unidades de vinculação responsáveis pelos dois cursos, devendo estas unidades deliberar e emitir parecer por meio dos seus órgãos colegiados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-26",
+  "anterior": 25,
+  "proximo": 27
+}

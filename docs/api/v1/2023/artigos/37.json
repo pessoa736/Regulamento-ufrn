@@ -1,0 +1,52 @@
+{
+  "numero": 37,
+  "rotulo": "Art. 37",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO",
+    "secao": "Seção II - Da inserção da carga horária extensionista curricular"
+  },
+  "texto": "Art. 37. As ações de extensão cumpridas pelo estudante deverão constar no histórico escolar, sendo associadas a um dos grupos definidos nos incisos I e II do art. 36.\n§1º As ações de extensão vinculadas aos componentes curriculares serão validadas pela Pró-Reitoria de Extensão - PROEX.\n§2º As atividades complementares de caráter extensionista definidas pelo regulamento de extensão da UFRN serão validadas pela coordenação do curso.\n§3º Pode ser emitido, por meio do sistema de gestão acadêmica, documento comprobatório do cumprimento das ações de extensão pelo estudante, descrevendo as atividades realizadas.\n§4º É permitido ao estudante de graduação participar de quaisquer ações de extensão da UFRN ou de outras instituições, respeitados os requisitos especificados no Projeto Pedagógico de Curso ou em outras normas pertinentes.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 37",
+      "endereco": "Art. 37, caput",
+      "texto": "As ações de extensão cumpridas pelo estudante deverão constar no histórico escolar, sendo associadas a um dos grupos definidos nos incisos I e II do art. 36.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 37, §1º",
+      "texto": "As ações de extensão vinculadas aos componentes curriculares serão validadas pela Pró-Reitoria de Extensão - PROEX.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 37, §2º",
+      "texto": "As atividades complementares de caráter extensionista definidas pelo regulamento de extensão da UFRN serão validadas pela coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 37, §3º",
+      "texto": "Pode ser emitido, por meio do sistema de gestão acadêmica, documento comprobatório do cumprimento das ações de extensão pelo estudante, descrevendo as atividades realizadas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 37, §4º",
+      "texto": "É permitido ao estudante de graduação participar de quaisquer ações de extensão da UFRN ou de outras instituições, respeitados os requisitos especificados no Projeto Pedagógico de Curso ou em outras normas pertinentes.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-37",
+  "anterior": 36,
+  "proximo": 38
+}

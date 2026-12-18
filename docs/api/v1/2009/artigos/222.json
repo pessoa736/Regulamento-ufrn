@@ -1,0 +1,94 @@
+{
+  "numero": 222,
+  "rotulo": "Art. 222",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO I - DO REGIME DE EXERCÍCIOS DOMICILIARES"
+  },
+  "texto": "Art. 222. Para atender às especificidades do regime de exercícios domiciliares, os professores elaborarão um programa especial de estudos a ser cumprido pelo aluno, compatível com seu estado de saúde.\n§ 1º O programa especial de estudos de que trata o caput deste artigo deverá abranger a programação do componente curricular durante o período do regime de exercícios domiciliares.\n§ 2º O programa especial de estudos deverá especificar:\nI - os conteúdos a serem estudados;\nII - a metodologia a ser utilizada;\nIII - as tarefas a serem cumpridas;\nIV - os critérios de exigência do cumprimento dessas tarefas, inclusive prazo de sua execução;\nV - formas de avaliação.\n§ 3º O programa especial de estudos será anexado ao processo e entregue ao requerente pelo Departamento ou Unidade Acadêmica Especializada.\n§ 4º Cada Departamento ou Unidade Acadêmica Especializada terá um prazo máximo de 05 (cinco) dias úteis para cumprir as exigências estabelecidas no presente Regulamento e, em seguida, devolver o processo devidamente instruído à coordenação do curso.\n§ 5º Em nenhuma hipótese, o programa especial de estudos substituirá as avaliações para verificação do rendimento escolar.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 222",
+      "endereco": "Art. 222, caput",
+      "texto": "Para atender às especificidades do regime de exercícios domiciliares, os professores elaborarão um programa especial de estudos a ser cumprido pelo aluno, compatível com seu estado de saúde.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 222, §1º",
+      "texto": "O programa especial de estudos de que trata o caput deste artigo deverá abranger a programação do componente curricular durante o período do regime de exercícios domiciliares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 222, §2º",
+      "texto": "O programa especial de estudos deverá especificar:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 222, §2º, I",
+      "texto": "os conteúdos a serem estudados;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 222, §2º, II",
+      "texto": "a metodologia a ser utilizada;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 222, §2º, III",
+      "texto": "as tarefas a serem cumpridas;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 222, §2º, IV",
+      "texto": "os critérios de exigência do cumprimento dessas tarefas, inclusive prazo de sua execução;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 222, §2º, V",
+      "texto": "formas de avaliação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 222, §3º",
+      "texto": "O programa especial de estudos será anexado ao processo e entregue ao requerente pelo Departamento ou Unidade Acadêmica Especializada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 222, §4º",
+      "texto": "Cada Departamento ou Unidade Acadêmica Especializada terá um prazo máximo de 05 (cinco) dias úteis para cumprir as exigências estabelecidas no presente Regulamento e, em seguida, devolver o processo devidamente instruído à coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 222, §5º",
+      "texto": "Em nenhuma hipótese, o programa especial de estudos substituirá as avaliações para verificação do rendimento escolar.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-222",
+  "anterior": 221,
+  "proximo": 223
+}

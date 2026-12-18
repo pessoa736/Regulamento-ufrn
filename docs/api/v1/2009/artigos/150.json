@@ -1,0 +1,24 @@
+{
+  "numero": 150,
+  "rotulo": "Art. 150",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO V - DO REINGRESSO DE GRADUADO"
+  },
+  "texto": "Art. 150. Reingresso de graduado é a forma de ingresso acessível a portadores de diploma de curso de graduação, legalmente reconhecido.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 150",
+      "endereco": "Art. 150, caput",
+      "texto": "Reingresso de graduado é a forma de ingresso acessível a portadores de diploma de curso de graduação, legalmente reconhecido.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-150",
+  "anterior": 149,
+  "proximo": 151
+}

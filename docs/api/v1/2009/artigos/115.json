@@ -1,0 +1,29 @@
+{
+  "numero": 115,
+  "rotulo": "Art. 115",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO IX - DAS FORMAS DE MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 115. O Índice de Rendimento Acadêmico - IRA é a média do rendimento escolar final obtido pelo aluno nos componentes curriculares que concluiu, ponderadas pela carga horária discente dos componentes, conforme fórmula matemática definida no Anexo III do presente regulamento.\nParágrafo único. No cálculo do IRA, são levados em consideração os componentes curriculares aproveitados ou cursados pelo aluno, com aprovação ou reprovação, durante o curso de graduação, excetuando-se os trancamentos e cancelamentos de matrícula, os componentes curriculares dispensados, as atividades complementares e os componentes curriculares cujo rendimento escolar não é expresso de forma numérica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 115",
+      "endereco": "Art. 115, caput",
+      "texto": "O Índice de Rendimento Acadêmico - IRA é a média do rendimento escolar final obtido pelo aluno nos componentes curriculares que concluiu, ponderadas pela carga horária discente dos componentes, conforme fórmula matemática definida no Anexo III do presente regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 115, parágrafo único",
+      "texto": "No cálculo do IRA, são levados em consideração os componentes curriculares aproveitados ou cursados pelo aluno, com aprovação ou reprovação, durante o curso de graduação, excetuando-se os trancamentos e cancelamentos de matrícula, os componentes curriculares dispensados, as atividades complementares e os componentes curriculares cujo rendimento escolar não é expresso de forma numérica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-115",
+  "anterior": 114,
+  "proximo": 116
+}

@@ -1,0 +1,72 @@
+{
+  "numero": 13,
+  "rotulo": "Art. 13",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO III - 3. DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - 3.3. DA CRIAÇÃO, DA SUSPENSÃO E DA EXTINÇÃO"
+  },
+  "texto": "Art. 13. Um curso, habilitação ou turno de funcionamento diz-se:\nI – ativo, quando se encontra em funcionamento regular, tendo oferecido vagas iniciais de ingresso em algum dos últimos dois anos;\nII – suspenso, quando se acha em processo de desativação, não tendo disponibilizado vagas iniciais nos dois últimos anos, mantendo apenas atividades acadêmicas que propiciem a conclusão para os estudantes ativos nele cadastrados;\nIII – inativo, quando deixou de oferecer vagas iniciais e não possui nenhum estudante ativo no ano de referência, mas pode ser reativado a qualquer momento, a critério da instituição; ou\nIV – extinto, quando não oferece novas vagas para qualquer processo seletivo, não possui nenhum estudante ativo cadastrado e não será reativado.\n§ 1º A situação relativa ao inciso II deve ser decidida pelo CONSEPE, mediante proposta aprovada pelo órgão colegiado da unidade à qual pertença o curso.\n§ 2º As situações relativas aos incisos III e IV são decididas pelo CONSEPE.\n§ 3º Aos estudantes dos cursos suspensos devem ser asseguradas as condições indispensáveis para que possam concluí-lo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 13",
+      "endereco": "Art. 13, caput",
+      "texto": "Um curso, habilitação ou turno de funcionamento diz-se:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 13, I",
+      "texto": "ativo, quando se encontra em funcionamento regular, tendo oferecido vagas iniciais de ingresso em algum dos últimos dois anos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 13, II",
+      "texto": "suspenso, quando se acha em processo de desativação, não tendo disponibilizado vagas iniciais nos dois últimos anos, mantendo apenas atividades acadêmicas que propiciem a conclusão para os estudantes ativos nele cadastrados;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 13, III",
+      "texto": "inativo, quando deixou de oferecer vagas iniciais e não possui nenhum estudante ativo no ano de referência, mas pode ser reativado a qualquer momento, a critério da instituição; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 13, IV",
+      "texto": "extinto, quando não oferece novas vagas para qualquer processo seletivo, não possui nenhum estudante ativo cadastrado e não será reativado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 13, §1º",
+      "texto": "A situação relativa ao inciso II deve ser decidida pelo CONSEPE, mediante proposta aprovada pelo órgão colegiado da unidade à qual pertença o curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 13, §2º",
+      "texto": "As situações relativas aos incisos III e IV são decididas pelo CONSEPE.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 13, §3º",
+      "texto": "Aos estudantes dos cursos suspensos devem ser asseguradas as condições indispensáveis para que possam concluí-lo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-13",
+  "anterior": 12,
+  "proximo": 14
+}

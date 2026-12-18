@@ -1,0 +1,22 @@
+{
+  "numero": 359,
+  "rotulo": "Art. 359",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVII - 17. DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 359. Este Regulamento deve ser revisado, após quatro anos de vigência, por comissão designada pela Reitoria da UFRN, e as possíveis modificações encaminhadas ao CONSEPE, para apreciação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 359",
+      "endereco": "Art. 359, caput",
+      "texto": "Este Regulamento deve ser revisado, após quatro anos de vigência, por comissão designada pela Reitoria da UFRN, e as possíveis modificações encaminhadas ao CONSEPE, para apreciação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-359",
+  "anterior": 358,
+  "proximo": 360
+}

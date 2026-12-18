@@ -1,0 +1,37 @@
+{
+  "numero": 211,
+  "rotulo": "Art. 211",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO III - 14.3. DA CONFIRMAÇÃO DE VÍNCULO"
+  },
+  "texto": "Art. 211. O estudante recém-cadastrado, em consequência de sua aprovação em qualquer das formas de ingresso para alunos regulares, deve confirmar o interesse no curso e sua disponibilidade para frequentar as aulas e demais atividades acadêmicas.\n§ 1º A não confirmação extingue o vínculo com o curso, permitindo a convocação de suplente para ocupação da vaga.\n§ 2º A confirmação de vínculo é feita pessoalmente pelo estudante no início do período letivo de ingresso, em data e de acordo com procedimentos descritos no edital e normas do processo seletivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 211",
+      "endereco": "Art. 211, caput",
+      "texto": "O estudante recém-cadastrado, em consequência de sua aprovação em qualquer das formas de ingresso para alunos regulares, deve confirmar o interesse no curso e sua disponibilidade para frequentar as aulas e demais atividades acadêmicas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 211, §1º",
+      "texto": "A não confirmação extingue o vínculo com o curso, permitindo a convocação de suplente para ocupação da vaga.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 211, §2º",
+      "texto": "A confirmação de vínculo é feita pessoalmente pelo estudante no início do período letivo de ingresso, em data e de acordo com procedimentos descritos no edital e normas do processo seletivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-211",
+  "anterior": 210,
+  "proximo": 212
+}

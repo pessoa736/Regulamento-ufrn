@@ -1,0 +1,31 @@
+{
+  "numero": 33,
+  "rotulo": "Art. 33",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO",
+    "secao": "Seção I - Da estrutura curricular"
+  },
+  "texto": "Art. 33. É facultado aos estudantes regularmente matriculados nos cursos de graduação da UFRN, a matrícula em componentes curriculares isolados ofertados pelos Programas de Pós-Graduação da UFRN, desde que autorizado pela coordenação do curso de graduação e pela coordenação do programa de Pós-Graduação, observadas as normas institucionais do programa.\nParágrafo único. Os componentes curriculares cursados nos Programas de Pós-Graduação da UFRN serão implantados no histórico escolar do estudante com a situação final de aprovação ou reprovação, sendo contabilizados como componentes curriculares eletivos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 33",
+      "endereco": "Art. 33, caput",
+      "texto": "É facultado aos estudantes regularmente matriculados nos cursos de graduação da UFRN, a matrícula em componentes curriculares isolados ofertados pelos Programas de Pós-Graduação da UFRN, desde que autorizado pela coordenação do curso de graduação e pela coordenação do programa de Pós-Graduação, observadas as normas institucionais do programa.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 33, parágrafo único",
+      "texto": "Os componentes curriculares cursados nos Programas de Pós-Graduação da UFRN serão implantados no histórico escolar do estudante com a situação final de aprovação ou reprovação, sendo contabilizados como componentes curriculares eletivos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-33",
+  "anterior": 32,
+  "proximo": 34
+}

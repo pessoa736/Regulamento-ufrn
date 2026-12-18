@@ -1,0 +1,37 @@
+{
+  "numero": 16,
+  "rotulo": "Art. 16",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO IV - DAS CÂMARAS TEMÁTICAS DA ESCOLA DE CIÊNCIAS E TECNOLOGIA"
+  },
+  "texto": "Art. 16. O Presidente e o Vice-Presidente das Câmaras Temáticas são eleitos entre os pares para um mandato de 2 anos, podendo ser reconduzidos.\n§ 1º A eleição de que trata o caput deste artigo é realizada em escrutínio secreto e em turno único.\n§ 2º Havendo empate na eleição, será considerada a maior pontuação no grupo de atividades institucionais da Resolução do CONSEPE que regulamenta o processo de avaliação de desempenho para fins de progressão e de promoção, obtida por ocasião da última promoção ou progressão funcional do docente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 16",
+      "endereco": "Art. 16, caput",
+      "texto": "O Presidente e o Vice-Presidente das Câmaras Temáticas são eleitos entre os pares para um mandato de 2 anos, podendo ser reconduzidos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 16, §1º",
+      "texto": "A eleição de que trata o caput deste artigo é realizada em escrutínio secreto e em turno único.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 16, §2º",
+      "texto": "Havendo empate na eleição, será considerada a maior pontuação no grupo de atividades institucionais da Resolução do CONSEPE que regulamenta o processo de avaliação de desempenho para fins de progressão e de promoção, obtida por ocasião da última promoção ou progressão funcional do docente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-16",
+  "anterior": 15,
+  "proximo": 17
+}

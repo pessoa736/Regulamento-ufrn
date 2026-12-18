@@ -1,0 +1,37 @@
+{
+  "numero": 107,
+  "rotulo": "Art. 107",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 107. Para o estudante que realiza avaliação de reposição, o rendimento acadêmico obtido na avaliação de reposição substitui o menor rendimento acadêmico obtido nas unidades, sendo calculado o rendimento acadêmico final pela média aritmética dos rendimentos escolares obtidos na avaliação de reposição e nas unidades cujos rendimentos não foram substituídos.\n§ 1º Caso o estudante obtenha o menor rendimento acadêmico em mais de uma unidade, considera-se que a avaliação de reposição substitui a nota da unidade mais próxima do fim do curso.\n§ 2º É facultado ao professor utilizar um instrumento de avaliação único para todos os estudantes que fazem avaliação de reposição ou adotar instrumentos de avaliação distintos relacionados aos conteúdos de cada uma das unidades, devendo o estudante, neste último caso, realizar a avaliação de reposição utilizando o instrumento de avaliação correspondente à unidade cujo rendimento acadêmico está sendo substituído.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 107",
+      "endereco": "Art. 107, caput",
+      "texto": "Para o estudante que realiza avaliação de reposição, o rendimento acadêmico obtido na avaliação de reposição substitui o menor rendimento acadêmico obtido nas unidades, sendo calculado o rendimento acadêmico final pela média aritmética dos rendimentos escolares obtidos na avaliação de reposição e nas unidades cujos rendimentos não foram substituídos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 107, §1º",
+      "texto": "Caso o estudante obtenha o menor rendimento acadêmico em mais de uma unidade, considera-se que a avaliação de reposição substitui a nota da unidade mais próxima do fim do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 107, §2º",
+      "texto": "É facultado ao professor utilizar um instrumento de avaliação único para todos os estudantes que fazem avaliação de reposição ou adotar instrumentos de avaliação distintos relacionados aos conteúdos de cada uma das unidades, devendo o estudante, neste último caso, realizar a avaliação de reposição utilizando o instrumento de avaliação correspondente à unidade cujo rendimento acadêmico está sendo substituído.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-107",
+  "anterior": 106,
+  "proximo": 108
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 208,
+  "rotulo": "Art. 208",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO I - 14.1. DO CADASTRAMENTO"
+  },
+  "texto": "Art. 208. Para as formas de ingresso que admitem suplentes, a ocorrência do não cadastramento ou da não efetivação do vínculo permite a convocação dos suplentes até o preenchimento das vagas disponíveis, segundo a ordem de classificação por curso/matriz curricular do processo seletivo respectivo.\nParágrafo único. A convocação de suplentes só ocorre dentro do prazo que permite o atendimento, pelos suplentes convocados, dos critérios de aprovação por assiduidade nas turmas dos componentes curriculares do período letivo de entrada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 208",
+      "endereco": "Art. 208, caput",
+      "texto": "Para as formas de ingresso que admitem suplentes, a ocorrência do não cadastramento ou da não efetivação do vínculo permite a convocação dos suplentes até o preenchimento das vagas disponíveis, segundo a ordem de classificação por curso/matriz curricular do processo seletivo respectivo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 208, parágrafo único",
+      "texto": "A convocação de suplentes só ocorre dentro do prazo que permite o atendimento, pelos suplentes convocados, dos critérios de aprovação por assiduidade nas turmas dos componentes curriculares do período letivo de entrada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-208",
+  "anterior": 207,
+  "proximo": 209
+}

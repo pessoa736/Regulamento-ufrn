@@ -1,0 +1,53 @@
+{
+  "numero": 288,
+  "rotulo": "Art. 288",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO IV - DO REGIME DE ACOMPANHAMENTO ACADÊMICO"
+  },
+  "texto": "Art. 288. O estudante é inserido no Regime de Acompanhamento Acadêmico caso tenha incorrido, em período letivo regular anterior, em uma ou mais das seguintes situações:\nI - 2 (duas) ou mais reprovações em um mesmo componente curricular obrigatório ou em seus equivalentes;\nII - Integralização de menos de 50% (cinquenta por cento) da carga horária matriculada no período letivo; e\nIII - Integralização de menos de 40% (quarenta por cento) da carga horária total da estrutura curricular até a metade da duração padrão do curso.\nParágrafo único. Para a contabilização do percentual previsto no inciso III, deve ser desconsiderada a carga horária dos componentes curriculares do tipo atividade acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 288",
+      "endereco": "Art. 288, caput",
+      "texto": "O estudante é inserido no Regime de Acompanhamento Acadêmico caso tenha incorrido, em período letivo regular anterior, em uma ou mais das seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 288, I",
+      "texto": "2 (duas) ou mais reprovações em um mesmo componente curricular obrigatório ou em seus equivalentes;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 288, II",
+      "texto": "Integralização de menos de 50% (cinquenta por cento) da carga horária matriculada no período letivo; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 288, III",
+      "texto": "Integralização de menos de 40% (quarenta por cento) da carga horária total da estrutura curricular até a metade da duração padrão do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 288, parágrafo único",
+      "texto": "Para a contabilização do percentual previsto no inciso III, deve ser desconsiderada a carga horária dos componentes curriculares do tipo atividade acadêmica.",
+      "nota": "Incluído pela Resolução nº 029/2025-CONSEPE, de 18 de março de 2025, publicada no Boletim de Serviço nº 050/2025, de 19 de março de 2025"
+    }
+  ],
+  "alterado_por": [
+    "029/2025-CONSEPE"
+  ],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-288",
+  "anterior": 287,
+  "proximo": 289
+}

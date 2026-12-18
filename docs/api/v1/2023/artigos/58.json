@@ -1,0 +1,59 @@
+{
+  "numero": 58,
+  "rotulo": "Art. 58",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO III - DAS ATIVIDADES ACADÊMICAS",
+    "secao": "Seção I - Das atividades curriculares complementares"
+  },
+  "texto": "Art. 58. As atividades curriculares complementares são atividades acadêmicas que o estudante desempenha a partir de seu interesse individual.\n§1º As atividades curriculares complementares possuem as seguintes características:\nI - incluem cursos, participações em eventos e produção científica ou artística, além de outras atividades normatizadas pelo Colegiado do Curso em consonância com o Projeto Pedagógico de Curso;\nII - não possuem carga horária docente associada, mesmo que prevejam a participação ou orientação de docentes, e não permitem a previsão de aulas nem a formação de turmas na sua execução; e\nIII - podem ser registradas como componente curricular ou somente como carga horária.\n§2º As atividades curriculares complementares em que os estudantes realizam atividades extensionistas como membro da equipe organizadora devem ser registradas como carga horária extensionista, atendendo ao especificado no art. 36.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 58",
+      "endereco": "Art. 58, caput",
+      "texto": "As atividades curriculares complementares são atividades acadêmicas que o estudante desempenha a partir de seu interesse individual.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 58, §1º",
+      "texto": "As atividades curriculares complementares possuem as seguintes características:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 58, §1º, I",
+      "texto": "incluem cursos, participações em eventos e produção científica ou artística, além de outras atividades normatizadas pelo Colegiado do Curso em consonância com o Projeto Pedagógico de Curso;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 58, §1º, II",
+      "texto": "não possuem carga horária docente associada, mesmo que prevejam a participação ou orientação de docentes, e não permitem a previsão de aulas nem a formação de turmas na sua execução; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 58, §1º, III",
+      "texto": "podem ser registradas como componente curricular ou somente como carga horária.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 58, §2º",
+      "texto": "As atividades curriculares complementares em que os estudantes realizam atividades extensionistas como membro da equipe organizadora devem ser registradas como carga horária extensionista, atendendo ao especificado no art. 36.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-58",
+  "anterior": 57,
+  "proximo": 59
+}

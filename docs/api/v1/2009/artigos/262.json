@@ -1,0 +1,24 @@
+{
+  "numero": 262,
+  "rotulo": "Art. 262",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO X - DO TRANCAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 262. A Câmara de Graduação do CONSEPE poderá conceder o trancamento de programa por um número de períodos superior ao limite fixado no § 1º do Artigo 261 em casos justificados por razões de saúde, devidamente comprovadas pela junta médica da UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 262",
+      "endereco": "Art. 262, caput",
+      "texto": "A Câmara de Graduação do CONSEPE poderá conceder o trancamento de programa por um número de períodos superior ao limite fixado no § 1º do Artigo 261 em casos justificados por razões de saúde, devidamente comprovadas pela junta médica da UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-262",
+  "anterior": 261,
+  "proximo": 263
+}

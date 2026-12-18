@@ -1,0 +1,24 @@
+{
+  "numero": 259,
+  "rotulo": "Art. 259",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - 14.14. DA COLAÇÃO DE GRAU",
+    "secao": "Seção II - 14.14.2. DAS SESSÕES INDIVIDUAIS DE COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 259. As sessões individuais de colação de grau são realizadas no gabinete do reitor ou do diretor do centro ou da unidade acadêmica especializada, na PROGRAD ou em outro local autorizado pela UFRN, conforme modelo de cerimonial definido em norma específica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 259",
+      "endereco": "Art. 259, caput",
+      "texto": "As sessões individuais de colação de grau são realizadas no gabinete do reitor ou do diretor do centro ou da unidade acadêmica especializada, na PROGRAD ou em outro local autorizado pela UFRN, conforme modelo de cerimonial definido em norma específica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-259",
+  "anterior": 258,
+  "proximo": 260
+}

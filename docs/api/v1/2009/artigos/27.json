@@ -1,0 +1,23 @@
+{
+  "numero": 27,
+  "rotulo": "Art. 27",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO VII - DO TURNO DE FUNCIONAMENTO"
+  },
+  "texto": "Art. 27. Os cursos de graduação funcionam nos turnos matutino, vespertino ou noturno, podendo cada curso funcionar em mais de um turno, conforme previsto no projeto pedagógico do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 27",
+      "endereco": "Art. 27, caput",
+      "texto": "Os cursos de graduação funcionam nos turnos matutino, vespertino ou noturno, podendo cada curso funcionar em mais de um turno, conforme previsto no projeto pedagógico do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-27",
+  "anterior": 26,
+  "proximo": 28
+}

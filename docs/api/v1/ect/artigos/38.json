@@ -1,0 +1,23 @@
+{
+  "numero": 38,
+  "rotulo": "Art. 38",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO VII - DOS LABORATÓRIOS E SUAS CHEFIAS"
+  },
+  "texto": "Art. 38. Os Laboratórios da ECT podem ser criados, extintos, fundidos ou ter suas denominações alteradas através de Resoluções específicas do CONECT.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 38",
+      "endereco": "Art. 38, caput",
+      "texto": "Os Laboratórios da ECT podem ser criados, extintos, fundidos ou ter suas denominações alteradas através de Resoluções específicas do CONECT.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-38",
+  "anterior": 37,
+  "proximo": 39
+}

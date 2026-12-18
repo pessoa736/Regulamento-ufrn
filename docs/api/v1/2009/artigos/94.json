@@ -1,0 +1,44 @@
+{
+  "numero": 94,
+  "rotulo": "Art. 94",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VIII - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE EM DISCIPLINAS"
+  },
+  "texto": "Art. 94. Com o fim de sistematizar as atividades a serem desenvolvidas na disciplina, o período letivo será dividido em 03 (três) unidades.\n§ 1º Conforme a natureza da disciplina, pode haver flexibilização na divisão referida no caput deste artigo, para 01 (uma) ou 02 (duas) unidades, mediante deliberação, antes do início do período letivo, da plenária do departamento ou unidade acadêmica especializada a que a disciplina está vinculada, e terá vigor até que nova flexibilização ou a decisão pelo retorno da adoção das três unidades seja deliberada.\n§ 2º Após aprovação da flexibilização de que trata o parágrafo 1º deste Artigo, a nova sistematização do desenvolvimento das atividades da disciplina deverá ser encaminhada pelo Departamento ou Unidade Acadêmica Especializada à CDP/PROGRAD, para registro.\n§ 3º O número das avaliações da aprendizagem aplicadas em cada unidade pode variar, de acordo com as especificidades da disciplina e decisão do professor.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 94",
+      "endereco": "Art. 94, caput",
+      "texto": "Com o fim de sistematizar as atividades a serem desenvolvidas na disciplina, o período letivo será dividido em 03 (três) unidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 94, §1º",
+      "texto": "Conforme a natureza da disciplina, pode haver flexibilização na divisão referida no caput deste artigo, para 01 (uma) ou 02 (duas) unidades, mediante deliberação, antes do início do período letivo, da plenária do departamento ou unidade acadêmica especializada a que a disciplina está vinculada, e terá vigor até que nova flexibilização ou a decisão pelo retorno da adoção das três unidades seja deliberada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 94, §2º",
+      "texto": "Após aprovação da flexibilização de que trata o parágrafo 1º deste Artigo, a nova sistematização do desenvolvimento das atividades da disciplina deverá ser encaminhada pelo Departamento ou Unidade Acadêmica Especializada à CDP/PROGRAD, para registro.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 94, §3º",
+      "texto": "O número das avaliações da aprendizagem aplicadas em cada unidade pode variar, de acordo com as especificidades da disciplina e decisão do professor.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-94",
+  "anterior": 93,
+  "proximo": 95
+}

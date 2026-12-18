@@ -1,0 +1,22 @@
+{
+  "numero": 40,
+  "rotulo": "Art. 40",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO III - DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 40. Os casos omissos a este Regimento serão tratados pelo CONECT.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 40",
+      "endereco": "Art. 40, caput",
+      "texto": "Os casos omissos a este Regimento serão tratados pelo CONECT.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-40",
+  "anterior": 39,
+  "proximo": 41
+}

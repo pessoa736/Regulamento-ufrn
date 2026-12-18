@@ -1,0 +1,52 @@
+{
+  "numero": 260,
+  "rotulo": "Art. 260",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - 14.14. DA COLAÇÃO DE GRAU",
+    "secao": "Seção III - 14.14.3. DA MEDALHA DE MÉRITO ACADÊMICO"
+  },
+  "texto": "Art. 260. Ao estudante de cada curso que obtiver o maior IEAN, dentre os aptos à colação de grau em um determinado período letivo regular, a UFRN entrega a medalha de mérito acadêmico.\n§ 1º A concessão da medalha de mérito acadêmico só ocorre caso o IEAN do melhor estudante seja igual ou superior a 600 (seiscentos) e caso haja ao menos 2 (dois) estudantes na turma.\n§ 2º Concorrem à medalha de mérito acadêmico os estudantes da turma concluinte do período letivo regular cujo percentual de carga horária integralizada no vínculo atual com o curso da UFRN seja superior a 50% (cinquenta por cento), excetuando-se os que terão somente apostila de habilitação ou certificação de ênfase, os que vierem a integralizar a estrutura curricular ou colar grau após a sessão coletiva de colação de grau e os que têm percentual igual ou superior a 50% da carga horária do curso cumprida em outro programa, transferida de outra instituição, incorporada via programa de mobilidade ou dispensada.\n§ 3º Estudante de período letivo anterior ou posterior não pode concorrer ou receber a medalha de mérito acadêmico, mesmo que participe da sessão coletiva de colação de grau ou que não haja outro estudante em condições.\n§ 4º Em caso de estudantes com o mesmo IEAN, considerando-se o valor inteiro arredondado, a UFRN entrega uma medalha de mérito acadêmico a cada um.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 260",
+      "endereco": "Art. 260, caput",
+      "texto": "Ao estudante de cada curso que obtiver o maior IEAN, dentre os aptos à colação de grau em um determinado período letivo regular, a UFRN entrega a medalha de mérito acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 260, §1º",
+      "texto": "A concessão da medalha de mérito acadêmico só ocorre caso o IEAN do melhor estudante seja igual ou superior a 600 (seiscentos) e caso haja ao menos 2 (dois) estudantes na turma.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 260, §2º",
+      "texto": "Concorrem à medalha de mérito acadêmico os estudantes da turma concluinte do período letivo regular cujo percentual de carga horária integralizada no vínculo atual com o curso da UFRN seja superior a 50% (cinquenta por cento), excetuando-se os que terão somente apostila de habilitação ou certificação de ênfase, os que vierem a integralizar a estrutura curricular ou colar grau após a sessão coletiva de colação de grau e os que têm percentual igual ou superior a 50% da carga horária do curso cumprida em outro programa, transferida de outra instituição, incorporada via programa de mobilidade ou dispensada.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 260, §3º",
+      "texto": "Estudante de período letivo anterior ou posterior não pode concorrer ou receber a medalha de mérito acadêmico, mesmo que participe da sessão coletiva de colação de grau ou que não haja outro estudante em condições.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 260, §4º",
+      "texto": "Em caso de estudantes com o mesmo IEAN, considerando-se o valor inteiro arredondado, a UFRN entrega uma medalha de mérito acadêmico a cada um.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-260",
+  "anterior": 259,
+  "proximo": 261
+}

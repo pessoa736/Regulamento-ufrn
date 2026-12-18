@@ -1,0 +1,44 @@
+{
+  "numero": 101,
+  "rotulo": "Art. 101",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 101. É obrigatória a divulgação do rendimento acadêmico da unidade, pelo professor da disciplina, até 3 (três) dias úteis antes da realização do primeiro instrumento avaliativo da unidade seguinte, ressalvados os limites de datas do Calendário Universitário.\n§ 1º A divulgação dos rendimentos acadêmicos deve ser obrigatoriamente feita através do sistema oficial de registro e controle acadêmico, sem prejuízo da possibilidade de utilização de outros meios adicionais.\n§ 2º No ato da divulgação do rendimento acadêmico de uma unidade, o professor já deve ter registrado no sistema oficial de registro e controle acadêmico as presenças e ausências do estudante naquela unidade.\n§ 3º O rendimento acadêmico só é considerado devidamente divulgado quando atendidos os requisitos do caput e dos parágrafos 1º e 2º.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 101",
+      "endereco": "Art. 101, caput",
+      "texto": "É obrigatória a divulgação do rendimento acadêmico da unidade, pelo professor da disciplina, até 3 (três) dias úteis antes da realização do primeiro instrumento avaliativo da unidade seguinte, ressalvados os limites de datas do Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 101, §1º",
+      "texto": "A divulgação dos rendimentos acadêmicos deve ser obrigatoriamente feita através do sistema oficial de registro e controle acadêmico, sem prejuízo da possibilidade de utilização de outros meios adicionais.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 101, §2º",
+      "texto": "No ato da divulgação do rendimento acadêmico de uma unidade, o professor já deve ter registrado no sistema oficial de registro e controle acadêmico as presenças e ausências do estudante naquela unidade.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 101, §3º",
+      "texto": "O rendimento acadêmico só é considerado devidamente divulgado quando atendidos os requisitos do caput e dos parágrafos 1º e 2º.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-101",
+  "anterior": 100,
+  "proximo": 102
+}

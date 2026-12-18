@@ -1,0 +1,44 @@
+{
+  "numero": 191,
+  "rotulo": "Art. 191",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XI - DA MOBILIDADE ACADÊMICA PARA ESTUDANTES DA UFRN",
+    "capitulo": "CAPÍTULO I - DA INCORPORAÇÃO DE ESTUDOS"
+  },
+  "texto": "Art. 191. A solicitação de incorporação de estudos é solicitada pelo estudante, apreciada pelo coordenador do curso e homologada pelo respectivo colegiado.\n§1º Não é permitido realizar incorporação de sub-blocos isolados de um bloco.\n§2º O coordenador do curso pode solicitar parecer da unidade acadêmica de vinculação do componente curricular, caso julgue necessário.\n§3º Em caso de indeferimento da solicitação, o coordenador de curso deverá emitir parecer fundamentado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 191",
+      "endereco": "Art. 191, caput",
+      "texto": "A solicitação de incorporação de estudos é solicitada pelo estudante, apreciada pelo coordenador do curso e homologada pelo respectivo colegiado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 191, §1º",
+      "texto": "Não é permitido realizar incorporação de sub-blocos isolados de um bloco.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 191, §2º",
+      "texto": "O coordenador do curso pode solicitar parecer da unidade acadêmica de vinculação do componente curricular, caso julgue necessário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 191, §3º",
+      "texto": "Em caso de indeferimento da solicitação, o coordenador de curso deverá emitir parecer fundamentado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/11-mobilidade-academica-para-estudantes-da-ufrn.md#art-191",
+  "anterior": 190,
+  "proximo": 192
+}

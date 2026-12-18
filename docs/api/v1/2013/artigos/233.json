@@ -1,0 +1,23 @@
+{
+  "numero": 233,
+  "rotulo": "Art. 233",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO IX - 14.9. DA REMATRÍCULA"
+  },
+  "texto": "Art. 233. Aplicam-se à rematrícula as mesmas disposições relativas à matrícula, no que couber.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 233",
+      "endereco": "Art. 233, caput",
+      "texto": "Aplicam-se à rematrícula as mesmas disposições relativas à matrícula, no que couber.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-233",
+  "anterior": 232,
+  "proximo": 234
+}

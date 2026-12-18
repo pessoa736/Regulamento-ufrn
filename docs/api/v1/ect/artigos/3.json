@@ -1,0 +1,22 @@
+{
+  "numero": 3,
+  "rotulo": "Art. 3º",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO I - DA NATUREZA, DAS FINALIDADES E DOS OBJETIVOS"
+  },
+  "texto": "Art. 3º A ECT deverá manter-se em relação permanente com as outras unidades da Universidade, mediante a participação do seu Diretor e dos representantes nos Conselhos Superiores, e com o desenvolvimento de atividades interdisciplinares de ensino, pesquisa e extensão.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 3º",
+      "endereco": "Art. 3º, caput",
+      "texto": "A ECT deverá manter-se em relação permanente com as outras unidades da Universidade, mediante a participação do seu Diretor e dos representantes nos Conselhos Superiores, e com o desenvolvimento de atividades interdisciplinares de ensino, pesquisa e extensão.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-3",
+  "anterior": 2,
+  "proximo": 4
+}

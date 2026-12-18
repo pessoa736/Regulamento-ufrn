@@ -1,0 +1,31 @@
+{
+  "numero": 283,
+  "rotulo": "Art. 283",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XV - DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM OUTRA INSTITUIÇÃO DE ENSINO SUPERIOR"
+  },
+  "texto": "Art. 283. A Coordenação do Curso emitirá parecer prévio sobre possível aproveitamento de estudos dos componentes curriculares cujos programas foram anexados ao requerimento, utilizando-se dos dispositivos relativos ao aproveitamento.\nParágrafo único. É facultado ao aluno não anexar ao requerimento os programas de alguns dos componentes curriculares que pretende cursar, ou cursar alguns componentes diferentes daqueles para os quais pediu autorização, não havendo neste caso nenhuma garantia de que estes componentes curriculares cursados serão aproveitados quando do seu retorno à UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 283",
+      "endereco": "Art. 283, caput",
+      "texto": "A Coordenação do Curso emitirá parecer prévio sobre possível aproveitamento de estudos dos componentes curriculares cujos programas foram anexados ao requerimento, utilizando-se dos dispositivos relativos ao aproveitamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 283, parágrafo único",
+      "texto": "É facultado ao aluno não anexar ao requerimento os programas de alguns dos componentes curriculares que pretende cursar, ou cursar alguns componentes diferentes daqueles para os quais pediu autorização, não havendo neste caso nenhuma garantia de que estes componentes curriculares cursados serão aproveitados quando do seu retorno à UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-283",
+  "anterior": 282,
+  "proximo": 284
+}

@@ -1,0 +1,30 @@
+{
+  "numero": 206,
+  "rotulo": "Art. 206",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO I - 14.1. DO CADASTRAMENTO"
+  },
+  "texto": "Art. 206. Cadastramento é o ato pelo qual o candidato se vincula provisoriamente à UFRN, mediante acesso por uma forma de ingresso legalmente reconhecida.\nParágrafo único. A efetivação do vínculo ocorre com sua confirmação, pelo estudante cadastrado, no início do período letivo de entrada.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 206",
+      "endereco": "Art. 206, caput",
+      "texto": "Cadastramento é o ato pelo qual o candidato se vincula provisoriamente à UFRN, mediante acesso por uma forma de ingresso legalmente reconhecida.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 206, parágrafo único",
+      "texto": "A efetivação do vínculo ocorre com sua confirmação, pelo estudante cadastrado, no início do período letivo de entrada.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-206",
+  "anterior": 205,
+  "proximo": 207
+}

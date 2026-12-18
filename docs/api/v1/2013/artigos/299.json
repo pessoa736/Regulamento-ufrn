@@ -1,0 +1,23 @@
+{
+  "numero": 299,
+  "rotulo": "Art. 299",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO X - 15.10. DA PERMUTA DE TURNO"
+  },
+  "texto": "Art. 299. A permuta de turno consiste na mudança de turno entre dois estudantes vinculados a turnos distintos de um mesmo curso/habilitação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 299",
+      "endereco": "Art. 299, caput",
+      "texto": "A permuta de turno consiste na mudança de turno entre dois estudantes vinculados a turnos distintos de um mesmo curso/habilitação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-299",
+  "anterior": 298,
+  "proximo": 300
+}

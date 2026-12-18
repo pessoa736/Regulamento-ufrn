@@ -1,0 +1,30 @@
+{
+  "numero": 225,
+  "rotulo": "Art. 225",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - 14.5. DA MATRÍCULA"
+  },
+  "texto": "Art. 225. A matrícula em componentes curriculares é obrigatória para todos os estudantes vinculados a cursos de graduação, em todo período letivo regular.\nParágrafo único. A não realização de matrícula, exceto nos períodos letivos em que o programa está suspenso ou em mobilidade em outra instituição, caracteriza abandono de curso e gera cancelamento do vínculo com a UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 225",
+      "endereco": "Art. 225, caput",
+      "texto": "A matrícula em componentes curriculares é obrigatória para todos os estudantes vinculados a cursos de graduação, em todo período letivo regular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 225, parágrafo único",
+      "texto": "A não realização de matrícula, exceto nos períodos letivos em que o programa está suspenso ou em mobilidade em outra instituição, caracteriza abandono de curso e gera cancelamento do vínculo com a UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-225",
+  "anterior": 224,
+  "proximo": 226
+}

@@ -1,0 +1,65 @@
+{
+  "numero": 271,
+  "rotulo": "Art. 271",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO VII - DA RETIFICAÇÃO DE REGISTROS"
+  },
+  "texto": "Art. 271. A retificação de registros acadêmicos, relativos ao desempenho do estudante em componentes curriculares, pode ocorrer nas seguintes situações:\nI - quando houver erro de registro pelo docente da turma;\nII - quando houver necessidade de retificação para o estudante que retornou do regime de exercícios específicos;\nIII - quando o resultado da revisão de rendimento acadêmico, de que trata o art. 107, for divergente do registrado no sistema de gestão acadêmica; ou\nIV - quando houver erro de registro de atividades acadêmicas que estão sob a responsabilidade da coordenação.\n§1º Cabe ao docente da turma, mediante justificativa e com a concordância da chefia do departamento ou direção da unidade acadêmica especializada, requerer a retificação à PROGRAD, nas situações descritas nos incisos I e II.\n§2º Cabe ao gestor da unidade acadêmica de vinculação do componente curricular requerer a retificação à PROGRAD, nas situações descritas nos incisos III e IV.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 271",
+      "endereco": "Art. 271, caput",
+      "texto": "A retificação de registros acadêmicos, relativos ao desempenho do estudante em componentes curriculares, pode ocorrer nas seguintes situações:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 271, I",
+      "texto": "quando houver erro de registro pelo docente da turma;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 271, II",
+      "texto": "quando houver necessidade de retificação para o estudante que retornou do regime de exercícios específicos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 271, III",
+      "texto": "quando o resultado da revisão de rendimento acadêmico, de que trata o art. 107, for divergente do registrado no sistema de gestão acadêmica; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 271, IV",
+      "texto": "quando houver erro de registro de atividades acadêmicas que estão sob a responsabilidade da coordenação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 271, §1º",
+      "texto": "Cabe ao docente da turma, mediante justificativa e com a concordância da chefia do departamento ou direção da unidade acadêmica especializada, requerer a retificação à PROGRAD, nas situações descritas nos incisos I e II.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 271, §2º",
+      "texto": "Cabe ao gestor da unidade acadêmica de vinculação do componente curricular requerer a retificação à PROGRAD, nas situações descritas nos incisos III e IV.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-271",
+  "anterior": 270,
+  "proximo": 272
+}

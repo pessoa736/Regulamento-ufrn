@@ -1,0 +1,30 @@
+{
+  "numero": 231,
+  "rotulo": "Art. 231",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XII - DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIV - DO PERÍODO LETIVO ESPECIAL DE FÉRIAS"
+  },
+  "texto": "Art. 231. A oferta de componentes curriculares durante o período letivo especial de férias obedece aos procedimentos adotados nos períodos letivos regulares, no que couber, respeitando-se os prazos específicos estabelecidos no Calendário Universitário.\nParágrafo único. Não há rematrícula em período letivo especial de férias, podendo ser previsto no Calendário Universitário um período de matrícula extraordinária.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 231",
+      "endereco": "Art. 231, caput",
+      "texto": "A oferta de componentes curriculares durante o período letivo especial de férias obedece aos procedimentos adotados nos períodos letivos regulares, no que couber, respeitando-se os prazos específicos estabelecidos no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 231, parágrafo único",
+      "texto": "Não há rematrícula em período letivo especial de férias, podendo ser previsto no Calendário Universitário um período de matrícula extraordinária.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/12-procedimentos-academicos.md#art-231",
+  "anterior": 230,
+  "proximo": 232
+}

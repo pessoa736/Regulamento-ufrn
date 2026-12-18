@@ -1,0 +1,108 @@
+{
+  "numero": 31,
+  "rotulo": "Art. 31",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO",
+    "secao": "Seção I - Da estrutura curricular"
+  },
+  "texto": "Art. 31. Pode ser incluída como carga horária complementar:\nI - atividade de iniciação à docência;\nII - atividade de iniciação à pesquisa;\nIII - atividade de extensão;\nIV - atividade de iniciação profissional, incluindo estágio não obrigatório, e participação em empresa júnior;\nV - produção técnica, científica ou artística;\nVI - participação em evento ou seminário técnico, científico, artístico ou esportivo;\nVII - participação em entidades representativas dos estudantes e em instâncias colegiadas no âmbito da UFRN; ou\nVIII - outra atividade estabelecida e validada pelo colegiado de curso, mediante solicitação do estudante.\n§1º A normatização da carga horária complementar é de competência do colegiado do curso, sendo a sua validação de responsabilidade da coordenação do curso.\n§2º Em uma estrutura curricular, a carga horária complementar a ser cumprida pelo estudante não pode ser inferior a 5% (cinco por cento) ou superior a 20% (vinte por cento) da carga horária total da estrutura curricular do curso.\n§3º Aos cursos com carga horária total superior a 4.000 (quatro mil) horas fica estabelecida uma carga horária mínima complementar de 200 (duzentas) horas.\n§4º Nos cursos de formação associada, a carga horária complementar realizada pelo estudante deve ser contabilizada de forma cumulativa considerando a carga horária integralizada na parte básica, de acordo com norma a ser definida pelo curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 31",
+      "endereco": "Art. 31, caput",
+      "texto": "Pode ser incluída como carga horária complementar:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 31, I",
+      "texto": "atividade de iniciação à docência;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 31, II",
+      "texto": "atividade de iniciação à pesquisa;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 31, III",
+      "texto": "atividade de extensão;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 31, IV",
+      "texto": "atividade de iniciação profissional, incluindo estágio não obrigatório, e participação em empresa júnior;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 31, V",
+      "texto": "produção técnica, científica ou artística;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 31, VI",
+      "texto": "participação em evento ou seminário técnico, científico, artístico ou esportivo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 31, VII",
+      "texto": "participação em entidades representativas dos estudantes e em instâncias colegiadas no âmbito da UFRN; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "endereco": "Art. 31, VIII",
+      "texto": "outra atividade estabelecida e validada pelo colegiado de curso, mediante solicitação do estudante.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 31, §1º",
+      "texto": "A normatização da carga horária complementar é de competência do colegiado do curso, sendo a sua validação de responsabilidade da coordenação do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 31, §2º",
+      "texto": "Em uma estrutura curricular, a carga horária complementar a ser cumprida pelo estudante não pode ser inferior a 5% (cinco por cento) ou superior a 20% (vinte por cento) da carga horária total da estrutura curricular do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 31, §3º",
+      "texto": "Aos cursos com carga horária total superior a 4.000 (quatro mil) horas fica estabelecida uma carga horária mínima complementar de 200 (duzentas) horas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 31, §4º",
+      "texto": "Nos cursos de formação associada, a carga horária complementar realizada pelo estudante deve ser contabilizada de forma cumulativa considerando a carga horária integralizada na parte básica, de acordo com norma a ser definida pelo curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-31",
+  "anterior": 30,
+  "proximo": 32
+}

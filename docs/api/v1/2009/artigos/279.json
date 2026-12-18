@@ -1,0 +1,38 @@
+{
+  "numero": 279,
+  "rotulo": "Art. 279",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XV - DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM OUTRA INSTITUIÇÃO DE ENSINO SUPERIOR"
+  },
+  "texto": "Art. 279. É permitido ao aluno de graduação da UFRN cursar componentes curriculares isolados de graduação em outra instituição de ensino superior, legalmente reconhecida, fora da área de atuação da UFRN.\n§ 1º Para instituições de ensino superior estrangeiras, é obrigatória a celebração prévia de acordo com a UFRN.\n§ 2º Nos casos de mobilidade estudantil nacional ou internacional, deverão ser seguidas as normas específicas dos instrumentos normativos próprios.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 279",
+      "endereco": "Art. 279, caput",
+      "texto": "É permitido ao aluno de graduação da UFRN cursar componentes curriculares isolados de graduação em outra instituição de ensino superior, legalmente reconhecida, fora da área de atuação da UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 279, §1º",
+      "texto": "Para instituições de ensino superior estrangeiras, é obrigatória a celebração prévia de acordo com a UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 279, §2º",
+      "texto": "Nos casos de mobilidade estudantil nacional ou internacional, deverão ser seguidas as normas específicas dos instrumentos normativos próprios.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-279",
+  "anterior": 278,
+  "proximo": 280
+}

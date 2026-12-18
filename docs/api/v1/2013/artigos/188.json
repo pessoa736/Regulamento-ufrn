@@ -1,0 +1,44 @@
+{
+  "numero": 188,
+  "rotulo": "Art. 188",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO II - 12.2. DO ALUNO ESPECIAL EM MOBILIDADE"
+  },
+  "texto": "Art. 188. De acordo com a instituição de origem do estudante, a mobilidade é caracterizada como:\nI – internacional, para estudantes oriundos de outro país;\nII – nacional, para estudantes oriundos de outra instituição brasileira; ou\nIII – interna, para estudantes oriundos da própria UFRN.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 188",
+      "endereco": "Art. 188, caput",
+      "texto": "De acordo com a instituição de origem do estudante, a mobilidade é caracterizada como:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 188, I",
+      "texto": "internacional, para estudantes oriundos de outro país;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 188, II",
+      "texto": "nacional, para estudantes oriundos de outra instituição brasileira; ou",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 188, III",
+      "texto": "interna, para estudantes oriundos da própria UFRN.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-188",
+  "anterior": 187,
+  "proximo": 189
+}

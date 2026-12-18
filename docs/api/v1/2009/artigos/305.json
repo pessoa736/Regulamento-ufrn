@@ -1,0 +1,25 @@
+{
+  "numero": 305,
+  "rotulo": "Art. 305",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO I - DA CONCLUSÃO DE CURSO",
+    "secao": "SEÇÃO I - DA COLAÇÃO DE GRAU",
+    "subsecao": "SUBSEÇÃO II - DAS SESSÕES INDIVIDUAIS DE COLAÇÃO DE GRAU"
+  },
+  "texto": "Art. 305. As sessões individuais de colação de grau podem ser realizadas em prazos maiores ou menores do que o previsto no Artigo 302 desta regulamento, quando devidamente justificadas pelo requerente e deferidas pelo DAE/PROGRAD, respeitado o prazo de três dias úteis antes ou após a sessão coletiva do curso ao qual o aluno está vinculado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 305",
+      "endereco": "Art. 305, caput",
+      "texto": "As sessões individuais de colação de grau podem ser realizadas em prazos maiores ou menores do que o previsto no Artigo 302 desta regulamento, quando devidamente justificadas pelo requerente e deferidas pelo DAE/PROGRAD, respeitado o prazo de três dias úteis antes ou após a sessão coletiva do curso ao qual o aluno está vinculado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-305",
+  "anterior": 304,
+  "proximo": 306
+}

@@ -1,0 +1,31 @@
+{
+  "numero": 181,
+  "rotulo": "Art. 181",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO X - DOS ALUNOS COM VÍNCULO TEMPORÁRIO",
+    "capitulo": "CAPÍTULO III - DO ALUNO EM MOBILIDADE ACADÊMICA",
+    "secao": "Seção II - Da mobilidade externa nacional e internacional"
+  },
+  "texto": "Art. 181. O ingresso como estudante em mobilidade nacional deve ser solicitado à PROGRAD, no prazo estabelecido no Calendário Universitário.\nParágrafo único. Para solicitar a mobilidade nacional, o requerente deve apresentar os documentos definidos pela PROGRAD em norma específica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 181",
+      "endereco": "Art. 181, caput",
+      "texto": "O ingresso como estudante em mobilidade nacional deve ser solicitado à PROGRAD, no prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 181, parágrafo único",
+      "texto": "Para solicitar a mobilidade nacional, o requerente deve apresentar os documentos definidos pela PROGRAD em norma específica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/10-alunos-com-vinculo-temporario.md#art-181",
+  "anterior": 180,
+  "proximo": 182
+}

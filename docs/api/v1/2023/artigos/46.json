@@ -1,0 +1,57 @@
+{
+  "numero": 46,
+  "rotulo": "Art. 46",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO IV - DOS COMPONENTES CURRICULARES"
+  },
+  "texto": "Art. 46. Cada componente curricular do tipo disciplina ou bloco e seus sub-blocos devem ser detalhados por um programa que contenha:\nI - caracterização, conforme definido no art. 42;\nII - objetivos; e\nIII - conteúdo.\n§1º Após aprovação pela unidade de vinculação, o programa do componente curricular deve ser implantado pela unidade acadêmica no sistema de gestão acadêmica, bem como quaisquer alterações posteriores.\n§2º Caso sejam realizadas alterações no programa do componente curricular, os registros precedentes com a informação dos respectivos períodos letivos de vigência devem ser mantidos no sistema de gestão acadêmica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 46",
+      "endereco": "Art. 46, caput",
+      "texto": "Cada componente curricular do tipo disciplina ou bloco e seus sub-blocos devem ser detalhados por um programa que contenha:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 46, I",
+      "texto": "caracterização, conforme definido no art. 42;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 46, II",
+      "texto": "objetivos; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 46, III",
+      "texto": "conteúdo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 46, §1º",
+      "texto": "Após aprovação pela unidade de vinculação, o programa do componente curricular deve ser implantado pela unidade acadêmica no sistema de gestão acadêmica, bem como quaisquer alterações posteriores.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 46, §2º",
+      "texto": "Caso sejam realizadas alterações no programa do componente curricular, os registros precedentes com a informação dos respectivos períodos letivos de vigência devem ser mantidos no sistema de gestão acadêmica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/04-componentes-curriculares.md#art-46",
+  "anterior": 45,
+  "proximo": 47
+}

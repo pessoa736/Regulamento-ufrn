@@ -1,0 +1,78 @@
+{
+  "numero": 112,
+  "rotulo": "Art. 112",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO IX - DAS FORMAS DE MENSURAÇÃO DO RENDIMENTO ACADÊMICO ACUMULADO"
+  },
+  "texto": "Art. 112. São calculados os seguintes índices numéricos para avaliação do rendimento acadêmico acumulado do aluno:\nI - Média de Conclusão (MC);\nII - Média de Conclusão Normalizada (MCN);\nIII - Índice de Rendimento Acadêmico (IRA);\nIV - Índice de Eficiência em Carga Horária (IECH);\nV - Índice de Eficiência em Períodos Letivos (IEPL);\nVI - Índice de Eficiência Acadêmica (IEA);\nVII - Índice de Eficiência Acadêmica Normalizado (IEAN).\nParágrafo único. Desde que previsto no projeto pedagógico do curso, outros índices poderão ser calculados.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 112",
+      "endereco": "Art. 112, caput",
+      "texto": "São calculados os seguintes índices numéricos para avaliação do rendimento acadêmico acumulado do aluno:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 112, I",
+      "texto": "Média de Conclusão (MC);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 112, II",
+      "texto": "Média de Conclusão Normalizada (MCN);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 112, III",
+      "texto": "Índice de Rendimento Acadêmico (IRA);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 112, IV",
+      "texto": "Índice de Eficiência em Carga Horária (IECH);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 112, V",
+      "texto": "Índice de Eficiência em Períodos Letivos (IEPL);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 112, VI",
+      "texto": "Índice de Eficiência Acadêmica (IEA);",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 112, VII",
+      "texto": "Índice de Eficiência Acadêmica Normalizado (IEAN).",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 112, parágrafo único",
+      "texto": "Desde que previsto no projeto pedagógico do curso, outros índices poderão ser calculados.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-112",
+  "anterior": 111,
+  "proximo": 113
+}

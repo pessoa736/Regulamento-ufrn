@@ -1,0 +1,23 @@
+{
+  "numero": 249,
+  "rotulo": "Art. 249",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO XIII - 14.13. DOS PERÍODOS LETIVOS ESPECIAIS DE FÉRIAS"
+  },
+  "texto": "Art. 249. Não se aplicam às turmas oferecidas nos períodos letivos especiais de férias as exigências e prazos previstos nos artigos 38, 101, 102, 109 e parágrafo único do artigo 347 deste Regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 249",
+      "endereco": "Art. 249, caput",
+      "texto": "Não se aplicam às turmas oferecidas nos períodos letivos especiais de férias as exigências e prazos previstos nos artigos 38, 101, 102, 109 e parágrafo único do artigo 347 deste Regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-249",
+  "anterior": 248,
+  "proximo": 250
+}

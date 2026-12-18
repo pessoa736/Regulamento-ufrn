@@ -1,0 +1,64 @@
+{
+  "numero": 173,
+  "rotulo": "Art. 173",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XII - 12. DOS ALUNOS ESPECIAIS DE GRADUAÇÃO"
+  },
+  "texto": "Art. 173. Os alunos especiais não podem:\nI – solicitar trancamento de componente curricular;\nII – solicitar suspensão de programa;\nIII – receber bolsas, auxílios financeiros ou outras formas de assistência estudantil com recursos da UFRN, exceto aqueles especificamente previstos para esta categoria de estudante;\nIV – requerer abertura de turma específica;\nV – solicitar oferecimento de curso de férias; e\nVI – solicitar aproveitamento ou dispensa de componente curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 173",
+      "endereco": "Art. 173, caput",
+      "texto": "Os alunos especiais não podem:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 173, I",
+      "texto": "solicitar trancamento de componente curricular;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 173, II",
+      "texto": "solicitar suspensão de programa;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 173, III",
+      "texto": "receber bolsas, auxílios financeiros ou outras formas de assistência estudantil com recursos da UFRN, exceto aqueles especificamente previstos para esta categoria de estudante;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 173, IV",
+      "texto": "requerer abertura de turma específica;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 173, V",
+      "texto": "solicitar oferecimento de curso de férias; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 173, VI",
+      "texto": "solicitar aproveitamento ou dispensa de componente curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-173",
+  "anterior": 172,
+  "proximo": 174
+}

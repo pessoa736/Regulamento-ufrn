@@ -1,0 +1,30 @@
+{
+  "numero": 95,
+  "rotulo": "Art. 95",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 95. As avaliações da aprendizagem devem verificar o desenvolvimento dos conhecimentos e habilidades e versar sobre os objetivos e conteúdos propostos no programa do componente curricular.\nParágrafo único. Os critérios utilizados na avaliação devem ser divulgados pelo professor, de forma clara para os estudantes, e constarão no plano de curso conforme artigo 37 deste Regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 95",
+      "endereco": "Art. 95, caput",
+      "texto": "As avaliações da aprendizagem devem verificar o desenvolvimento dos conhecimentos e habilidades e versar sobre os objetivos e conteúdos propostos no programa do componente curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 95, parágrafo único",
+      "texto": "Os critérios utilizados na avaliação devem ser divulgados pelo professor, de forma clara para os estudantes, e constarão no plano de curso conforme artigo 37 deste Regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-95",
+  "anterior": 94,
+  "proximo": 96
+}

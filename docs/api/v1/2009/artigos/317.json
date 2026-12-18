@@ -1,0 +1,23 @@
+{
+  "numero": 317,
+  "rotulo": "Art. 317",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DA DESVINCULAÇÃO",
+    "capitulo": "CAPÍTULO II - DO CANCELAMENTO DE PROGRAMA"
+  },
+  "texto": "Art. 317. Será cancelado o programa do aluno transferido, voluntariamente ou compulsoriamente, com vínculo efetivado por meio de cadastramento e matrícula, cuja documentação de transferência não tenha sido recebida pela UFRN no prazo legalmente determinado.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 317",
+      "endereco": "Art. 317, caput",
+      "texto": "Será cancelado o programa do aluno transferido, voluntariamente ou compulsoriamente, com vínculo efetivado por meio de cadastramento e matrícula, cuja documentação de transferência não tenha sido recebida pela UFRN no prazo legalmente determinado.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-317",
+  "anterior": 316,
+  "proximo": 318
+}

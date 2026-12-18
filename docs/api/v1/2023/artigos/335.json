@@ -1,0 +1,22 @@
+{
+  "numero": 335,
+  "rotulo": "Art. 335",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XVI - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 335. Todos os estudantes de graduação da UFRN somente poderão efetuar matrícula ou solicitar suspensão de curso no primeiro período letivo de vigência desta norma se atestarem, por meio do sistema de gestão acadêmica, o recebimento de cópia eletrônica do Regulamento dos Cursos de Graduação da UFRN e manifestarem ciência das alterações realizadas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 335",
+      "endereco": "Art. 335, caput",
+      "texto": "Todos os estudantes de graduação da UFRN somente poderão efetuar matrícula ou solicitar suspensão de curso no primeiro período letivo de vigência desta norma se atestarem, por meio do sistema de gestão acadêmica, o recebimento de cópia eletrônica do Regulamento dos Cursos de Graduação da UFRN e manifestarem ciência das alterações realizadas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/16-disposicoes-finais-e-transitorias.md#art-335",
+  "anterior": 334,
+  "proximo": 336
+}

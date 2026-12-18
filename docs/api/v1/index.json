@@ -1,0 +1,82 @@
+{
+  "nome": "API do Regulamento da UFRN",
+  "versao": "v1",
+  "atual": "2023",
+  "aviso": "Projeto pessoal, sem vínculo oficial com a UFRN. Confira o PDF oficial antes de citar.",
+  "repositorio": "https://github.com/pessoa736/Regulamento-ufrn",
+  "documentos": [
+    {
+      "id": "2023",
+      "nome": "Regulamento dos Cursos de Graduação da UFRN",
+      "resolucao": "016/2023-CONSEPE",
+      "data": "2023-07-04",
+      "situacao": "Em vigor",
+      "vigencia": "desde 2024.1",
+      "revogada_por": null,
+      "total_artigos": 340,
+      "pdf": "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao.pdf",
+      "sha256_pdf": "2e6b654368a063f82d92ac7896485e0c105784298af7b8d616dd3f6ecf59eecc",
+      "links": {
+        "indice": "2023/index.json",
+        "artigos": "2023/artigos.json",
+        "artigo": "2023/artigos/{numero}.json",
+        "anexos": "2023/anexos.json"
+      }
+    },
+    {
+      "id": "2013",
+      "nome": "Regulamento dos Cursos Regulares de Graduação da UFRN",
+      "resolucao": "171/2013-CONSEPE",
+      "data": "2013-11-05",
+      "situacao": "Revogada",
+      "vigencia": "de 2014.1 até 2023.2",
+      "revogada_por": "Resolução nº 016/2023-CONSEPE",
+      "total_artigos": 365,
+      "pdf": "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao_14_03_2024.pdf",
+      "sha256_pdf": "5c49a33b2448b0724b19ce045056753692589a0d98208f12f15273eceef89590",
+      "links": {
+        "indice": "2013/index.json",
+        "artigos": "2013/artigos.json",
+        "artigo": "2013/artigos/{numero}.json",
+        "anexos": "2013/anexos.json"
+      }
+    },
+    {
+      "id": "2009",
+      "nome": "Regulamento dos Cursos Regulares de Graduação da UFRN",
+      "resolucao": "227/2009-CONSEPE",
+      "data": "2009-12-03",
+      "situacao": "Revogada",
+      "vigencia": "de 2010.1 até 2013.2",
+      "revogada_por": "Resolução nº 171/2013-CONSEPE",
+      "total_artigos": 346,
+      "pdf": "https://sig.ufrn.br/download/sigaa/public/regulamento_dos_cursos_de_graduacao_2013.pdf",
+      "sha256_pdf": "5db2054e8ed30443f4a0a310f9190d7517c913601c4327a5aa67c5f4daa5f9bd",
+      "links": {
+        "indice": "2009/index.json",
+        "artigos": "2009/artigos.json",
+        "artigo": "2009/artigos/{numero}.json",
+        "anexos": "2009/anexos.json"
+      }
+    },
+    {
+      "id": "ect",
+      "nome": "Regimento Interno da Escola de Ciências e Tecnologia (ECT)",
+      "resolucao": "029/2015-CONSUNI",
+      "data": "2015-12-07",
+      "situacao": null,
+      "vigencia": null,
+      "revogada_por": null,
+      "total_artigos": 41,
+      "pdf": "https://www.ect.ufrn.br/wp-content/uploads/2024/01/regimento-interno-ECT.pdf",
+      "sha256_pdf": "8ddd290811c4f5baddb5ac56506ea7f77696e2b657fcc4d6d84c627d9d165df3",
+      "links": {
+        "indice": "ect/index.json",
+        "artigos": "ect/artigos.json",
+        "artigo": "ect/artigos/{numero}.json",
+        "anexos": null
+      }
+    }
+  ],
+  "alteracoes": "alteracoes.json"
+}

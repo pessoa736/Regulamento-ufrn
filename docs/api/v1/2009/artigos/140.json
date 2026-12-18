@@ -1,0 +1,94 @@
+{
+  "numero": 140,
+  "rotulo": "Art. 140",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XII - DAS FORMAS DE INGRESSO",
+    "capitulo": "CAPÍTULO I - DAS FORMAS REGULARES DE INGRESSO",
+    "secao": "SEÇÃO III - DA TRANSFERÊNCIA VOLUNTÁRIA"
+  },
+  "texto": "Art. 140. Somente poderá ocupar as vagas de transferência voluntária o candidato que, no ato do cadastramento, comprovar:\nI - que o ingresso no ensino superior não se deu por convênio cultural ou cortesia diplomática ou via judicial;\nII - vínculo com o curso objeto da transferência, por um período mínimo de 01 (um) ano letivo;\nIII - ter integralizado pelo menos 15% (quinze por cento) da carga horária mínima exigida pela estrutura curricular a que esteja vinculado na instituição de origem.\n§ 1º No ato do cadastramento, o interessado deverá entregar:\nI - comprovante de ingresso no ensino superior, no curso objeto da transferência, mediante processo seletivo reconhecido como válido pela legislação federal vigente, não sendo aceito candidato cujo acesso se deu por convênio cultural, cortesia diplomática ou via judicial;\nII - comprovante de vínculo com a instituição de origem;\nIII - histórico escolar atualizado no qual constem os componentes curriculares e eletivos cursados, com suas cargas horárias e resultados obtidos, distribuídos nos períodos letivos em que foram cumpridos;\nIV - prova de autorização ou reconhecimento do curso, objeto da transferência, na instituição de origem;\nV - descrição do sistema de avaliação do rendimento escolar da instituição de origem;\nVI - documento que contenha a estrutura curricular do curso objeto da transferência, expedido pela instituição de origem, com seu desdobramento em componentes curriculares e carga horária mínima exigida prevista para sua integralização, incluindo componentes curriculares obrigatórios, carta horária optativa, carga horária eletiva, estágio, trabalho de conclusão de curso e atividades complementares.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 140",
+      "endereco": "Art. 140, caput",
+      "texto": "Somente poderá ocupar as vagas de transferência voluntária o candidato que, no ato do cadastramento, comprovar:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 140, I",
+      "texto": "que o ingresso no ensino superior não se deu por convênio cultural ou cortesia diplomática ou via judicial;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 140, II",
+      "texto": "vínculo com o curso objeto da transferência, por um período mínimo de 01 (um) ano letivo;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 140, III",
+      "texto": "ter integralizado pelo menos 15% (quinze por cento) da carga horária mínima exigida pela estrutura curricular a que esteja vinculado na instituição de origem.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 140, §1º",
+      "texto": "No ato do cadastramento, o interessado deverá entregar:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 140, §1º, I",
+      "texto": "comprovante de ingresso no ensino superior, no curso objeto da transferência, mediante processo seletivo reconhecido como válido pela legislação federal vigente, não sendo aceito candidato cujo acesso se deu por convênio cultural, cortesia diplomática ou via judicial;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 140, §1º, II",
+      "texto": "comprovante de vínculo com a instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 140, §1º, III",
+      "texto": "histórico escolar atualizado no qual constem os componentes curriculares e eletivos cursados, com suas cargas horárias e resultados obtidos, distribuídos nos períodos letivos em que foram cumpridos;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 140, §1º, IV",
+      "texto": "prova de autorização ou reconhecimento do curso, objeto da transferência, na instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 140, §1º, V",
+      "texto": "descrição do sistema de avaliação do rendimento escolar da instituição de origem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 140, §1º, VI",
+      "texto": "documento que contenha a estrutura curricular do curso objeto da transferência, expedido pela instituição de origem, com seu desdobramento em componentes curriculares e carga horária mínima exigida prevista para sua integralização, incluindo componentes curriculares obrigatórios, carta horária optativa, carga horária eletiva, estágio, trabalho de conclusão de curso e atividades complementares.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-140",
+  "anterior": 139,
+  "proximo": 141
+}

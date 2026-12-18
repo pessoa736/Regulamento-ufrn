@@ -1,0 +1,43 @@
+{
+  "numero": 314,
+  "rotulo": "Art. 314",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XV - DOS DOCUMENTOS E REGISTROS OFICIAIS"
+  },
+  "texto": "Art. 314. Os documentos oficiais relativos à graduação são de dois tipos:\nI - documentos expedidos; e\nII - documentos de registro.\nParágrafo único. Todos os documentos devem ser produzidos, mantidos e disponibilizados em formato digital, em cumprimento à legislação vigente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 314",
+      "endereco": "Art. 314, caput",
+      "texto": "Os documentos oficiais relativos à graduação são de dois tipos:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 314, I",
+      "texto": "documentos expedidos; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 314, II",
+      "texto": "documentos de registro.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 314, parágrafo único",
+      "texto": "Todos os documentos devem ser produzidos, mantidos e disponibilizados em formato digital, em cumprimento à legislação vigente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/15-documentos-e-registros-oficiais.md#art-314",
+  "anterior": 313,
+  "proximo": 315
+}

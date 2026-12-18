@@ -1,0 +1,30 @@
+{
+  "numero": 273,
+  "rotulo": "Art. 273",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO II - 15.2. DO APROVEITAMENTO DE ESTUDOS"
+  },
+  "texto": "Art. 273. Quando se trata de estudos de graduação realizados na própria UFRN, pode ser solicitado o aproveitamento automático dos componentes curriculares equivalentes, de acordo com as informações constantes no sistema oficial de registro e controle acadêmico.\nParágrafo único. Para estudos realizados na própria UFRN cujo aproveitamento não seja feito de forma automática, o estudante pode solicitar aproveitamento segundo as normas estabelecidas neste Regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 273",
+      "endereco": "Art. 273, caput",
+      "texto": "Quando se trata de estudos de graduação realizados na própria UFRN, pode ser solicitado o aproveitamento automático dos componentes curriculares equivalentes, de acordo com as informações constantes no sistema oficial de registro e controle acadêmico.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 273, parágrafo único",
+      "texto": "Para estudos realizados na própria UFRN cujo aproveitamento não seja feito de forma automática, o estudante pode solicitar aproveitamento segundo as normas estabelecidas neste Regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-273",
+  "anterior": 272,
+  "proximo": 274
+}

@@ -1,0 +1,66 @@
+{
+  "numero": 35,
+  "rotulo": "Art. 35",
+  "documento": "ect",
+  "contexto": {
+    "titulo": "TÍTULO II - DA ESTRUTURA ORGANIZACIONAL",
+    "capitulo": "CAPÍTULO VI - DOS CURSOS DE GRADUAÇÃO E DOS PROGRAMAS DE PÓS-GRADUAÇÃO",
+    "secao": "SEÇÃO II - DA COORDENAÇÃO DE CURSO DE GRADUAÇÃO E DE PROGRAMA DE PÓS-GRADUAÇÃO"
+  },
+  "texto": "Art. 35. A Coordenação de Curso de Graduação e de Programa de Pós-Graduação caberá a professores da carreira do magistério, lotados na ECT e em atividade no referido curso ou Programa.\n§ 1º O Coordenador e o Vice-Coordenador serão eleitos de acordo com o Regimento Geral e na forma estabelecida pelo Regimento Interno do curso de Graduação ou Programa de Pós-Graduação, sendo nomeados pelo Reitor, na forma da lei.\n§ 2º O Coordenador e o Vice-Coordenador de curso de Graduação e de Programa de Pós-Graduação terão mandato de dois anos, com direito a uma única recondução consecutiva.\n§ 3º Restando 03 (três) meses para o término do mandato de Coordenador e de Vice-Coordenador de curso ou de Programa de Pós-Graduação, aquele que estiver no exercício legal da função deverá convocar o respectivo Colegiado para constituir Comissão Eleitoral, a qual será responsável pela elaboração de normas complementares e condução da eleição para preenchimento das respectivas funções.\n§ 4º O processo de eleição de que trata o parágrafo anterior deverá estar concluído 15 (quinze) dias antes de findo o mandato dos titulares em exercício, devendo a Comissão Eleitoral submeter relatório com o resultado para aprovação pelo Colegiado e posterior envio à Direção da ECT, que, por sua vez, encaminhará esse resultado para a publicação devida.\n§ 5º A Comissão Eleitoral escolhida pelo respectivo Colegiado será designada em portaria emitida pela Direção da ECT.\n§ 6º O voto para a escolha de Coordenador e Vice-Coordenador de que trata o capítulo deste Artigo terá peso de 70% (setenta por cento) para docente e 30% (trinta por cento) para discente.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 35",
+      "endereco": "Art. 35, caput",
+      "texto": "A Coordenação de Curso de Graduação e de Programa de Pós-Graduação caberá a professores da carreira do magistério, lotados na ECT e em atividade no referido curso ou Programa.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 35, §1º",
+      "texto": "O Coordenador e o Vice-Coordenador serão eleitos de acordo com o Regimento Geral e na forma estabelecida pelo Regimento Interno do curso de Graduação ou Programa de Pós-Graduação, sendo nomeados pelo Reitor, na forma da lei.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 35, §2º",
+      "texto": "O Coordenador e o Vice-Coordenador de curso de Graduação e de Programa de Pós-Graduação terão mandato de dois anos, com direito a uma única recondução consecutiva.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 35, §3º",
+      "texto": "Restando 03 (três) meses para o término do mandato de Coordenador e de Vice-Coordenador de curso ou de Programa de Pós-Graduação, aquele que estiver no exercício legal da função deverá convocar o respectivo Colegiado para constituir Comissão Eleitoral, a qual será responsável pela elaboração de normas complementares e condução da eleição para preenchimento das respectivas funções.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§4º",
+      "endereco": "Art. 35, §4º",
+      "texto": "O processo de eleição de que trata o parágrafo anterior deverá estar concluído 15 (quinze) dias antes de findo o mandato dos titulares em exercício, devendo a Comissão Eleitoral submeter relatório com o resultado para aprovação pelo Colegiado e posterior envio à Direção da ECT, que, por sua vez, encaminhará esse resultado para a publicação devida.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§5º",
+      "endereco": "Art. 35, §5º",
+      "texto": "A Comissão Eleitoral escolhida pelo respectivo Colegiado será designada em portaria emitida pela Direção da ECT.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§6º",
+      "endereco": "Art. 35, §6º",
+      "texto": "O voto para a escolha de Coordenador e Vice-Coordenador de que trata o capítulo deste Artigo terá peso de 70% (setenta por cento) para docente e 30% (trinta por cento) para discente.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/ect/regimento-interno.md#art-35",
+  "anterior": 34,
+  "proximo": 36
+}

@@ -1,0 +1,79 @@
+{
+  "numero": 308,
+  "rotulo": "Art. 308",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO VI - DOS ESTUDANTES COM NECESSIDADES EDUCACIONAIS ESPECÍFICAS"
+  },
+  "texto": "Art. 308. As condições de que trata o art. 307 são:\nI - deficiência nas áreas sensoriais (auditiva, visual e surdocegueira), física, intelectual ou múltipla;\nII - Transtorno do Espectro Autista - TEA;\nIII - Altas Habilidades/Superdotação - AH/SD;\nIV - Transtorno de Déficit de Atenção/Hiperatividade - TDA/H;\nV - transtornos específicos da aprendizagem;\nVI - dificuldades secundárias de aprendizagem; e\nVII - mobilidade reduzida.\nParágrafo único. O fornecimento de informações acerca das necessidades específicas é de responsabilidade do estudante, devendo ser registradas no sistema de gestão acadêmica no ato do cadastramento na UFRN e no ato de solicitação de apoio à SIA.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 308",
+      "endereco": "Art. 308, caput",
+      "texto": "As condições de que trata o art. 307 são:",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "I",
+      "endereco": "Art. 308, I",
+      "texto": "deficiência nas áreas sensoriais (auditiva, visual e surdocegueira), física, intelectual ou múltipla;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "II",
+      "endereco": "Art. 308, II",
+      "texto": "Transtorno do Espectro Autista - TEA;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "III",
+      "endereco": "Art. 308, III",
+      "texto": "Altas Habilidades/Superdotação - AH/SD;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "endereco": "Art. 308, IV",
+      "texto": "Transtorno de Déficit de Atenção/Hiperatividade - TDA/H;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "V",
+      "endereco": "Art. 308, V",
+      "texto": "transtornos específicos da aprendizagem;",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "endereco": "Art. 308, VI",
+      "texto": "dificuldades secundárias de aprendizagem; e",
+      "nota": null
+    },
+    {
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "endereco": "Art. 308, VII",
+      "texto": "mobilidade reduzida.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 308, parágrafo único",
+      "texto": "O fornecimento de informações acerca das necessidades específicas é de responsabilidade do estudante, devendo ser registradas no sistema de gestão acadêmica no ato do cadastramento na UFRN e no ato de solicitação de apoio à SIA.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-308",
+  "anterior": 307,
+  "proximo": 309
+}

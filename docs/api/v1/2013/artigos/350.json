@@ -1,0 +1,44 @@
+{
+  "numero": 350,
+  "rotulo": "Art. 350",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XVI - 16. DOS DOCUMENTOS E REGISTROS OFICIAIS",
+    "capitulo": "CAPÍTULO III - 16.3. DO NOME SOCIAL"
+  },
+  "texto": "Art. 350. É garantido ao estudante o direito à inclusão e ao uso do nome social nos registros acadêmicos da UFRN, nos termos deste Regulamento.\n§ 1º Nome social é o modo como a pessoa é reconhecida, identificada e denominada na sua comunidade e no meio social, uma vez que o nome oficial não reflete sua identidade de gênero.\n§ 2º A inclusão ou retirada do nome social é solicitada pelo estudante que se enquadra na situação prevista no § 1º à PROGRAD, a qualquer tempo durante a manutenção do vínculo ativo com a UFRN.\n§ 3º Nos casos de menores de dezoito anos, a inclusão do nome social deve ser requerida mediante a apresentação de autorização, por escrito, dos pais ou responsáveis legais.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 350",
+      "endereco": "Art. 350, caput",
+      "texto": "É garantido ao estudante o direito à inclusão e ao uso do nome social nos registros acadêmicos da UFRN, nos termos deste Regulamento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 350, §1º",
+      "texto": "Nome social é o modo como a pessoa é reconhecida, identificada e denominada na sua comunidade e no meio social, uma vez que o nome oficial não reflete sua identidade de gênero.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 350, §2º",
+      "texto": "A inclusão ou retirada do nome social é solicitada pelo estudante que se enquadra na situação prevista no § 1º à PROGRAD, a qualquer tempo durante a manutenção do vínculo ativo com a UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 350, §3º",
+      "texto": "Nos casos de menores de dezoito anos, a inclusão do nome social deve ser requerida mediante a apresentação de autorização, por escrito, dos pais ou responsáveis legais.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-350",
+  "anterior": 349,
+  "proximo": 351
+}

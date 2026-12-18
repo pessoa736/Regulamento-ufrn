@@ -1,0 +1,24 @@
+{
+  "numero": 65,
+  "rotulo": "Art. 65",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS",
+    "secao": "SEÇÃO IV - DO ESTÁGIO"
+  },
+  "texto": "Art. 65. Estágio é uma atividade acadêmica específica, definido como o ato educativo escolar supervisionado, desenvolvido no ambiente de trabalho, que visa à preparação de educando para o trabalho produtivo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 65",
+      "endereco": "Art. 65, caput",
+      "texto": "Estágio é uma atividade acadêmica específica, definido como o ato educativo escolar supervisionado, desenvolvido no ambiente de trabalho, que visa à preparação de educando para o trabalho produtivo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-65",
+  "anterior": 64,
+  "proximo": 66
+}

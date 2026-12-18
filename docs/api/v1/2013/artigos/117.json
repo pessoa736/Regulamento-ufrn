@@ -1,0 +1,30 @@
+{
+  "numero": 117,
+  "rotulo": "Art. 117",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO IV - 7.4. DA AVALIAÇÃO DA APRENDIZAGEM EM ATIVIDADES ACADÊMICAS"
+  },
+  "texto": "Art. 117. Pode ser dispensada a expressão do rendimento acadêmico sob forma numérica para as atividades autônomas e para as atividades de orientação individual, mediante previsão no projeto pedagógico do curso ou decisão da unidade de vinculação, que, neste caso, deve estabelecer os critérios de aprovação.\nParágrafo único. Para essas atividades, o registro no histórico escolar do estudante indica apenas a situação de aprovação ou reprovação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 117",
+      "endereco": "Art. 117, caput",
+      "texto": "Pode ser dispensada a expressão do rendimento acadêmico sob forma numérica para as atividades autônomas e para as atividades de orientação individual, mediante previsão no projeto pedagógico do curso ou decisão da unidade de vinculação, que, neste caso, deve estabelecer os critérios de aprovação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 117, parágrafo único",
+      "texto": "Para essas atividades, o registro no histórico escolar do estudante indica apenas a situação de aprovação ou reprovação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-117",
+  "anterior": 116,
+  "proximo": 118
+}

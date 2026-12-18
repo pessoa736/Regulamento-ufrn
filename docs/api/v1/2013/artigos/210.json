@@ -1,0 +1,37 @@
+{
+  "numero": 210,
+  "rotulo": "Art. 210",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XIV - 14. DOS PROCEDIMENTOS ACADÊMICOS",
+    "capitulo": "CAPÍTULO II - 14.2. DA DETERMINAÇÃO DO PERFIL INICIAL"
+  },
+  "texto": "Art. 210. O perfil inicial de um estudante corresponde ao maior nível da estrutura curricular em que pelo menos 75% (setenta e cinco por cento) da carga horária discente correspondente a todos os componentes curriculares obrigatórios deste nível e dos seus precedentes tenham sido aproveitados antes do ingresso no curso, em razão de componentes curriculares cursados em outra instituição ou em outro programa.\n§ 1º Para estudantes a quem é atribuído um perfil inicial diferente de 0 (zero), o número de níveis adicionais é descontado do número de períodos máximo para conclusão do curso.\n§ 2º A pedido do estudante, o perfil inicial pode ser aumentado, de forma irreversível, não podendo ser reduzido.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 210",
+      "endereco": "Art. 210, caput",
+      "texto": "O perfil inicial de um estudante corresponde ao maior nível da estrutura curricular em que pelo menos 75% (setenta e cinco por cento) da carga horária discente correspondente a todos os componentes curriculares obrigatórios deste nível e dos seus precedentes tenham sido aproveitados antes do ingresso no curso, em razão de componentes curriculares cursados em outra instituição ou em outro programa.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 210, §1º",
+      "texto": "Para estudantes a quem é atribuído um perfil inicial diferente de 0 (zero), o número de níveis adicionais é descontado do número de períodos máximo para conclusão do curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 210, §2º",
+      "texto": "A pedido do estudante, o perfil inicial pode ser aumentado, de forma irreversível, não podendo ser reduzido.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-210",
+  "anterior": 209,
+  "proximo": 211
+}

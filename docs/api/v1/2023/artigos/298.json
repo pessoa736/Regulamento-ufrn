@@ -1,0 +1,45 @@
+{
+  "numero": 298,
+  "rotulo": "Art. 298",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIV - DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO V - DO CANCELAMENTO DE CURSO",
+    "secao": "Seção II - Do decurso de prazo para conclusão de curso"
+  },
+  "texto": "Art. 298. O vínculo do estudante será cancelado por decurso de prazo quando não concluir o curso até o prazo máximo para integralização curricular, estabelecido no Projeto Pedagógico do Curso ao qual está vinculado.\n§1º O cancelamento por decurso de prazo é realizado após o término do último período letivo regular que corresponde ao prazo máximo para integralização curricular.\n§2º Na situação prevista no §1º deste artigo, será permitido ao estudante que esteja com status formando a integralização curricular no período letivo especial de férias imediatamente posterior, caso seja ofertado.\n§3º O cancelamento por decurso de prazo máximo será realizado no prazo estabelecido no Calendário Universitário.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 298",
+      "endereco": "Art. 298, caput",
+      "texto": "O vínculo do estudante será cancelado por decurso de prazo quando não concluir o curso até o prazo máximo para integralização curricular, estabelecido no Projeto Pedagógico do Curso ao qual está vinculado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 298, §1º",
+      "texto": "O cancelamento por decurso de prazo é realizado após o término do último período letivo regular que corresponde ao prazo máximo para integralização curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 298, §2º",
+      "texto": "Na situação prevista no §1º deste artigo, será permitido ao estudante que esteja com status formando a integralização curricular no período letivo especial de férias imediatamente posterior, caso seja ofertado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 298, §3º",
+      "texto": "O cancelamento por decurso de prazo máximo será realizado no prazo estabelecido no Calendário Universitário.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/14-situacoes-especiais.md#art-298",
+  "anterior": 297,
+  "proximo": 299
+}

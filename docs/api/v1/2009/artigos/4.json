@@ -1,0 +1,43 @@
+{
+  "numero": 4,
+  "rotulo": "Art. 4º",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO"
+  },
+  "texto": "Art. 4º Os cursos de graduação na UFRN podem adotar o modelo de formação em ciclo único ou de formação em dois ciclos.\n§ 1º Os cursos de formação em ciclo único e de segundo ciclo proporcionam formação específica em seu campo do conhecimento.\n§ 2º Os cursos de primeiro ciclo proporcionam formação geral não profissionalizante, opcionalmente complementada por ênfases preparatórias para ingresso em cursos de segundo ciclo.\n§ 3º Os cursos de segundo ciclo recebem, prioritariamente, alunos já graduados em cursos de primeiro ciclo.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 4º",
+      "endereco": "Art. 4º, caput",
+      "texto": "Os cursos de graduação na UFRN podem adotar o modelo de formação em ciclo único ou de formação em dois ciclos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 4º, §1º",
+      "texto": "Os cursos de formação em ciclo único e de segundo ciclo proporcionam formação específica em seu campo do conhecimento.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 4º, §2º",
+      "texto": "Os cursos de primeiro ciclo proporcionam formação geral não profissionalizante, opcionalmente complementada por ênfases preparatórias para ingresso em cursos de segundo ciclo.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 4º, §3º",
+      "texto": "Os cursos de segundo ciclo recebem, prioritariamente, alunos já graduados em cursos de primeiro ciclo.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-4",
+  "anterior": 3,
+  "proximo": 5
+}

@@ -1,0 +1,31 @@
+{
+  "numero": 284,
+  "rotulo": "Art. 284",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XV - DA PERMISSÃO PARA CURSAR COMPONENTES CURRICULARES EM OUTRA INSTITUIÇÃO DE ENSINO SUPERIOR"
+  },
+  "texto": "Art. 284. Após análise pela Coordenação do Curso, o processo será encaminhado ao DAE/PROGRAD para apreciação, ouvida a Assessoria Internacional nos casos de permissão para cursar em outro país.\nParágrafo único. Deferida a solicitação, compete ao DAE/PROGRAD registrar a permissão para realização do estudo requerido.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 284",
+      "endereco": "Art. 284, caput",
+      "texto": "Após análise pela Coordenação do Curso, o processo será encaminhado ao DAE/PROGRAD para apreciação, ouvida a Assessoria Internacional nos casos de permissão para cursar em outro país.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 284, parágrafo único",
+      "texto": "Deferida a solicitação, compete ao DAE/PROGRAD registrar a permissão para realização do estudo requerido.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-284",
+  "anterior": 283,
+  "proximo": 285
+}

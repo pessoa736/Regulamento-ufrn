@@ -1,0 +1,31 @@
+{
+  "numero": 269,
+  "rotulo": "Art. 269",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XV - DO AMBIENTE ACADÊMICO",
+    "capitulo": "CAPÍTULO II - DAS SITUAÇÕES ESPECIAIS",
+    "secao": "SEÇÃO XII - DA MUDANÇA DE HABILITAÇÃO, MODALIDADE OU ÊNFASE"
+  },
+  "texto": "Art. 269. A mudança de habilitação dentro de uma mesma modalidade, bem como a mudança de modalidade com ou sem mudança de habilitação, no programa de um aluno, implica a desvinculação do programa em que se encontra e a sua vinculação à nova modalidade e/ou habilitação no âmbito do mesmo curso, mantendo-se a mesma matrícula e período letivo de ingresso do vínculo anterior.\nParágrafo único. Situações de compulsoriedade da mudança de habilitação ou modalidade poderão ser previstas nos projetos pedagógicos dos cursos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 269",
+      "endereco": "Art. 269, caput",
+      "texto": "A mudança de habilitação dentro de uma mesma modalidade, bem como a mudança de modalidade com ou sem mudança de habilitação, no programa de um aluno, implica a desvinculação do programa em que se encontra e a sua vinculação à nova modalidade e/ou habilitação no âmbito do mesmo curso, mantendo-se a mesma matrícula e período letivo de ingresso do vínculo anterior.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 269, parágrafo único",
+      "texto": "Situações de compulsoriedade da mudança de habilitação ou modalidade poderão ser previstas nos projetos pedagógicos dos cursos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-269",
+  "anterior": 268,
+  "proximo": 270
+}

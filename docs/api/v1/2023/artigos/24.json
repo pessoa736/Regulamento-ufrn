@@ -1,0 +1,37 @@
+{
+  "numero": 24,
+  "rotulo": "Art. 24",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO IV - DO PROJETO PEDAGÓGICO DE CURSO"
+  },
+  "texto": "Art. 24. Quando o Projeto Pedagógico do Curso for elaborado para fins de atualização de curso de graduação, deve ser orientado pela PROGRAD e aprovado pelo colegiado do curso, pelas unidades acadêmicas responsáveis pelos componentes curriculares, pelo conselho do centro ou unidade acadêmica especializada de vinculação do curso, pela Câmara de Graduação e pelo CONSEPE.\n§1º O Projeto Pedagógico de Curso deve ser atualizado sempre que a dinâmica da formação proposta pelo curso assim o exigir.\n§2º A inserção de componentes curriculares obrigatórios na estrutura curricular será realizada por meio de atualização do Projeto Pedagógico de Curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 24",
+      "endereco": "Art. 24, caput",
+      "texto": "Quando o Projeto Pedagógico do Curso for elaborado para fins de atualização de curso de graduação, deve ser orientado pela PROGRAD e aprovado pelo colegiado do curso, pelas unidades acadêmicas responsáveis pelos componentes curriculares, pelo conselho do centro ou unidade acadêmica especializada de vinculação do curso, pela Câmara de Graduação e pelo CONSEPE.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 24, §1º",
+      "texto": "O Projeto Pedagógico de Curso deve ser atualizado sempre que a dinâmica da formação proposta pelo curso assim o exigir.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 24, §2º",
+      "texto": "A inserção de componentes curriculares obrigatórios na estrutura curricular será realizada por meio de atualização do Projeto Pedagógico de Curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/03-cursos-de-graduacao.md#art-24",
+  "anterior": 23,
+  "proximo": 25
+}

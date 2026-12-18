@@ -1,0 +1,22 @@
+{
+  "numero": 340,
+  "rotulo": "Art. 340",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO XIX - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+  },
+  "texto": "Art. 340. A PROGRAD publicará manual de procedimentos relativo às determinações advindas deste regulamento no prazo máximo de 06 (seis) meses após a entrada em vigor deste regulamento.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 340",
+      "endereco": "Art. 340, caput",
+      "texto": "A PROGRAD publicará manual de procedimentos relativo às determinações advindas deste regulamento no prazo máximo de 06 (seis) meses após a entrada em vigor deste regulamento.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-340",
+  "anterior": 339,
+  "proximo": 341
+}

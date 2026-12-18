@@ -1,0 +1,29 @@
+{
+  "numero": 131,
+  "rotulo": "Art. 131",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IX - 9. DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 131. As atividades de orientação acadêmica permanente são executadas pelos professores orientadores acadêmicos, mediante indicação dos colegiados de cursos, ouvidos os departamentos ou unidades acadêmicas especializadas envolvidas.\nParágrafo único. A designação e comprovação de atuação do orientador acadêmico são feitas no sistema oficial de registro e controle acadêmico.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 131",
+      "endereco": "Art. 131, caput",
+      "texto": "As atividades de orientação acadêmica permanente são executadas pelos professores orientadores acadêmicos, mediante indicação dos colegiados de cursos, ouvidos os departamentos ou unidades acadêmicas especializadas envolvidas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 131, parágrafo único",
+      "texto": "A designação e comprovação de atuação do orientador acadêmico são feitas no sistema oficial de registro e controle acadêmico.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-131",
+  "anterior": 130,
+  "proximo": 132
+}

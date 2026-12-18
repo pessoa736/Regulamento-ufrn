@@ -1,0 +1,36 @@
+{
+  "numero": 1,
+  "rotulo": "Art. 1º",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO I - 1. DAS DISPOSIÇÕES PRELIMINARES"
+  },
+  "texto": "Art. 1º Este Regulamento dos Cursos Regulares de Graduação da Universidade Federal do Rio Grande do Norte - UFRN tem por finalidade consolidar, em um só diploma legal, a normatização acadêmica dos referidos cursos.\n§ 1º Para os efeitos deste Regulamento, são considerados cursos regulares de graduação os cursos de graduação com oferta permanente e sistemática.\n§ 2º Para os efeitos deste Regulamento, esses cursos regulares de graduação serão denominados simplesmente cursos de graduação.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 1º",
+      "endereco": "Art. 1º, caput",
+      "texto": "Este Regulamento dos Cursos Regulares de Graduação da Universidade Federal do Rio Grande do Norte - UFRN tem por finalidade consolidar, em um só diploma legal, a normatização acadêmica dos referidos cursos.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 1º, §1º",
+      "texto": "Para os efeitos deste Regulamento, são considerados cursos regulares de graduação os cursos de graduação com oferta permanente e sistemática.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 1º, §2º",
+      "texto": "Para os efeitos deste Regulamento, esses cursos regulares de graduação serão denominados simplesmente cursos de graduação.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-1",
+  "anterior": null,
+  "proximo": 2
+}

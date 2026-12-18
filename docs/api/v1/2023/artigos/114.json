@@ -1,0 +1,30 @@
+{
+  "numero": 114,
+  "rotulo": "Art. 114",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO VI - DA AVALIAÇÃO DE APRENDIZAGEM",
+    "capitulo": "CAPÍTULO I - DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS"
+  },
+  "texto": "Art. 114. É considerado aprovado, quanto à avaliação do rendimento acadêmico, o estudante que tem média parcial igual ou superior a 6,0 (seis), com rendimento acadêmico igual ou superior a 4,0 (quatro) em todas as unidades.\nParágrafo único. A média final para os estudantes aprovados, de acordo com os critérios estabelecidos neste artigo, é igual à média parcial, ficando o estudante dispensado da atividade de reposição.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 114",
+      "endereco": "Art. 114, caput",
+      "texto": "É considerado aprovado, quanto à avaliação do rendimento acadêmico, o estudante que tem média parcial igual ou superior a 6,0 (seis), com rendimento acadêmico igual ou superior a 4,0 (quatro) em todas as unidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 114, parágrafo único",
+      "texto": "A média final para os estudantes aprovados, de acordo com os critérios estabelecidos neste artigo, é igual à média parcial, ficando o estudante dispensado da atividade de reposição.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/06-avaliacao-de-aprendizagem.md#art-114",
+  "anterior": 113,
+  "proximo": 115
+}

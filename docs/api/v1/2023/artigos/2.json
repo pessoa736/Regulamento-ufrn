@@ -1,0 +1,29 @@
+{
+  "numero": 2,
+  "rotulo": "Art. 2º",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO I - DAS DISPOSIÇÕES PRELIMINARES"
+  },
+  "texto": "Art. 2º Este Regulamento tem por finalidade normatizar o ensino de graduação da Universidade Federal do Rio Grande do Norte - UFRN.\nParágrafo único. Os cursos que não possuem oferta regular serão regidos, conforme suas especificidades, por este Regulamento e por legislação específica.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 2º",
+      "endereco": "Art. 2º, caput",
+      "texto": "Este Regulamento tem por finalidade normatizar o ensino de graduação da Universidade Federal do Rio Grande do Norte - UFRN.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 2º, parágrafo único",
+      "texto": "Os cursos que não possuem oferta regular serão regidos, conforme suas especificidades, por este Regulamento e por legislação específica.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/01-disposicoes-preliminares.md#art-2",
+  "anterior": 1,
+  "proximo": 3
+}

@@ -1,0 +1,37 @@
+{
+  "numero": 99,
+  "rotulo": "Art. 99",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO I - 7.1. DA AVALIAÇÃO DA APRENDIZAGEM EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 99. Com o fim de sistematizar as atividades a serem desenvolvidas na disciplina ou módulo, o período letivo é dividido em 3 (três) unidades.\n§ 1º Pode haver alteração na divisão referida no caput deste artigo para 1 (uma) ou 2 (duas) unidades, mediante deliberação da plenária da unidade acadêmica de vinculação.\n§ 2º Após aprovação da mudança de que trata o § 1º deste artigo, a nova sistematização do desenvolvimento das atividades do componente curricular deve ser encaminhada à PROGRAD para registro, passando então a ser adotada em todas as novas turmas abertas do componente curricular.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 99",
+      "endereco": "Art. 99, caput",
+      "texto": "Com o fim de sistematizar as atividades a serem desenvolvidas na disciplina ou módulo, o período letivo é dividido em 3 (três) unidades.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 99, §1º",
+      "texto": "Pode haver alteração na divisão referida no caput deste artigo para 1 (uma) ou 2 (duas) unidades, mediante deliberação da plenária da unidade acadêmica de vinculação.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 99, §2º",
+      "texto": "Após aprovação da mudança de que trata o § 1º deste artigo, a nova sistematização do desenvolvimento das atividades do componente curricular deve ser encaminhada à PROGRAD para registro, passando então a ser adotada em todas as novas turmas abertas do componente curricular.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-99",
+  "anterior": 98,
+  "proximo": 100
+}

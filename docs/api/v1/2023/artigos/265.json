@@ -1,0 +1,23 @@
+{
+  "numero": 265,
+  "rotulo": "Art. 265",
+  "documento": "2023",
+  "contexto": {
+    "titulo": "TÍTULO XIII - DOS REGISTROS ACADÊMICOS",
+    "capitulo": "CAPÍTULO V - DO REGISTRO DE ÊNFASE"
+  },
+  "texto": "Art. 265. O cadastro de ênfase consiste na vinculação do estudante à estrutura curricular da ênfase requerida, mantendo-se a mesma matrícula e o mesmo período letivo de ingresso no curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 265",
+      "endereco": "Art. 265, caput",
+      "texto": "O cadastro de ênfase consiste na vinculação do estudante à estrutura curricular da ênfase requerida, mantendo-se a mesma matrícula e o mesmo período letivo de ingresso no curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/regulamento/13-registros-academicos.md#art-265",
+  "anterior": 264,
+  "proximo": 266
+}

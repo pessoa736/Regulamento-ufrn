@@ -1,0 +1,30 @@
+{
+  "numero": 17,
+  "rotulo": "Art. 17",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO III - DOS CURSOS DE GRADUAÇÃO",
+    "capitulo": "CAPÍTULO III - DA ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 17. A carga horária de atividades complementares em uma estrutura curricular não pode ser superior a 20% (vinte por cento) da carga horária total da estrutura curricular.\nParágrafo único. Não pode haver substituição da carga horária de atividades complementares por outros componentes curriculares.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 17",
+      "endereco": "Art. 17, caput",
+      "texto": "A carga horária de atividades complementares em uma estrutura curricular não pode ser superior a 20% (vinte por cento) da carga horária total da estrutura curricular.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 17, parágrafo único",
+      "texto": "Não pode haver substituição da carga horária de atividades complementares por outros componentes curriculares.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-17",
+  "anterior": 16,
+  "proximo": 18
+}

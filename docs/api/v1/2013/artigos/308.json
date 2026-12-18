@@ -1,0 +1,30 @@
+{
+  "numero": 308,
+  "rotulo": "Art. 308",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO XV - 15. DAS SITUAÇÕES ESPECIAIS",
+    "capitulo": "CAPÍTULO XII - 15.12. DA MUDANÇA DE ESTRUTURA CURRICULAR"
+  },
+  "texto": "Art. 308. A mudança de estrutura curricular só é concedida mediante parecer favorável do colegiado do curso, após solicitação formal do interessado.\nParágrafo único. Situações de compulsoriedade da mudança de estrutura curricular podem ser previstas nos projetos pedagógicos dos cursos.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 308",
+      "endereco": "Art. 308, caput",
+      "texto": "A mudança de estrutura curricular só é concedida mediante parecer favorável do colegiado do curso, após solicitação formal do interessado.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 308, parágrafo único",
+      "texto": "Situações de compulsoriedade da mudança de estrutura curricular podem ser previstas nos projetos pedagógicos dos cursos.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-308",
+  "anterior": 307,
+  "proximo": 309
+}

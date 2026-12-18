@@ -1,0 +1,43 @@
+{
+  "numero": 88,
+  "rotulo": "Art. 88",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO V - 5. DOS PERÍODOS LETIVOS"
+  },
+  "texto": "Art. 88. Os cursos de graduação se desenvolvem anualmente, em dois períodos letivos semestrais regulares definidos no Calendário Universitário.\n§ 1º Componentes curriculares podem ser oferecidos ou realizados em períodos letivos especiais de férias, entre os períodos letivos regulares.\n§ 2º Os períodos letivos regulares têm duração de 20 (vinte) semanas.\n§ 3º Os períodos letivos especiais de férias devem ter uma duração mínima de 3 (três) semanas.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 88",
+      "endereco": "Art. 88, caput",
+      "texto": "Os cursos de graduação se desenvolvem anualmente, em dois períodos letivos semestrais regulares definidos no Calendário Universitário.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§1º",
+      "endereco": "Art. 88, §1º",
+      "texto": "Componentes curriculares podem ser oferecidos ou realizados em períodos letivos especiais de férias, entre os períodos letivos regulares.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§2º",
+      "endereco": "Art. 88, §2º",
+      "texto": "Os períodos letivos regulares têm duração de 20 (vinte) semanas.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "§3º",
+      "endereco": "Art. 88, §3º",
+      "texto": "Os períodos letivos especiais de férias devem ter uma duração mínima de 3 (três) semanas.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-88",
+  "anterior": 87,
+  "proximo": 89
+}

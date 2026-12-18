@@ -1,0 +1,22 @@
+{
+  "numero": 125,
+  "rotulo": "Art. 125",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO X - DA ORIENTAÇÃO ACADÊMICA"
+  },
+  "texto": "Art. 125. O orientador acadêmico acompanhará, preferencialmente, o mesmo grupo de alunos do ingresso à conclusão do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 125",
+      "endereco": "Art. 125, caput",
+      "texto": "O orientador acadêmico acompanhará, preferencialmente, o mesmo grupo de alunos do ingresso à conclusão do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-125",
+  "anterior": 124,
+  "proximo": 126
+}

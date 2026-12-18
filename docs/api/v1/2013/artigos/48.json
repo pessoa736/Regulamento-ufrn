@@ -1,0 +1,30 @@
+{
+  "numero": 48,
+  "rotulo": "Art. 48",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO IV - 4. DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO II - 4.2. DAS DISCIPLINAS"
+  },
+  "texto": "Art. 48. A criação de uma disciplina é proposta a um departamento ou unidade acadêmica especializada, por solicitação de colegiado de curso.\nParágrafo único. É facultada ao departamento ou unidade acadêmica especializada a proposição de criação de disciplina, independente de solicitação de qualquer colegiado de curso, sendo que, nesse caso, a sua incorporação a uma estrutura curricular depende da aprovação pelo respectivo colegiado de curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 48",
+      "endereco": "Art. 48, caput",
+      "texto": "A criação de uma disciplina é proposta a um departamento ou unidade acadêmica especializada, por solicitação de colegiado de curso.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 48, parágrafo único",
+      "texto": "É facultada ao departamento ou unidade acadêmica especializada a proposição de criação de disciplina, independente de solicitação de qualquer colegiado de curso, sendo que, nesse caso, a sua incorporação a uma estrutura curricular depende da aprovação pelo respectivo colegiado de curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-48",
+  "anterior": 47,
+  "proximo": 49
+}

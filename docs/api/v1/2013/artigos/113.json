@@ -1,0 +1,30 @@
+{
+  "numero": 113,
+  "rotulo": "Art. 113",
+  "documento": "2013",
+  "contexto": {
+    "titulo": "TÍTULO VII - 7. DA AVALIAÇÃO DA APRENDIZAGEM E DA ASSIDUIDADE",
+    "capitulo": "CAPÍTULO II - 7.2. DA AVALIAÇÃO DA ASSIDUIDADE EM DISCIPLINAS E MÓDULOS"
+  },
+  "texto": "Art. 113. Para ser aprovado em uma disciplina ou módulo presencial, o estudante deve comparecer a aulas que totalizem 75% (setenta e cinco por cento) ou mais da carga horária do componente curricular ou a 75% (setenta e cinco por cento) ou mais do total de aulas ministradas, o que for menor.\nParágrafo único. A carga horária totalizada pelo estudante é calculada a partir do número de presenças registradas, levando-se em conta a duração da hora-aula, nos termos do inciso III e do § 1º do artigo 90.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 113",
+      "endereco": "Art. 113, caput",
+      "texto": "Para ser aprovado em uma disciplina ou módulo presencial, o estudante deve comparecer a aulas que totalizem 75% (setenta e cinco por cento) ou mais da carga horária do componente curricular ou a 75% (setenta e cinco por cento) ou mais do total de aulas ministradas, o que for menor.",
+      "nota": null
+    },
+    {
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "endereco": "Art. 113, parágrafo único",
+      "texto": "A carga horária totalizada pelo estudante é calculada a partir do número de presenças registradas, levando-se em conta a duração da hora-aula, nos termos do inciso III e do § 1º do artigo 90.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2013-resolucao-171.md#art-113",
+  "anterior": 112,
+  "proximo": 114
+}

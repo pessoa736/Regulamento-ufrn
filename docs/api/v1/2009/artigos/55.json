@@ -1,0 +1,23 @@
+{
+  "numero": 55,
+  "rotulo": "Art. 55",
+  "documento": "2009",
+  "contexto": {
+    "titulo": "TÍTULO VI - DOS COMPONENTES CURRICULARES",
+    "capitulo": "CAPÍTULO IV - DAS ATIVIDADES ACADÊMICAS ESPECÍFICAS"
+  },
+  "texto": "Art. 55. As atividades acadêmicas específicas são aquelas que, em articulação com os demais componentes curriculares, integram a formação do aluno, conforme previsto no projeto pedagógico do curso.",
+  "dispositivos": [
+    {
+      "tipo": "caput",
+      "rotulo": "Art. 55",
+      "endereco": "Art. 55, caput",
+      "texto": "As atividades acadêmicas específicas são aquelas que, em articulação com os demais componentes curriculares, integram a formação do aluno, conforme previsto no projeto pedagógico do curso.",
+      "nota": null
+    }
+  ],
+  "alterado_por": [],
+  "fonte_md": "https://github.com/pessoa736/Regulamento-ufrn/blob/main/historico/2009-resolucao-227.md#art-55",
+  "anterior": 54,
+  "proximo": 56
+}
