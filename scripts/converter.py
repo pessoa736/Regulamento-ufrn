@@ -283,6 +283,9 @@ def gerar_indice(indice, ect, saida):
             "## [Regimento Interno da ECT](ect/regimento-interno.md)"]
     for n, t, a in ect:
         out += ["", f"{'&emsp;' * (n - 1)}**{t}**" + (f": {links('ect/regimento-interno.md', a)}" if a else "")]
+    out += ["", "## Regulamentos revogados", "",
+            "- [Resolução nº 171/2013-CONSEPE](historico/2013-resolucao-171.md), de 2014.1 até 2023.2", "",
+            "- [Resolução nº 227/2009-CONSEPE](historico/2009-resolucao-227.md), de 2010.1 até 2013.2"]
     (saida / "INDICE.md").write_text("\n".join(out) + "\n")
 
 

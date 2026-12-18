@@ -251,3 +251,9 @@ Clique no número para abrir o artigo.
 &emsp;**CAPÍTULO VII - DOS LABORATÓRIOS E SUAS CHEFIAS**: [38](ect/regimento-interno.md#art-38) [39](ect/regimento-interno.md#art-39)
 
 **TÍTULO III - DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS**: [40](ect/regimento-interno.md#art-40) [41](ect/regimento-interno.md#art-41)
+
+## Regulamentos revogados
+
+- [Resolução nº 171/2013-CONSEPE](historico/2013-resolucao-171.md), de 2014.1 até 2023.2
+
+- [Resolução nº 227/2009-CONSEPE](historico/2009-resolucao-227.md), de 2010.1 até 2013.2

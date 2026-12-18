@@ -33,14 +33,14 @@ class Paragrafo:
     linhas: list = field(default_factory=list)
 
 
-def _linhas_da_pagina(pg, n):
+def _linhas_da_pagina(pg, n, tol):
     """Agrupa caracteres em linhas pela base, tolerando sobrescritos."""
     chars = [c for c in pg.chars if c["text"].strip()]
     chars.sort(key=lambda c: (c["bottom"], c["x0"]))
     grupos = []
     for c in sorted(chars, key=lambda c: -c["size"]):  # letras grandes primeiro
-        for g in grupos:  # até 5 pt da linha de base: cobre sobrescrito e subscrito
-            if abs(c["matrix"][5] - g["base"]) <= 5:
+        for g in grupos:  # tol, em pt, cobre sobrescrito e subscrito
+            if abs(c["matrix"][5] - g["base"]) <= tol:
                 g["cs"].append(c)
                 break
         else:
@@ -49,7 +49,7 @@ def _linhas_da_pagina(pg, n):
     for g in sorted(grupos, key=lambda g: -g["base"]):
         cs = sorted(g["cs"], key=lambda c: c["x0"])
         espacos = [c for c in pg.chars if not c["text"].strip()
-                   and abs(c["matrix"][5] - g["base"]) <= 5]
+                   and abs(c["matrix"][5] - g["base"]) <= tol]
         txt, ant, nr = "", None, 0
         maior = max(c["size"] for c in cs)
         for c in cs:
@@ -71,11 +71,11 @@ def _linhas_da_pagina(pg, n):
         yield Linha(n, cs[0]["x0"], cs[-1]["x1"], g["topo"], txt, nr / len(cs), ital)
 
 
-def linhas(pdf, paginas=None):
+def linhas(pdf, paginas=None, tol=5):
     with pdfplumber.open(pdf) as doc:
         for n, pg in enumerate(doc.pages, 1):
             if paginas is None or n in paginas:
-                yield from _linhas_da_pagina(pg, n)
+                yield from _linhas_da_pagina(pg, n, tol)
 
 
 def juntar(partes):
@@ -88,7 +88,7 @@ def juntar(partes):
     return re.sub(r"\s+", " ", s).strip()
 
 
-def paragrafos(linhas, margem, recuo, centro, abre_com=None):
+def paragrafos(linhas, margem, recuo, centro, abre_com=None, juntar=juntar):
     """Monta parágrafos: linha recuada abre um novo; linha centrada é título."""
     ps = []
     for l in linhas:
