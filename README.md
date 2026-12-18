@@ -61,7 +61,36 @@ Os mesmos textos estão em JSON, publicados pelo GitHub Pages a partir da pasta 
 curl https://pessoa736.github.io/Regulamento-ufrn/api/v1/2023/artigos/114.json
 ```
 
-São arquivos estáticos: só leitura, sem chave. Um artigo que não existe devolve 404.
+Em JavaScript, de qualquer site:
+
+```js
+const base = "https://pessoa736.github.io/Regulamento-ufrn/api/v1/";
+const art = await fetch(base + "2023/artigos/114.json").then(r => r.json());
+console.log(art.texto);
+```
+
+São arquivos prontos, então o pedido é pelo endereço: não existe busca do tipo `?q=trancamento`. Para procurar
+por palavra, baixe todos os artigos e filtre no seu programa:
+
+```js
+const todos = await fetch(base + "2023/artigos.json").then(r => r.json());
+const achados = todos.filter(a => a.texto.toLowerCase().includes("trancamento"));
+console.log(achados.map(a => a.rotulo));
+```
+
+A API é só leitura e não pede chave nem cadastro. Um artigo que não existe devolve 404.
+
+Cada artigo vem com estes campos:
+
+| Campo | O que é |
+| --- | --- |
+| `numero`, `rotulo` | `114` e `"Art. 114"` |
+| `contexto` | título, capítulo e seção em que ele está |
+| `texto` | o artigo inteiro em texto corrido |
+| `dispositivos` | cada caput, parágrafo, inciso e alínea, com `tipo`, `rotulo`, `endereco`, `texto` e `nota` |
+| `alterado_por` | resoluções que mudaram o artigo |
+| `fonte_md` | link para o artigo neste repositório |
+| `anterior`, `proximo` | números dos artigos vizinhos, ou `null` |
 
 ## Estrutura
 
