@@ -67,7 +67,8 @@ lado da nova. Não foram conferidas com as publicações originais no DOU e no B
 | Regimento da ECT | [ECT](https://www.ect.ufrn.br/wp-content/uploads/2024/01/regimento-interno-ECT.pdf) | `8ddd290811c4f5baddb5ac56506ea7f77696e2b657fcc4d6d84c627d9d165df3` |
 
 PDFs obtidos em 18/12/2026. O regulamento vai até a Resolução nº 029/2025-CONSEPE, a última que o PDF
-registra. Se o regimento da ECT mudou depois de 2015, a mudança não está aqui.
+registra. O regimento da ECT é o de 2015, que em 18/12/2026 ainda era o publicado na
+[página da escola](https://www.ect.ufrn.br/sobre-a-ect/).
 
 ## Esquisitices do original
 
@@ -75,8 +76,9 @@ Erros do PDF foram mantidos, não corrigidos:
 
 - falta o símbolo § no novo §3º do art. 32 e no novo §2º do art. 290;
 - o novo §3º do art. 32 aparece como "redação dada", mas não há redação anterior; aqui consta como incluído;
-- o Anexo II escreve "IECH" uma vez onde parece querer dizer FECH;
-- a fórmula do desvio padrão, no Anexo II, está cortada na imagem.
+- o Anexo II escreve "IECH" uma vez, provável resto da sigla antiga do FECH;
+- a fórmula do desvio padrão, no Anexo II, aparece cortada na página. A imagem embutida no PDF está
+  completa, e foi dela que saiu a transcrição.
 
 As fórmulas do Anexo II eram imagens e foram transcritas à mão para LaTeX.
 

@@ -18,9 +18,9 @@
 ## ANEXO II - CÁLCULO DOS INDICADORES DE RENDIMENTO ACADÊMICO ACUMULADO
 
 > [!NOTE]
-> No PDF as fórmulas são imagens; aqui foram transcritas à mão para LaTeX. A do desvio padrão (σ) está
-> cortada no original, que termina em "(MCi − μ"; o fechamento com o quadrado segue a definição de desvio
-> padrão amostral, citada no próprio texto.
+> No PDF as fórmulas são imagens; aqui foram transcritas à mão para LaTeX. A do desvio padrão (σ)
+> aparece cortada na página, mas a imagem embutida no PDF está completa e termina em "(MCi − μ)2", em que
+> o 2 é o expoente.
 
 A **Média de Conclusão (MC)** é a média ponderada do rendimento acadêmico final nos componentes curriculares em que o estudante conseguiu êxito ao longo do curso, obtida pela seguinte fórmula:
 
